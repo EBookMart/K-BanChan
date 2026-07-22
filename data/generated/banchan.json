@@ -6,14 +6,22 @@
     "category": "JE",
     "image_file": "banchan-01.webp",
     "image_url": "/images/banchan/banchan-01.webp",
-    "image_source": "",
+    "image_source": "own",
     "image_credit": "",
     "image_license": "",
     "rank": 1,
     "is_published": false,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
+    "total_time": "PT15M",
+    "difficulty": "Easy",
+    "season": "All",
+    "storage_days": 3,
     "spicy_level": 0,
+    "is_vegetarian": false,
+    "is_vegan": false,
+    "is_halal_possible": true,
+    "is_gluten_free": true,
     "translations": {
       "ko": {
         "name": "계란말이",
@@ -2796,33 +2804,6 @@
       "fr": {
         "name": "Oenanthe piquante assaisonnée (Minari-namul)"
       }
-    },
-    "availableLocales": []
-  },
-  {
-    "id": "banchan-51",
-    "slug": "kimchi-jjigae-51",
-    "uksc_code": "UKSC-JJ-002",
-    "category": "JJ",
-    "image_file": "banchan-51.webp",
-    "image_url": "/images/banchan/banchan-51.webp",
-    "image_source": "",
-    "image_credit": "",
-    "image_license": "",
-    "is_published": false,
-    "published_date": "2026-07-22",
-    "modified_date": "2026-07-22",
-    "translations": {
-      "ko": {
-        "name": "김치찌개"
-      },
-      "en": {},
-      "ja": {},
-      "zh": {},
-      "es": {},
-      "ar": {},
-      "ru": {},
-      "fr": {}
     },
     "availableLocales": []
   }

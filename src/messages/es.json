@@ -108,7 +108,9 @@
       "vegan": "Vegano",
       "vegan_note": "Nota vegana",
       "rank_suffix": "º",
-      "back_to_list": "Volver a la lista"
+      "back_to_list": "Volver a la lista",
+      "tips": "Consejos de cocina",
+      "_reviewed": false
     }
   },
   "hero": {

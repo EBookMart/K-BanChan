@@ -113,7 +113,9 @@
       "vegan": "비건(채식)",
       "vegan_note": "비건 메모",
       "rank_suffix": "위",
-      "back_to_list": "목록으로 돌아가기"
+      "back_to_list": "목록으로 돌아가기",
+      "tips": "조리 꿀팁",
+      "_reviewed": false
     }
   },
   "hero": {

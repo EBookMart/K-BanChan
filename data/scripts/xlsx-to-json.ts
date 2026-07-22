@@ -2,6 +2,7 @@ const fs = require('fs');
 const path = require('path');
 const nodeCrypto = require('crypto');
 const xlsx = require('xlsx');
+const { KNOWN_META_COLS, KNOWN_LANG_COLS } = require('./excel-guard');
 
 const EXCEL_PATH = path.join(process.cwd(), 'data/source/banchan.xlsx');
 const GENERATED_DIR = path.join(process.cwd(), 'data/generated');
@@ -41,13 +42,33 @@ if (!fs.existsSync(GENERATED_DIR)) fs.mkdirSync(GENERATED_DIR, { recursive: true
 if (!fs.existsSync(TYPES_DIR)) fs.mkdirSync(TYPES_DIR, { recursive: true });
 
 const wb = xlsx.readFile(EXCEL_PATH);
-const metaSheet = xlsx.utils.sheet_to_json(wb.Sheets['_meta'], { defval: '' }) as any[];
+
+const sheetMetaObj = wb.Sheets['_meta'];
+if (!sheetMetaObj) {
+    throw new Error('엑셀 파일에 _meta 시트가 없습니다.');
+}
+const metaSheet = xlsx.utils.sheet_to_json(sheetMetaObj, { defval: '' }) as any[];
+if (metaSheet.length > 0) {
+    const metaRequired = KNOWN_META_COLS;
+    const cols = Object.keys(metaSheet[0]);
+    const missing = metaRequired.filter((c: string) => !cols.includes(c));
+    if (missing.length > 0) throw new Error(`[오류] 필수 _meta 컬럼 누락: ${missing.join(', ')}`);
+}
+
 const categoriesSheet = xlsx.utils.sheet_to_json(wb.Sheets['_categories'], { defval: '' }) as any[];
 
 const langs = ['ko', 'en', 'ja', 'zh', 'es', 'ar', 'ru', 'fr'];
 const langSheets: Record<string, any[]> = {};
 langs.forEach(l => {
-  langSheets[l] = xlsx.utils.sheet_to_json(wb.Sheets[l] || [], { defval: '' }) as any[];
+  const sheet = wb.Sheets[l];
+  const data = xlsx.utils.sheet_to_json(sheet || [], { defval: '' }) as any[];
+  if (data.length > 0) {
+      const langRequired = KNOWN_LANG_COLS;
+      const cols = Object.keys(data[0]);
+      const missing = langRequired.filter((c: string) => !cols.includes(c));
+      if (missing.length > 0) throw new Error(`[오류] 필수 ${l} 컬럼 누락: ${missing.join(', ')}`);
+  }
+  langSheets[l] = data;
 });
 
 // Helper: parse boolean
@@ -59,10 +80,10 @@ const parseBool = (val: any) => {
   return undefined;
 };
 
-// Helper: split pipe
-const splitPipe = (val: any) => {
+// Helper: split lines
+const splitLines = (val: any) => {
   if (!val) return [];
-  return String(val).split('|').map(x => x.trim()).filter(Boolean);
+  return String(val).split(/\r?\n/).map(x => x.trim()).filter(Boolean);
 };
 
 // Transform categories
@@ -89,7 +110,7 @@ const outCategories = categoriesSheet.map(row => {
 });
 
 // Transform banchan
-const outBanchan = metaSheet.map(row => {
+const outBanchan = metaSheet.map((row: any) => {
   const id = row.id;
   const item: any = {
     id,
@@ -118,14 +139,7 @@ const outBanchan = metaSheet.map(row => {
   if (row.is_halal_possible !== '') item.is_halal_possible = parseBool(row.is_halal_possible);
   if (row.is_gluten_free !== '') item.is_gluten_free = parseBool(row.is_gluten_free);
   
-  const rp = splitPipe(row.related_philosophy);
-  if (rp.length > 0) item.related_philosophy = rp;
 
-  if (row.calories !== '') item.calories = Number(row.calories);
-  if (row.protein_g !== '') item.protein_g = Number(row.protein_g);
-  if (row.carbohydrate_g !== '') item.carbohydrate_g = Number(row.carbohydrate_g);
-  if (row.fat_g !== '') item.fat_g = Number(row.fat_g);
-  if (row.sodium_mg !== '') item.sodium_mg = Number(row.sodium_mg);
 
   item.translations = {};
   const availableLocales: string[] = [];
@@ -136,14 +150,15 @@ const outBanchan = metaSheet.map(row => {
     if (lRow) {
       const trans: any = {};
       if (lRow.name) trans.name = String(lRow.name).trim();
-      if (lRow.alt_names) trans.alt_names = splitPipe(lRow.alt_names);
+      if (lRow.alt_names) trans.alt_names = splitLines(lRow.alt_names);
       if (lRow.description) trans.description = String(lRow.description).trim();
       if (lRow.summary) trans.summary = String(lRow.summary).trim();
+      if (lRow.modified_recipe) trans.modified_recipe = splitLines(lRow.modified_recipe);
       if (lRow.yield_description) trans.yield_description = String(lRow.yield_description).trim();
-      if (lRow.ingredients) trans.ingredients = splitPipe(lRow.ingredients);
+      if (lRow.ingredients) trans.ingredients = splitLines(lRow.ingredients);
       
       if (lRow.instructions) {
-        const steps = splitPipe(lRow.instructions);
+        const steps = splitLines(lRow.instructions);
         trans.instructions = steps.map(s => {
           const parts = s.split('::').map(x => x.trim());
           if (parts.length === 3) return { name: parts[0], text: parts[1], duration: `PT${parts[2]}S` };
@@ -152,8 +167,8 @@ const outBanchan = metaSheet.map(row => {
         });
       }
       
-      if (lRow.tips) trans.tips = splitPipe(lRow.tips);
-      if (lRow.keywords) trans.keywords = splitPipe(lRow.keywords);
+      if (lRow.tips) trans.tips = splitLines(lRow.tips);
+      if (lRow.keywords) trans.keywords = splitLines(lRow.keywords);
 
       item.translations[lang] = trans;
 
@@ -193,6 +208,7 @@ export interface BanchanTranslation {
   alt_names?: string[];
   description?: string;
   summary?: string;
+  modified_recipe?: string[];
   yield_description?: string;
   ingredients?: string[];
   instructions?: BanchanInstructionStep[];
@@ -223,12 +239,6 @@ export interface Banchan {
   is_vegan?: boolean;
   is_halal_possible?: boolean;
   is_gluten_free?: boolean;
-  related_philosophy?: string[];
-  calories?: number;
-  protein_g?: number;
-  carbohydrate_g?: number;
-  fat_g?: number;
-  sodium_mg?: number;
   translations: Record<string, BanchanTranslation>;
   availableLocales: string[];
 }
@@ -243,4 +253,39 @@ hashSum.update(fileBuffer);
 const hex = hashSum.digest('hex');
 fs.writeFileSync(path.join(GENERATED_DIR, '.checksum'), hex);
 
-console.log('[완료] JSON 변환, 타입 생성, 체크섬 기록 완료.');
+// Generate Philosophy Reverse Index
+const glossaryPath = path.join(process.cwd(), 'data/source/glossary.xlsx');
+let philosophies: {slug: string, ko: string}[] = [];
+if (fs.existsSync(glossaryPath)) {
+  const gWb = xlsx.readFile(glossaryPath);
+  const gSheet = xlsx.utils.sheet_to_json(gWb.Sheets[gWb.SheetNames[0]], { defval: '' }) as any[];
+  philosophies = gSheet
+    .filter(r => r.id && String(r.id).startsWith('philosophy-'))
+    .map(r => ({ slug: String(r.id).replace('philosophy-', ''), ko: String(r.ko) }));
+}
+
+const philosophyIndex: Record<string, string[]> = {};
+philosophies.forEach(p => { philosophyIndex[p.slug] = []; });
+
+outBanchan.forEach((item: any) => {
+  const koTrans = item.translations['ko'];
+  if (koTrans) {
+    const fullText = [
+      koTrans.description,
+      ...(koTrans.modified_recipe || []),
+      ...(koTrans.ingredients || []),
+      ...(koTrans.tips || []),
+      ...(koTrans.instructions ? koTrans.instructions.map((x: any) => x.text) : [])
+    ].join(' ');
+    
+    philosophies.forEach(p => {
+      if (fullText.includes(p.ko)) {
+        philosophyIndex[p.slug].push(item.id);
+      }
+    });
+  }
+});
+
+fs.writeFileSync(path.join(GENERATED_DIR, 'philosophy_index.json'), JSON.stringify(philosophyIndex, null, 2));
+
+console.log('[완료] JSON 변환, 역방향 인덱스 및 체크섬 기록 완료.');

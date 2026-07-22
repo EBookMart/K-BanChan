@@ -2,6 +2,7 @@ const fs = require('fs');
 const path = require('path');
 const xlsx = require('xlsx');
 const ExcelJS = require('exceljs');
+const { backupExcel, compareAndValidate } = require('./excel-guard');
 
 const EXCEL_PATH = path.join(process.cwd(), 'data/source/banchan.xlsx');
 
@@ -64,14 +65,17 @@ async function formatExcel() {
     { title: '시트 역할: _categories', content: '절대 수정하지 마세요. (시스템용)' },
     { title: '시트 역할: 언어(ko, en 등)', content: '각 언어별 번역을 관리합니다. ID가 _meta와 일치해야 노출됩니다.' },
     { title: '필수/선택 컬럼 색상', content: '진한 남색 배경은 필수, 연한 회색은 선택, 짙은 회색은 자동생성이므로 수정하지 마세요.' },
-    { title: '배열 입력: 파이프(|)', content: '여러 개를 적을 때는 쉼표가 아닌 파이프(|)를 씁니다. 예: 소금|설탕|간장' },
-    { title: '조리법 단계: 이중콜론(::)', content: '단계명::설명::시간(초) 로 분리합니다. 예: 썰기::파를 썹니다::60' },
+    { title: '배열 입력: 파이프(|)', content: '여러 개를 적을 때는 쉼표가 아닌 줄바꿈(Alt+Enter)을 씁니다. 파이프는 더 이상 사용하지 않습니다.' },
+    { title: '조리법 단계: 이중콜론(::)', content: '단계명::설명::시간(초) 로 분리합니다. (예: 썰기::파를 썹니다::60) 반드시 줄바꿈으로 단계를 나누세요.' },
     { title: '자주 하는 실수 1', content: '조리법에 :: 를 빼먹거나 1개 덩어리로만 적는 경우 화면이 깨집니다.' },
     { title: '자주 하는 실수 2', content: 'is_published 를 비워두면 빌드 시 0건이 배포될 수 있습니다.' },
     { title: '자주 하는 실수 3', content: '이미지 파일 이름에 한글이나 공백을 섞어 쓴 경우.' },
     { title: '자주 하는 실수 4', content: '파일 확장자가 .webp가 아닌데 이미지 파일명에 적은 경우.' },
-    { title: '자주 하는 실수 5', content: '파이프(|) 대신 쉼표(,)로 재료를 적은 경우.' },
-    { title: '작업 순서 요약', content: '_meta 작성 -> ko 작성 -> 이미지 폴더 저장 -> npm run data:check -> is_published=TRUE' }
+    { title: '자주 하는 실수 5', content: '줄바꿈 대신 쉼표(,)나 파이프(|)로 재료를 적은 경우.' },
+    { title: '작업 순서 요약', content: '_meta 작성 -> ko 작성 -> 이미지 폴더 저장 -> npm run data:check -> is_published=TRUE' },
+    { title: 'description', content: '검색 결과에 표시되는 짧은 소개 (155자 이내)' },
+    { title: 'modified_recipe', content: '기본 레시피의 변형·응용 방법' },
+    { title: 'summary', content: '반찬에 얽힌 이야기, 문화적 배경, 상세 설명' }
   ]);
   
   readme.eachRow((row: any, rowNumber: number) => {
@@ -121,7 +125,7 @@ async function formatExcel() {
       }
 
       // Column widths
-      if (['description', 'summary', 'ingredients', 'instructions', 'purchase_guide'].includes(field)) {
+      if (['description', 'summary', 'modified_recipe', 'ingredients', 'instructions', 'tips', 'purchase_guide'].includes(field)) {
         col.width = 60;
         col.alignment = { wrapText: true, vertical: 'top' };
       } else if (field === 'id') {
@@ -135,7 +139,7 @@ async function formatExcel() {
 
     // Content wrap text for long columns
     sheet.columns.forEach((col: any) => {
-      if (['description', 'summary', 'ingredients', 'instructions'].includes(col.key)) {
+      if (['description', 'summary', 'modified_recipe', 'ingredients', 'instructions', 'tips'].includes(col.key)) {
         col.eachCell((cell: any) => {
           cell.alignment = { wrapText: true, vertical: 'top' };
         });
@@ -210,14 +214,20 @@ async function formatExcel() {
         applyWholeValidation('total_time', 1, 600, '조리 시간은 1에서 600 사이의 정수(분)여야 합니다.');
         applyWholeValidation('storage_days', 1, 365, '보관 기간은 1에서 365 사이의 정수(일)여야 합니다.');
         applyWholeValidation('rank', 1, 999, '순위는 1에서 999 사이의 정수여야 합니다.');
-        applyWholeValidation('calories', 0, 2000, '칼로리는 0에서 2000 사이의 정수여야 합니다.');
-        applyWholeValidation('protein_g', 0, 200, '단백질 함량은 0에서 200 사이의 정수여야 합니다.');
-        applyWholeValidation('carbohydrate_g', 0, 300, '탄수화물 함량은 0에서 300 사이의 정수여야 합니다.');
-        applyWholeValidation('fat_g', 0, 200, '지방 함량은 0에서 200 사이의 정수여야 합니다.');
-        applyWholeValidation('sodium_mg', 0, 10000, '나트륨 함량은 0에서 10000 사이의 정수여야 합니다.');
+        // 영양 정보는 문자열 범위(예: "140~160") 허용이므로 정수 유효성 검사 제거
       });
     }
   }
+
+  const wbOld = xlsx.readFile(EXCEL_PATH);
+  const oldMeta = xlsx.utils.sheet_to_json(wbOld.Sheets['_meta'] || [], { defval: '' });
+  const oldKo = xlsx.utils.sheet_to_json(wbOld.Sheets['ko'] || [], { defval: '' });
+  
+  const newMeta = sheetData['_meta'] || [];
+  const newKo = sheetData['ko'] || [];
+
+  backupExcel();
+  compareAndValidate(oldMeta, newMeta, oldKo, newKo);
 
   await wb.xlsx.writeFile(EXCEL_PATH);
   console.log('Excel file has been beautifully formatted and written!');

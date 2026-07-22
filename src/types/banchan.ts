@@ -19,6 +19,7 @@ export interface BanchanTranslation {
   alt_names?: string[];
   description?: string;
   summary?: string;
+  modified_recipe?: string[];
   yield_description?: string;
   ingredients?: string[];
   instructions?: BanchanInstructionStep[];
@@ -49,12 +50,6 @@ export interface Banchan {
   is_vegan?: boolean;
   is_halal_possible?: boolean;
   is_gluten_free?: boolean;
-  related_philosophy?: string[];
-  calories?: number;
-  protein_g?: number;
-  carbohydrate_g?: number;
-  fat_g?: number;
-  sodium_mg?: number;
   translations: Record<string, BanchanTranslation>;
   availableLocales: string[];
 }

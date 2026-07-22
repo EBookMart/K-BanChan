@@ -107,7 +107,9 @@
       "vegan": "纯素",
       "vegan_note": "纯素备注",
       "rank_suffix": "名",
-      "back_to_list": "返回列表"
+      "back_to_list": "返回列表",
+      "tips": "烹饪小贴士",
+      "_reviewed": false
     }
   },
   "hero": {

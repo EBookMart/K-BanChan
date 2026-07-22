@@ -107,7 +107,9 @@
       "vegan": "نباتي",
       "vegan_note": "ملاحظة نباتية",
       "rank_suffix": "مركز",
-      "back_to_list": "العودة للقائمة"
+      "back_to_list": "العودة للقائمة",
+      "tips": "نصائح الطبخ",
+      "_reviewed": false
     }
   },
   "hero": {

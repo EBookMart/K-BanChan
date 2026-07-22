@@ -107,7 +107,9 @@
       "vegan": "Веганский",
       "vegan_note": "Примечание для веганов",
       "rank_suffix": "-е место",
-      "back_to_list": "Назад к списку"
+      "back_to_list": "Назад к списку",
+      "tips": "Кулинарные советы",
+      "_reviewed": false
     }
   },
   "hero": {

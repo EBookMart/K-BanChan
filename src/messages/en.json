@@ -110,7 +110,9 @@
       "vegan": "Vegan",
       "vegan_note": "Vegan Note",
       "rank_suffix": "",
-      "back_to_list": "Back to List"
+      "back_to_list": "Back to List",
+      "tips": "Cooking Tips",
+      "_reviewed": false
     }
   },
   "hero": {

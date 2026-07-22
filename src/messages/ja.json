@@ -93,7 +93,9 @@
       "vegan": "ビーガン",
       "vegan_note": "ビーガンの注意書き",
       "rank_suffix": "位",
-      "back_to_list": "リストに戻る"
+      "back_to_list": "リストに戻る",
+      "tips": "調理のコツ",
+      "_reviewed": false
     }
   },
   "hero": {

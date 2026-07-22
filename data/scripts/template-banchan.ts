@@ -36,13 +36,9 @@ function checkExcelLock() {
   }
 }
 
-function backupExcel() {
-  const BACKUP_DIR = path.join(process.cwd(), 'data/source/_backup');
-  if (!fs.existsSync(BACKUP_DIR)) fs.mkdirSync(BACKUP_DIR, { recursive: true });
-  const timestamp = new Date().toISOString().replace(/[:\-T]/g, '').slice(0, 14);
-  const backupPath = path.join(BACKUP_DIR, `banchan_${timestamp}.xlsx`);
-  fs.copyFileSync(EXCEL_PATH, backupPath);
-}
+import { backupExcel, compareAndValidate } from './excel-guard';
+
+// backupExcel 함수는 excel-guard 모듈에서 가져오므로 여기 있는 건 삭제합니다.
 
 const CATEGORIES = [
   { value: 'MU', name: '1) MU 무침' },
@@ -249,8 +245,12 @@ async function run() {
 
   meta.push(newMetaRow);
   const wsMeta = xlsx.utils.json_to_sheet(meta, { header: Object.keys(meta[0] || newMetaRow) });
+  // 저장하기 전 방어 로직 검증
+  const metaOld = xlsx.utils.sheet_to_json(wb.Sheets['_meta'] || [], { defval: '' });
+  const koOld = xlsx.utils.sheet_to_json(wb.Sheets['ko'] || [], { defval: '' });
+  
   wb.Sheets['_meta'] = wsMeta;
-
+  
   const langs = ['ko', 'en', 'ja', 'zh', 'es', 'ar', 'ru', 'fr'];
   for (const lang of langs) {
     if (!wb.Sheets[lang]) continue;
@@ -265,6 +265,11 @@ async function run() {
     langData.push(newLangRow);
     wb.Sheets[lang] = xlsx.utils.json_to_sheet(langData, { header: headers });
   }
+
+  const metaNew = xlsx.utils.sheet_to_json(wb.Sheets['_meta'] || [], { defval: '' });
+  const koNew = xlsx.utils.sheet_to_json(wb.Sheets['ko'] || [], { defval: '' });
+  
+  compareAndValidate(metaOld, metaNew, koOld, koNew);
 
   xlsx.writeFile(wb, EXCEL_PATH);
   console.log('✓ 엑셀에 데이터 추가 완료');

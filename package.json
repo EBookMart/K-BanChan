@@ -13,12 +13,14 @@
     "data:build": "ts-node data/scripts/xlsx-to-json.ts",
     "data:validate": "ts-node data/scripts/validate-banchan.ts",
     "data:check": "npm run data:build && npm run data:validate",
-    "report": "ts-node data/scripts/report.ts",
+    "data:report": "ts-node data/scripts/report.ts",
     "data:format": "ts-node data/scripts/format-excel.ts",
     "data:template": "ts-node data/scripts/template-banchan.ts",
     "content:translate": "ts-node data/scripts/translate-content.ts",
     "content:build": "ts-node data/scripts/build-content.ts",
-    "content:link": "ts-node data/scripts/link-content.ts"
+    "content:link": "ts-node data/scripts/link-content.ts",
+    "content:report": "ts-node data/scripts/report.ts",
+    "report": "ts-node data/scripts/report.ts"
   },
   "dependencies": {
     "exceljs": "^4.4.0",
