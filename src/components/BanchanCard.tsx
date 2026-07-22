@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
-import Image from "next/image";
+import ImageFallback from "@/components/ImageFallback";
 import { Banchan } from "../types/banchan";
 
 interface BanchanCardProps {
@@ -12,7 +12,6 @@ interface BanchanCardProps {
 }
 
 export default function BanchanCard({ banchan, locale, categoryLabel }: BanchanCardProps) {
-  const [imgError, setImgError] = useState(false);
 
   // 로케일에 따른 반찬 명칭 결정
   // name_ko, name_en, name_ru 중 매칭되는 것을 꺼내고 없으면 ko를 기본값으로 함
@@ -62,27 +61,13 @@ export default function BanchanCard({ banchan, locale, categoryLabel }: BanchanC
         )}
 
         {/* 메인 이미지 혹은 오방색 그라디언트 fallback */}
-        {!imgError ? (
-          <Image
-            src={banchan.image_url}
-            alt={displayName}
-            fill
-            sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
-            className="object-cover group-hover:scale-110 transition-transform duration-500"
-            onError={() => setImgError(true)}
-          />
-        ) : (
-          <div 
-            className="absolute inset-0 flex items-center justify-center p-4"
-            style={{
-              background: "linear-gradient(135deg, #007A33 0%, #CE1126 25%, #FFD700 50%, #F5F5F5 75%, #1C1C1C 100%)"
-            }}
-          >
-            <span className="text-white/20 text-5xl font-black select-none pointer-events-none tracking-widest">
-              K-BANCHAN
-            </span>
-          </div>
-        )}
+        <ImageFallback
+          src={banchan.image_url}
+          alt={displayName}
+          fill
+          sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
+          className="object-cover group-hover:scale-110 transition-transform duration-500"
+        />
       </div>
 
       {/* 정보 영역 */}

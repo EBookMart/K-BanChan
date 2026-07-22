@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import Image from "next/image";
+import ImageFallback from "@/components/ImageFallback";
 import { Link } from "@/i18n/routing";
 import { useTranslations, useLocale } from "next-intl";
 import { ArrowRight, BookOpen, Utensils } from "lucide-react";
@@ -38,7 +38,7 @@ export default function HeroSection() {
 
         {/* 대형 브랜드 로고 배치 */}
         <div className="mb-3 md:mb-4">
-          <Image
+          <ImageFallback
             src="/logos/logo-kbanchan-final.png"
             alt={t("logo_alt")}
             width={600}
@@ -82,7 +82,7 @@ export default function HeroSection() {
       {/* 메인 히어로 이미지 블록 */}
       <div className="relative z-10 w-full max-w-5xl px-4">
         <div className="relative w-full aspect-[16/9] md:aspect-[21/9] rounded-3xl overflow-hidden border border-slate-900/80 shadow-[0_20px_50px_rgba(0,0,0,0.8)]">
-          <Image
+          <ImageFallback
             src={aiImages.homeHero.src}
             alt={altText}
             fill

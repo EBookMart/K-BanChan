@@ -27,14 +27,14 @@
     "copyright_inquiry": "Consulta de Copyright",
     "all_rights_reserved": "© 2026 Hangyeol Media. Todos los derechos reservados.",
     "trademark_notice": "K-BanChan™ es una marca registrada de Hangyeol Media.",
-    "unauthorized_notice": "Queda estrictamente prohibida la reproducción, distribución o uso para entrenamiento de IA sin autorización."
+    "unauthorized_notice": "Se prohíbe la reproducción no autorizada y el uso para el entrenamiento de modelos de IA. Se aceptan citas con atribución."
   },
   "copyright_page": {
     "title": "Política de Copyright",
     "owner_section": "Propietario de los Derechos de Autor",
     "owner_section_desc": "Todo el contenido publicado en este sitio web (k-banchan.net) es propiedad de Hangyeol Media. Hangyeol Media es el titular legítimo de los derechos con marcas y derechos de autor registrados bajo las leyes de la República de Corea.\n- Operador: Hangyeol Media\n- Correo electrónico: copyright@k-banchan.net\n- Dirección: Seúl, República de Corea (Póngase en contacto para obtener la dirección detallada)",
     "protected_content": "Objeto de Protección",
-    "protected_content_desc": "Los elementos protegidos de la marca K-BanChan incluyen:\n- Logotipo y diseños de marca de K-BanChan\n- Todo el texto, imágenes y diseño de UI/UX en el sitio web\n- Base de datos de los 50 Banchan y materiales explicativos\n- Sistema de clasificación Unified Korean Standard Code (U-KSC)\n- Imágenes generadas por IA y elementos de diseño creativo dentro de la plataforma",
+    "protected_content_desc": "Los elementos protegidos de la marca K-BanChan incluyen:\n- Logotipo y diseños de marca de K-BanChan\n- Todo el texto, imágenes y diseño de UI/UX en el sitio web\n- Base de datos de los 50 Banchan y materiales explicativos\n- Sistema de clasificación Universal Korean Side-dish Classification (U-KSC)\n- Imágenes generadas por IA y elementos de diseño creativo dentro de la plataforma",
     "permitted_use": "Ámbito de Uso Permitido",
     "permitted_use_desc": "Los usuarios pueden utilizar el contenido únicamente para los siguientes fines no comerciales:\n- Estudio personal, investigación y consulta de información\n- Citación con mención clara de la fuente (citando K-Banchan.net) de acuerdo con los procedimientos legales\n- Compartir y distribuir libremente enlaces del sitio web",
     "prohibited_use": "Prohibiciones",
@@ -248,21 +248,73 @@
     "back_to_list": "Volver a la lista",
     "date_tbd": "Por determinar",
     "essays": {
-      "story_1": { "title": "¿Desde cuándo los coreanos se toman tan en serio la comida?", "subtitle": "El rey que se preocupaba de que a su pueblo le importara demasiado comer" },
-      "story_2": { "title": "El Escondite de Yakgwa", "subtitle": "Por qué el querido dulce tradicional a veces fue prohibido por decreto real" },
-      "story_3": { "title": "Nacimiento del K-Chicken", "subtitle": "¿Cómo evolucionaron los coreanos el pollo frito americano hacia el K-Chicken global?" },
-      "story_4": { "title": "Globalización del K-Ramyeon", "subtitle": "¿Cómo los fideos inventados en Japón cautivaron los paladares globales?" },
-      "story_5": { "title": "Transformación de Hotteok", "subtitle": "¿Cómo el pan vendido por comerciantes Qing se convirtió en la comida callejera característica de Corea?" },
-      "story_6": { "title": "La Historia Secreta del Budaejjigae", "subtitle": "La comida para el alma del coreano moderno nacida del dolor de la Guerra de Corea" },
-      "story_7": { "title": "Secretos de las Áreas de Descanso en Autopistas", "subtitle": "¿Por qué las paradas de descanso coreanas se convirtieron en paraísos culinarios diversos?" },
-      "story_8": { "title": "¿Qué es exactamente el Anju?", "subtitle": "El matrimonio perfecto entre alcohol y comida, la cultura de bebida única de Corea" },
-      "story_9": { "title": "El Ascenso del Tteokbokki", "subtitle": "¿Cómo un manjar de la corte real se convirtió en la comida callejera nacional?" },
-      "story_10": { "title": "Postre Premium, Hangwa", "subtitle": "¿Cómo Hangwa se convirtió en el postre principal en una gastronomía con pocos fritos?" },
-      "story_11": { "title": "Evolución de la Pizza al estilo coreano", "subtitle": "La colorida evolución cruzando las fronteras entre tradición y fusión" },
-      "story_12": { "title": "¿Es el Kimchi un plato o un ingrediente?", "subtitle": "De la estética de la fermentación a la base de decenas de miles de platos" },
-      "story_13": { "title": "La Estética de Bibim (Mezclar)", "subtitle": "Lo que tienen en común el Gujeolpan, el Bibimbap y el Budaejjigae en la cultura coreana" },
-      "story_14": { "title": "La Evolución Infinita del Gimbap", "subtitle": "¿Qué tan diverso puede llegar a ser el Gimbap?" },
-      "story_15": { "title": "Una nación loca por el café, Corea", "subtitle": "La transformación moderna de Jarikki y Sungnyung y su significado sociocultural" }
+      "story_1": {
+        "title": "¿Desde cuándo los coreanos se toman tan en serio la comida?",
+        "subtitle": "El rey que se preocupaba de que a su pueblo le importara demasiado comer"
+      },
+      "story_2": {
+        "title": "El Escondite de Yakgwa",
+        "subtitle": "Por qué el querido dulce tradicional a veces fue prohibido por decreto real"
+      },
+      "story_3": {
+        "title": "Nacimiento del K-Chicken",
+        "subtitle": "¿Cómo evolucionaron los coreanos el pollo frito americano hacia el K-Chicken global?"
+      },
+      "story_4": {
+        "title": "Globalización del K-Ramyeon",
+        "subtitle": "¿Cómo los fideos inventados en Japón cautivaron los paladares globales?"
+      },
+      "story_5": {
+        "title": "Transformación de Hotteok",
+        "subtitle": "¿Cómo el pan vendido por comerciantes Qing se convirtió en la comida callejera característica de Corea?"
+      },
+      "story_6": {
+        "title": "La Historia Secreta del Budaejjigae",
+        "subtitle": "La comida para el alma del coreano moderno nacida del dolor de la Guerra de Corea"
+      },
+      "story_7": {
+        "title": "Secretos de las Áreas de Descanso en Autopistas",
+        "subtitle": "¿Por qué las paradas de descanso coreanas se convirtieron en paraísos culinarios diversos?"
+      },
+      "story_8": {
+        "title": "¿Qué es exactamente el Anju?",
+        "subtitle": "El matrimonio perfecto entre alcohol y comida, la cultura de bebida única de Corea"
+      },
+      "story_9": {
+        "title": "El Ascenso del Tteokbokki",
+        "subtitle": "¿Cómo un manjar de la corte real se convirtió en la comida callejera nacional?"
+      },
+      "story_10": {
+        "title": "Postre Premium, Hangwa",
+        "subtitle": "¿Cómo Hangwa se convirtió en el postre principal en una gastronomía con pocos fritos?"
+      },
+      "story_11": {
+        "title": "Evolución de la Pizza al estilo coreano",
+        "subtitle": "La colorida evolución cruzando las fronteras entre tradición y fusión"
+      },
+      "story_12": {
+        "title": "¿Es el Kimchi un plato o un ingrediente?",
+        "subtitle": "De la estética de la fermentación a la base de decenas de miles de platos"
+      },
+      "story_13": {
+        "title": "La Estética de Bibim (Mezclar)",
+        "subtitle": "Lo que tienen en común el Gujeolpan, el Bibimbap y el Budaejjigae en la cultura coreana"
+      },
+      "story_14": {
+        "title": "La Evolución Infinita del Gimbap",
+        "subtitle": "¿Qué tan diverso puede llegar a ser el Gimbap?"
+      },
+      "story_15": {
+        "title": "Una nación loca por el café, Corea",
+        "subtitle": "La transformación moderna de Jarikki y Sungnyung y su significado sociocultural"
+      }
+    }
+  },
+  "schema": {
+    "organization": {
+      "alternateName": "K-Banchan",
+      "description": "K-BanChan es una plataforma dedicada a compartir la cultura de los acompañamientos diarios coreanos, recetas y la sabiduría de la fermentación con el mundo.",
+      "_reviewed": false
     }
   }
 }

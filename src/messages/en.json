@@ -27,14 +27,14 @@
     "copyright_inquiry": "Copyright Inquiry",
     "all_rights_reserved": "© 2026 Hangyeol Media. All Rights Reserved.",
     "trademark_notice": "K-BanChan™ is a registered trademark of Hangyeol Media.",
-    "unauthorized_notice": "Unauthorized reproduction, distribution, or AI training use is strictly prohibited."
+    "unauthorized_notice": "Unauthorized reproduction and use for AI model training are prohibited. Citation with attribution is welcome."
   },
   "copyright_page": {
     "title": "Copyright Policy",
     "owner_section": "Copyright Owner",
     "owner_section_desc": "All content published on this website (k-banchan.net) is copyrighted by Hangyeol Media. Hangyeol Media is the rightful copyright holder with registered trademarks and copyrights under the laws of the Republic of Korea.\n- Operator: Hangyeol Media\n- Email: copyright@k-banchan.net\n- Address: Seoul, Republic of Korea (Please contact for detailed address)",
     "protected_content": "Protected Content",
-    "protected_content_desc": "Protected subjects include the following elements of the K-BanChan brand:\n- K-BanChan logo and brand designs\n- All text, images, and UI/UX design on the website\n- Banchan 50 database and explanatory materials\n- Unified Korean Standard Code (U-KSC) classification system\n- AI-generated images and creative design elements within the platform",
+    "protected_content_desc": "Protected subjects include the following elements of the K-BanChan brand:\n- K-BanChan logo and brand designs\n- All text, images, and UI/UX design on the website\n- Banchan 50 database and explanatory materials\n- Universal Korean Side-dish Classification (U-KSC) classification system\n- AI-generated images and creative design elements within the platform",
     "permitted_use": "Permitted Use",
     "permitted_use_desc": "Users may use the content solely for the following non-commercial purposes:\n- Personal study, research, and information lookup\n- Quotation with clear source citation (citing K-Banchan.net) in compliance with legal procedures\n- Free sharing and distribution of website links",
     "prohibited_use": "Prohibited Use",
@@ -250,21 +250,73 @@
     "back_to_list": "Back to List",
     "date_tbd": "TBD",
     "essays": {
-      "story_1": { "title": "Since when have Koreans been so serious about food?", "subtitle": "The king who worried his people cared too much about eating" },
-      "story_2": { "title": "Hide and Seek of Yakgwa", "subtitle": "Why the beloved traditional sweet was sometimes banned by royal decree" },
-      "story_3": { "title": "Birth of K-Chicken", "subtitle": "How Koreans evolved American fried chicken into global K-Chicken" },
-      "story_4": { "title": "Globalization of K-Ramyeon", "subtitle": "How noodles invented in Japan captivated global taste buds" },
-      "story_5": { "title": "Transformation of Hotteok", "subtitle": "How bread sold by Qing merchants became Korea's signature street food" },
-      "story_6": { "title": "The Secret History of Budaejjigae", "subtitle": "Modern Korean soul food born from the pain of the Korean War" },
-      "story_7": { "title": "Secrets of Highway Rest Areas", "subtitle": "Why Korean rest stops became diverse culinary paradises" },
-      "story_8": { "title": "What exactly is Anju?", "subtitle": "The perfect marriage of alcohol and food, Korea's unique drinking culture" },
-      "story_9": { "title": "The Rise of Tteokbokki", "subtitle": "How a royal court delicacy became the national street food" },
-      "story_10": { "title": "Premium Dessert, Hangwa", "subtitle": "How Hangwa became the top dessert in a cuisine with rare fried foods" },
-      "story_11": { "title": "Evolution of Korean-style Pizza", "subtitle": "The colorful evolution crossing the boundaries of tradition and fusion" },
-      "story_12": { "title": "Is Kimchi a dish or an ingredient?", "subtitle": "From the aesthetics of fermentation to the foundation of tens of thousands of dishes" },
-      "story_13": { "title": "Aesthetics of Bibim (Mixing)", "subtitle": "The commonality in Korean food culture hidden in Gujeolpan, Bibimbap, and Budaejjigae" },
-      "story_14": { "title": "The Infinite Evolution of Gimbap", "subtitle": "How diverse can Gimbap get and evolve?" },
-      "story_15": { "title": "A Nation Crazy for Coffee, Korea", "subtitle": "The Modern Transformation of Jarikki and Sungnyung and Its Socio-Cultural Meaning" }
+      "story_1": {
+        "title": "Since when have Koreans been so serious about food?",
+        "subtitle": "The king who worried his people cared too much about eating"
+      },
+      "story_2": {
+        "title": "Hide and Seek of Yakgwa",
+        "subtitle": "Why the beloved traditional sweet was sometimes banned by royal decree"
+      },
+      "story_3": {
+        "title": "Birth of K-Chicken",
+        "subtitle": "How Koreans evolved American fried chicken into global K-Chicken"
+      },
+      "story_4": {
+        "title": "Globalization of K-Ramyeon",
+        "subtitle": "How noodles invented in Japan captivated global taste buds"
+      },
+      "story_5": {
+        "title": "Transformation of Hotteok",
+        "subtitle": "How bread sold by Qing merchants became Korea's signature street food"
+      },
+      "story_6": {
+        "title": "The Secret History of Budaejjigae",
+        "subtitle": "Modern Korean soul food born from the pain of the Korean War"
+      },
+      "story_7": {
+        "title": "Secrets of Highway Rest Areas",
+        "subtitle": "Why Korean rest stops became diverse culinary paradises"
+      },
+      "story_8": {
+        "title": "What exactly is Anju?",
+        "subtitle": "The perfect marriage of alcohol and food, Korea's unique drinking culture"
+      },
+      "story_9": {
+        "title": "The Rise of Tteokbokki",
+        "subtitle": "How a royal court delicacy became the national street food"
+      },
+      "story_10": {
+        "title": "Premium Dessert, Hangwa",
+        "subtitle": "How Hangwa became the top dessert in a cuisine with rare fried foods"
+      },
+      "story_11": {
+        "title": "Evolution of Korean-style Pizza",
+        "subtitle": "The colorful evolution crossing the boundaries of tradition and fusion"
+      },
+      "story_12": {
+        "title": "Is Kimchi a dish or an ingredient?",
+        "subtitle": "From the aesthetics of fermentation to the foundation of tens of thousands of dishes"
+      },
+      "story_13": {
+        "title": "Aesthetics of Bibim (Mixing)",
+        "subtitle": "The commonality in Korean food culture hidden in Gujeolpan, Bibimbap, and Budaejjigae"
+      },
+      "story_14": {
+        "title": "The Infinite Evolution of Gimbap",
+        "subtitle": "How diverse can Gimbap get and evolve?"
+      },
+      "story_15": {
+        "title": "A Nation Crazy for Coffee, Korea",
+        "subtitle": "The Modern Transformation of Jarikki and Sungnyung and Its Socio-Cultural Meaning"
+      }
+    }
+  },
+  "schema": {
+    "organization": {
+      "alternateName": "K-Banchan",
+      "description": "K-BanChan is a platform dedicated to sharing everyday Korean side dish culture, recipes, and the wisdom of fermentation with the world.",
+      "_reviewed": false
     }
   }
 }

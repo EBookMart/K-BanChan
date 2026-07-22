@@ -2,8 +2,9 @@ import { ReactNode } from "react";
 import localFont from "next/font/local";
 import { notFound } from "next/navigation";
 import { NextIntlClientProvider } from "next-intl";
-import { getMessages } from "next-intl/server";
+import { getMessages, getTranslations } from "next-intl/server";
 import { routing } from "@/i18n/routing";
+import { getOrganizationSchema, getWebSiteSchema } from "@/lib/schema";
 import AntiCopyGuard from "@/components/AntiCopyGuard";
 import "../globals.css";
 
@@ -98,8 +99,30 @@ export default async function LocaleLayout({
   // 아랍어(ar)라면 오른쪽에서 왼쪽(RTL) 방향으로 화면을 정렬하고, 나머지는 왼쪽에서 오른쪽(LTR)으로 설정합니다.
   const direction = locale === "ar" ? "rtl" : "ltr";
 
+  // 전역 스키마(Organization, WebSite) 구성
+  const tSchema = await getTranslations({ locale, namespace: "schema.organization" });
+  const organizationSchema = getOrganizationSchema({
+    alternateName: tSchema("alternateName"),
+    description: tSchema("description")
+  });
+  const websiteSchema = getWebSiteSchema({ locale });
+
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      organizationSchema,
+      websiteSchema
+    ]
+  };
+
   return (
     <html lang={locale} dir={direction}>
+      <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+      </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased min-h-screen flex flex-col bg-slate-950 text-slate-100 select-none`}
       >

@@ -27,14 +27,14 @@
     "copyright_inquiry": "저작권 문의",
     "all_rights_reserved": "© 2026 한결미디어 (Hangyeol Media). All Rights Reserved.",
     "trademark_notice": "K-BanChan™은 한결미디어의 등록 상표입니다.",
-    "unauthorized_notice": "무단 복제, 배포, AI 학습 활용을 엄격히 금지합니다."
+    "unauthorized_notice": "무단 복제 및 재배포, AI 모델 학습 목적의 수집을 금지합니다. 출처를 명시한 인용은 환영합니다."
   },
   "copyright_page": {
     "title": "저작권 정책",
     "owner_section": "저작권 소유자",
     "owner_section_desc": "본 웹사이트(k-banchan.net)에 게시된 모든 콘텐츠의 저작권은 한결미디어(Hangyeol Media)에 있습니다. 한결미디어는 대한민국 법률에 따라 적법하게 상표등록 및 저작권 등록을 마친 저작권자입니다.\n- 운영사: 한결미디어 (Hangyeol Media)\n- 이메일: copyright@k-banchan.net\n- 주소: 대한민국 서울특별시 (상세 주소는 문의 바람)",
     "protected_content": "보호 대상",
-    "protected_content_desc": "보호 대상은 K-BanChan 브랜드를 구성하는 다음 요소를 포함합니다:\n- K-BanChan 로고 및 브랜드 디자인\n- 웹사이트 내 모든 텍스트, 이미지, UI/UX 디자인\n- 반찬 50선 데이터베이스 및 설명 자료\n- Unified Korean Standard Code (U-KSC) 분류 체계\n- 플랫폼 내 AI로 생성된 이미지 및 독창적인 디자인 요소",
+    "protected_content_desc": "보호 대상은 K-BanChan 브랜드를 구성하는 다음 요소를 포함합니다:\n- K-BanChan 로고 및 브랜드 디자인\n- 웹사이트 내 모든 텍스트, 이미지, UI/UX 디자인\n- 반찬 50선 데이터베이스 및 설명 자료\n- Universal Korean Side-dish Classification (U-KSC) 분류 체계\n- 플랫폼 내 AI로 생성된 이미지 및 독창적인 디자인 요소",
     "permitted_use": "허용 범위",
     "permitted_use_desc": "이용자는 다음의 비상업적 목적에 한해 콘텐츠를 이용할 수 있습니다:\n- 개인적인 학습 및 정보 열람 목적의 이용\n- 합법적인 인용 절차를 준수한 출처 명시(K-Banchan.net 명기) 후 인용\n- 웹사이트 링크의 자유로운 공유 및 배포",
     "prohibited_use": "금지 사항",
@@ -256,21 +256,73 @@
     "back_to_list": "목록으로 돌아가기",
     "date_tbd": "준비중",
     "essays": {
-      "story_1": { "title": "한국 사람들은 언제부터 먹는 일에 진심이었을까?", "subtitle": "백성들이 먹는 일에 너무 진심이라고 걱정했던 왕" },
-      "story_2": { "title": "약과의 숨바꼭질", "subtitle": "고려시대부터 즐기던 약과가 때때로 어명으로 금지된 이유" },
-      "story_3": { "title": "K-치킨의 탄생", "subtitle": "한국인들은 어떻게 미국의 치킨을 세계적인 K-치킨으로 발전시켰는가?" },
-      "story_4": { "title": "K-라면의 세계화", "subtitle": "일본에서 발명된 라면은 어떻게 전 세계의 입맛을 사로잡았나?" },
-      "story_5": { "title": "호떡의 변신", "subtitle": "청나라 상인들이 팔던 빵이 한국의 대표 길거리 간식이 되기까지" },
-      "story_6": { "title": "부대찌개의 탄생 비화", "subtitle": "6.25 전쟁의 아픔이 낳은 현대 한국인의 소울푸드" },
-      "story_7": { "title": "고속도로 휴게소의 비밀", "subtitle": "왜 한국의 휴게소는 다양한 미식의 천국이 되었을까?" },
-      "story_8": { "title": "도대체 안주란 무엇인가?", "subtitle": "술과 음식의 완벽한 마리아주, 한국만의 독특한 안주 문화" },
-      "story_9": { "title": "떡볶이의 신분 상승", "subtitle": "궁중에서 즐기던 고급 요리가 어떻게 국민 길거리 음식이 되었나?" },
-      "story_10": { "title": "프리미엄 디저트, 한과", "subtitle": "튀김 요리가 드문 한식에서 한과는 어떻게 최고의 자리에 올랐나?" },
-      "story_11": { "title": "한국식 피자의 진화", "subtitle": "전통과 퓨전의 경계를 넘나드는 다채로운 진화 과정" },
-      "story_12": { "title": "김치는 요리인가, 식재료인가?", "subtitle": "발효의 미학에서 수만 가지 요리의 바탕이 되기까지" },
-      "story_13": { "title": "비빔의 미학", "subtitle": "구절판, 비빔밥, 부대찌개에 숨겨진 한국 식문화의 공통점" },
-      "story_14": { "title": "무한 진화하는 김밥", "subtitle": "김밥은 어디까지 다양해지고 진화할 수 있을까?" },
-      "story_15": { "title": "커피에 미친 나라, 한국", "subtitle": "자리끼와 숭늉의 현대적 변용과 사회문화적 의미" }
+      "story_1": {
+        "title": "한국 사람들은 언제부터 먹는 일에 진심이었을까?",
+        "subtitle": "백성들이 먹는 일에 너무 진심이라고 걱정했던 왕"
+      },
+      "story_2": {
+        "title": "약과의 숨바꼭질",
+        "subtitle": "고려시대부터 즐기던 약과가 때때로 어명으로 금지된 이유"
+      },
+      "story_3": {
+        "title": "K-치킨의 탄생",
+        "subtitle": "한국인들은 어떻게 미국의 치킨을 세계적인 K-치킨으로 발전시켰는가?"
+      },
+      "story_4": {
+        "title": "K-라면의 세계화",
+        "subtitle": "일본에서 발명된 라면은 어떻게 전 세계의 입맛을 사로잡았나?"
+      },
+      "story_5": {
+        "title": "호떡의 변신",
+        "subtitle": "청나라 상인들이 팔던 빵이 한국의 대표 길거리 간식이 되기까지"
+      },
+      "story_6": {
+        "title": "부대찌개의 탄생 비화",
+        "subtitle": "6.25 전쟁의 아픔이 낳은 현대 한국인의 소울푸드"
+      },
+      "story_7": {
+        "title": "고속도로 휴게소의 비밀",
+        "subtitle": "왜 한국의 휴게소는 다양한 미식의 천국이 되었을까?"
+      },
+      "story_8": {
+        "title": "도대체 안주란 무엇인가?",
+        "subtitle": "술과 음식의 완벽한 마리아주, 한국만의 독특한 안주 문화"
+      },
+      "story_9": {
+        "title": "떡볶이의 신분 상승",
+        "subtitle": "궁중에서 즐기던 고급 요리가 어떻게 국민 길거리 음식이 되었나?"
+      },
+      "story_10": {
+        "title": "프리미엄 디저트, 한과",
+        "subtitle": "튀김 요리가 드문 한식에서 한과는 어떻게 최고의 자리에 올랐나?"
+      },
+      "story_11": {
+        "title": "한국식 피자의 진화",
+        "subtitle": "전통과 퓨전의 경계를 넘나드는 다채로운 진화 과정"
+      },
+      "story_12": {
+        "title": "김치는 요리인가, 식재료인가?",
+        "subtitle": "발효의 미학에서 수만 가지 요리의 바탕이 되기까지"
+      },
+      "story_13": {
+        "title": "비빔의 미학",
+        "subtitle": "구절판, 비빔밥, 부대찌개에 숨겨진 한국 식문화의 공통점"
+      },
+      "story_14": {
+        "title": "무한 진화하는 김밥",
+        "subtitle": "김밥은 어디까지 다양해지고 진화할 수 있을까?"
+      },
+      "story_15": {
+        "title": "커피에 미친 나라, 한국",
+        "subtitle": "자리끼와 숭늉의 현대적 변용과 사회문화적 의미"
+      }
+    }
+  },
+  "schema": {
+    "organization": {
+      "alternateName": "케이반찬",
+      "description": "한국의 일상 반찬 문화와 조리법, 발효의 지혜를 전 세계에 알리는 K-BanChan 플랫폼입니다.",
+      "_reviewed": false
     }
   }
 }

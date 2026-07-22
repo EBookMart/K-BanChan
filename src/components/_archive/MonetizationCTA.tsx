@@ -1,3 +1,4 @@
+// [미사용] 향후 수익화 단계에서 재활성화 예정
 "use client";
 
 import React from "react";
