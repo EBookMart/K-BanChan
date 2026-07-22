@@ -1,0 +1,14 @@
+{
+  "_README": "이 파일은 로마자 변환 시 국립국어원 규정보다 관용 표기를 우선하기 위한 사전입니다. 편집자가 언제든 키-값 쌍을 추가/수정할 수 있습니다.",
+  "김치": "kimchi",
+  "잡채": "japchae",
+  "된장": "doenjang",
+  "고추장": "gochujang",
+  "간장": "ganjang",
+  "불고기": "bulgogi",
+  "비빔밥": "bibimbap",
+  "떡볶이": "tteokbokki",
+  "김밥": "gimbap",
+  "삼겹살": "samgyeopsal",
+  "김치찌개": "kimchi-jjigae"
+}

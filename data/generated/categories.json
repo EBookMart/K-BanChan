@@ -1,0 +1,192 @@
+[
+  {
+    "code": "MU",
+    "romanization": "Muchim",
+    "sort_order": 1,
+    "labels": {
+      "ko": "무침",
+      "en": "Muchim (Seasoned)",
+      "ja": "和え物",
+      "zh": "凉拌",
+      "es": "",
+      "ar": "",
+      "ru": "",
+      "fr": ""
+    },
+    "descriptions": {
+      "ko": "식재료에 갖은 양념을 넣고 무쳐낸 반찬입니다.",
+      "en": "Seasoned side dishes mixed with various spices and condiments."
+    }
+  },
+  {
+    "code": "NA",
+    "romanization": "Namul",
+    "sort_order": 2,
+    "labels": {
+      "ko": "나물",
+      "en": "Namul (Blanched & Seasoned)",
+      "ja": "ナムル",
+      "zh": "拌蔬菜",
+      "es": "",
+      "ar": "",
+      "ru": "",
+      "fr": ""
+    },
+    "descriptions": {
+      "ko": "채소를 데치거나 볶아 양념에 무쳐낸 반찬입니다.",
+      "en": "Vegetable side dishes, typically blanched and seasoned."
+    }
+  },
+  {
+    "code": "BO",
+    "romanization": "Bokkeum",
+    "sort_order": 3,
+    "labels": {
+      "ko": "볶음",
+      "en": "Bokkeum (Stir-fried)",
+      "ja": "炒め物",
+      "zh": "炒菜",
+      "es": "",
+      "ar": "",
+      "ru": "",
+      "fr": ""
+    },
+    "descriptions": {
+      "ko": "식재료를 기름에 볶아 익혀낸 반찬입니다.",
+      "en": "Stir-fried side dishes cooked in oil over heat."
+    }
+  },
+  {
+    "code": "JO",
+    "romanization": "Jorim",
+    "sort_order": 4,
+    "labels": {
+      "ko": "조림",
+      "en": "Jorim (Braised)",
+      "ja": "煮物",
+      "zh": "炖菜",
+      "es": "",
+      "ar": "",
+      "ru": "",
+      "fr": ""
+    },
+    "descriptions": {
+      "ko": "식재료를 양념 국물에 넣고 자작하게 졸여낸 반찬입니다.",
+      "en": "Braised side dishes simmered in a seasoned broth until reduced."
+    }
+  },
+  {
+    "code": "JJ",
+    "romanization": "Jjim",
+    "sort_order": 5,
+    "labels": {
+      "ko": "찜",
+      "en": "Jjim (Steamed)",
+      "ja": "蒸し物",
+      "zh": "蒸菜",
+      "es": "",
+      "ar": "",
+      "ru": "",
+      "fr": ""
+    },
+    "descriptions": {
+      "ko": "식재료를 수증기로 찌거나 소량의 국물과 함께 쪄낸 반찬입니다.",
+      "en": "Steamed dishes cooked with vapor or a small amount of liquid."
+    }
+  },
+  {
+    "code": "JE",
+    "romanization": "Jeon",
+    "sort_order": 6,
+    "labels": {
+      "ko": "전",
+      "en": "Jeon (Pan-fried)",
+      "ja": "ジョン",
+      "zh": "煎饼",
+      "es": "",
+      "ar": "",
+      "ru": "",
+      "fr": ""
+    },
+    "descriptions": {
+      "ko": "식재료에 밀가루와 달걀물을 입혀 기름에 지져낸 반찬입니다.",
+      "en": "Pan-fried side dishes battered with flour and egg."
+    }
+  },
+  {
+    "code": "GU",
+    "romanization": "Gui",
+    "sort_order": 7,
+    "labels": {
+      "ko": "구이",
+      "en": "Gui (Grilled)",
+      "ja": "焼き物",
+      "zh": "烤菜",
+      "es": "",
+      "ar": "",
+      "ru": "",
+      "fr": ""
+    },
+    "descriptions": {
+      "ko": "식재료를 불이나 오븐에 직접 구워낸 반찬입니다.",
+      "en": "Grilled or roasted side dishes cooked over direct heat."
+    }
+  },
+  {
+    "code": "JA",
+    "romanization": "Jangajji",
+    "sort_order": 8,
+    "labels": {
+      "ko": "장아찌",
+      "en": "Jangajji (Pickled)",
+      "ja": "漬物",
+      "zh": "酱菜",
+      "es": "",
+      "ar": "",
+      "ru": "",
+      "fr": ""
+    },
+    "descriptions": {
+      "ko": "채소를 간장이나 소금, 식초 등에 담가 삭혀 먹는 반찬입니다.",
+      "en": "Pickled side dishes preserved in soy sauce, salt, or vinegar."
+    }
+  },
+  {
+    "code": "KI",
+    "romanization": "Kimchi",
+    "sort_order": 9,
+    "labels": {
+      "ko": "김치",
+      "en": "Kimchi",
+      "ja": "キムチ",
+      "zh": "泡菜",
+      "es": "Kimchi",
+      "ar": "كيمتشي",
+      "ru": "Кимчи",
+      "fr": "Kimchi"
+    },
+    "descriptions": {
+      "ko": "채소를 절여 양념과 버무려 발효시킨 반찬입니다.",
+      "en": "Traditional fermented side dishes made from salted vegetables and seasonings."
+    }
+  },
+  {
+    "code": "ET",
+    "romanization": "Etc",
+    "sort_order": 10,
+    "labels": {
+      "ko": "기타",
+      "en": "Etc",
+      "ja": "その他",
+      "zh": "其他",
+      "es": "",
+      "ar": "",
+      "ru": "",
+      "fr": ""
+    },
+    "descriptions": {
+      "ko": "명확한 조리법으로 분류하기 어려운 특수 형태의 반찬입니다.",
+      "en": "Unclassified miscellaneous side dishes."
+    }
+  }
+]
