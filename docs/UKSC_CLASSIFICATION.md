@@ -131,3 +131,12 @@ U-KSC 체계를 인용할 때는 다음 형식을 권장합니다.
 자세한 내용은 [인용 표기 가이드(Citation Guide)](https://k-banchan.net/ko/citation)를 참고하십시오.
 
 > Universal Korean Side-dish Classification (U-KSC) v1.0, Hangyeol Media. Retrieved from https://k-banchan.net/u-ksc
+
+## 9. M코드 체계의 범위와 한계
+- M코드는 주요 조리 공정만 다룬다.
+- 불리기·재우기·냉각 등 보조 공정은 코드가 없다.
+- 필요 시 pre_cooking_method에 텍스트로 병기할 수 있다.
+- 향후 v2.1에서 확장을 검토한다.
+- 현재 50개 반찬의 M코드는 기존 조리법 원문에 근거한다.
+- 원문이 통문장이라 공정 정보가 불완전하며, 특히 김치류의 발효 공정이 기록되지 않았다.
+- 조리법 단계 분할 작업 시 재검토가 필요하다.

@@ -1,31 +1,46 @@
 import React, { Suspense } from "react";
 import { getTranslations } from "next-intl/server";
-import { getAllBanchan } from "@/lib/banchan";
+import { getAllBanchan, getFoodGroups, getFoodTypes } from "@/lib/banchan-v2";
+import type { Locale } from "@/types/banchan-v2";
 import BanchanGrid from "@/components/BanchanGrid";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import SeasonalThemeBanner from "@/components/SeasonalThemeBanner";
+import { BookOpen } from "lucide-react";
 
 type Props = {
   params: { locale: string };
 };
 
 export default async function BanchanListPage({ params: { locale } }: Props) {
-  // next-intl을 통한 번역 인스턴스 가져오기 (서버 컴포넌트 방식)
+  const typedLocale = locale as Locale;
   const t = await getTranslations("banchan");
-  const allBanchan = getAllBanchan();
+  const storyT = await getTranslations("story");
+  
+  const allBanchan = getAllBanchan(typedLocale);
+  const foodGroups = getFoodGroups(typedLocale);
+  const foodTypes = getFoodTypes(typedLocale);
 
-  const categories = [
-    { key: "all", label: t("filter.all") },
-    { key: "volkkeum", label: t("filter.volkkeum") },
-    { key: "jorim", label: t("filter.jorim") },
-    { key: "muchim", label: t("filter.muchim") },
-    { key: "namul", label: t("filter.namul") },
-    { key: "soup_stew", label: t("filter.soup_stew") },
-    { key: "steamed_grilled", label: t("filter.steamed_grilled") },
-    { key: "kimchi_pickled", label: t("filter.kimchi_pickled") },
-    { key: "gita", label: t("filter.gita") }
-  ];
+  // 빈 목록 처리
+  if (allBanchan.length === 0) {
+    return (
+      <>
+        <Header />
+        <main className="flex-grow pt-8 pb-16 bg-slate-950 text-slate-100 min-h-screen relative flex items-center justify-center">
+          <div className="text-center space-y-6 max-w-md mx-auto px-6 py-12 bg-slate-900/50 rounded-3xl border border-slate-800">
+            <div className="w-16 h-16 bg-amber-500/10 rounded-full flex items-center justify-center mx-auto mb-4">
+              <BookOpen className="w-8 h-8 text-amber-500" />
+            </div>
+            <h1 className="text-2xl font-bold text-white">{storyT("coming_soon_title")}</h1>
+            <p className="text-slate-400 leading-relaxed">
+              {storyT("coming_soon_desc")}
+            </p>
+          </div>
+        </main>
+        <Footer />
+      </>
+    );
+  }
 
   return (
     <>
@@ -48,15 +63,16 @@ export default async function BanchanListPage({ params: { locale } }: Props) {
             {t("title")}
           </h1>
           <p className="text-center text-slate-400 text-sm md:text-base font-medium mb-6 max-w-xl mx-auto">
-            한국인이 선호하는 50가지 전통 반찬의 비밀코드를 찾아 보세요
+            {t("subtitle")}
           </p>
 
           {/* 목록 검색 및 그리드 */}
           <Suspense fallback={<div className="h-20" />}>
             <BanchanGrid
-              initialBanchan={allBanchan}
+              initialBanchan={allBanchan as any}
               locale={locale}
-              categories={categories}
+              foodGroups={foodGroups}
+              foodTypes={foodTypes}
               noResultsText={t("no_results")}
             />
           </Suspense>

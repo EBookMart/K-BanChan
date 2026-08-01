@@ -5,7 +5,7 @@ export const EXCEL_PATH = path.join(process.cwd(), 'data/source/banchan.xlsx');
 export const BACKUP_DIR = path.join(process.cwd(), 'data/source/_backup');
 
 export const KNOWN_META_COLS = [
-    'id', 'slug', 'uksc_code', 'category', 'is_published', 'published_date', 'modified_date',
+    'id', 'slug', 'uksc_code', 'food_type', 'main_cooking_method', 'pre_cooking_method', 'meal_function', 'main_ingredient', 'heating_state', 'moisture_state', 'storage_principle', 'serving_style', 'meal_role', 'is_published', 'published_date', 'modified_date',
     'total_time', 'difficulty', 'spicy_level', 'storage_days', 'season',
     'is_vegetarian', 'is_vegan', 'is_halal_possible', 'is_gluten_free',
     'image_file', 'image_source', 'image_credit', 'image_license', 'rank', 'featured'
@@ -40,7 +40,7 @@ export function backupExcel() {
 }
 
 export function compareAndValidate(oldMeta: any[], newMeta: any[], oldKo: any[], newKo: any[]) {
-    const metaRequired = ['id', 'slug', 'uksc_code', 'category', 'is_published'];
+    const metaRequired = ['id', 'slug', 'uksc_code', 'food_type', 'is_published'];
     const koRequired = ['id', 'name'];
 
     const newMetaCols = newMeta.length > 0 ? Object.keys(newMeta[0]) : [];

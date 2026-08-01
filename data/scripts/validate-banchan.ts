@@ -29,13 +29,15 @@ function validate() {
   const wb = xlsx.readFile(EXCEL_PATH);
   
   const metaSheet = xlsx.utils.sheet_to_json(wb.Sheets['_meta'], { defval: '' }) as any[];
-  const categoriesSheet = xlsx.utils.sheet_to_json(wb.Sheets['_categories'], { defval: '' }) as any[];
+  const foodTypesSheet = xlsx.utils.sheet_to_json(wb.Sheets['_food_types'], { defval: '' }) as any[];
+  const cookingMethodsSheet = xlsx.utils.sheet_to_json(wb.Sheets['_cooking_methods'], { defval: '' }) as any[];
   const koSheet = xlsx.utils.sheet_to_json(wb.Sheets['ko'], { defval: '' }) as any[];
 
   let errors = 0;
   let warnings = 0;
 
-  const categories = new Set(categoriesSheet.map(c => c.code));
+  const foodTypes = new Set(foodTypesSheet.map(c => c.id));
+  const cookingMethods = new Set(cookingMethodsSheet.map(c => c.id));
   const slugs = new Set<string>();
   const ukscCodes = new Set<string>();
   
@@ -54,7 +56,7 @@ function validate() {
     const isPub = String(row.is_published).toUpperCase() === 'TRUE';
     const koRow = koSheet.find(k => k.id === id);
 
-    const status = getPublishStatus(row, koRow, categories, seenSlugs, seenUkscCodes, true);
+    const status = getPublishStatus(row, koRow, foodTypes, cookingMethods, seenSlugs, seenUkscCodes, true);
 
     if (row.slug) seenSlugs.add(String(row.slug).trim());
     if (row.uksc_code) seenUkscCodes.add(String(row.uksc_code).trim());

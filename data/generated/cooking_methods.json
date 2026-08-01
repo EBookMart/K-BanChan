@@ -1,0 +1,963 @@
+[
+  {
+    "id": "M01",
+    "group": "M0 비가열·저장",
+    "method_name": "생식",
+    "translations": {
+      "ko": {
+        "description": ""
+      },
+      "en": {
+        "description": ""
+      },
+      "ja": {
+        "description": ""
+      },
+      "zh": {
+        "description": ""
+      },
+      "es": {
+        "description": ""
+      },
+      "ar": {
+        "description": ""
+      },
+      "ru": {
+        "description": ""
+      },
+      "fr": {
+        "description": ""
+      }
+    }
+  },
+  {
+    "id": "M02",
+    "group": "M0 비가열·저장",
+    "method_name": "썰기·다지기",
+    "translations": {
+      "ko": {
+        "description": ""
+      },
+      "en": {
+        "description": ""
+      },
+      "ja": {
+        "description": ""
+      },
+      "zh": {
+        "description": ""
+      },
+      "es": {
+        "description": ""
+      },
+      "ar": {
+        "description": ""
+      },
+      "ru": {
+        "description": ""
+      },
+      "fr": {
+        "description": ""
+      }
+    }
+  },
+  {
+    "id": "M03",
+    "group": "M0 비가열·저장",
+    "method_name": "무치기·버무리기",
+    "translations": {
+      "ko": {
+        "description": ""
+      },
+      "en": {
+        "description": ""
+      },
+      "ja": {
+        "description": ""
+      },
+      "zh": {
+        "description": ""
+      },
+      "es": {
+        "description": ""
+      },
+      "ar": {
+        "description": ""
+      },
+      "ru": {
+        "description": ""
+      },
+      "fr": {
+        "description": ""
+      }
+    }
+  },
+  {
+    "id": "M04",
+    "group": "M0 비가열·저장",
+    "method_name": "소금절임",
+    "translations": {
+      "ko": {
+        "description": ""
+      },
+      "en": {
+        "description": ""
+      },
+      "ja": {
+        "description": ""
+      },
+      "zh": {
+        "description": ""
+      },
+      "es": {
+        "description": ""
+      },
+      "ar": {
+        "description": ""
+      },
+      "ru": {
+        "description": ""
+      },
+      "fr": {
+        "description": ""
+      }
+    }
+  },
+  {
+    "id": "M05",
+    "group": "M0 비가열·저장",
+    "method_name": "장·식초절임",
+    "translations": {
+      "ko": {
+        "description": ""
+      },
+      "en": {
+        "description": ""
+      },
+      "ja": {
+        "description": ""
+      },
+      "zh": {
+        "description": ""
+      },
+      "es": {
+        "description": ""
+      },
+      "ar": {
+        "description": ""
+      },
+      "ru": {
+        "description": ""
+      },
+      "fr": {
+        "description": ""
+      }
+    }
+  },
+  {
+    "id": "M06",
+    "group": "M0 비가열·저장",
+    "method_name": "건조",
+    "translations": {
+      "ko": {
+        "description": ""
+      },
+      "en": {
+        "description": ""
+      },
+      "ja": {
+        "description": ""
+      },
+      "zh": {
+        "description": ""
+      },
+      "es": {
+        "description": ""
+      },
+      "ar": {
+        "description": ""
+      },
+      "ru": {
+        "description": ""
+      },
+      "fr": {
+        "description": ""
+      }
+    }
+  },
+  {
+    "id": "M07",
+    "group": "M0 비가열·저장",
+    "method_name": "발효·숙성",
+    "translations": {
+      "ko": {
+        "description": ""
+      },
+      "en": {
+        "description": ""
+      },
+      "ja": {
+        "description": ""
+      },
+      "zh": {
+        "description": ""
+      },
+      "es": {
+        "description": ""
+      },
+      "ar": {
+        "description": ""
+      },
+      "ru": {
+        "description": ""
+      },
+      "fr": {
+        "description": ""
+      }
+    }
+  },
+  {
+    "id": "M11",
+    "group": "M1 물 이용 가열",
+    "method_name": "데치기",
+    "translations": {
+      "ko": {
+        "description": ""
+      },
+      "en": {
+        "description": ""
+      },
+      "ja": {
+        "description": ""
+      },
+      "zh": {
+        "description": ""
+      },
+      "es": {
+        "description": ""
+      },
+      "ar": {
+        "description": ""
+      },
+      "ru": {
+        "description": ""
+      },
+      "fr": {
+        "description": ""
+      }
+    }
+  },
+  {
+    "id": "M12",
+    "group": "M1 물 이용 가열",
+    "method_name": "삶기",
+    "translations": {
+      "ko": {
+        "description": ""
+      },
+      "en": {
+        "description": ""
+      },
+      "ja": {
+        "description": ""
+      },
+      "zh": {
+        "description": ""
+      },
+      "es": {
+        "description": ""
+      },
+      "ar": {
+        "description": ""
+      },
+      "ru": {
+        "description": ""
+      },
+      "fr": {
+        "description": ""
+      }
+    }
+  },
+  {
+    "id": "M13",
+    "group": "M1 물 이용 가열",
+    "method_name": "끓이기",
+    "translations": {
+      "ko": {
+        "description": ""
+      },
+      "en": {
+        "description": ""
+      },
+      "ja": {
+        "description": ""
+      },
+      "zh": {
+        "description": ""
+      },
+      "es": {
+        "description": ""
+      },
+      "ar": {
+        "description": ""
+      },
+      "ru": {
+        "description": ""
+      },
+      "fr": {
+        "description": ""
+      }
+    }
+  },
+  {
+    "id": "M14",
+    "group": "M1 물 이용 가열",
+    "method_name": "오래 고기",
+    "translations": {
+      "ko": {
+        "description": ""
+      },
+      "en": {
+        "description": ""
+      },
+      "ja": {
+        "description": ""
+      },
+      "zh": {
+        "description": ""
+      },
+      "es": {
+        "description": ""
+      },
+      "ar": {
+        "description": ""
+      },
+      "ru": {
+        "description": ""
+      },
+      "fr": {
+        "description": ""
+      }
+    }
+  },
+  {
+    "id": "M15",
+    "group": "M1 물 이용 가열",
+    "method_name": "조리기·졸이기",
+    "translations": {
+      "ko": {
+        "description": ""
+      },
+      "en": {
+        "description": ""
+      },
+      "ja": {
+        "description": ""
+      },
+      "zh": {
+        "description": ""
+      },
+      "es": {
+        "description": ""
+      },
+      "ar": {
+        "description": ""
+      },
+      "ru": {
+        "description": ""
+      },
+      "fr": {
+        "description": ""
+      }
+    }
+  },
+  {
+    "id": "M16",
+    "group": "M1 물 이용 가열",
+    "method_name": "중탕",
+    "translations": {
+      "ko": {
+        "description": ""
+      },
+      "en": {
+        "description": ""
+      },
+      "ja": {
+        "description": ""
+      },
+      "zh": {
+        "description": ""
+      },
+      "es": {
+        "description": ""
+      },
+      "ar": {
+        "description": ""
+      },
+      "ru": {
+        "description": ""
+      },
+      "fr": {
+        "description": ""
+      }
+    }
+  },
+  {
+    "id": "M21",
+    "group": "M2 수증기 가열",
+    "method_name": "찌기",
+    "translations": {
+      "ko": {
+        "description": ""
+      },
+      "en": {
+        "description": ""
+      },
+      "ja": {
+        "description": ""
+      },
+      "zh": {
+        "description": ""
+      },
+      "es": {
+        "description": ""
+      },
+      "ar": {
+        "description": ""
+      },
+      "ru": {
+        "description": ""
+      },
+      "fr": {
+        "description": ""
+      }
+    }
+  },
+  {
+    "id": "M22",
+    "group": "M2 수증기 가열",
+    "method_name": "증숙 후 압착",
+    "translations": {
+      "ko": {
+        "description": ""
+      },
+      "en": {
+        "description": ""
+      },
+      "ja": {
+        "description": ""
+      },
+      "zh": {
+        "description": ""
+      },
+      "es": {
+        "description": ""
+      },
+      "ar": {
+        "description": ""
+      },
+      "ru": {
+        "description": ""
+      },
+      "fr": {
+        "description": ""
+      }
+    }
+  },
+  {
+    "id": "M23",
+    "group": "M2 수증기 가열",
+    "method_name": "증숙 후 성형",
+    "translations": {
+      "ko": {
+        "description": ""
+      },
+      "en": {
+        "description": ""
+      },
+      "ja": {
+        "description": ""
+      },
+      "zh": {
+        "description": ""
+      },
+      "es": {
+        "description": ""
+      },
+      "ar": {
+        "description": ""
+      },
+      "ru": {
+        "description": ""
+      },
+      "fr": {
+        "description": ""
+      }
+    }
+  },
+  {
+    "id": "M31",
+    "group": "M3 건열",
+    "method_name": "직화구이",
+    "translations": {
+      "ko": {
+        "description": ""
+      },
+      "en": {
+        "description": ""
+      },
+      "ja": {
+        "description": ""
+      },
+      "zh": {
+        "description": ""
+      },
+      "es": {
+        "description": ""
+      },
+      "ar": {
+        "description": ""
+      },
+      "ru": {
+        "description": ""
+      },
+      "fr": {
+        "description": ""
+      }
+    }
+  },
+  {
+    "id": "M32",
+    "group": "M3 건열",
+    "method_name": "석쇠구이",
+    "translations": {
+      "ko": {
+        "description": ""
+      },
+      "en": {
+        "description": ""
+      },
+      "ja": {
+        "description": ""
+      },
+      "zh": {
+        "description": ""
+      },
+      "es": {
+        "description": ""
+      },
+      "ar": {
+        "description": ""
+      },
+      "ru": {
+        "description": ""
+      },
+      "fr": {
+        "description": ""
+      }
+    }
+  },
+  {
+    "id": "M33",
+    "group": "M3 건열",
+    "method_name": "팬구이",
+    "translations": {
+      "ko": {
+        "description": ""
+      },
+      "en": {
+        "description": ""
+      },
+      "ja": {
+        "description": ""
+      },
+      "zh": {
+        "description": ""
+      },
+      "es": {
+        "description": ""
+      },
+      "ar": {
+        "description": ""
+      },
+      "ru": {
+        "description": ""
+      },
+      "fr": {
+        "description": ""
+      }
+    }
+  },
+  {
+    "id": "M34",
+    "group": "M3 건열",
+    "method_name": "오븐·화덕구이",
+    "translations": {
+      "ko": {
+        "description": ""
+      },
+      "en": {
+        "description": ""
+      },
+      "ja": {
+        "description": ""
+      },
+      "zh": {
+        "description": ""
+      },
+      "es": {
+        "description": ""
+      },
+      "ar": {
+        "description": ""
+      },
+      "ru": {
+        "description": ""
+      },
+      "fr": {
+        "description": ""
+      }
+    }
+  },
+  {
+    "id": "M41",
+    "group": "M4 유지 가열",
+    "method_name": "지지기",
+    "translations": {
+      "ko": {
+        "description": ""
+      },
+      "en": {
+        "description": ""
+      },
+      "ja": {
+        "description": ""
+      },
+      "zh": {
+        "description": ""
+      },
+      "es": {
+        "description": ""
+      },
+      "ar": {
+        "description": ""
+      },
+      "ru": {
+        "description": ""
+      },
+      "fr": {
+        "description": ""
+      }
+    }
+  },
+  {
+    "id": "M42",
+    "group": "M4 유지 가열",
+    "method_name": "볶기",
+    "translations": {
+      "ko": {
+        "description": ""
+      },
+      "en": {
+        "description": ""
+      },
+      "ja": {
+        "description": ""
+      },
+      "zh": {
+        "description": ""
+      },
+      "es": {
+        "description": ""
+      },
+      "ar": {
+        "description": ""
+      },
+      "ru": {
+        "description": ""
+      },
+      "fr": {
+        "description": ""
+      }
+    }
+  },
+  {
+    "id": "M43",
+    "group": "M4 유지 가열",
+    "method_name": "얕은 튀김",
+    "translations": {
+      "ko": {
+        "description": ""
+      },
+      "en": {
+        "description": ""
+      },
+      "ja": {
+        "description": ""
+      },
+      "zh": {
+        "description": ""
+      },
+      "es": {
+        "description": ""
+      },
+      "ar": {
+        "description": ""
+      },
+      "ru": {
+        "description": ""
+      },
+      "fr": {
+        "description": ""
+      }
+    }
+  },
+  {
+    "id": "M44",
+    "group": "M4 유지 가열",
+    "method_name": "깊은 튀김",
+    "translations": {
+      "ko": {
+        "description": ""
+      },
+      "en": {
+        "description": ""
+      },
+      "ja": {
+        "description": ""
+      },
+      "zh": {
+        "description": ""
+      },
+      "es": {
+        "description": ""
+      },
+      "ar": {
+        "description": ""
+      },
+      "ru": {
+        "description": ""
+      },
+      "fr": {
+        "description": ""
+      }
+    }
+  },
+  {
+    "id": "M51",
+    "group": "M5 복합 조리",
+    "method_name": "데침＋무침",
+    "translations": {
+      "ko": {
+        "description": ""
+      },
+      "en": {
+        "description": ""
+      },
+      "ja": {
+        "description": ""
+      },
+      "zh": {
+        "description": ""
+      },
+      "es": {
+        "description": ""
+      },
+      "ar": {
+        "description": ""
+      },
+      "ru": {
+        "description": ""
+      },
+      "fr": {
+        "description": ""
+      }
+    }
+  },
+  {
+    "id": "M52",
+    "group": "M5 복합 조리",
+    "method_name": "삶기＋무침",
+    "translations": {
+      "ko": {
+        "description": ""
+      },
+      "en": {
+        "description": ""
+      },
+      "ja": {
+        "description": ""
+      },
+      "zh": {
+        "description": ""
+      },
+      "es": {
+        "description": ""
+      },
+      "ar": {
+        "description": ""
+      },
+      "ru": {
+        "description": ""
+      },
+      "fr": {
+        "description": ""
+      }
+    }
+  },
+  {
+    "id": "M53",
+    "group": "M5 복합 조리",
+    "method_name": "찌기＋무침",
+    "translations": {
+      "ko": {
+        "description": ""
+      },
+      "en": {
+        "description": ""
+      },
+      "ja": {
+        "description": ""
+      },
+      "zh": {
+        "description": ""
+      },
+      "es": {
+        "description": ""
+      },
+      "ar": {
+        "description": ""
+      },
+      "ru": {
+        "description": ""
+      },
+      "fr": {
+        "description": ""
+      }
+    }
+  },
+  {
+    "id": "M54",
+    "group": "M5 복합 조리",
+    "method_name": "삶기＋볶음",
+    "translations": {
+      "ko": {
+        "description": ""
+      },
+      "en": {
+        "description": ""
+      },
+      "ja": {
+        "description": ""
+      },
+      "zh": {
+        "description": ""
+      },
+      "es": {
+        "description": ""
+      },
+      "ar": {
+        "description": ""
+      },
+      "ru": {
+        "description": ""
+      },
+      "fr": {
+        "description": ""
+      }
+    }
+  },
+  {
+    "id": "M55",
+    "group": "M5 복합 조리",
+    "method_name": "절임＋발효",
+    "translations": {
+      "ko": {
+        "description": ""
+      },
+      "en": {
+        "description": ""
+      },
+      "ja": {
+        "description": ""
+      },
+      "zh": {
+        "description": ""
+      },
+      "es": {
+        "description": ""
+      },
+      "ar": {
+        "description": ""
+      },
+      "ru": {
+        "description": ""
+      },
+      "fr": {
+        "description": ""
+      }
+    }
+  },
+  {
+    "id": "M56",
+    "group": "M5 복합 조리",
+    "method_name": "건조＋튀김",
+    "translations": {
+      "ko": {
+        "description": ""
+      },
+      "en": {
+        "description": ""
+      },
+      "ja": {
+        "description": ""
+      },
+      "zh": {
+        "description": ""
+      },
+      "es": {
+        "description": ""
+      },
+      "ar": {
+        "description": ""
+      },
+      "ru": {
+        "description": ""
+      },
+      "fr": {
+        "description": ""
+      }
+    }
+  },
+  {
+    "id": "M57",
+    "group": "M5 복합 조리",
+    "method_name": "삶기＋압착·응고",
+    "translations": {
+      "ko": {
+        "description": ""
+      },
+      "en": {
+        "description": ""
+      },
+      "ja": {
+        "description": ""
+      },
+      "zh": {
+        "description": ""
+      },
+      "es": {
+        "description": ""
+      },
+      "ar": {
+        "description": ""
+      },
+      "ru": {
+        "description": ""
+      },
+      "fr": {
+        "description": ""
+      }
+    }
+  }
+]

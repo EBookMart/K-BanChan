@@ -30,7 +30,8 @@ function hasGaejoche(text: string): boolean {
 export function getPublishStatus(
   metaRow: any,
   langRow: any,
-  categories: Set<string>,
+  foodTypes: Set<string>,
+  cookingMethods: Set<string>,
   slugs: Set<string>,
   ukscCodes: Set<string>,
   checkDuplicates: boolean = true
@@ -65,19 +66,40 @@ export function getPublishStatus(
   const uksc = metaRow.uksc_code ? String(metaRow.uksc_code).trim() : '';
   if (!uksc) addMissingReq('uksc_code');
   else {
-    if (!/^UKSC-[A-Z]{2}-[0-9]{3}$/.test(uksc)) {
-      addError('uksc_code', '형식 위반 (UKSC-XX-NNN)');
+    if (!/^UKSC-[A-H][1-9]-[0-9]{3}$/.test(uksc)) {
+      addError('uksc_code', '형식 위반 (UKSC-A~H1~9-NNN)');
+    } else {
+      const prefix = uksc.substring(0, 7); // UKSC-XX
+      if (metaRow.food_type !== prefix) {
+        addError('uksc_code', `food_type(${metaRow.food_type})과 uksc_code 접두어(${prefix})가 불일치합니다.`);
+      }
     }
     if (checkDuplicates && ukscCodes.has(uksc)) {
       addError('uksc_code', '중복되었습니다.');
     }
   }
 
-  const category = metaRow.category;
-  if (!category) addMissingReq('category');
+  const foodType = metaRow.food_type;
+  if (!foodType) addMissingReq('food_type');
   else {
-    if (!categories.has(category)) {
-      addError('category', '_categories 시트에 존재하지 않는 코드입니다.');
+    if (!foodTypes.has(foodType)) {
+      addError('food_type', '_food_types 시트에 존재하지 않는 코드입니다.');
+    }
+  }
+
+  const mainM = metaRow.main_cooking_method;
+  if (!mainM) addMissingReq('main_cooking_method');
+  else if (!cookingMethods.has(mainM)) {
+    addError('main_cooking_method', '_cooking_methods 시트에 존재하지 않는 코드입니다.');
+  }
+
+  const preM = metaRow.pre_cooking_method;
+  if (preM) {
+    const pres = String(preM).split(/\r?\n/).map(x => x.trim()).filter(Boolean);
+    for (const p of pres) {
+      if (!cookingMethods.has(p)) {
+        addError('pre_cooking_method', `_cooking_methods 시트에 존재하지 않는 코드입니다: ${p}`);
+      }
     }
   }
 

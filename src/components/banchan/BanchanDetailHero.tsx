@@ -7,7 +7,7 @@ interface Props {
   imageAlt: string;
   displayName: string;
   subName?: string;
-  rank: number;
+  rank?: number;
   categoryLabel: string;
   vegan: boolean;
   spicyLevel: number;
@@ -53,10 +53,12 @@ export default function BanchanDetailHero({
       <div className="md:col-span-7 space-y-6">
         <div className="flex flex-wrap items-center gap-3">
           {/* 랭킹 표시 */}
-          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-bold">
-            <Award className="w-3.5 h-3.5" />
-            Rank {rank}
-          </span>
+          {rank !== undefined && rank > 0 && (
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-bold">
+              <Award className="w-3.5 h-3.5" />
+              Rank {rank}
+            </span>
+          )}
 
           {/* 카테고리 뱃지 */}
           <span className="px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-semibold">

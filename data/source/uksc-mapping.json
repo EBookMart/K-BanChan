@@ -1,252 +1,202 @@
 {
-  "banchan-08": {
-    "code": "UKSC-BO-001",
-    "basis": "볶음 공정이 완성 형태를 규정함",
-    "name": "감자채볶음"
-  },
-  "banchan-13": {
-    "code": "UKSC-BO-002",
-    "basis": "볶음 공정이 완성 형태를 규정함",
-    "name": "김치볶음"
-  },
-  "banchan-22": {
-    "code": "UKSC-BO-003",
-    "basis": "볶음 공정이 완성 형태를 규정함",
-    "name": "꽈리고추멸치볶음"
-  },
-  "banchan-23": {
-    "code": "UKSC-BO-004",
-    "basis": "볶음 공정이 완성 형태를 규정함",
-    "name": "마늘종볶음"
-  },
-  "banchan-02": {
-    "code": "UKSC-BO-005",
-    "basis": "볶음 공정이 완성 형태를 규정함",
-    "name": "멸치볶음"
-  },
-  "banchan-18": {
-    "code": "UKSC-BO-006",
-    "basis": "볶음 공정이 완성 형태를 규정함",
-    "name": "미역줄기볶음"
-  },
-  "banchan-29": {
-    "code": "UKSC-BO-007",
-    "basis": "볶음 공정이 완성 형태를 규정함",
-    "name": "버섯볶음"
-  },
-  "banchan-15": {
-    "code": "UKSC-BO-008",
-    "basis": "볶음 공정이 완성 형태를 규정함",
-    "name": "소시지야채볶음"
-  },
-  "banchan-11": {
-    "code": "UKSC-BO-009",
-    "basis": "볶음 공정이 완성 형태를 규정함",
-    "name": "애호박볶음"
-  },
-  "banchan-09": {
-    "code": "UKSC-BO-010",
-    "basis": "볶음 공정이 완성 형태를 규정함",
-    "name": "어묵볶음"
-  },
-  "banchan-31": {
-    "code": "UKSC-BO-011",
-    "basis": "볶음 공정이 완성 형태를 규정함",
-    "name": "오징어볶음"
-  },
-  "banchan-30": {
-    "code": "UKSC-BO-012",
-    "basis": "볶음 공정이 완성 형태를 규정함",
-    "name": "제육볶음"
-  },
-  "banchan-42": {
-    "code": "UKSC-BO-013",
-    "basis": "볶음 공정이 완성 형태를 규정함",
-    "name": "청경채볶음"
-  },
-  "banchan-44": {
-    "code": "UKSC-GU-001",
-    "basis": "구이 공정이 완성 형태를 규정함",
-    "name": "더덕구이"
-  },
-  "banchan-45": {
-    "code": "UKSC-JA-001",
-    "basis": "절임 공정이 완성 형태를 규정함",
-    "name": "고추장아찌"
-  },
-  "banchan-17": {
-    "code": "UKSC-JA-002",
-    "basis": "절임 공정이 완성 형태를 규정함",
-    "name": "깻잎장아찌"
-  },
-  "banchan-47": {
-    "code": "UKSC-JA-003",
-    "basis": "절임 공정이 완성 형태를 규정함",
-    "name": "마늘장아찌"
-  },
-  "banchan-27": {
-    "code": "UKSC-JA-004",
-    "basis": "절임 공정이 완성 형태를 규정함",
-    "name": "양파장아찌"
-  },
   "banchan-01": {
-    "code": "UKSC-JE-001",
-    "basis": "부침(전) 공정이 완성 형태를 규정함",
+    "code": "UKSC-C2-001",
     "name": "계란말이"
   },
-  "banchan-33": {
-    "code": "UKSC-JE-002",
-    "basis": "부침(전) 공정이 완성 형태를 규정함",
-    "name": "김치전"
-  },
-  "banchan-34": {
-    "code": "UKSC-JJ-001",
-    "basis": "찜 공정이 완성 형태를 규정함",
-    "name": "계란찜"
-  },
-  "banchan-21": {
-    "code": "UKSC-JO-001",
-    "basis": "조림 공정이 완성 형태를 규정함",
-    "name": "감자조림"
+  "banchan-02": {
+    "code": "UKSC-C4-005",
+    "name": "멸치볶음"
   },
   "banchan-03": {
-    "code": "UKSC-JO-002",
-    "basis": "조림 공정이 완성 형태를 규정함",
+    "code": "UKSC-B3-002",
     "name": "두부조림"
   },
-  "banchan-14": {
-    "code": "UKSC-JO-003",
-    "basis": "조림 공정이 완성 형태를 규정함",
-    "name": "메추리알조림"
-  },
-  "banchan-05": {
-    "code": "UKSC-JO-004",
-    "basis": "조림 공정이 완성 형태를 규정함",
-    "name": "소고기장조림"
-  },
-  "banchan-37": {
-    "code": "UKSC-JO-005",
-    "basis": "조림 공정이 완성 형태를 규정함",
-    "name": "연근조림"
-  },
-  "banchan-36": {
-    "code": "UKSC-JO-006",
-    "basis": "조림 공정이 완성 형태를 규정함",
-    "name": "우엉조림"
-  },
-  "banchan-40": {
-    "code": "UKSC-JO-007",
-    "basis": "간장에 졸이는 공정이 완성 형태를 규정함",
-    "name": "콩자반"
-  },
-  "banchan-26": {
-    "code": "UKSC-KI-001",
-    "basis": "즉석 김치로서 김치류 정체성에 부합함",
-    "name": "배추겉절이"
-  },
-  "banchan-48": {
-    "code": "UKSC-KI-002",
-    "basis": "즉석 김치로서 김치류 정체성에 부합함",
-    "name": "상추겉절이"
-  },
-  "banchan-25": {
-    "code": "UKSC-KI-003",
-    "basis": "김치 발효 공정이 완성 형태를 규정함",
-    "name": "파김치"
-  },
-  "banchan-28": {
-    "code": "UKSC-MU-001",
-    "basis": "식물성이 아닌 동물성 재료 무침",
-    "name": "꼬막무침"
-  },
-  "banchan-35": {
-    "code": "UKSC-MU-002",
-    "basis": "가공식품(절임) 예외 규칙 적용",
-    "name": "단무지무침"
-  },
-  "banchan-49": {
-    "code": "UKSC-MU-003",
-    "basis": "가공식품(묵류) 예외 규칙 적용",
-    "name": "도토리묵무침"
-  },
-  "banchan-41": {
-    "code": "UKSC-MU-004",
-    "basis": "식물성이 아닌 동물성 재료 무침",
-    "name": "명란젓무침"
-  },
-  "banchan-24": {
-    "code": "UKSC-MU-005",
-    "basis": "가열 조리(불림은 제외)가 없는 생채",
-    "name": "무말랭이무침"
-  },
-  "banchan-16": {
-    "code": "UKSC-MU-006",
-    "basis": "조리법(무침) 및 완성 형태(생채)를 기준으로 판정",
-    "name": "무생채"
-  },
-  "banchan-38": {
-    "code": "UKSC-MU-007",
-    "basis": "식물성이 아닌 건어물 무침",
-    "name": "북어포무침"
-  },
-  "banchan-10": {
-    "code": "UKSC-MU-008",
-    "basis": "가열 조리가 없는 생채",
-    "name": "오이무침"
-  },
-  "banchan-32": {
-    "code": "UKSC-MU-009",
-    "basis": "가공식품(면류) 및 혼합 재료 예외 규칙 적용",
-    "name": "잡채"
-  },
   "banchan-04": {
-    "code": "UKSC-MU-010",
-    "basis": "식물성이 아닌 건어물 무침",
+    "code": "UKSC-D4-007",
     "name": "진미채무침"
   },
-  "banchan-43": {
-    "code": "UKSC-MU-011",
-    "basis": "가공식품(묵류) 예외 규칙 적용",
-    "name": "탕평채"
+  "banchan-05": {
+    "code": "UKSC-B3-004",
+    "name": "소고기장조림"
+  },
+  "banchan-06": {
+    "code": "UKSC-D2-004",
+    "name": "콩나물무침"
+  },
+  "banchan-07": {
+    "code": "UKSC-D2-003",
+    "name": "시금치나물"
+  },
+  "banchan-08": {
+    "code": "UKSC-C4-001",
+    "name": "감자채볶음"
+  },
+  "banchan-09": {
+    "code": "UKSC-C4-010",
+    "name": "어묵볶음"
+  },
+  "banchan-10": {
+    "code": "UKSC-D1-002",
+    "name": "오이무침"
+  },
+  "banchan-11": {
+    "code": "UKSC-C4-009",
+    "name": "애호박볶음"
   },
   "banchan-12": {
-    "code": "UKSC-NA-001",
-    "basis": "식물성 재료를 익힌 뒤 무친 숙채",
+    "code": "UKSC-D2-001",
     "name": "가지나물"
   },
+  "banchan-13": {
+    "code": "UKSC-C4-003",
+    "name": "김치볶음"
+  },
+  "banchan-14": {
+    "code": "UKSC-B3-003",
+    "name": "메추리알조림"
+  },
+  "banchan-15": {
+    "code": "UKSC-C4-008",
+    "name": "소시지야채볶음"
+  },
+  "banchan-16": {
+    "code": "UKSC-D1-001",
+    "name": "무생채"
+  },
+  "banchan-17": {
+    "code": "UKSC-G2-002",
+    "name": "깻잎장아찌"
+  },
+  "banchan-18": {
+    "code": "UKSC-C4-006",
+    "name": "미역줄기볶음"
+  },
   "banchan-19": {
-    "code": "UKSC-NA-002",
-    "basis": "식물성 재료를 익힌 뒤 무친 숙채",
+    "code": "UKSC-D3-001",
     "name": "고사리나물"
   },
   "banchan-20": {
-    "code": "UKSC-NA-003",
-    "basis": "식물성 재료를 익힌 뒤 무친 숙채",
+    "code": "UKSC-D3-002",
     "name": "도라지무침"
   },
-  "banchan-50": {
-    "code": "UKSC-NA-004",
-    "basis": "식물성 재료를 익힌 뒤 무친 숙채",
-    "name": "미나리나물"
+  "banchan-21": {
+    "code": "UKSC-B3-001",
+    "name": "감자조림"
   },
-  "banchan-07": {
-    "code": "UKSC-NA-005",
-    "basis": "식물성 재료를 익힌 뒤 무친 숙채",
-    "name": "시금치나물"
+  "banchan-22": {
+    "code": "UKSC-C4-002",
+    "name": "꽈리고추멸치볶음"
   },
-  "banchan-46": {
-    "code": "UKSC-NA-006",
-    "basis": "식물성 재료를 익힌 뒤 무친 숙채",
-    "name": "취나물무침"
+  "banchan-23": {
+    "code": "UKSC-C4-004",
+    "name": "마늘종볶음"
   },
-  "banchan-06": {
-    "code": "UKSC-NA-007",
-    "basis": "식물성 재료를 익힌 뒤 무친 숙채",
-    "name": "콩나물무침"
+  "banchan-24": {
+    "code": "UKSC-D4-005",
+    "name": "무말랭이무침"
+  },
+  "banchan-25": {
+    "code": "UKSC-G1-003",
+    "name": "파김치"
+  },
+  "banchan-26": {
+    "code": "UKSC-G1-001",
+    "name": "배추겉절이"
+  },
+  "banchan-27": {
+    "code": "UKSC-G2-004",
+    "name": "양파장아찌"
+  },
+  "banchan-28": {
+    "code": "UKSC-D4-001",
+    "name": "꼬막무침"
+  },
+  "banchan-29": {
+    "code": "UKSC-C4-007",
+    "name": "버섯볶음"
+  },
+  "banchan-30": {
+    "code": "UKSC-C4-013",
+    "name": "제육볶음"
+  },
+  "banchan-31": {
+    "code": "UKSC-C4-011",
+    "name": "오징어볶음"
+  },
+  "banchan-32": {
+    "code": "UKSC-C4-012",
+    "name": "잡채"
+  },
+  "banchan-33": {
+    "code": "UKSC-C2-002",
+    "name": "김치전"
+  },
+  "banchan-34": {
+    "code": "UKSC-B1-001",
+    "name": "계란찜"
+  },
+  "banchan-35": {
+    "code": "UKSC-D4-002",
+    "name": "단무지무침"
+  },
+  "banchan-36": {
+    "code": "UKSC-B3-006",
+    "name": "우엉조림"
+  },
+  "banchan-37": {
+    "code": "UKSC-B3-005",
+    "name": "연근조림"
+  },
+  "banchan-38": {
+    "code": "UKSC-D4-006",
+    "name": "북어포무침"
   },
   "banchan-39": {
-    "code": "UKSC-NA-008",
-    "basis": "식물성(해조류) 재료를 익힌 뒤 무친 숙채",
+    "code": "UKSC-D2-005",
     "name": "톳나물무침"
+  },
+  "banchan-40": {
+    "code": "UKSC-B3-007",
+    "name": "콩자반"
+  },
+  "banchan-41": {
+    "code": "UKSC-D4-004",
+    "name": "명란젓무침"
+  },
+  "banchan-42": {
+    "code": "UKSC-C4-014",
+    "name": "청경채볶음"
+  },
+  "banchan-43": {
+    "code": "UKSC-D4-008",
+    "name": "탕평채"
+  },
+  "banchan-44": {
+    "code": "UKSC-C1-001",
+    "name": "더덕구이"
+  },
+  "banchan-45": {
+    "code": "UKSC-G2-001",
+    "name": "고추장아찌"
+  },
+  "banchan-46": {
+    "code": "UKSC-D3-003",
+    "name": "취나물무침"
+  },
+  "banchan-47": {
+    "code": "UKSC-G2-003",
+    "name": "마늘장아찌"
+  },
+  "banchan-48": {
+    "code": "UKSC-G1-002",
+    "name": "상추겉절이"
+  },
+  "banchan-49": {
+    "code": "UKSC-D4-003",
+    "name": "도토리묵무침"
+  },
+  "banchan-50": {
+    "code": "UKSC-D2-002",
+    "name": "미나리나물"
   }
 }
