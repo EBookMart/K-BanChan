@@ -1,4 +1,4 @@
-import { WebSite, SearchAction } from "schema-dts";
+import { WebSite } from "schema-dts";
 import { SCHEMA_IDS } from "./ids";
 
 interface WebSiteProps {
@@ -6,6 +6,7 @@ interface WebSiteProps {
 }
 
 export function getWebSiteSchema({ locale }: WebSiteProps): WebSite {
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const potentialAction: any = {
     "@type": "SearchAction",
     target: `https://k-banchan.net/${locale}/banchan?q={search_term_string}`,
