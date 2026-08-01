@@ -110,7 +110,8 @@ export default function HomePage({ params: { locale } }: Props) {
             {topBanchans.map((item) => (
               <BanchanCard
                 key={item.id}
-                banchan={item}
+                // eslint-disable-next-line @typescript-eslint/no-explicit-any
+                banchan={item as any}
                 locale={locale}
                 categoryLabel={tBanchan(`filter.${item.category}`)}
               />

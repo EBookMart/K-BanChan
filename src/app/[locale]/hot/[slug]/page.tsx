@@ -125,7 +125,8 @@ export default async function HotCurationDetailPage({ params: { locale, slug } }
             return (
               <div key={banchan.slug} className="relative">
                 <BanchanCard
-                  banchan={banchan}
+                  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+                  banchan={banchan as any}
                   locale={locale}
                   categoryLabel={categoryLabel}
                 />

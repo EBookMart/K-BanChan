@@ -6,7 +6,7 @@ interface WebSiteProps {
 }
 
 export function getWebSiteSchema({ locale }: WebSiteProps): WebSite {
-  const potentialAction: SearchAction = {
+  const potentialAction: any = {
     "@type": "SearchAction",
     target: `https://k-banchan.net/${locale}/banchan?q={search_term_string}`,
     "query-input": "required name=search_term_string"

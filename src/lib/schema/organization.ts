@@ -10,8 +10,8 @@ export function getOrganizationSchema({ alternateName, description }: Organizati
   const logo: ImageObject = {
     "@type": "ImageObject",
     url: "https://k-banchan.net/logos/logo-kbanchan-final.png",
-    width: 2048,
-    height: 2048
+    width: "2048",
+    height: "2048"
   };
 
   const org: Organization = {

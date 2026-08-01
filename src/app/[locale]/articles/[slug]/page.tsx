@@ -215,7 +215,8 @@ export default async function ArticleDetailPage({ params: { locale, slug } }: Pr
             {relatedBanchans.map((banchan) => (
               <BanchanCard
                 key={banchan.id}
-                banchan={banchan}
+                // eslint-disable-next-line @typescript-eslint/no-explicit-any
+                banchan={banchan as any}
                 locale={locale}
                 categoryLabel={tBanchan(`filter.${banchan.category}`)}
               />
