@@ -24,7 +24,8 @@ export interface LocalizedBanchan extends Omit<Banchan, 'translations' | 'availa
 // 1. Helper to flatten the translated fields for a specific locale
 function localizeBanchan(b: Banchan, locale: Locale): LocalizedBanchan {
   const trans = b.translations[locale] || {};
-  const { translations, availableLocales, ...rest } = b;
+  // eslint-disable-next-line @typescript-eslint/no-unused-vars
+  const { translations: _translations, availableLocales: _availableLocales, ...rest } = b;
   
   return {
     ...rest,
@@ -94,7 +95,8 @@ export function getFoodTypes(locale: Locale, groupCode?: string): FoodType[] {
 }
 
 // Get localized food group label
-export function getFoodGroupLabel(groupCode: string, locale: Locale): string {
+// eslint-disable-next-line @typescript-eslint/no-unused-vars
+export function getFoodGroupLabel(groupCode: string, _locale: Locale): string {
   const g = foodGroups.find(x => x.id === groupCode);
   if (!g) return groupCode;
   const name = g.group_name || groupCode;
@@ -102,7 +104,8 @@ export function getFoodGroupLabel(groupCode: string, locale: Locale): string {
 }
 
 // Get localized food type label
-export function getFoodTypeLabel(typeCode: string, locale: Locale): string {
+// eslint-disable-next-line @typescript-eslint/no-unused-vars
+export function getFoodTypeLabel(typeCode: string, _locale: Locale): string {
   const t = foodTypes.find(x => x.id === typeCode);
   if (!t) return typeCode;
   const name = t.type_name || typeCode;

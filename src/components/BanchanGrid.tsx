@@ -2,9 +2,9 @@
 
 import React, { useState } from "react";
 import { useSearchParams } from "next/navigation";
-import { FoodGroup, FoodType } from "@/types/banchan-v2";
+import { FoodGroup, FoodType, Locale } from "@/types/banchan-v2";
 import BanchanCard from "./BanchanCard";
-import { getFoodGroupLabel, getFoodTypeLabel, LocalizedBanchan } from "@/lib/banchan-v2";
+import { getFoodTypeLabel, LocalizedBanchan } from "@/lib/banchan-v2";
 
 interface BanchanGridProps {
   initialBanchan: LocalizedBanchan[];
@@ -151,7 +151,7 @@ export default function BanchanGrid({
               key={item.id}
               banchan={item}
               locale={locale}
-              categoryLabel={getFoodTypeLabel(item.food_type, locale as any)}
+              categoryLabel={getFoodTypeLabel(item.food_type, locale as Locale)}
             />
           ))}
         </div>

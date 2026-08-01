@@ -301,7 +301,7 @@ export default async function BanchanDetailPage({ params: { locale, slug } }: Pr
                 // TODO: 2단계에서 BanchanCard v2 전환 후 as any 제거
                 <BanchanCard
                   key={item.slug}
-                  banchan={item as any}
+                  banchan={item}
                   locale={locale}
                   categoryLabel={getFoodTypeLabel(item.food_type, typedLocale)}
                 />

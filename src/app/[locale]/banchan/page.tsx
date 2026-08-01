@@ -69,7 +69,7 @@ export default async function BanchanListPage({ params: { locale } }: Props) {
           {/* 목록 검색 및 그리드 */}
           <Suspense fallback={<div className="h-20" />}>
             <BanchanGrid
-              initialBanchan={allBanchan as any}
+              initialBanchan={allBanchan}
               locale={locale}
               foodGroups={foodGroups}
               foodTypes={foodTypes}
