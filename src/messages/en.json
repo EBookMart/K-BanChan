@@ -113,7 +113,9 @@
       "back_to_list": "Back to List",
       "tips": "Cooking Tips",
       "_reviewed": false
-    }
+    },
+    "coming_soon": "Banchan content in this language is coming soon.",
+    "editor_pick": "Editor's Picks"
   },
   "hero": {
     "title": "THE 5 CORE CHARACTERISTICS OF KOREAN CUISINE",
@@ -126,7 +128,7 @@
     "banchan": "50 Banchan",
     "banchan_guide": "Understanding Banchan",
     "articles": "Philosophy",
-    "hot": "Top 8 Dishes",
+    "hot": "Editor's Collections",
     "ingredients": "Korean Ingredients",
     "experience": "K-Food Experience",
     "story": "Korean Food Chronicles",

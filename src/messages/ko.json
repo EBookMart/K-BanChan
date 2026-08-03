@@ -116,7 +116,9 @@
       "back_to_list": "목록으로 돌아가기",
       "tips": "조리 꿀팁",
       "_reviewed": false
-    }
+    },
+    "coming_soon": "이 언어의 반찬 콘텐츠를 준비하고 있습니다.",
+    "editor_pick": "추천 반찬"
   },
   "hero": {
     "title": "THE 5 CORE CHARACTERISTICS OF KOREAN CUISINE",
@@ -129,7 +131,7 @@
     "banchan": "반찬 50선",
     "banchan_guide": "반찬의 이해",
     "articles": "한식의 5대 특성",
-    "hot": "인기 반찬 8선",
+    "hot": "에디터 큐레이션",
     "ingredients": "한식의 식재료",
     "experience": "한식 체험",
     "story": "스토리 한식",

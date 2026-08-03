@@ -110,7 +110,9 @@
       "back_to_list": "返回列表",
       "tips": "烹饪小贴士",
       "_reviewed": false
-    }
+    },
+    "coming_soon": "正在准备该语言的小菜内容。",
+    "editor_pick": "编辑推荐"
   },
   "hero": {
     "title": "THE 5 CORE CHARACTERISTICS OF KOREAN CUISINE",
@@ -123,7 +125,7 @@
     "banchan": "伴餐50选",
     "banchan_guide": "理解伴餐",
     "articles": "韩食的五大特性",
-    "hot": "人气伴餐8选",
+    "hot": "编辑精选",
     "ingredients": "韩食食材",
     "experience": "韩食体验",
     "story": "韩食 故事与起源",

@@ -23,7 +23,18 @@ export default function BanchanGrid({
 }: BanchanGridProps) {
   const searchParams = useSearchParams();
   const searchQuery = searchParams.get("q") || "";
-  const [selectedGroup, setSelectedGroup] = useState<string>("all");
+
+  // find first non-empty group for default selection
+  let defaultGroup = "all";
+  for (const group of foodGroups) {
+    const count = initialBanchan.filter((b: LocalizedBanchan) => b.food_type.startsWith(group.id)).length;
+    if (count > 0) {
+      defaultGroup = group.id;
+      break;
+    }
+  }
+
+  const [selectedGroup, setSelectedGroup] = useState<string>(defaultGroup);
   const [selectedType, setSelectedType] = useState<string>("all");
 
   // 그룹 클릭 핸들러
@@ -55,8 +66,10 @@ export default function BanchanGrid({
       const matchName = item.name.toLowerCase().includes(query);
       const matchAltNames = item.alt_names?.some((n: string) => n.toLowerCase().includes(query));
       const matchIngredients = item.ingredients?.some((i: string) => i.toLowerCase().includes(query));
+      const matchKeywords = item.keywords?.some((k: string) => k.toLowerCase().includes(query));
+      const matchSlug = item.slug.toLowerCase().includes(query);
 
-      return matchName || matchAltNames || matchIngredients;
+      return matchName || matchAltNames || matchIngredients || matchKeywords || matchSlug;
     }
 
     return true;
@@ -83,24 +96,21 @@ export default function BanchanGrid({
             // 해당 찬품군에 속한 반찬 수 계산
             const count = initialBanchan.filter((b: LocalizedBanchan) => b.food_type.startsWith(group.id)).length;
             const isDisabled = count === 0;
+            if (isDisabled) return null; // 빈 탭 숨김 처리 (모바일 UX 개선)
 
             const groupLabel = group.group_name || group.id;
-            const displayLabel = groupLabel.replace(new RegExp(`^${group.id}\\s+`), '');
 
             return (
               <button
                 key={group.id}
-                onClick={() => !isDisabled && handleGroupClick(group.id)}
-                disabled={isDisabled}
+                onClick={() => handleGroupClick(group.id)}
                 className={`px-4 py-2 rounded-full text-xs font-semibold whitespace-nowrap transition-all duration-200 ${
                   isActive
                     ? "bg-amber-600 text-white shadow-md shadow-amber-600/20 transform scale-105"
-                    : isDisabled 
-                      ? "bg-slate-900/50 text-slate-600 border border-slate-800 cursor-not-allowed"
-                      : "bg-slate-800 text-slate-300 hover:bg-slate-700 border border-slate-700"
+                    : "bg-slate-800 text-slate-300 hover:bg-slate-700 border border-slate-700"
                 }`}
               >
-                {displayLabel} <span className="ml-1 opacity-60 text-[10px]">({count})</span>
+                {groupLabel} <span className="ml-1 opacity-60 text-[10px]">({count})</span>
               </button>
             );
           })}
@@ -124,7 +134,6 @@ export default function BanchanGrid({
           {activeTypes.map((type: FoodType) => {
             const isActive = selectedType === type.id;
             const typeLabel = type.type_name || type.id;
-            const displayLabel = typeLabel.replace(new RegExp(`^${type.id}\\s+`), '');
 
             return (
               <button
@@ -136,10 +145,23 @@ export default function BanchanGrid({
                     : "bg-slate-800 text-slate-400 hover:bg-slate-700 hover:text-slate-200"
                 }`}
               >
-                {displayLabel}
+                {typeLabel}
               </button>
             );
           })}
+        </div>
+      )}
+
+      {/* 3단계: 독립 페이지 바로가기 (SEO / 상세 정보) */}
+      {selectedGroup !== "all" && (
+        <div className="flex justify-center pb-4">
+          <a
+            href={selectedType === "all" ? `/banchan/group/${selectedGroup}` : `/banchan/type/${selectedType}`}
+            className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-slate-800/80 hover:bg-slate-700 text-slate-300 hover:text-white text-[11px] font-medium border border-slate-700 transition-colors"
+          >
+            <span>{locale === "ko" ? "이 분류 자세히 보기" : "View Details"}</span>
+            <span className="text-[10px]">→</span>
+          </a>
         </div>
       )}
 

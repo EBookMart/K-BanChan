@@ -1,4 +1,4 @@
-import banchanData from "../../data/generated/banchan.json";
+import banchanData from "../../data/generated/banchan_linked.json";
 import foodTypesData from "../../data/generated/food_types.json";
 import foodGroupsData from "../../data/generated/food_groups.json";
 import type { Banchan, FoodType, FoodGroup, Locale } from "../types/banchan-v2";
@@ -99,8 +99,8 @@ export function getFoodTypes(locale: Locale, groupCode?: string): FoodType[] {
 export function getFoodGroupLabel(groupCode: string, _locale: Locale): string {
   const g = foodGroups.find(x => x.id === groupCode);
   if (!g) return groupCode;
-  const name = g.group_name || groupCode;
-  return name.replace(new RegExp(`^${groupCode}\\s+`), '');
+  
+  return g.group_name || groupCode;
 }
 
 // Get localized food type label
@@ -108,17 +108,91 @@ export function getFoodGroupLabel(groupCode: string, _locale: Locale): string {
 export function getFoodTypeLabel(typeCode: string, _locale: Locale): string {
   const t = foodTypes.find(x => x.id === typeCode);
   if (!t) return typeCode;
-  const name = t.type_name || typeCode;
-  return name.replace(new RegExp(`^${typeCode}\\s+`), '');
+  
+  return t.type_name || typeCode;
+}
+
+export function getFoodGroupInfo(groupCode: string, locale: Locale): { label: string, description: string } {
+  const g = foodGroups.find(x => x.id === groupCode);
+  if (!g) return { label: groupCode, description: '' };
+  
+  const trans = g.translations?.[locale] || g.translations?.['en'] || {};
+  const label = g.group_name || groupCode;
+  return {
+    label,
+    description: trans.description || ''
+  };
+}
+
+export function getFoodTypeInfo(typeCode: string, locale: Locale): { label: string, criteria: string, examples: string } {
+  const t = foodTypes.find(x => x.id === typeCode);
+  if (!t) return { label: typeCode, criteria: '', examples: '' };
+  
+  const trans = t.translations?.[locale] || t.translations?.['en'] || {};
+  const label = t.type_name || typeCode;
+  return {
+    label,
+    criteria: trans.criteria || '',
+    examples: trans.examples || ''
+  };
+}
+
+export function getAllFoodGroups(): FoodGroup[] {
+  return foodGroups;
+}
+
+export function getAllFoodTypes(): FoodType[] {
+  return foodTypes;
 }
 
 export function getImageUrl(item: Pick<Banchan, 'image_file'>): string {
   return item.image_file ? `/images/banchan/${item.image_file}` : "/images/placeholder.webp";
 }
 
+export function getTopBanchan(locale: Locale, count: number = 8): LocalizedBanchan[] {
+  return getAllBanchan(locale)
+    .filter(b => b.rank && b.rank > 0)
+    .sort((a, b) => (a.rank || 0) - (b.rank || 0))
+    .slice(0, count);
+}
+
 export function getRelatedBanchan(item: LocalizedBanchan, locale: Locale, limit: number = 3): LocalizedBanchan[] {
-  const sameType = getBanchanByFoodType(item.food_type, locale).filter(b => b.id !== item.id);
-  return sameType.slice(0, limit);
+  const result: LocalizedBanchan[] = [];
+  const addedIds = new Set<string>([item.id]);
+
+  // 1순위: 같은 food_type (세부유형)
+  const sameType = getBanchanByFoodType(item.food_type, locale).filter(b => !addedIds.has(b.id));
+  for (const b of sameType) {
+    if (result.length < limit) {
+      result.push(b);
+      addedIds.add(b.id);
+    }
+  }
+
+  // 2순위: 같은 food_group (찬품군) - 부족분 보충
+  if (result.length < limit) {
+    const groupCode = item.food_type.substring(0, 1);
+    const sameGroup = getBanchanByFoodGroup(groupCode, locale).filter(b => !addedIds.has(b.id));
+    for (const b of sameGroup) {
+      if (result.length < limit) {
+        result.push(b);
+        addedIds.add(b.id);
+      }
+    }
+  }
+
+  // 3순위: rank 상위 (추천 반찬) - 그래도 부족할 경우 보충
+  if (result.length < limit) {
+    const topBanchan = getTopBanchan(locale, 50).filter(b => !addedIds.has(b.id));
+    for (const b of topBanchan) {
+      if (result.length < limit) {
+        result.push(b);
+        addedIds.add(b.id);
+      }
+    }
+  }
+
+  return result;
 }
 
 // Get count of available banchan for a specific food type

@@ -109,7 +109,9 @@
       "back_to_list": "Retour à la liste",
       "tips": "Astuces de cuisine",
       "_reviewed": false
-    }
+    },
+    "coming_soon": "Le contenu des accompagnements dans cette langue est en préparation.",
+    "editor_pick": "Sélection"
   },
   "hero": {
     "title": "LE CODE SECRET DE LA CUISINE CORÉENNE",
@@ -122,7 +124,7 @@
     "banchan": "50 Banchans",
     "banchan_guide": "Comprendre le Banchan",
     "articles": "Le Code Secret",
-    "hot": "Top 8 Plats",
+    "hot": "Sélections",
     "ingredients": "Ingrédients",
     "experience": "Expérience K-Food",
     "story": "L'Histoire Cachée de la Cuisine Coréenne",

@@ -110,7 +110,9 @@
       "back_to_list": "العودة للقائمة",
       "tips": "نصائح الطبخ",
       "_reviewed": false
-    }
+    },
+    "coming_soon": "نعمل على إعداد محتوى الأطباق الجانبية بهذه اللغة.",
+    "editor_pick": "اختيار المحرر"
   },
   "hero": {
     "title": "THE 5 CORE CHARACTERISTICS OF KOREAN CUISINE",
@@ -123,7 +125,7 @@
     "banchan": "٥٠ بانشان",
     "banchan_guide": "فهم البانتشان",
     "articles": "الخصائص الخمس",
-    "hot": "أفضل ٨ أطباق",
+    "hot": "مجموعات مختارة",
     "ingredients": "المكونات الكورية",
     "experience": "تجربة الطعام الكوري",
     "story": "قصص وأسرار المطبخ الكوري",

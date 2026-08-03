@@ -1,6 +1,5 @@
 "use client";
 
-import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/routing";
 import { ArrowRight, Award } from "lucide-react";
 import Header from "@/components/Header";
@@ -8,7 +7,7 @@ import Footer from "@/components/Footer";
 import BanchanCard from "@/components/BanchanCard";
 import HeroSection from "@/components/HeroSection";
 import SecretCodeCards from "@/components/SecretCodeCards";
-import { getTopBanchan } from "@/lib/banchan";
+import { getTopBanchan, getFoodGroupLabel, getFoodTypeLabel } from "@/lib/banchan-v2";
 
 type Props = {
   params: { locale: string };
@@ -16,10 +15,9 @@ type Props = {
 
 export default function HomePage({ params: { locale } }: Props) {
   // 다국어 번역을 가져옵니다.
-  const tBanchan = useTranslations("banchan");
-
-  // 상위 인기 반찬 8개를 가져옵니다.
-  const topBanchans = getTopBanchan(8);
+  const typedLocale = locale as import("@/types/banchan-v2").Locale;
+  // 2. K-BanChan 에디터 추천 Top 8 (v2 헬퍼 사용)
+  const topBanchans = getTopBanchan(typedLocale, 8);
 
   // 우리가 지원하는 7개 언어의 정보 배열입니다.
   const languages = [
@@ -86,12 +84,12 @@ export default function HomePage({ params: { locale } }: Props) {
             <div>
               <h2 className="text-2xl md:text-3xl font-black text-white flex items-center gap-2">
                 <Award className="w-6 h-6 text-amber-400 animate-pulse" />
-                {locale === "ko" ? "실시간 인기 반찬 Top 8" : "Popular Banchan Top 8"}
+                {locale === "ko" ? "에디터 추천 반찬 Top 8" : "Editor's Picks Top 8"}
               </h2>
               <p className="text-sm text-slate-400 mt-1 font-light">
                 {locale === "ko" 
-                  ? "가장 많은 사랑을 받는 전통 한식 반찬의 영양 레시피를 소개합니다." 
-                  : "Discover recipes and instructions for the most beloved Korean side dishes."}
+                  ? "K-BanChan 에디터가 엄선한 전통 한식 반찬의 영양 레시피를 소개합니다." 
+                  : "Discover recipes and instructions for the Korean side dishes recommended by our editors."}
               </p>
             </div>
 
@@ -110,10 +108,9 @@ export default function HomePage({ params: { locale } }: Props) {
             {topBanchans.map((item) => (
               <BanchanCard
                 key={item.id}
-                // eslint-disable-next-line @typescript-eslint/no-explicit-any
-                banchan={item as any}
+                banchan={item}
                 locale={locale}
-                categoryLabel={tBanchan(`filter.${item.category}`)}
+                categoryLabel={`${getFoodGroupLabel(item.food_type.substring(0, 1), typedLocale)} › ${getFoodTypeLabel(item.food_type, typedLocale)}`}
               />
             ))}
           </div>

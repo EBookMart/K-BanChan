@@ -2,7 +2,7 @@ import React from "react";
 import { Metadata } from "next";
 import Image from "next/image";
 import { Link } from "@/i18n/routing";
-import { getAllCurations } from "@/data/hot-curations";
+import { getAllCurations, getBanchansForCuration } from "@/data/hot-curations";
 import { ArrowRight, Download } from "lucide-react";
 import MonetizationCTA from "@/components/MonetizationCTA";
 import { aiImages } from "@/data/ai-images";
@@ -52,17 +52,23 @@ export async function generateMetadata({ params: { locale } }: Props): Promise<M
 }
 
 export default function HotIndexPage({ params: { locale } }: Props) {
-  const curations = getAllCurations();
+  const typedLocale = locale as import("@/types/banchan-v2").Locale;
+  const allCurations = getAllCurations();
+  
+  // 1. 유효한 큐레이션만 필터링 (번역된 반찬이 2개 이상인 경우만 노출)
+  const validCurations = allCurations.filter((cur) => {
+    return getBanchansForCuration(cur, typedLocale).length >= 2;
+  });
 
   const pageTitles: Record<string, string> = {
-    ko: "인기 반찬 8선",
-    en: "Top 8 Dishes",
-    ja: "人気おかず8選",
-    zh: "人气伴餐8选",
-    es: "Los 8 mejores platos",
-    fr: "8 Meilleurs Plats",
-    ar: "أفضل ٨ أطباق",
-    ru: "8 лучших блюд",
+    ko: "에디터 큐레이션",
+    en: "Editor's Collections",
+    ja: "エディターセレクション",
+    zh: "编辑精选",
+    es: "Colecciones",
+    fr: "Sélections",
+    ar: "مجموعات مختارة",
+    ru: "Подборки",
   };
 
   const pageSubtitles: Record<string, string> = {
@@ -247,6 +253,28 @@ export default function HotIndexPage({ params: { locale } }: Props) {
   const subtitle = pageSubtitles[locale] || pageSubtitles["en"];
   const viewText = viewCollectionText[locale] || viewCollectionText["en"];
 
+  // 표시 가능한 큐레이션이 0개일 경우 Coming Soon 처리
+  if (validCurations.length === 0) {
+    return (
+      <div className="min-h-screen flex flex-col bg-slate-950">
+        <Header />
+        <main className="flex-grow flex flex-col items-center justify-center p-8 text-center mt-20">
+          <meta name="robots" content="noindex" />
+          <div className="w-24 h-24 mb-6 relative grayscale opacity-50">
+            <Image src="/images/ai/hot/hot8-hero.webp" alt="Coming Soon" fill className="object-cover rounded-full" />
+          </div>
+          <h2 className="text-3xl md:text-4xl font-black text-white mb-4 tracking-tight">
+            Coming Soon
+          </h2>
+          <p className="text-slate-400 max-w-md mx-auto leading-relaxed">
+            Content is currently being prepared for this language. Please check back later.
+          </p>
+        </main>
+        <Footer />
+      </div>
+    );
+  }
+
   return (
     <div className="min-h-screen flex flex-col bg-slate-950 text-slate-100 transition-colors duration-300">
       <Header />
@@ -281,7 +309,9 @@ export default function HotIndexPage({ params: { locale } }: Props) {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          {curations.map((cur) => {
+          {validCurations.map((cur) => {
+            const curBanchans = getBanchansForCuration(cur, typedLocale);
+            const actualCount = curBanchans.length;
             const curTitle = cur.title[locale] || cur.title["en"];
             const curDesc = cur.description[locale] || cur.description["en"];
             
@@ -307,7 +337,7 @@ export default function HotIndexPage({ params: { locale } }: Props) {
                     <span
                       className="text-[10px] font-bold tracking-widest uppercase text-slate-500"
                     >
-                      8 Items Mapping
+                      {actualCount} Items
                     </span>
                   </div>
 

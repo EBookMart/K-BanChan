@@ -8,14 +8,28 @@ import Footer from "@/components/Footer";
 import SeasonalThemeBanner from "@/components/SeasonalThemeBanner";
 import { BookOpen } from "lucide-react";
 
+import type { Metadata } from "next";
+
 type Props = {
   params: { locale: string };
 };
 
+export async function generateMetadata({ params: { locale } }: Props): Promise<Metadata> {
+  const allBanchan = getAllBanchan(locale as Locale);
+  if (allBanchan.length === 0) {
+    return {
+      robots: {
+        index: false,
+        follow: false,
+      }
+    };
+  }
+  return {};
+}
+
 export default async function BanchanListPage({ params: { locale } }: Props) {
   const typedLocale = locale as Locale;
   const t = await getTranslations("banchan");
-  const storyT = await getTranslations("story");
   
   const allBanchan = getAllBanchan(typedLocale);
   const foodGroups = getFoodGroups(typedLocale);
@@ -31,10 +45,7 @@ export default async function BanchanListPage({ params: { locale } }: Props) {
             <div className="w-16 h-16 bg-amber-500/10 rounded-full flex items-center justify-center mx-auto mb-4">
               <BookOpen className="w-8 h-8 text-amber-500" />
             </div>
-            <h1 className="text-2xl font-bold text-white">{storyT("coming_soon_title")}</h1>
-            <p className="text-slate-400 leading-relaxed">
-              {storyT("coming_soon_desc")}
-            </p>
+            <h1 className="text-2xl font-bold text-white">{t("coming_soon")}</h1>
           </div>
         </main>
         <Footer />

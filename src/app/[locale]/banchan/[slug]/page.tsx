@@ -5,6 +5,7 @@ import { getTranslations } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import { getAllBanchan, getBanchanBySlug, getFoodTypeLabel, getFoodGroupLabel, getImageUrl, getRelatedBanchan } from "@/lib/banchan-v2";
 import type { Locale } from "@/types/banchan-v2";
+import { getRecipeSchema } from "@/lib/schema/recipe";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import BanchanCard from "@/components/BanchanCard";
@@ -12,6 +13,7 @@ import { ArrowLeft, BookOpen, Lightbulb, ListPlus } from "lucide-react";
 import { getAIImage } from "@/data/ai-images";
 import BanchanDetailHero from "@/components/banchan/BanchanDetailHero";
 import SimpleMarkdown from "@/components/SimpleMarkdown";
+import backRefsData from "../../../../../data/generated/back_references.json";
 
 function getPremiumBanchanImage(slug: string, locale: string) {
   if (slug === "kimchi" || slug === "baechu-geotjeori-26") {
@@ -107,9 +109,22 @@ export default async function BanchanDetailPage({ params: { locale, slug } }: Pr
 
   const spicyString = (banchan.spicy_level || 0) > 0 ? "🌶️".repeat(banchan.spicy_level || 0) : "";
 
-  const groupLabel = getFoodGroupLabel(banchan.food_type.substring(0, 1), typedLocale);
-  const typeLabel = getFoodTypeLabel(banchan.food_type, typedLocale);
-  const categoryLabel = `${groupLabel} › ${typeLabel}`;
+  const groupCode = banchan.food_type.substring(0, 1);
+  const typeCode = banchan.food_type;
+  const groupLabel = getFoodGroupLabel(groupCode, typedLocale);
+  const typeLabel = getFoodTypeLabel(typeCode, typedLocale);
+  
+  const categoryLabel = (
+    <span className="flex items-center gap-1.5">
+      <Link href={`/banchan/group/${groupCode}`} className="hover:text-white transition-colors">
+        {groupLabel}
+      </Link>
+      <span className="text-emerald-500/50">›</span>
+      <Link href={`/banchan/type/${typeCode}`} className="hover:text-white transition-colors">
+        {typeLabel}
+      </Link>
+    </span>
+  );
 
   const relatedBanchans = getRelatedBanchan(banchan, typedLocale, 3);
 
@@ -139,7 +154,6 @@ export default async function BanchanDetailPage({ params: { locale, slug } }: Pr
             imageAlt={imageAlt}
             displayName={displayName}
             subName={banchan.alt_names && banchan.alt_names.length > 0 ? banchan.alt_names.join(', ') : undefined}
-            rank={banchan.rank || 0}
             categoryLabel={categoryLabel}
             vegan={banchan.is_vegan || banchan.is_vegetarian || false}
             spicyLevel={banchan.spicy_level || 0}
@@ -287,6 +301,39 @@ export default async function BanchanDetailPage({ params: { locale, slug } }: Pr
                   </div>
                 </div>
               </details>
+
+              {/* 언급된 글 (역참조) 아코디언 */}
+              {(backRefsData as Record<string, { title: string; url: string; type: string }[]>)[slug] && 
+               (backRefsData as Record<string, { title: string; url: string; type: string }[]>)[slug].filter(r => r.url.startsWith(`/${locale}/`)).length > 0 && (
+                <details className="group border border-slate-800 bg-slate-900/40 rounded-2xl overflow-hidden open:bg-slate-900/60 transition-colors shadow-lg">
+                  <summary className="flex items-center justify-between p-5 cursor-pointer list-none [&::-webkit-details-marker]:hidden hover:bg-slate-800/50 transition-colors">
+                    <div className="flex items-center gap-3">
+                      <div className="p-2 rounded-lg bg-pink-950/50 text-pink-400 group-hover:text-pink-300 transition-colors">
+                        <BookOpen size={20} />
+                      </div>
+                      <h4 className="text-base font-bold text-slate-200 group-hover:text-white transition-colors">이 반찬이 언급된 글</h4>
+                    </div>
+                    <div className="text-slate-400 text-xs font-bold px-3 py-1.5 rounded-lg border border-slate-700 group-open:bg-pink-600 group-open:text-white group-open:border-pink-500 transition-colors">
+                      <span className="group-open:hidden">열기</span>
+                      <span className="hidden group-open:inline">닫기</span>
+                    </div>
+                  </summary>
+                  <div className="p-5 pt-0 border-t border-slate-800/50 mt-2">
+                    <ul className="text-sm text-slate-300 leading-relaxed pt-2 space-y-2 list-disc list-inside">
+                      {(backRefsData as Record<string, { title: string; url: string; type: string }[]>)[slug]
+                        .filter(ref => ref.url.startsWith(`/${locale}/`))
+                        .map((ref: { title: string; url: string; type: string }, idx: number) => (
+                        <li key={idx}>
+                          <Link href={ref.url} className="text-emerald-400 hover:underline">
+                            {ref.title}
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </details>
+              )}
+
             </div>
           </div>
 
@@ -298,17 +345,40 @@ export default async function BanchanDetailPage({ params: { locale, slug } }: Pr
             </h3>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
               {relatedBanchans.map((item) => (
-                // TODO: 2단계에서 BanchanCard v2 전환 후 as any 제거
                 <BanchanCard
                   key={item.slug}
                   banchan={item}
                   locale={locale}
-                  categoryLabel={getFoodTypeLabel(item.food_type, typedLocale)}
+                  categoryLabel={`${getFoodGroupLabel(item.food_type.substring(0, 1), typedLocale)} › ${getFoodTypeLabel(item.food_type, typedLocale)}`}
                 />
               ))}
             </div>
           </div>
         </div>
+        
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                { "@type": "ListItem", "position": 1, "name": "Home", "item": `https://k-banchan.net/${locale}` },
+                { "@type": "ListItem", "position": 2, "name": "Banchan", "item": `https://k-banchan.net/${locale}/banchan` },
+                { "@type": "ListItem", "position": 3, "name": groupLabel, "item": `https://k-banchan.net/${locale}/banchan/group/${groupCode}` },
+                { "@type": "ListItem", "position": 4, "name": typeLabel, "item": `https://k-banchan.net/${locale}/banchan/type/${typeCode}` },
+                { "@type": "ListItem", "position": 5, "name": displayName, "item": `https://k-banchan.net/${locale}/banchan/${banchan.slug}` }
+              ]
+            })
+          }}
+        />
+        
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(getRecipeSchema({ banchan, locale: typedLocale }))
+          }}
+        />
       </main>
 
       <Footer />

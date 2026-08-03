@@ -1,0 +1,411 @@
+{
+  "@type": "DefinedTermSet",
+  "@id": "https://k-banchan.net/#uksc",
+  "name": "Universal Korean Side-dish Classification",
+  "alternateName": "U-KSC",
+  "description": "완성 음식형을 주분류로 하고 조리법·재료를 속성으로 기록하는 한식 반찬 3계층 분류 체계",
+  "inLanguage": "ko",
+  "url": "https://k-banchan.net/ko/u-ksc",
+  "hasDefinedTerm": [
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-A",
+      "termCode": "A",
+      "name": "국물찬류",
+      "description": "국물의 비중이 크거나 뼈와 고기를 오래 고아 만든 찬품군으로, 국, 탕, 찌개, 전골을 포함합니다.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-B",
+      "termCode": "B",
+      "name": "습열 조리찬",
+      "description": "수증기나 소량의 양념 국물을 이용하여 재료를 익히거나 맛을 스며들게 하는 찬품군으로, 찜, 선, 조림, 초를 포함합니다.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-C",
+      "termCode": "C",
+      "name": "건열·유지 조리찬",
+      "description": "직화, 오븐, 팬 등의 열이나 기름을 이용하여 재료를 굽거나 부치고 볶거나 튀기는 찬품군을 포함합니다.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-D",
+      "termCode": "D",
+      "name": "나물·무침찬",
+      "description": "채소, 산채, 묵 등을 생으로 무치거나 가열(데치기, 삶기, 볶기)한 뒤 양념에 버무리는 찬품군입니다.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-E",
+      "termCode": "E",
+      "name": "생식·냉제찬",
+      "description": "날생선과 육류를 가열하지 않고 양념하거나, 데친 재료를 차게 식혀 소스에 곁들이는 찬품군을 포함합니다.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-F",
+      "termCode": "F",
+      "name": "성형·응고찬",
+      "description": "육류를 삶아 압착하거나 뼈를 고아 굳힌 족편, 단백질 및 전분을 응고시켜 형태를 만든 묵과 두부 등의 찬품군입니다.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-G",
+      "termCode": "G",
+      "name": "발효·절임찬",
+      "description": "소금, 장, 식초 등에 담가 숙성하거나 양념하여 발효시키는 김치, 장아찌, 젓갈 등의 문화적 독립 음식군을 포함합니다.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-H",
+      "termCode": "H",
+      "name": "건조·상비찬",
+      "description": "식재료를 건조하거나 염장·양념하여 수분을 낮춤으로써 저장성을 높인 자반, 포, 마른반찬 등을 포함합니다.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-A1",
+      "termCode": "A1",
+      "name": "국",
+      "description": "국물의 비중이 크고 일상 반상에서 밥에 곁들이는 비교적 묽은 음식. 맑은국, 토장국, 냉국 등을 포함한다.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-A2",
+      "termCode": "A2",
+      "name": "탕·곰탕",
+      "description": "육류·어패류·뼈·내장 등을 충분히 끓여 맛을 우려낸 음식. 관습적 명칭을 우선하되 장시간 추출 여부를 속성으로 기록한다.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-A3",
+      "termCode": "A3",
+      "name": "찌개",
+      "description": "국보다 국물이 적고 간이 진하며 건더기와 양념의 맛이 중심인 국물찬. 주방에서 완성하여 제공하는 것이 일반적이다.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-A4",
+      "termCode": "A4",
+      "name": "전골",
+      "description": "여러 재료를 냄비나 전골틀에 배열하고 식탁에서 끓이며 공동으로 덜어 먹는 음식. 제공 방식이 핵심 기준이다.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-B1",
+      "termCode": "B1",
+      "name": "찜",
+      "description": "수증기 또는 양념 국물로 익히는 음식. 증기찜과 양념국물찜을 구분한다.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-B2",
+      "termCode": "B2",
+      "name": "선",
+      "description": "채소·생선 등에 소를 넣거나 성형한 뒤 찌거나 익힌 전통 찬품. 구조적 특징이 핵심이다.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-B3",
+      "termCode": "B3",
+      "name": "조림",
+      "description": "소량의 양념 국물을 졸여 재료에 맛을 스며들게 하는 음식.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-B4",
+      "termCode": "B4",
+      "name": "초",
+      "description": "간장·당·식초 또는 전분 등을 사용해 윤기와 농도를 내는 전통 조림형 찬품.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-C1",
+      "termCode": "C1",
+      "name": "구이",
+      "description": "직화, 석쇠, 팬, 오븐 등의 건열로 익히는 음식.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-C2",
+      "termCode": "C2",
+      "name": "전·부침·지짐",
+      "description": "재료에 가루·달걀옷을 입히거나 반죽하여 기름을 두른 팬에서 얇게 지진 음식.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-C3",
+      "termCode": "C3",
+      "name": "적",
+      "description": "장점",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-C4",
+      "termCode": "C4",
+      "name": "볶음",
+      "description": "적은 양의 기름으로 재료를 저으며 익히는 음식. 국물을 졸이는 과정이 중심이면 조림으로 본다.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-C5",
+      "termCode": "C5",
+      "name": "튀김",
+      "description": "많은 기름 속에서 익히는 음식.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-C6",
+      "termCode": "C6",
+      "name": "부각·튀각",
+      "description": "건조 전처리 후 튀기는 전통 저장찬. 부각은 풀옷을 바르고, 튀각은 재료 자체를 말려 튀긴다.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-D1",
+      "termCode": "D1",
+      "name": "생채",
+      "description": "주재료를 가열하지 않거나 생재료의 조직감이 중심이 되도록 양념한 음식.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-D2",
+      "termCode": "D2",
+      "name": "숙채",
+      "description": "데치기·삶기·찌기·볶기 등으로 가열한 채소·산채를 조미한 음식.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-D3",
+      "termCode": "D3",
+      "name": "나물볶음",
+      "description": "음식군은 나물이지만 주조리법이 볶음인 음식.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-D4",
+      "termCode": "D4",
+      "name": "비나물 무침",
+      "description": "묵·육류·어패류·건어물 등 채소 이외의 재료를 양념해 버무린 음식.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-E1",
+      "termCode": "E1",
+      "name": "생회",
+      "description": "날생선·육류·패류 등을 썰어 양념장과 곁들이거나 양념한 음식.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-E2",
+      "termCode": "E2",
+      "name": "숙회·강회",
+      "description": "재료를 데치거나 삶아 식힌 뒤 초장 등에 곁들이는 음식.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-E3",
+      "termCode": "E3",
+      "name": "냉채",
+      "description": "차게 준비한 복합 재료를 겨자·초·간장 계열 소스에 버무리거나 곁들인 음식.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-F1",
+      "termCode": "F1",
+      "name": "수육·편육",
+      "description": "고기나 내장을 삶고, 필요하면 압착·냉각하여 썰어 내는 음식.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-F2",
+      "termCode": "F2",
+      "name": "족편",
+      "description": "뼈·껍질 등을 오래 고아 젤라틴 성분을 굳힌 음식.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-F3",
+      "termCode": "F3",
+      "name": "순대",
+      "description": "식용 막에 곡물·채소·선지·고기 등을 충전하여 삶거나 찐 음식.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-F4",
+      "termCode": "F4",
+      "name": "묵·두부",
+      "description": "전분이나 단백질을 응고하여 만든 식품을 중심으로 한 찬. 후속 조리법을 별도 기록한다.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-G1",
+      "termCode": "G1",
+      "name": "김치",
+      "description": "염장·양념·발효와 숙성을 포함하는 독립 음식군. 겉절이와 물김치를 하위 유형으로 둔다.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-G2",
+      "termCode": "G2",
+      "name": "장아찌·절임",
+      "description": "간장·된장·고추장·소금·식초 등에 담가 저장한 음식.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-G3",
+      "termCode": "G3",
+      "name": "젓갈",
+      "description": "생선·패류·알·내장 등을 소금에 절여 발효·숙성한 음식.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-G4",
+      "termCode": "G4",
+      "name": "식해",
+      "description": "생선과 곡물·엿기름 등을 함께 발효시킨 음식.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-H1",
+      "termCode": "H1",
+      "name": "자반",
+      "description": "생선·해조류 등을 염장·건조하거나 양념하여 저장성을 높인 음식.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-H2",
+      "termCode": "H2",
+      "name": "포",
+      "description": "육류·생선을 얇게 떠 양념하고 말린 음식.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://k-banchan.net/#uksc-H3",
+      "termCode": "H3",
+      "name": "마른반찬",
+      "description": "저수분·상비성이라는 운용상 범주. 실제 주조리법은 볶음·조림·무침으로 별도 기록한다.",
+      "inDefinedTermSet": {
+        "@id": "https://k-banchan.net/#uksc"
+      }
+    }
+  ]
+}

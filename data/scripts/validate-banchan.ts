@@ -32,6 +32,7 @@ function validate() {
   const foodTypesSheet = xlsx.utils.sheet_to_json(wb.Sheets['_food_types'], { defval: '' }) as any[];
   const cookingMethodsSheet = xlsx.utils.sheet_to_json(wb.Sheets['_cooking_methods'], { defval: '' }) as any[];
   const koSheet = xlsx.utils.sheet_to_json(wb.Sheets['ko'], { defval: '' }) as any[];
+  const foodGroupsSheet = xlsx.utils.sheet_to_json(wb.Sheets['_food_groups'], { defval: '' }) as any[];
 
   let errors = 0;
   let warnings = 0;
@@ -40,6 +41,27 @@ function validate() {
   const cookingMethods = new Set(cookingMethodsSheet.map(c => c.id));
   const slugs = new Set<string>();
   const ukscCodes = new Set<string>();
+  
+  // 그룹/타입 이름 및 criteria 검증
+  const codePattern = /^[A-H][1-9]?\s/;
+  
+  foodGroupsSheet.forEach((row, i) => {
+    if (codePattern.test(row.group_name)) {
+      console.error(`[경고] _food_groups 시트 ${i+2}행: 이름에 코드가 섞였습니다 (${row.group_name})`);
+      warnings++;
+    }
+  });
+
+  foodTypesSheet.forEach((row, i) => {
+    if (codePattern.test(row.type_name)) {
+      console.error(`[경고] _food_types 시트 ${i+2}행: 이름에 코드가 섞였습니다 (${row.type_name})`);
+      warnings++;
+    }
+    if (!row.criteria_ko || row.criteria_ko.trim() === '') {
+      console.error(`[경고] _food_types 시트 ${i+2}행: criteria_ko가 비어 있습니다 (${row.id})`);
+      warnings++;
+    }
+  });
   
   // 1차 순회: 중복 검사용 세트 빌드
   metaSheet.forEach(row => {

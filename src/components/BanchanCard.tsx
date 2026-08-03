@@ -27,11 +27,7 @@ export default function BanchanCard({ banchan, locale, categoryLabel }: BanchanC
       {/* 이미지 영역 */}
       <div className="relative aspect-[4/3] w-full overflow-hidden bg-gray-100 shrink-0">
         {/* 순위 표시 뱃지 */}
-        {banchan.rank !== undefined && banchan.rank > 0 && (
-          <div className="absolute top-3 left-3 z-10 bg-black/70 backdrop-blur-md text-amber-400 text-xs font-bold px-2.5 py-1 rounded-full border border-amber-400/30">
-            Rank {banchan.rank}
-          </div>
-        )}
+        {/* Removed Rank badge as per decision */}
 
         {/* 비건 뱃지 */}
         {isVegan && (

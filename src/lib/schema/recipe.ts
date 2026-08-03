@@ -1,8 +1,71 @@
-import { Recipe } from "schema-dts";
+import { Recipe, HowToStep, RestrictedDiet, DefinedTerm } from "schema-dts";
+import { LocalizedBanchan, getFoodTypeLabel, getImageUrl } from "../banchan-v2";
+import type { Locale } from "@/types/banchan-v2";
 
-export function getRecipeSchema(): Recipe {
-  return {
+interface RecipeSchemaParams {
+  banchan: LocalizedBanchan;
+  locale: Locale;
+}
+
+export function getRecipeSchema({ banchan, locale }: RecipeSchemaParams): Recipe {
+  // 1. Ingredients
+  // Assuming ingredients is an array of objects or strings, based on the recent prompt it might just be an array of strings
+  const recipeIngredient = banchan.ingredients ? 
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    (typeof banchan.ingredients[0] === 'string' ? banchan.ingredients : banchan.ingredients.map((ing: any) => ing.name)) 
+    : undefined;
+  
+  // 2. Nutrition and Diet
+  let suitableForDiet: RestrictedDiet[] | undefined = undefined;
+  const diets: RestrictedDiet[] = [];
+  if (banchan.is_halal_possible) diets.push("HalalDiet");
+  if (banchan.is_gluten_free) diets.push("GlutenFreeDiet");
+  if (banchan.is_vegan) diets.push("VeganDiet");
+  if (diets.length > 0) {
+    suitableForDiet = diets;
+  }
+
+  // 3. Instructions
+  let recipeInstructions: (HowToStep & { timeRequired?: string })[] | undefined = undefined;
+  
+  // eslint-disable-next-line @typescript-eslint/no-unused-vars
+  const aboutRef: DefinedTerm | undefined = undefined;
+
+  if (banchan.instructions && banchan.instructions.length > 0) {
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    recipeInstructions = banchan.instructions.map((step: any) => {
+      const howToStep: HowToStep & { timeRequired?: string } = {
+        "@type": "HowToStep",
+        text: step.text,
+      };
+      if (step.name) {
+        howToStep.name = step.name;
+      }
+      if (step.duration) {
+        howToStep.timeRequired = step.duration;
+      }
+      return howToStep;
+    });
+  }
+
+  const recipe: Recipe = {
     "@type": "Recipe",
-    name: ""
+    "@id": `https://k-banchan.net/${locale}/banchan/${banchan.slug}#recipe`,
+    name: banchan.name,
+    image: [getImageUrl(banchan)],
+    recipeCategory: getFoodTypeLabel(banchan.food_type, locale),
+    recipeCuisine: "Korean",
+    recipeIngredient: recipeIngredient as string[],
+    suitableForDiet,
+    recipeInstructions,
   };
+  
+  if (banchan.description) {
+    recipe.description = banchan.description;
+  }
+
+  if (banchan.total_time) recipe.totalTime = banchan.total_time;
+  if (banchan.yield_description) recipe.recipeYield = banchan.yield_description;
+
+  return recipe;
 }

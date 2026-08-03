@@ -2,7 +2,7 @@
   {
     "id": "A1",
     "group_name": "A 국물찬류",
-    "type_name": "A1 국",
+    "type_name": "국",
     "translations": {
       "ko": {
         "criteria": "국물의 비중이 크고 일상 반상에서 밥에 곁들이는 비교적 묽은 음식. 맑은국, 토장국, 냉국 등을 포함한다.",
@@ -41,7 +41,7 @@
   {
     "id": "A2",
     "group_name": "A 국물찬류",
-    "type_name": "A2 탕·곰탕",
+    "type_name": "탕·곰탕",
     "translations": {
       "ko": {
         "criteria": "육류·어패류·뼈·내장 등을 충분히 끓여 맛을 우려낸 음식. 관습적 명칭을 우선하되 장시간 추출 여부를 속성으로 기록한다.",
@@ -80,7 +80,7 @@
   {
     "id": "A3",
     "group_name": "A 국물찬류",
-    "type_name": "A3 찌개",
+    "type_name": "찌개",
     "translations": {
       "ko": {
         "criteria": "국보다 국물이 적고 간이 진하며 건더기와 양념의 맛이 중심인 국물찬. 주방에서 완성하여 제공하는 것이 일반적이다.",
@@ -119,7 +119,7 @@
   {
     "id": "A4",
     "group_name": "A 국물찬류",
-    "type_name": "A4 전골",
+    "type_name": "전골",
     "translations": {
       "ko": {
         "criteria": "여러 재료를 냄비나 전골틀에 배열하고 식탁에서 끓이며 공동으로 덜어 먹는 음식. 제공 방식이 핵심 기준이다.",
@@ -158,7 +158,7 @@
   {
     "id": "B1",
     "group_name": "B 습열 조리찬",
-    "type_name": "B1 찜",
+    "type_name": "찜",
     "translations": {
       "ko": {
         "criteria": "수증기 또는 양념 국물로 익히는 음식. 증기찜과 양념국물찜을 구분한다.",
@@ -197,7 +197,7 @@
   {
     "id": "B2",
     "group_name": "B 습열 조리찬",
-    "type_name": "B2 선",
+    "type_name": "선",
     "translations": {
       "ko": {
         "criteria": "채소·생선 등에 소를 넣거나 성형한 뒤 찌거나 익힌 전통 찬품. 구조적 특징이 핵심이다.",
@@ -236,7 +236,7 @@
   {
     "id": "B3",
     "group_name": "B 습열 조리찬",
-    "type_name": "B3 조림",
+    "type_name": "조림",
     "translations": {
       "ko": {
         "criteria": "소량의 양념 국물을 졸여 재료에 맛을 스며들게 하는 음식.",
@@ -275,7 +275,7 @@
   {
     "id": "B4",
     "group_name": "B 습열 조리찬",
-    "type_name": "B4 초",
+    "type_name": "초",
     "translations": {
       "ko": {
         "criteria": "간장·당·식초 또는 전분 등을 사용해 윤기와 농도를 내는 전통 조림형 찬품.",
@@ -314,7 +314,7 @@
   {
     "id": "C1",
     "group_name": "C 건열·유지 조리찬",
-    "type_name": "C1 구이",
+    "type_name": "구이",
     "translations": {
       "ko": {
         "criteria": "직화, 석쇠, 팬, 오븐 등의 건열로 익히는 음식.",
@@ -353,7 +353,7 @@
   {
     "id": "C2",
     "group_name": "C 건열·유지 조리찬",
-    "type_name": "C2 전·부침·지짐",
+    "type_name": "전·부침·지짐",
     "translations": {
       "ko": {
         "criteria": "재료에 가루·달걀옷을 입히거나 반죽하여 기름을 두른 팬에서 얇게 지진 음식.",
@@ -392,7 +392,7 @@
   {
     "id": "C3",
     "group_name": "C 건열·유지 조리찬",
-    "type_name": "C3 적",
+    "type_name": "적",
     "translations": {
       "ko": {
         "criteria": "재료를 꼬치에 꿰거나 일정한 형태로 배열하여 굽거나 지진 음식.",
@@ -431,7 +431,7 @@
   {
     "id": "C4",
     "group_name": "C 건열·유지 조리찬",
-    "type_name": "C4 볶음",
+    "type_name": "볶음",
     "translations": {
       "ko": {
         "criteria": "적은 양의 기름으로 재료를 저으며 익히는 음식. 국물을 졸이는 과정이 중심이면 조림으로 본다.",
@@ -470,7 +470,7 @@
   {
     "id": "C5",
     "group_name": "C 건열·유지 조리찬",
-    "type_name": "C5 튀김",
+    "type_name": "튀김",
     "translations": {
       "ko": {
         "criteria": "많은 기름 속에서 익히는 음식.",
@@ -509,7 +509,7 @@
   {
     "id": "C6",
     "group_name": "C 건열·유지 조리찬",
-    "type_name": "C6 부각·튀각",
+    "type_name": "부각·튀각",
     "translations": {
       "ko": {
         "criteria": "건조 전처리 후 튀기는 전통 저장찬. 부각은 풀옷을 바르고, 튀각은 재료 자체를 말려 튀긴다.",
@@ -548,7 +548,7 @@
   {
     "id": "D1",
     "group_name": "D 나물·무침찬",
-    "type_name": "D1 생채",
+    "type_name": "생채",
     "translations": {
       "ko": {
         "criteria": "주재료를 가열하지 않거나 생재료의 조직감이 중심이 되도록 양념한 음식.",
@@ -587,7 +587,7 @@
   {
     "id": "D2",
     "group_name": "D 나물·무침찬",
-    "type_name": "D2 숙채",
+    "type_name": "숙채",
     "translations": {
       "ko": {
         "criteria": "데치기·삶기·찌기·볶기 등으로 가열한 채소·산채를 조미한 음식.",
@@ -626,7 +626,7 @@
   {
     "id": "D3",
     "group_name": "D 나물·무침찬",
-    "type_name": "D3 나물볶음",
+    "type_name": "나물볶음",
     "translations": {
       "ko": {
         "criteria": "음식군은 나물이지만 주조리법이 볶음인 음식.",
@@ -665,7 +665,7 @@
   {
     "id": "D4",
     "group_name": "D 나물·무침찬",
-    "type_name": "D4 비나물 무침",
+    "type_name": "비나물 무침",
     "translations": {
       "ko": {
         "criteria": "묵·육류·어패류·건어물 등 채소 이외의 재료를 양념해 버무린 음식.",
@@ -704,7 +704,7 @@
   {
     "id": "E1",
     "group_name": "E 생식·냉제찬",
-    "type_name": "E1 생회",
+    "type_name": "생회",
     "translations": {
       "ko": {
         "criteria": "날생선·육류·패류 등을 썰어 양념장과 곁들이거나 양념한 음식.",
@@ -743,7 +743,7 @@
   {
     "id": "E2",
     "group_name": "E 생식·냉제찬",
-    "type_name": "E2 숙회·강회",
+    "type_name": "숙회·강회",
     "translations": {
       "ko": {
         "criteria": "재료를 데치거나 삶아 식힌 뒤 초장 등에 곁들이는 음식.",
@@ -782,7 +782,7 @@
   {
     "id": "E3",
     "group_name": "E 생식·냉제찬",
-    "type_name": "E3 냉채",
+    "type_name": "냉채",
     "translations": {
       "ko": {
         "criteria": "차게 준비한 복합 재료를 겨자·초·간장 계열 소스에 버무리거나 곁들인 음식.",
@@ -821,7 +821,7 @@
   {
     "id": "F1",
     "group_name": "F 성형·응고찬",
-    "type_name": "F1 수육·편육",
+    "type_name": "수육·편육",
     "translations": {
       "ko": {
         "criteria": "고기나 내장을 삶고, 필요하면 압착·냉각하여 썰어 내는 음식.",
@@ -860,7 +860,7 @@
   {
     "id": "F2",
     "group_name": "F 성형·응고찬",
-    "type_name": "F2 족편",
+    "type_name": "족편",
     "translations": {
       "ko": {
         "criteria": "뼈·껍질 등을 오래 고아 젤라틴 성분을 굳힌 음식.",
@@ -899,7 +899,7 @@
   {
     "id": "F3",
     "group_name": "F 성형·응고찬",
-    "type_name": "F3 순대",
+    "type_name": "순대",
     "translations": {
       "ko": {
         "criteria": "식용 막에 곡물·채소·선지·고기 등을 충전하여 삶거나 찐 음식.",
@@ -938,7 +938,7 @@
   {
     "id": "F4",
     "group_name": "F 성형·응고찬",
-    "type_name": "F4 묵·두부",
+    "type_name": "묵·두부",
     "translations": {
       "ko": {
         "criteria": "전분이나 단백질을 응고하여 만든 식품을 중심으로 한 찬. 후속 조리법을 별도 기록한다.",
@@ -977,7 +977,7 @@
   {
     "id": "G1",
     "group_name": "G 발효·절임찬",
-    "type_name": "G1 김치",
+    "type_name": "김치",
     "translations": {
       "ko": {
         "criteria": "염장·양념·발효와 숙성을 포함하는 독립 음식군. 겉절이와 물김치를 하위 유형으로 둔다.",
@@ -1016,7 +1016,7 @@
   {
     "id": "G2",
     "group_name": "G 발효·절임찬",
-    "type_name": "G2 장아찌·절임",
+    "type_name": "장아찌·절임",
     "translations": {
       "ko": {
         "criteria": "간장·된장·고추장·소금·식초 등에 담가 저장한 음식.",
@@ -1055,7 +1055,7 @@
   {
     "id": "G3",
     "group_name": "G 발효·절임찬",
-    "type_name": "G3 젓갈",
+    "type_name": "젓갈",
     "translations": {
       "ko": {
         "criteria": "생선·패류·알·내장 등을 소금에 절여 발효·숙성한 음식.",
@@ -1094,7 +1094,7 @@
   {
     "id": "G4",
     "group_name": "G 발효·절임찬",
-    "type_name": "G4 식해",
+    "type_name": "식해",
     "translations": {
       "ko": {
         "criteria": "생선과 곡물·엿기름 등을 함께 발효시킨 음식.",
@@ -1133,7 +1133,7 @@
   {
     "id": "H1",
     "group_name": "H 건조·상비찬",
-    "type_name": "H1 자반",
+    "type_name": "자반",
     "translations": {
       "ko": {
         "criteria": "생선·해조류 등을 염장·건조하거나 양념하여 저장성을 높인 음식.",
@@ -1172,7 +1172,7 @@
   {
     "id": "H2",
     "group_name": "H 건조·상비찬",
-    "type_name": "H2 포",
+    "type_name": "포",
     "translations": {
       "ko": {
         "criteria": "육류·생선을 얇게 떠 양념하고 말린 음식.",
@@ -1211,7 +1211,7 @@
   {
     "id": "H3",
     "group_name": "H 건조·상비찬",
-    "type_name": "H3 마른반찬",
+    "type_name": "마른반찬",
     "translations": {
       "ko": {
         "criteria": "저수분·상비성이라는 운용상 범주. 실제 주조리법은 볶음·조림·무침으로 별도 기록한다.",

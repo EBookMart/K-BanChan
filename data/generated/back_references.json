@@ -1,0 +1,70 @@
+{
+  "doraji-muchim": [
+    {
+      "id": "yaksik-dongwon",
+      "title": "약식동원 (藥食同源)",
+      "url": "/ko/articles/yaksik-dongwon",
+      "type": "article"
+    },
+    {
+      "id": "yaksik-dongwon",
+      "title": "Yaksik-dongwon (藥食同源): Food as Medicine",
+      "url": "/en/articles/yaksik-dongwon",
+      "type": "article"
+    },
+    {
+      "id": "yaksik-dongwon",
+      "title": "药食同源: 食即是药",
+      "url": "/zh/articles/yaksik-dongwon",
+      "type": "article"
+    }
+  ],
+  "yeongeun-jorim": [
+    {
+      "id": "yaksik-dongwon",
+      "title": "약식동원 (藥食同源)",
+      "url": "/ko/articles/yaksik-dongwon",
+      "type": "article"
+    },
+    {
+      "id": "yaksik-dongwon",
+      "title": "Yaksik-dongwon (藥食同源): Food as Medicine",
+      "url": "/en/articles/yaksik-dongwon",
+      "type": "article"
+    }
+  ],
+  "jeyuk-bokkeum": [
+    {
+      "id": "yukmi",
+      "title": "육미 (六味)와 손맛",
+      "url": "/ko/articles/yukmi",
+      "type": "article"
+    },
+    {
+      "id": "yukmi",
+      "title": "六味 (六味): 六味与手味 (Sonmat)",
+      "url": "/zh/articles/yukmi",
+      "type": "article"
+    }
+  ],
+  "japchae": [
+    {
+      "id": "obangsaek",
+      "title": "시각적 조화: 오방색 (五方色)과 오행",
+      "url": "/ko/articles/obangsaek",
+      "type": "article"
+    },
+    {
+      "id": "obangsaek",
+      "title": "五方色 (五方色): 視覚的調和 - 五行",
+      "url": "/ja/articles/obangsaek",
+      "type": "article"
+    },
+    {
+      "id": "obangsaek",
+      "title": "五方色 (五方色): 视觉和谐 - 五行",
+      "url": "/zh/articles/obangsaek",
+      "type": "article"
+    }
+  ]
+}

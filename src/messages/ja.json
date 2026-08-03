@@ -96,7 +96,9 @@
       "back_to_list": "リストに戻る",
       "tips": "調理のコツ",
       "_reviewed": false
-    }
+    },
+    "coming_soon": "この言語の副菜コンテンツを準備中です。",
+    "editor_pick": "おすすめ"
   },
   "hero": {
     "title": "THE 5 CORE CHARACTERISTICS OF KOREAN CUISINE",
@@ -109,7 +111,7 @@
     "banchan": "おかず50選",
     "banchan_guide": "おかずの理解",
     "articles": "韓食の5大特性",
-    "hot": "人気おかず8選",
+    "hot": "エディターセレクション",
     "ingredients": "韓国の食材",
     "experience": "韓国料理体験",
     "story": "韓国料理の裏話と歴史",

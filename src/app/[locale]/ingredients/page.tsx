@@ -9,6 +9,7 @@ import SectionAccordion from "@/components/SectionAccordion";
 import SeasonalThemeBanner from "@/components/SeasonalThemeBanner";
 import { ingredientsPageI18n } from "@/data/i18n";
 import { SupportedLocale } from "@/data/i18n/types";
+import { getAllBanchan } from "@/lib/banchan-v2";
 
 type Props = {
   params: { locale: string };
@@ -45,6 +46,8 @@ export default function IngredientsPage({ params: { locale } }: Props) {
   const titleText = content.title;
   const excerptText = content.excerpt;
   const { intro, sections, conclusion } = content.body;
+
+  const allBanchans = getAllBanchan(contentLocale);
 
   // 다국어 매핑 번역 라벨들
   const RELATED_BANCHAN_LABEL: Record<string, string> = {
@@ -153,7 +156,7 @@ export default function IngredientsPage({ params: { locale } }: Props) {
           <h2 className="text-2xl md:text-3xl font-extrabold text-white font-serif tracking-tight text-center">
             {INTERACTIVE_MAP_TITLE[contentLocale] || INTERACTIVE_MAP_TITLE.en}
           </h2>
-          <IngredientsClient locale={contentLocale} translations={clientTranslations} />
+          <IngredientsClient locale={contentLocale} translations={clientTranslations} banchans={allBanchans} />
         </section>
 
         {/* 본문 파트 2 (나머지 섹션들) */}

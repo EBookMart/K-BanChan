@@ -4,7 +4,7 @@ import React, { useState } from "react";
 import { Link } from "@/i18n/routing";
 import Image from "next/image";
 import { ingredientCategories } from "@/data/ingredients";
-import banchanData from "@/data/banchan.json";
+import type { LocalizedBanchan } from "@/lib/banchan-v2";
 import { ArrowRight, Leaf, Fish, Beef, Bean, Activity, LucideProps, Mail } from "lucide-react";
 import MonetizationCTA from "./MonetizationCTA";
 
@@ -20,9 +20,10 @@ const categoryIcons: Record<string, React.ComponentType<LucideProps>> = {
 type Props = {
   locale: string;
   translations: Record<string, string>;
+  banchans: LocalizedBanchan[];
 };
 
-export default function IngredientsClient({ locale, translations }: Props) {
+export default function IngredientsClient({ locale, translations, banchans }: Props) {
   const [activeTab, setActiveTab] = useState<string>(ingredientCategories[0].id);
 
   // 현재 활성화된 카테고리 데이터
@@ -30,7 +31,7 @@ export default function IngredientsClient({ locale, translations }: Props) {
     ingredientCategories.find((cat) => cat.id === activeTab) || ingredientCategories[0];
 
   // 관련 반찬 목록 필터링
-  const relatedBanchans = banchanData.filter((b) =>
+  const relatedBanchans = banchans.filter((b) =>
     activeCategory.relatedBanchanIds.includes(b.id)
   );
 
@@ -88,23 +89,24 @@ export default function IngredientsClient({ locale, translations }: Props) {
         </h3>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {relatedBanchans.map((banchan) => {
-            const name = banchan[`name_${locale}` as keyof typeof banchan] || banchan.name_en;
-            const summary = banchan.summary;
-            const spicy = banchan.spicy_level;
-            
-            return (
-              <Link
-                href={`/banchan`}
-                key={banchan.id}
+            {relatedBanchans.map((banchan) => {
+              const name = banchan.name;
+              const summary = banchan.summary || "";
+              const spicy = banchan.spicy_level || 0;
+              const imgUrl = banchan.image_file ? `/images/banchan/${banchan.image_file}` : null;
+
+              return (
+                <Link
+                  key={banchan.id}
+                  href={`/${locale}/banchan/${banchan.slug}`}
                 className="group relative flex flex-col justify-between bg-slate-900/35 border border-slate-800/70 rounded-2xl p-6 hover:border-emerald-500/50 hover:bg-slate-900/60 transition-all duration-300 transform hover:-translate-y-1 shadow-md hover:shadow-emerald-950/20 cursor-pointer"
               >
                 <div>
                   {/* 카드 상단 이미지 혹은 장식 */}
                   <div className="relative w-full h-44 rounded-xl overflow-hidden mb-5 bg-slate-950 border border-slate-800/50">
-                    {banchan.image_url ? (
+                    {imgUrl ? (
                       <Image
-                        src={banchan.image_url}
+                        src={imgUrl}
                         alt={String(name)}
                         fill
                         className="object-cover group-hover:scale-105 transition-transform duration-500"

@@ -1,14 +1,13 @@
 import React from "react";
 import BanchanDetailImage from "@/components/BanchanDetailImage";
-import { Award, Flame, Leaf } from "lucide-react";
+import { Flame, Leaf } from "lucide-react";
 
 interface Props {
   imageUrl: string;
   imageAlt: string;
   displayName: string;
   subName?: string;
-  rank?: number;
-  categoryLabel: string;
+  categoryLabel: React.ReactNode;
   vegan: boolean;
   spicyLevel: number;
   spicyLabel: string;
@@ -26,7 +25,6 @@ export default function BanchanDetailHero({
   imageAlt,
   displayName,
   subName,
-  rank,
   categoryLabel,
   vegan,
   spicyLabel,
@@ -52,14 +50,6 @@ export default function BanchanDetailHero({
       {/* 우측: 요약 타이틀 및 주요 메타 */}
       <div className="md:col-span-7 space-y-6">
         <div className="flex flex-wrap items-center gap-3">
-          {/* 랭킹 표시 */}
-          {rank !== undefined && rank > 0 && (
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-bold">
-              <Award className="w-3.5 h-3.5" />
-              Rank {rank}
-            </span>
-          )}
-
           {/* 카테고리 뱃지 */}
           <span className="px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-semibold">
             {categoryLabel}

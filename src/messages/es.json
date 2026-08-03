@@ -111,7 +111,9 @@
       "back_to_list": "Volver a la lista",
       "tips": "Consejos de cocina",
       "_reviewed": false
-    }
+    },
+    "coming_soon": "Estamos preparando el contenido de guarniciones en este idioma.",
+    "editor_pick": "Selección"
   },
   "hero": {
     "title": "THE 5 CORE CHARACTERISTICS OF KOREAN CUISINE",
@@ -124,7 +126,7 @@
     "banchan": "50 Banchan",
     "banchan_guide": "Comprender el Banchan",
     "articles": "Las 5 características",
-    "hot": "Top 8 Platos",
+    "hot": "Colecciones",
     "ingredients": "Ingredientes coreanos",
     "experience": "Experiencia de K-Food",
     "story": "Historias y Orígenes de la Comida Coreana",

@@ -7,5 +7,5 @@ export interface HotCuration {
     [locale: string]: string;
   };
   colorHex: string;
-  banchanRanks: number[]; // 정확히 8개의 반찬 순위를 매핑합니다.
+  banchanSlugs: string[]; // 반찬 slug 목록을 매핑합니다.
 }

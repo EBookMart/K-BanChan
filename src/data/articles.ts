@@ -17,6 +17,13 @@ export interface Article {
   subtitle: Record<string, string>;
   summary: Record<string, string>;
   content: Record<string, string>;
+
+  // 향후 확장용 (학술/전문가 자문 반영)
+  datePublished?: string;
+  dateModified?: string;
+  contributors?: string[];
+  citations?: string[];
+  reviewStatus?: 'draft' | 'expert-reviewed';
 }
 
 export const articles: Article[] = [
@@ -39,7 +46,7 @@ export const articles: Article[] = [
     },
     title: {
       ko: "약식동원 (藥食同源)",
-      en: "Yak-sik Dong-won: Food as Medicine",
+      en: "Yaksik-dongwon (藥食同源): Food as Medicine",
       ja: "薬食同源: 食は薬なり",
       zh: "药食同源: 食即是药",
       es: "Yak-sik Dong-won: La Comida como Medicina",
@@ -89,7 +96,7 @@ export const articles: Article[] = [
     },
     title: {
       ko: "육미 (六味)와 손맛",
-      en: "Yukmi (六味): Six Tastes & the Hand-Touch Flavor (Sonmat)",
+      en: "Yukmi (六味): Six Tastes & the Hand-Touch Flavor",
       ja: "六味 (六味): 六味と手の味 (Sonmat)",
       zh: "六味 (六味): 六味与手味 (Sonmat)",
       es: "Yukmi (六味): Seis Sabores y el Sabor de las Manos (Sonmat)",
@@ -135,7 +142,7 @@ export const articles: Article[] = [
     },
     title: {
       ko: "시각적 조화: 오방색 (五方色)과 오행",
-      en: "Obangsaek (五方色): Visual Harmony - The Five Elements",
+      en: "Obangsaek (五方色): Visual Harmony & The Five Elements",
       ja: "五方色 (五方色): 視覚的調和 - 五行",
       zh: "五方色 (五方色): 视觉和谐 - 五行",
       es: "Obangsaek (五方色): Armonía Visual - Los Cinco Elementos",
@@ -181,7 +188,7 @@ export const articles: Article[] = [
     },
     title: {
       ko: "나눔(Sharing)과 공동체",
-      en: "Nanum (Sharing) & Community",
+      en: "Nanum (나눔): Sharing & Community",
       ja: "ナヌム (Sharing) と共同体",
       zh: "分享 (Sharing) 与共同体",
       es: "Nanum (Sharing) y Comunidad",
@@ -227,7 +234,7 @@ export const articles: Article[] = [
     },
     title: {
       ko: "식재료와 풍토: 사계절과 발효",
-      en: "Ingredients & Terroir: Fermentation",
+      en: "Ingredients & Terroir: The Science of Fermentation",
       ja: "食材と風土: 発酵の調和",
       zh: "食材与风土: 发酵"
     },

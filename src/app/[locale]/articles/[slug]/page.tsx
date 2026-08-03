@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { getTranslations } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import { getArticleBySlug, getAllArticles } from "@/data/articles";
-import { getAllBanchan } from "@/lib/banchan";
+import { getAllBanchan, getTopBanchan, getFoodGroupLabel, getFoodTypeLabel } from "@/lib/banchan-v2";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import BanchanCard from "@/components/BanchanCard";
@@ -11,6 +11,29 @@ import MonetizationCTA from "@/components/MonetizationCTA";
 import { Link } from "@/i18n/routing";
 import { ShoppingCart } from "lucide-react";
 import { getAIImage, AIImageKey } from "@/data/ai-images";
+import { generateArticleSchema, generatePhilosophyConcept } from "@/lib/schema/articles";
+import type { Locale } from "@/types/banchan-v2";
+import conceptsData from "../../../../../data/generated/philosophy_concepts";
+import linkedArticlesContent from "../../../../../data/generated/articles_linked.json";
+import backRefsData from "../../../../../data/generated/back_references.json";
+
+const parseLinkedText = (text: string) => {
+  const parts = [];
+  const regex = /\[(.*?)\]\((.*?)\)/g;
+  let lastIdx = 0;
+  let match;
+  while ((match = regex.exec(text)) !== null) {
+    parts.push(<span key={lastIdx}>{text.substring(lastIdx, match.index)}</span>);
+    parts.push(
+      <Link key={match.index} href={match[2]} className="text-emerald-400 hover:underline font-semibold decoration-emerald-500/50 underline-offset-4">
+        {match[1]}
+      </Link>
+    );
+    lastIdx = match.index + match[0].length;
+  }
+  parts.push(<span key={lastIdx}>{text.substring(lastIdx)}</span>);
+  return parts;
+};
 
 const getArticleImageKey = (slug: string): AIImageKey | null => {
   if (slug === "yaksik-dongwon") return "yaksikDongwon";
@@ -79,57 +102,96 @@ export default async function ArticleDetailPage({ params: { locale, slug } }: Pr
     notFound();
   }
 
-  const t = await getTranslations({ locale, namespace: "articles" });
-  const tBanchan = await getTranslations({ locale, namespace: "banchan" });
+  const typedLocale = locale as Locale;
+  const t = await getTranslations({ locale: typedLocale, namespace: "articles" });
 
-  const titleText = art.title[locale] || art.title["en"];
+  const breadcrumbs = {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": `https://k-banchan.net/${locale}` },
+      { "@type": "ListItem", "position": 2, "name": t("index_title"), "item": `https://k-banchan.net/${locale}/articles` },
+      { "@type": "ListItem", "position": 3, "name": art.title[locale] || art.title["en"], "item": `https://k-banchan.net/${locale}/articles/${slug}` }
+    ]
+  };
+
+  const articleSchema = generateArticleSchema(art, typedLocale);
+  const conceptSchema = generatePhilosophyConcept(slug, art, typedLocale);
+
+  const graph = {
+    "@context": "https://schema.org",
+    "@graph": [
+      breadcrumbs,
+      articleSchema,
+      conceptSchema
+    ]
+  };
+
+  const titleText = art.title[locale] || art.title["en"] || "";
+
+  // 개념 정의 텍스트 추출 (ko/en 폴백)
+  const conceptRecord = (conceptsData as Record<string, { definition_ko?: string; definition_en?: string; name_hanja?: string; romanization?: string; } & Record<string, unknown>>)[slug];
+  const definitionKo = conceptRecord?.definition_ko || "";
+  const definitionEn = conceptRecord?.definition_en || "";
+  const conceptDefinition = (locale === 'ko' ? definitionKo : (locale === 'en' ? definitionEn : (conceptRecord?.[`definition_${locale}`] || definitionEn || definitionKo))) as string;
+  const nameHanja = conceptRecord?.name_hanja || "";
+  const romanization = conceptRecord?.romanization || "";
 
   // RTL 언어(아랍어) 여부 검사
   const isRtl = locale === "ar";
 
   // 아티클별 스마트 관련 반찬 3선 추천 로직
-  const allBanchans = getAllBanchan();
-  let relatedBanchans = [];
+  const allBanchans = getAllBanchan(typedLocale);
+  let relatedBanchans: typeof allBanchans = [];
 
   switch (slug) {
     case "yaksik-dongwon":
-      // 약식동원: 몸에 좋은 나물, 무침 계열 반찬 위주로 3개
+      // 약식동원: 몸에 좋은 나물, 무침 계열 반찬(D그룹) 위주로 3개
       relatedBanchans = allBanchans
-        .filter((b) => b.category === "namul" || b.category === "muchim")
+        .filter((b) => b.food_type.startsWith("D"))
         .slice(0, 3);
       break;
     case "yukmi":
-      // 육미: 강렬한 맛의 균형을 보여주는 볶음, 조림 반찬 3개
+      // 육미: 강렬한 맛의 균형을 보여주는 볶음, 조림 반찬(B, C그룹) 3개
       relatedBanchans = allBanchans
-        .filter((b) => b.category === "volkkeum" || b.category === "jorim")
+        .filter((b) => b.food_type.startsWith("B") || b.food_type.startsWith("C"))
         .slice(0, 3);
       break;
     case "obangsaek":
       // 오방색: 색상이 다채로운 계란말이(Rank 1), 잡채, 무침 계열 위주 3개
       relatedBanchans = allBanchans
-        .filter((b) => b.id === "1" || b.category === "muchim" || b.category === "gita")
+        .filter((b) => b.id === "1" || b.food_type.startsWith("D") || b.food_type.startsWith("F"))
         .slice(0, 3);
       break;
     case "nanum":
       // 나눔: 이웃과 나눠먹기 대표적인 반찬(멸치볶음-Rank 2, 감자조림 등) 3개
       relatedBanchans = allBanchans
-        .filter((b) => b.id === "2" || b.category === "jorim" || b.category === "volkkeum")
+        .filter((b) => b.id === "2" || b.food_type.startsWith("B") || b.food_type.startsWith("C"))
         .slice(2, 5);
       break;
     case "ingredients-terroir":
       // 식재료·풍토: 지역 색이 짙거나 발효, 해산물 기질의 기타 카테고리 3개
       relatedBanchans = allBanchans
-        .filter((b) => b.category === "gita" || b.category === "jorim")
+        .filter((b) => b.food_type.startsWith("G") || b.food_type.startsWith("B"))
         .slice(1, 4);
       break;
     default:
       relatedBanchans = allBanchans.slice(0, 3);
   }
 
+  // 만약 관련 반찬이 3개 미만이면 추천(Top) 반찬으로 보충
+  if (relatedBanchans.length < 3) {
+    const topBanchans = getTopBanchan(typedLocale, 10).filter(b => !relatedBanchans.find(rb => rb.id === b.id));
+    relatedBanchans = [...relatedBanchans, ...topBanchans].slice(0, 3);
+  }
+
 
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(graph) }}
+      />
       <Header />
 
       <main className="flex-grow bg-slate-950 text-slate-100 min-h-screen pb-16 md:pb-24 relative overflow-hidden" dir={isRtl ? "rtl" : "ltr"}>
@@ -166,22 +228,49 @@ export default async function ArticleDetailPage({ params: { locale, slug } }: Pr
           <div className="max-w-4xl mx-auto px-4 relative z-10 flex flex-col items-center text-center">
             
             {/* 타이틀 */}
-            <h1 className="text-3xl md:text-5xl font-black tracking-tight text-white mb-2 leading-tight max-w-3xl">
+            <h1 className="text-3xl md:text-5xl font-black tracking-tight text-white mb-4 leading-tight max-w-3xl">
               {titleText}
             </h1>
+            
+            {(nameHanja || romanization) && (
+              <div className="flex items-center gap-3 text-emerald-400/80 font-mono text-sm md:text-base mb-6">
+                {nameHanja && <span>{nameHanja}</span>}
+                {nameHanja && romanization && <span className="w-1 h-1 rounded-full bg-emerald-500/50" />}
+                {romanization && <span>{romanization}</span>}
+              </div>
+            )}
+
+            {/* 핵심 개념 정의 (concepts.json 연동) */}
+            {conceptDefinition && (
+              <div className="bg-slate-900/80 border border-slate-700/50 p-6 md:p-8 rounded-2xl max-w-2xl mx-auto backdrop-blur-sm shadow-xl">
+                <p className="text-lg md:text-xl text-emerald-50 font-medium leading-relaxed">
+                  {conceptDefinition}
+                </p>
+                <div className="mt-4 flex items-center justify-center gap-2 text-xs text-slate-500">
+                  <span className="w-4 h-px bg-slate-600"></span>
+                  <span>Definition of K-BanChan Concept</span>
+                  <span className="w-4 h-px bg-slate-600"></span>
+                </div>
+              </div>
+            )}
+
+            {/* 메타데이터 (저자, 인용 - 현재는 빈 채로 노출) */}
+            <div className="mt-8 flex gap-4 text-xs text-slate-500">
+              <span className="hidden">TBD: Contributors / Citations</span>
+            </div>
 
           </div>
         </section>
 
         {/* 2. 본문 영역 */}
         <section className="max-w-4xl mx-auto px-4 mt-8 md:mt-12 relative z-10 mb-12">
-          {art.content[locale] || art.content["en"] ? (
+          {((linkedArticlesContent as Record<string, Record<string, string>>)[slug]?.[locale] || (linkedArticlesContent as Record<string, Record<string, string>>)[slug]?.["en"]) ? (
             <article className="prose prose-invert prose-lg md:prose-xl max-w-none prose-p:leading-loose prose-p:mb-8 prose-p:text-slate-300">
-              {(art.content[locale] || art.content["en"] || "")
+              {((linkedArticlesContent as Record<string, Record<string, string>>)[slug]?.[locale] || (linkedArticlesContent as Record<string, Record<string, string>>)[slug]?.["en"] || "")
                 .split('\n')
-                .filter(p => p.trim() !== '')
-                .map((paragraph, index) => (
-                  <p key={index}>{paragraph.trim()}</p>
+                .filter((p: string) => p.trim() !== '')
+                .map((paragraph: string, index: number) => (
+                  <p key={index}>{parseLinkedText(paragraph.trim())}</p>
               ))}
             </article>
           ) : (
@@ -193,7 +282,31 @@ export default async function ArticleDetailPage({ params: { locale, slug } }: Pr
           )}
         </section>
 
-        {/* 2.5. 수익화 연동 구역 (광고 또는 상품 판매 링크) */}
+        {/* 2.5 역참조 구역 (관련 반찬/글) */}
+        {(backRefsData as Record<string, { title: string; url: string; type: string }[]>)[slug] && 
+         (backRefsData as Record<string, { title: string; url: string; type: string }[]>)[slug].filter(r => r.url.startsWith(`/${locale}/`)).length > 0 && (
+          <section className="max-w-4xl mx-auto px-4 mt-4 relative z-10 mb-12">
+            <div className="border border-slate-800 bg-slate-900/40 rounded-2xl p-6 shadow-lg">
+              <h3 className="text-xl font-bold text-slate-200 mb-4 flex items-center gap-2">
+                <span className="w-2 h-2 rounded-full bg-emerald-500"></span>
+                관련 반찬 및 언급된 글
+              </h3>
+              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                {(backRefsData as Record<string, { title: string; url: string; type: string }[]>)[slug]
+                  .filter(ref => ref.url.startsWith(`/${locale}/`))
+                  .map((ref: { title: string; url: string; type: string }, idx: number) => (
+                  <li key={idx} className="bg-slate-800/50 rounded-lg px-4 py-3 border border-slate-700/50 hover:bg-slate-700/50 transition-colors">
+                    <Link href={ref.url} className="text-emerald-400 hover:text-emerald-300 font-medium">
+                      {ref.title}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </section>
+        )}
+
+        {/* 3. 수익화 연동 구역 (광고 또는 상품 판매 링크) */}
         <section className="max-w-4xl mx-auto px-4 relative z-10">
           <MonetizationCTA 
             title="프리미엄 한식 식재료 세트"
@@ -215,10 +328,9 @@ export default async function ArticleDetailPage({ params: { locale, slug } }: Pr
             {relatedBanchans.map((banchan) => (
               <BanchanCard
                 key={banchan.id}
-                // eslint-disable-next-line @typescript-eslint/no-explicit-any
-                banchan={banchan as any}
+                banchan={banchan}
                 locale={locale}
-                categoryLabel={tBanchan(`filter.${banchan.category}`)}
+                categoryLabel={`${getFoodGroupLabel(banchan.food_type.substring(0, 1), typedLocale)} › ${getFoodTypeLabel(banchan.food_type, typedLocale)}`}
               />
             ))}
           </div>

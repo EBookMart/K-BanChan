@@ -55,7 +55,10 @@ export function getPublishStatus(
   const slug = metaRow.slug ? String(metaRow.slug).trim() : '';
   if (!slug) addMissingReq('slug');
   else {
-    if (/[ \u3131-\u314e\u314f-\u3163\uac00-\ud7a3A-Z_]/.test(slug) || !/^[a-z0-9\-]+$/.test(slug)) {
+    const reservedSlugs = ['group', 'type'];
+    if (reservedSlugs.includes(slug.toLowerCase())) {
+      addError('slug', `예약어 사용 금지 ('${slug}')`);
+    } else if (/[ \u3131-\u314e\u314f-\u3163\uac00-\ud7a3A-Z_]/.test(slug) || !/^[a-z0-9\-]+$/.test(slug)) {
       addError('slug', '형식 위반 (소문자 영문, 숫자, 하이픈만 허용)');
     }
     if (checkDuplicates && slugs.has(slug)) {

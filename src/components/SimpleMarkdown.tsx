@@ -50,8 +50,8 @@ export default function SimpleMarkdown({ text }: Props) {
       );
     }
 
-    // 중간에 있는 **굵은 글씨** 처리
-    const parts = line.split(/(\*\*.*?\*\*)/g);
+    // 중간에 있는 **굵은 글씨** 및 마크다운 링크 처리
+    const parts = line.split(/(\*\*.*?\*\*|\[.*?\]\(.*?\))/g);
     return parts.map((part, index) => {
       if (part.startsWith('**') && part.endsWith('**')) {
         return (
@@ -59,6 +59,16 @@ export default function SimpleMarkdown({ text }: Props) {
             {part.slice(2, -2)}
           </strong>
         );
+      }
+      if (part.startsWith('[') && part.includes('](') && part.endsWith(')')) {
+        const match = part.match(/\[(.*?)\]\((.*?)\)/);
+        if (match) {
+          return (
+            <a key={index} href={match[2]} className="text-emerald-400 hover:underline font-semibold decoration-emerald-500/50 underline-offset-4">
+              {match[1]}
+            </a>
+          );
+        }
       }
       return part;
     });

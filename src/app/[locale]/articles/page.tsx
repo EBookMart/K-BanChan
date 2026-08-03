@@ -5,6 +5,8 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ArticleCard from "@/components/ArticleCard";
 import SeasonalThemeBanner from "@/components/SeasonalThemeBanner";
+import { generatePhilosophyTermSet } from "@/lib/schema/articles";
+import { Locale } from "@/types/banchan-v2";
 
 type Props = {
   params: { locale: string };
@@ -36,9 +38,33 @@ export async function generateMetadata({ params: { locale } }: Props) {
 export default async function ArticlesIndexPage({ params: { locale } }: Props) {
   const t = await getTranslations({ locale, namespace: "articles" });
   const articlesList = getAllArticles();
+  
+  const typedLocale = locale as Locale;
+
+  const breadcrumbs = {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": `https://k-banchan.net/${locale}` },
+      { "@type": "ListItem", "position": 2, "name": t("index_title"), "item": `https://k-banchan.net/${locale}/articles` }
+    ]
+  };
+
+  const philosophySet = generatePhilosophyTermSet(articlesList, typedLocale);
+
+  const graph = {
+    "@context": "https://schema.org",
+    "@graph": [
+      breadcrumbs,
+      philosophySet
+    ]
+  };
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(graph) }}
+      />
       {/* 헤더 */}
       <Header />
 

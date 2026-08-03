@@ -3,9 +3,13 @@ import { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Link, routing } from "@/i18n/routing";
 import { getCurationBySlug, getBanchansForCuration, getAllCurations } from "@/data/hot-curations";
+import { getFoodGroupLabel, getFoodTypeLabel } from "@/lib/banchan-v2";
 import { getTranslations } from "next-intl/server";
 import BanchanCard from "@/components/BanchanCard";
 import { ArrowLeft, Flame } from "lucide-react";
+import { getCollectionPageSchema } from "@/lib/schema/collectionPage";
+import { generatePhilosophyConcept } from "@/lib/schema/articles";
+import { getAllArticles } from "@/data/articles";
 
 interface Props {
   params: {
@@ -57,32 +61,58 @@ export default async function HotCurationDetailPage({ params: { locale, slug } }
     notFound();
   }
 
-  const banchans = getBanchansForCuration(curation);
+  const typedLocale = locale as import("@/types/banchan-v2").Locale;
+  const banchans = getBanchansForCuration(curation, typedLocale);
+  
+  if (banchans.length < 2) {
+    notFound();
+  }
+
   const t = await getTranslations("banchan");
 
   const titleText = curation.title[locale] || curation.title["en"];
   const descText = curation.description[locale] || curation.description["en"];
 
-  // 카테고리 매핑용 도우미
-  const getCategoryLabel = (category: string) => {
-    switch (category) {
-      case "volkkeum":
-        return t("filter.volkkeum");
-      case "jorim":
-        return t("filter.jorim");
-      case "muchim":
-        return t("filter.muchim");
-      case "namul":
-        return t("filter.namul");
-      case "gita":
-        return t("filter.gita");
-      default:
-        return t("filter.all");
+  let aboutSchema = null;
+  // vegan-wellness -> 약식동원 (yaksik-dongwon)
+  // home-essentials -> 나눔 (nanum)
+  let conceptSlug = null;
+  if (slug === "vegan-wellness") conceptSlug = "yaksik-dongwon";
+  else if (slug === "home-essentials") conceptSlug = "nanum";
+
+  if (conceptSlug) {
+    const articles = getAllArticles();
+    const art = articles.find(a => a.slug === conceptSlug);
+    if (art) {
+      aboutSchema = generatePhilosophyConcept(conceptSlug, art, typedLocale);
     }
+  }
+
+  const collectionSchema = getCollectionPageSchema({
+    idUrl: `https://k-banchan.net/${locale}/hot/${slug}`,
+    name: titleText,
+    description: descText,
+    aboutId: aboutSchema ? aboutSchema["@id"] : undefined,
+    items: banchans.map(b => ({
+      url: `https://k-banchan.net/${locale}/banchan/${b.slug}`,
+      name: b.name
+    }))
+  });
+
+  const graph = {
+    "@context": "https://schema.org",
+    "@graph": [
+      collectionSchema,
+      ...(aboutSchema ? [aboutSchema] : [])
+    ]
   };
 
   return (
     <main className="min-h-screen bg-slate-950 text-slate-100 py-16 md:py-24 px-4 relative overflow-hidden">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(graph) }}
+      />
       {/* 장식 배경 */}
       <div 
         className="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[400px] opacity-10 rounded-full blur-[150px] pointer-events-none"
@@ -106,7 +136,7 @@ export default async function HotCurationDetailPage({ params: { locale, slug } }
             style={{ backgroundColor: `${curation.colorHex}20`, border: `1px solid ${curation.colorHex}40`, color: curation.colorHex }}
           >
             <Flame className="w-3.5 h-3.5" />
-            <span>8 Premium Curation</span>
+            <span>{banchans.length} Premium Curation</span>
           </div>
 
           <h1 className="text-3xl md:text-5xl font-black text-white tracking-tight mb-4">
@@ -120,13 +150,12 @@ export default async function HotCurationDetailPage({ params: { locale, slug } }
         {/* 8선 반찬 카드 그리드 (모바일 2열 / 태블릿 3열 / 데스크톱 4열) */}
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
           {banchans.map((banchan) => {
-            const categoryLabel = getCategoryLabel(banchan.category);
+            const categoryLabel = `${getFoodGroupLabel(banchan.food_type.substring(0, 1), typedLocale)} › ${getFoodTypeLabel(banchan.food_type, typedLocale)}`;
             
             return (
               <div key={banchan.slug} className="relative">
                 <BanchanCard
-                  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-                  banchan={banchan as any}
+                  banchan={banchan}
                   locale={locale}
                   categoryLabel={categoryLabel}
                 />
@@ -135,6 +164,34 @@ export default async function HotCurationDetailPage({ params: { locale, slug } }
           })}
         </div>
       </div>
+      
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  { "@type": "ListItem", "position": 1, "name": "Home", "item": `https://k-banchan.net/${locale}` },
+                  { "@type": "ListItem", "position": 2, "name": "Hot", "item": `https://k-banchan.net/${locale}/hot` },
+                  { "@type": "ListItem", "position": 3, "name": titleText, "item": `https://k-banchan.net/${locale}/hot/${slug}` }
+                ]
+              },
+              getCollectionPageSchema({
+                idUrl: `https://k-banchan.net/${locale}/hot/${slug}`,
+                name: titleText,
+                description: descText,
+                items: banchans.map(b => ({
+                  url: `https://k-banchan.net/${locale}/banchan/${b.slug}`,
+                  name: b.name
+                }))
+              })
+            ]
+          })
+        }}
+      />
     </main>
   );
 }

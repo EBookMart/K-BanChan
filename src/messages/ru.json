@@ -110,7 +110,9 @@
       "back_to_list": "Назад к списку",
       "tips": "Кулинарные советы",
       "_reviewed": false
-    }
+    },
+    "coming_soon": "Мы готовим контент о закусках на этом языке.",
+    "editor_pick": "Выбор редакции"
   },
   "hero": {
     "title": "THE 5 CORE CHARACTERISTICS OF KOREAN CUISINE",
@@ -123,7 +125,7 @@
     "banchan": "50 банчанов",
     "banchan_guide": "Понимание банчана",
     "articles": "5 характеристик",
-    "hot": "Топ-8 блюд",
+    "hot": "Подборки",
     "ingredients": "Ингредиенты",
     "experience": "Опыт K-Food",
     "story": "Истории и Тайны Корейской Кухни",

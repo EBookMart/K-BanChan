@@ -1,7 +1,7 @@
 [
   {
     "id": "banchan-01",
-    "slug": "gyeran-mari-01",
+    "slug": "gyeran-mari",
     "uksc_code": "UKSC-C2-001",
     "food_type": "C2",
     "main_cooking_method": "M41",
@@ -76,7 +76,7 @@
   },
   {
     "id": "banchan-02",
-    "slug": "myeolchi-bokkeum-02",
+    "slug": "myeolchi-bokkeum",
     "uksc_code": "UKSC-C4-005",
     "food_type": "C4",
     "main_cooking_method": "M42",
@@ -143,7 +143,7 @@
   },
   {
     "id": "banchan-03",
-    "slug": "dubu-jorim-03",
+    "slug": "dubu-jorim",
     "uksc_code": "UKSC-B3-002",
     "food_type": "B3",
     "main_cooking_method": "M15",
@@ -210,7 +210,7 @@
   },
   {
     "id": "banchan-04",
-    "slug": "jinmichae-muchim-04",
+    "slug": "jinmichae-muchim",
     "uksc_code": "UKSC-D4-007",
     "food_type": "D4",
     "main_cooking_method": "M03",
@@ -277,7 +277,7 @@
   },
   {
     "id": "banchan-05",
-    "slug": "sogogi-jangjorim-05",
+    "slug": "sogogi-jangjorim",
     "uksc_code": "UKSC-B3-004",
     "food_type": "B3",
     "main_cooking_method": "M15",
@@ -344,7 +344,7 @@
   },
   {
     "id": "banchan-06",
-    "slug": "kongnamul-muchim-06",
+    "slug": "kongnamul-muchim",
     "uksc_code": "UKSC-D2-004",
     "food_type": "D2",
     "main_cooking_method": "M03",
@@ -411,7 +411,7 @@
   },
   {
     "id": "banchan-07",
-    "slug": "sigeumchi-namul-07",
+    "slug": "sigeumchi-namul",
     "uksc_code": "UKSC-D2-003",
     "food_type": "D2",
     "main_cooking_method": "M03",
@@ -478,7 +478,7 @@
   },
   {
     "id": "banchan-08",
-    "slug": "gamjachae-bokkeum-08",
+    "slug": "gamjachae-bokkeum",
     "uksc_code": "UKSC-C4-001",
     "food_type": "C4",
     "main_cooking_method": "M42",
@@ -545,7 +545,7 @@
   },
   {
     "id": "banchan-09",
-    "slug": "eomuk-bokkeum-09",
+    "slug": "eomuk-bokkeum",
     "uksc_code": "UKSC-C4-010",
     "food_type": "C4",
     "main_cooking_method": "M42",
@@ -612,7 +612,7 @@
   },
   {
     "id": "banchan-10",
-    "slug": "oi-muchim-10",
+    "slug": "oi-muchim",
     "uksc_code": "UKSC-D1-002",
     "food_type": "D1",
     "main_cooking_method": "M03",
@@ -679,7 +679,7 @@
   },
   {
     "id": "banchan-11",
-    "slug": "aehobak-bokkeum-11",
+    "slug": "aehobak-bokkeum",
     "uksc_code": "UKSC-C4-009",
     "food_type": "C4",
     "main_cooking_method": "M42",
@@ -746,7 +746,7 @@
   },
   {
     "id": "banchan-12",
-    "slug": "gaji-namul-12",
+    "slug": "gaji-namul",
     "uksc_code": "UKSC-D2-001",
     "food_type": "D2",
     "main_cooking_method": "M03",
@@ -813,7 +813,7 @@
   },
   {
     "id": "banchan-13",
-    "slug": "kimchi-bokkeum-13",
+    "slug": "kimchi-bokkeum",
     "uksc_code": "UKSC-C4-003",
     "food_type": "C4",
     "main_cooking_method": "M42",
@@ -880,7 +880,7 @@
   },
   {
     "id": "banchan-14",
-    "slug": "mechurial-jorim-14",
+    "slug": "mechurial-jorim",
     "uksc_code": "UKSC-B3-003",
     "food_type": "B3",
     "main_cooking_method": "M15",
@@ -947,7 +947,7 @@
   },
   {
     "id": "banchan-15",
-    "slug": "sosiji-yachae-bokkeum-15",
+    "slug": "sosiji-yachae-bokkeum",
     "uksc_code": "UKSC-C4-008",
     "food_type": "C4",
     "main_cooking_method": "M42",
@@ -1014,7 +1014,7 @@
   },
   {
     "id": "banchan-16",
-    "slug": "musaengchae-16",
+    "slug": "musaengchae",
     "uksc_code": "UKSC-D1-001",
     "food_type": "D1",
     "main_cooking_method": "M03",
@@ -1081,7 +1081,7 @@
   },
   {
     "id": "banchan-17",
-    "slug": "kkaennip-jangajji-17",
+    "slug": "kkaennip-jangajji",
     "uksc_code": "UKSC-G2-002",
     "food_type": "G2",
     "main_cooking_method": "M05",
@@ -1148,7 +1148,7 @@
   },
   {
     "id": "banchan-18",
-    "slug": "miyeokjulgi-bokkeum-18",
+    "slug": "miyeokjulgi-bokkeum",
     "uksc_code": "UKSC-C4-006",
     "food_type": "C4",
     "main_cooking_method": "M42",
@@ -1215,7 +1215,7 @@
   },
   {
     "id": "banchan-19",
-    "slug": "gosari-namul-19",
+    "slug": "gosari-namul",
     "uksc_code": "UKSC-D3-001",
     "food_type": "D3",
     "main_cooking_method": "M42",
@@ -1282,7 +1282,7 @@
   },
   {
     "id": "banchan-20",
-    "slug": "doraji-muchim-20",
+    "slug": "doraji-muchim",
     "uksc_code": "UKSC-D3-002",
     "food_type": "D3",
     "main_cooking_method": "M42",
@@ -1349,7 +1349,7 @@
   },
   {
     "id": "banchan-21",
-    "slug": "gamja-jorim-21",
+    "slug": "gamja-jorim",
     "uksc_code": "UKSC-B3-001",
     "food_type": "B3",
     "main_cooking_method": "M15",
@@ -1416,7 +1416,7 @@
   },
   {
     "id": "banchan-22",
-    "slug": "kwarigochu-myeolchi-bokkeum-22",
+    "slug": "kkwarigochu-myeolchi-bokkeum",
     "uksc_code": "UKSC-C4-002",
     "food_type": "C4",
     "main_cooking_method": "M42",
@@ -1483,7 +1483,7 @@
   },
   {
     "id": "banchan-23",
-    "slug": "maneuljong-bokkeum-23",
+    "slug": "maneuljong-bokkeum",
     "uksc_code": "UKSC-C4-004",
     "food_type": "C4",
     "main_cooking_method": "M42",
@@ -1550,7 +1550,7 @@
   },
   {
     "id": "banchan-24",
-    "slug": "mumallangi-muchim-24",
+    "slug": "mumallangi-muchim",
     "uksc_code": "UKSC-D4-005",
     "food_type": "D4",
     "main_cooking_method": "M03",
@@ -1617,7 +1617,7 @@
   },
   {
     "id": "banchan-25",
-    "slug": "pa-kimchi-25",
+    "slug": "pa-kimchi",
     "uksc_code": "UKSC-G1-003",
     "food_type": "G1",
     "main_cooking_method": "M03",
@@ -1684,7 +1684,7 @@
   },
   {
     "id": "banchan-26",
-    "slug": "baechu-geotjeori-26",
+    "slug": "baechu-geotjeori",
     "uksc_code": "UKSC-G1-001",
     "food_type": "G1",
     "main_cooking_method": "M03",
@@ -1751,7 +1751,7 @@
   },
   {
     "id": "banchan-27",
-    "slug": "yangpa-jangajji-27",
+    "slug": "yangpa-jangajji",
     "uksc_code": "UKSC-G2-004",
     "food_type": "G2",
     "main_cooking_method": "M05",
@@ -1818,7 +1818,7 @@
   },
   {
     "id": "banchan-28",
-    "slug": "kkomak-muchim-28",
+    "slug": "kkomak-muchim",
     "uksc_code": "UKSC-D4-001",
     "food_type": "D4",
     "main_cooking_method": "M03",
@@ -1885,7 +1885,7 @@
   },
   {
     "id": "banchan-29",
-    "slug": "beoseot-bokkeum-29",
+    "slug": "beoseot-bokkeum",
     "uksc_code": "UKSC-C4-007",
     "food_type": "C4",
     "main_cooking_method": "M42",
@@ -1952,7 +1952,7 @@
   },
   {
     "id": "banchan-30",
-    "slug": "jeyuk-bokkeum-30",
+    "slug": "jeyuk-bokkeum",
     "uksc_code": "UKSC-C4-013",
     "food_type": "C4",
     "main_cooking_method": "M42",
@@ -2019,7 +2019,7 @@
   },
   {
     "id": "banchan-31",
-    "slug": "ojingeo-bokkeum-31",
+    "slug": "ojingeo-bokkeum",
     "uksc_code": "UKSC-C4-011",
     "food_type": "C4",
     "main_cooking_method": "M42",
@@ -2086,7 +2086,7 @@
   },
   {
     "id": "banchan-32",
-    "slug": "japchae-32",
+    "slug": "japchae",
     "uksc_code": "UKSC-C4-012",
     "food_type": "C4",
     "main_cooking_method": "M42",
@@ -2153,7 +2153,7 @@
   },
   {
     "id": "banchan-33",
-    "slug": "kimchijeon-33",
+    "slug": "kimchijeon",
     "uksc_code": "UKSC-C2-002",
     "food_type": "C2",
     "main_cooking_method": "M41",
@@ -2220,7 +2220,7 @@
   },
   {
     "id": "banchan-34",
-    "slug": "gyeranjjim-34",
+    "slug": "gyeranjjim",
     "uksc_code": "UKSC-B1-001",
     "food_type": "B1",
     "main_cooking_method": "M21",
@@ -2287,7 +2287,7 @@
   },
   {
     "id": "banchan-35",
-    "slug": "danmuji-muchim-35",
+    "slug": "danmuji-muchim",
     "uksc_code": "UKSC-D4-002",
     "food_type": "D4",
     "main_cooking_method": "M03",
@@ -2354,7 +2354,7 @@
   },
   {
     "id": "banchan-36",
-    "slug": "uong-jorim-36",
+    "slug": "ueong-jorim",
     "uksc_code": "UKSC-B3-006",
     "food_type": "B3",
     "main_cooking_method": "M15",
@@ -2421,7 +2421,7 @@
   },
   {
     "id": "banchan-37",
-    "slug": "yeongeun-jorim-37",
+    "slug": "yeongeun-jorim",
     "uksc_code": "UKSC-B3-005",
     "food_type": "B3",
     "main_cooking_method": "M15",
@@ -2488,7 +2488,7 @@
   },
   {
     "id": "banchan-38",
-    "slug": "bugeopo-muchim-38",
+    "slug": "bugeopo-muchim",
     "uksc_code": "UKSC-D4-006",
     "food_type": "D4",
     "main_cooking_method": "M03",
@@ -2555,7 +2555,7 @@
   },
   {
     "id": "banchan-39",
-    "slug": "totnamul-muchim-39",
+    "slug": "totnamul-muchim",
     "uksc_code": "UKSC-D2-005",
     "food_type": "D2",
     "main_cooking_method": "M03",
@@ -2622,7 +2622,7 @@
   },
   {
     "id": "banchan-40",
-    "slug": "kongjaban-40",
+    "slug": "kongjaban",
     "uksc_code": "UKSC-B3-007",
     "food_type": "B3",
     "main_cooking_method": "M15",
@@ -2689,7 +2689,7 @@
   },
   {
     "id": "banchan-41",
-    "slug": "myeongranjeot-muchim-41",
+    "slug": "myeongranjeot-muchim",
     "uksc_code": "UKSC-D4-004",
     "food_type": "D4",
     "main_cooking_method": "M03",
@@ -2756,7 +2756,7 @@
   },
   {
     "id": "banchan-42",
-    "slug": "cheonggyeongchae-bokkeum-42",
+    "slug": "cheonggyeongchae-bokkeum",
     "uksc_code": "UKSC-C4-014",
     "food_type": "C4",
     "main_cooking_method": "M42",
@@ -2823,7 +2823,7 @@
   },
   {
     "id": "banchan-43",
-    "slug": "tangpyeongchae-43",
+    "slug": "tangpyeongchae",
     "uksc_code": "UKSC-D4-008",
     "food_type": "D4",
     "main_cooking_method": "M03",
@@ -2890,7 +2890,7 @@
   },
   {
     "id": "banchan-44",
-    "slug": "deodeok-gui-44",
+    "slug": "deodeok-gui",
     "uksc_code": "UKSC-C1-001",
     "food_type": "C1",
     "main_cooking_method": "M33",
@@ -2957,7 +2957,7 @@
   },
   {
     "id": "banchan-45",
-    "slug": "gochu-jangajji-45",
+    "slug": "gochu-jangajji",
     "uksc_code": "UKSC-G2-001",
     "food_type": "G2",
     "main_cooking_method": "M05",
@@ -3024,7 +3024,7 @@
   },
   {
     "id": "banchan-46",
-    "slug": "chwinamul-muchim-46",
+    "slug": "chwinamul-muchim",
     "uksc_code": "UKSC-D3-003",
     "food_type": "D3",
     "main_cooking_method": "M42",
@@ -3091,7 +3091,7 @@
   },
   {
     "id": "banchan-47",
-    "slug": "maneul-jangajji-47",
+    "slug": "maneul-jangajji",
     "uksc_code": "UKSC-G2-003",
     "food_type": "G2",
     "main_cooking_method": "M05",
@@ -3158,7 +3158,7 @@
   },
   {
     "id": "banchan-48",
-    "slug": "sangchu-geotjeori-48",
+    "slug": "sangchu-geotjeori",
     "uksc_code": "UKSC-G1-002",
     "food_type": "G1",
     "main_cooking_method": "M03",
@@ -3225,7 +3225,7 @@
   },
   {
     "id": "banchan-49",
-    "slug": "dotorimuk-muchim-49",
+    "slug": "dotorimuk-muchim",
     "uksc_code": "UKSC-D4-003",
     "food_type": "D4",
     "main_cooking_method": "M03",
@@ -3292,7 +3292,7 @@
   },
   {
     "id": "banchan-50",
-    "slug": "minari-namul-50",
+    "slug": "minari-namul",
     "uksc_code": "UKSC-D2-002",
     "food_type": "D2",
     "main_cooking_method": "M03",
