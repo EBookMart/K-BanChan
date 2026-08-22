@@ -73,7 +73,7 @@ export function getPublishStatus(
       addError('uksc_code', '형식 위반 (UKSC-A~H1~9-NNN)');
     } else {
       const prefix = uksc.substring(0, 7); // UKSC-XX
-      if (metaRow.food_type !== prefix) {
+      if (`UKSC-${metaRow.food_type}` !== prefix) {
         addError('uksc_code', `food_type(${metaRow.food_type})과 uksc_code 접두어(${prefix})가 불일치합니다.`);
       }
     }

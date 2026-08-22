@@ -56,8 +56,8 @@ export default function HomePage({ params: { locale } }: Props) {
                   Featured Curation
                 </span>
                 <p className="text-sm font-semibold text-slate-200 group-hover:text-white transition-colors">
-                  {locale === "ko" && "실시간 테마별 한식 큐레이션: [인기 반찬 8선]을 만나보세요!"}
-                  {locale === "en" && "Discover Korean food by theme: Explore [Top 8 Dishes] now!"}
+                  {locale === "ko" && "실시간 테마별 한식 큐레이션: [에디터 큐레이션]을 만나보세요!"}
+                  {locale === "en" && "Discover Korean food by theme: Explore [Editor's Curation] now!"}
                   {locale === "ja" && "テーマ別韓国料理キュレーション: [人気おかず8選] を今すぐ発見！"}
                   {locale === "zh" && "主题韩食推荐：立即探索 [人气伴餐8选]！"}
                   {locale === "es" && "Comida coreana por temas: ¡Explore [Los 8 mejores platos] ahora!"}
@@ -84,7 +84,7 @@ export default function HomePage({ params: { locale } }: Props) {
             <div>
               <h2 className="text-2xl md:text-3xl font-black text-white flex items-center gap-2">
                 <Award className="w-6 h-6 text-amber-400 animate-pulse" />
-                {locale === "ko" ? "에디터 추천 반찬 Top 8" : "Editor's Picks Top 8"}
+                {locale === "ko" ? "에디터 큐레이션" : "Editor's Curation"}
               </h2>
               <p className="text-sm text-slate-400 mt-1 font-light">
                 {locale === "ko" 
@@ -98,7 +98,7 @@ export default function HomePage({ params: { locale } }: Props) {
               href="/banchan"
               className="mt-4 md:mt-0 inline-flex items-center gap-2 text-sm font-semibold text-amber-400 hover:text-amber-300 transition-colors group"
             >
-              <span>{locale === "ko" ? "전체 50선 보기" : "View All 50 Dishes"}</span>
+              <span>{locale === "ko" ? "반찬 아카이브 보기" : "View Banchan Archive"}</span>
               <ArrowRight className="w-4 h-4 transform group-hover:translate-x-1 transition-transform" />
             </Link>
           </div>
@@ -115,13 +115,13 @@ export default function HomePage({ params: { locale } }: Props) {
             ))}
           </div>
 
-          {/* 전체 50선으로 이동하는 중앙 강조형 버튼 */}
+          {/* 반찬 아카이브로 이동하는 중앙 강조형 버튼 */}
           <div className="flex justify-center mt-12">
             <Link
               href="/banchan"
               className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-slate-950 font-bold shadow-xl shadow-amber-950/20 hover:shadow-amber-950/30 transform hover:-translate-y-0.5 transition-all text-sm md:text-base"
             >
-              <span>{locale === "ko" ? "50선 레시피 전체 보기" : "Explore All 50 Recipes"}</span>
+              <span>{locale === "ko" ? "반찬 아카이브 전체 보기" : "Explore Banchan Archive"}</span>
               <ArrowRight className="w-5 h-5" />
             </Link>
           </div>

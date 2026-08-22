@@ -322,7 +322,7 @@ This regional diversity shows that Korean cuisine is never uniform. It is a livi
 Korean ingredients represent a cultural system forged by land, sea, fermentation, seasons, and table arrangements. Vegetables, seafood, meats, grains, and sauces connect seamlessly to manifest balance. Understanding these elements is key to understanding the structure of Korean food and the wisdom of its people.`
   },
   cta: [
-    { label: { ko: "반찬 50선 보기", en: "View 50 Side Dishes", ja: "おかず50選を見る", zh: "查看50款小菜", es: "Ver 50 platos de acompañamiento", fr: "Voir les 50 Banchans", ar: "عرض ٥٠ طبقًا جانبيًا", ru: "Посмотреть 50 закусок" }, href: "/banchan" },
+    { label: { ko: "반찬 아카이브 보기", en: "View Banchan Archive", ja: "バンチャン アーカイブを見る", zh: "查看伴餐档案", es: "Ver Archivo de Banchan", fr: "Voir l'Archive des Banchans", ar: "عرض أرشيف الأطباق الجانبية", ru: "Посмотреть архив закусок" }, href: "/banchan" },
     { label: { ko: "반찬의 이해 읽기", en: "Read Guide to Banchan", ja: "おかず의理解を読む", zh: "阅读小菜指南", es: "Leer guía del banchan", fr: "Lire le Guide du Banchan", ar: "قراءة دليل البان تشان", ru: "Читать руководство по банчанам" }, href: "/banchan-guide" },
     { label: { ko: "식재료와 풍토 읽기", en: "Read Ingredients & Terroir", ja: "食材と風土を読む", zh: "阅读食材与风土", es: "Leer ingredientes y terruño", fr: "Lire Ingrédients & Terroir", ar: "قراءة المكونات والأرض", ru: "Читать об ингредиентах и терруаре" }, href: "/articles/ingredients-terroir" },
     { label: { ko: "인기 반찬 8선 보기", en: "View Top 8 Dishes", ja: "人気おかず8選を見る", zh: "查看人气伴餐8选", es: "Ver los 8 mejores platos", fr: "Voir les 8 Meilleurs Plats", ar: "عرض أفضل ٨ أطباق", ru: "Посмотреть 8 лучших блюд" }, href: "/hot" }

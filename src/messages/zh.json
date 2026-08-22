@@ -17,7 +17,7 @@
     "operated_by": "K-BanChan™ is operated by Hangyeol Media",
     "sitemap": "网站地图",
     "home": "首页",
-    "banchan": "伴餐50选",
+    "banchan": "Banchan Archive",
     "philosophy": "韩食哲学",
     "contact": "联系我们",
     "legal": "法律条款",
@@ -34,7 +34,7 @@
     "owner_section": "版权所有者",
     "owner_section_desc": "本网站（k-banchan.net）上发布的所有内容版权归 Hangyeol Media 所有。Hangyeol Media 是根据大韩民国法律合法完成商标和版权登记的版权所有者。\n- 运营商：Hangyeol Media\n- 电子邮箱：copyright@k-banchan.net\n- 地址：大韩民国首尔特别市（详细地址请咨询）",
     "protected_content": "保护对象",
-    "protected_content_desc": "受保护的对象包括构成 K-BanChan 品牌的以下要素：\n- K-BanChan 标志和品牌设计\n- 网站上的所有文本、图像和 UI/UX 设计\n- 伴餐 50选数据库及说明资料\n- 统一韩国标准代码（U-KSC）分类系统\n- 平台内由人工智能（AI）生成的图像和原创设计元素",
+    "protected_content_desc": "受保护的对象包括构成 K-BanChan 品牌的以下要素：\n- K-BanChan 标志和品牌设计\n- 网站上的所有文本、图像和 UI/UX 设计\n- 伴餐档案馆数据库及说明资料\n- 统一韩国标准代码（U-KSC）分类系统\n- 平台内由人工智能（AI）生成的图像和原创设计元素",
     "permitted_use": "允许的使用范围",
     "permitted_use_desc": "用户仅出于以下非商业目的可以使用内容：\n- 个人学习、研究和检索信息\n- 在遵守合法引用程序并明确标明出处（注明 K-Banchan.net）的情况下进行引用\n- 自由分享和分发网站链接",
     "prohibited_use": "禁止事项",
@@ -85,8 +85,8 @@
     "notice_desc": "Hangyeol Media 相关部门在收到您的邮件后，将在3至5个工作日内回复您填写的邮箱。请准确填写邮箱地址，并检查您的垃圾邮件文件夹。"
   },
   "banchan": {
-    "title": "韩国小菜 50选",
-    "subtitle": "探索为全球美食爱好者系统分类的50种传统韩国小菜的五大特性。",
+    "title": "K-Banchan Archive",
+    "subtitle": "Explore Korean side dishes organized by food groups using the U-KSC classification system.",
     "search_placeholder": "输入小菜名字或食材搜索...",
     "no_results": "未找到搜索结果。",
     "filter": {
@@ -117,12 +117,12 @@
   "hero": {
     "title": "THE 5 CORE CHARACTERISTICS OF KOREAN CUISINE",
     "subtitle": "探索韩国料理的五大特性",
-    "cta_banchan": "查看50选伴餐",
+    "cta_banchan": "View Banchan Archive",
     "cta_articles": "阅读五大特性",
     "logo_alt": "K-BanChan - 优质韩食指南"
   },
   "nav": {
-    "banchan": "伴餐50选",
+    "banchan": "Banchan Archive",
     "banchan_guide": "理解伴餐",
     "articles": "韩食的五大特性",
     "hot": "编辑精选",

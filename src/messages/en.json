@@ -17,7 +17,7 @@
     "operated_by": "K-BanChan™ is operated by Hangyeol Media",
     "sitemap": "Sitemap",
     "home": "Home",
-    "banchan": "Banchan 50",
+    "banchan": "Banchan Archive",
     "philosophy": "Philosophy",
     "contact": "Contact",
     "legal": "Legal",
@@ -34,7 +34,7 @@
     "owner_section": "Copyright Owner",
     "owner_section_desc": "All content published on this website (k-banchan.net) is copyrighted by Hangyeol Media. Hangyeol Media is the rightful copyright holder with registered trademarks and copyrights under the laws of the Republic of Korea.\n- Operator: Hangyeol Media\n- Email: copyright@k-banchan.net\n- Address: Seoul, Republic of Korea (Please contact for detailed address)",
     "protected_content": "Protected Content",
-    "protected_content_desc": "Protected subjects include the following elements of the K-BanChan brand:\n- K-BanChan logo and brand designs\n- All text, images, and UI/UX design on the website\n- Banchan 50 database and explanatory materials\n- Universal Korean Side-dish Classification (U-KSC) classification system\n- AI-generated images and creative design elements within the platform",
+    "protected_content_desc": "Protected subjects include the following elements of the K-BanChan brand:\n- K-BanChan logo and brand designs\n- All text, images, and UI/UX design on the website\n- Banchan Archive database and explanatory materials\n- Universal Korean Side-dish Classification (U-KSC) classification system\n- AI-generated images and creative design elements within the platform",
     "permitted_use": "Permitted Use",
     "permitted_use_desc": "Users may use the content solely for the following non-commercial purposes:\n- Personal study, research, and information lookup\n- Quotation with clear source citation (citing K-Banchan.net) in compliance with legal procedures\n- Free sharing and distribution of website links",
     "prohibited_use": "Prohibited Use",
@@ -88,8 +88,8 @@
     "notice_desc": "After review by the relevant department of Hangyeol Media, we will respond to your registered email address within 3 to 5 business days. Please write your email address accurately and check your spam folder."
   },
   "banchan": {
-    "title": "K-BanChan Top 50",
-    "subtitle": "Discover the 5 characteristics of 50 traditional Korean side dishes, systematically cataloged for global culinary enthusiasts.",
+    "title": "K-Banchan Archive",
+    "subtitle": "Explore Korean side dishes organized by food groups using the U-KSC classification system.",
     "search_placeholder": "Search banchan by name or ingredients...",
     "no_results": "No results found.",
     "filter": {
@@ -120,12 +120,12 @@
   "hero": {
     "title": "THE 5 CORE CHARACTERISTICS OF KOREAN CUISINE",
     "subtitle": "Discover the 5 Core Characteristics of Korean Cuisine",
-    "cta_banchan": "View 50 Banchan",
+    "cta_banchan": "View Banchan Archive",
     "cta_articles": "Read 5 Characteristics",
     "logo_alt": "K-BanChan - The 5 Characteristics of Korean Cuisine"
   },
   "nav": {
-    "banchan": "50 Banchan",
+    "banchan": "Banchan Archive",
     "banchan_guide": "Understanding Banchan",
     "articles": "Philosophy",
     "hot": "Editor's Collections",

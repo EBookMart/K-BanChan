@@ -58,7 +58,7 @@ export default function HeroSection() {
 
         {/* 두 개의 CTA 버튼 */}
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center w-full sm:w-auto">
-          {/* 반찬 50선 보기 */}
+          {/* 반찬 아카이브 보기 */}
           <Link
             href="/banchan"
             className="flex items-center justify-center gap-2 w-full sm:w-auto px-8 py-3.5 rounded-full bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-slate-950 font-bold shadow-lg shadow-amber-950/20 hover:shadow-amber-950/30 transform hover:-translate-y-0.5 transition-all text-sm md:text-base"

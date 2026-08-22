@@ -18,8 +18,8 @@ interface Props {
 
 export async function generateMetadata({ params: { locale } }: Props): Promise<Metadata> {
   const titles: Record<string, string> = {
-    ko: "🔥 인기 반찬 8선 - 한식 특별 큐레이션 | K-BanChan",
-    en: "🔥 Top 8 Dishes - Special Korean Food Curations | K-BanChan",
+    ko: "🔥 에디터 큐레이션 - 한식 특별 큐레이션 | K-BanChan",
+    en: "🔥 Editor's Curation - Special Korean Food Curations | K-BanChan",
     ja: "🔥 人気おかず8選 - 韓国料理特別キュレーション | K-BanChan",
     zh: "🔥 人气伴餐8选 - 韩食特别推荐 | K-BanChan",
     es: "🔥 Los 8 mejores platos - Curadurías Especiales de Comida Coreana | K-BanChan",
@@ -497,7 +497,7 @@ export default function HotIndexPage({ params: { locale } }: Props) {
         <div className="mt-20 border-t border-slate-900 pt-16">
           <MonetizationCTA 
             title="계절별 반찬 큐레이션 북"
-            description="사계절 제철 식재료를 활용한 K-BanChan의 베스트 큐레이션을 PDF로 무료 다운로드하세요."
+            description="사계절 제철 식재료를 활용한 K-BanChan의 에디터 큐레이션을 PDF로 무료 다운로드하세요."
             buttonLabel="다운로드 받기"
             href="/archive"
             eventName="cta_click_guide_download"

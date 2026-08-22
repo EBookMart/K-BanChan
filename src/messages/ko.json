@@ -17,7 +17,7 @@
     "operated_by": "K-BanChan™ is operated by Hangyeol Media",
     "sitemap": "사이트맵",
     "home": "홈",
-    "banchan": "반찬 50선",
+    "banchan": "반찬 아카이브",
     "philosophy": "한식 철학",
     "contact": "문의",
     "legal": "법적 고지",
@@ -34,7 +34,7 @@
     "owner_section": "저작권 소유자",
     "owner_section_desc": "본 웹사이트(k-banchan.net)에 게시된 모든 콘텐츠의 저작권은 한결미디어(Hangyeol Media)에 있습니다. 한결미디어는 대한민국 법률에 따라 적법하게 상표등록 및 저작권 등록을 마친 저작권자입니다.\n- 운영사: 한결미디어 (Hangyeol Media)\n- 이메일: copyright@k-banchan.net\n- 주소: 대한민국 서울특별시 (상세 주소는 문의 바람)",
     "protected_content": "보호 대상",
-    "protected_content_desc": "보호 대상은 K-BanChan 브랜드를 구성하는 다음 요소를 포함합니다:\n- K-BanChan 로고 및 브랜드 디자인\n- 웹사이트 내 모든 텍스트, 이미지, UI/UX 디자인\n- 반찬 50선 데이터베이스 및 설명 자료\n- Universal Korean Side-dish Classification (U-KSC) 분류 체계\n- 플랫폼 내 AI로 생성된 이미지 및 독창적인 디자인 요소",
+    "protected_content_desc": "보호 대상은 K-BanChan 브랜드를 구성하는 다음 요소를 포함합니다:\n- K-BanChan 로고 및 브랜드 디자인\n- 웹사이트 내 모든 텍스트, 이미지, UI/UX 디자인\n- 반찬 아카이브 데이터베이스 및 설명 자료\n- Universal Korean Side-dish Classification (U-KSC) 분류 체계\n- 플랫폼 내 AI로 생성된 이미지 및 독창적인 디자인 요소",
     "permitted_use": "허용 범위",
     "permitted_use_desc": "이용자는 다음의 비상업적 목적에 한해 콘텐츠를 이용할 수 있습니다:\n- 개인적인 학습 및 정보 열람 목적의 이용\n- 합법적인 인용 절차를 준수한 출처 명시(K-Banchan.net 명기) 후 인용\n- 웹사이트 링크의 자유로운 공유 및 배포",
     "prohibited_use": "금지 사항",
@@ -88,8 +88,8 @@
     "notice_desc": "한결미디어 담당 부서에서 내용을 검토한 후, 영업일 기준 3~5일 내로 기재해주신 이메일로 성실히 답변을 드립니다. 스팸 메일함으로 분류되지 않도록 메일 주소를 정확히 적어주시기 바랍니다."
   },
   "banchan": {
-    "title": "K-반찬 50선",
-    "subtitle": "글로벌 미식가들을 위해 체계적으로 분류된 50가지 전통 한국 반찬의 비밀 코드를 발견해 보세요.",
+    "title": "K-반찬 아카이브",
+    "subtitle": "U-KSC 분류 체계로 정리한 한국 반찬을 찬품군별로 살펴보세요.",
     "search_placeholder": "반찬 이름이나 재료를 입력해 검색해보세요...",
     "no_results": "검색 결과가 없습니다.",
     "filter": {
@@ -123,12 +123,12 @@
   "hero": {
     "title": "THE 5 CORE CHARACTERISTICS OF KOREAN CUISINE",
     "subtitle": "한식의 5가지 고유 특성을 발견하세요",
-    "cta_banchan": "반찬 50선 보기",
+    "cta_banchan": "반찬 아카이브 보기",
     "cta_articles": "5대 특성 읽기",
     "logo_alt": "K-BanChan - 프리미엄 한식 가이드"
   },
   "nav": {
-    "banchan": "반찬 50선",
+    "banchan": "반찬 아카이브",
     "banchan_guide": "반찬의 이해",
     "articles": "한식의 5대 특성",
     "hot": "에디터 큐레이션",

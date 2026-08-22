@@ -17,7 +17,7 @@
     "operated_by": "K-BanChan™ est exploité par Hangyeol Media",
     "sitemap": "Plan du site",
     "home": "Accueil",
-    "banchan": "Banchan 50",
+    "banchan": "Banchan Archive",
     "philosophy": "Philosophie",
     "contact": "Contact",
     "legal": "Mentions Légales",
@@ -34,7 +34,7 @@
     "owner_section": "Titulaire du Droit d'Auteur",
     "owner_section_desc": "Tout le contenu publié sur ce site web (k-banchan.net) est la propriété exclusive de Hangyeol Media. Hangyeol Media est le titulaire légitime du droit d'auteur, avec des marques et des droits d'auteur enregistrés conformément aux lois de la République de Corée.\n- Exploitant : Hangyeol Media\n- E-mail : copyright@k-banchan.net\n- Adresse : Séoul, République de Corée (Veuillez nous contacter pour l'adresse détaillée)",
     "protected_content": "Contenu Protégé",
-    "protected_content_desc": "Les éléments protégés comprennent les composants suivants de la marque K-BanChan :\n- Le logo et les designs de marque de K-BanChan\n- Tous les textes, images et la conception UI/UX du site web\n- La base de données Banchan 50 et les documents explicatifs\n- Le système de classification Universal Korean Side-dish Classification (U-KSC)\n- Les images générées par IA et les éléments de design créatif de la plateforme",
+    "protected_content_desc": "Les éléments protégés comprennent les composants suivants de la marque K-BanChan :\n- Le logo et les designs de marque de K-BanChan\n- Tous les textes, images et la conception UI/UX du site web\n- La base de données Banchan Archive et les documents explicatifs\n- Le système de classification Universal Korean Side-dish Classification (U-KSC)\n- Les images générées par IA et les éléments de design créatif de la plateforme",
     "permitted_use": "Utilisation Autorisée",
     "permitted_use_desc": "Les utilisateurs peuvent utiliser le contenu uniquement aux fins non commerciales suivantes :\n- Étude personnelle, recherche et recherche d'informations\n- Citation avec mention claire de la source (citant K-Banchan.net) conformément aux procédures légales\n- Partage et distribution gratuits des liens du site web",
     "prohibited_use": "Utilisation Interdite",
@@ -84,8 +84,8 @@
     "notice_desc": "Après examen par le département concerné de Hangyeol Media, nous vous répondrons à l'adresse e-mail enregistrée dans un délai de 3 à 5 jours ouvrables. Veuillez écrire votre adresse e-mail avec précision et vérifier votre dossier de courrier indésirable."
   },
   "banchan": {
-    "title": "Top 50 des K-Banchans",
-    "subtitle": "Découvrez le code secret de 50 banchans traditionnels coréens, systématiquement catalogués pour les passionnés de gastronomie mondiale.",
+    "title": "K-Banchan Archive",
+    "subtitle": "Explore Korean side dishes organized by food groups using the U-KSC classification system.",
     "search_placeholder": "Rechercher un banchan par nom ou ingrédients...",
     "no_results": "Aucun résultat trouvé.",
     "filter": {
@@ -116,12 +116,12 @@
   "hero": {
     "title": "LE CODE SECRET DE LA CUISINE CORÉENNE",
     "subtitle": "Découvrez les 5 codes secrets de la cuisine coréenne",
-    "cta_banchan": "Voir les 50 Banchans",
+    "cta_banchan": "View Banchan Archive",
     "cta_articles": "Lire les 5 Codes Secrets",
     "logo_alt": "K-BanChan - Le Code Secret de la Cuisine Coréenne"
   },
   "nav": {
-    "banchan": "50 Banchans",
+    "banchan": "Banchan Archive",
     "banchan_guide": "Comprendre le Banchan",
     "articles": "Le Code Secret",
     "hot": "Sélections",
