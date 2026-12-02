@@ -1,4 +1,6 @@
 import React from 'react';
+import { Link } from '@/i18n/routing';
+import { toInternalPath } from '@/lib/locale-url';
 
 interface Props {
   text: string;
@@ -64,9 +66,9 @@ export default function SimpleMarkdown({ text }: Props) {
         const match = part.match(/\[(.*?)\]\((.*?)\)/);
         if (match) {
           return (
-            <a key={index} href={match[2]} className="text-emerald-400 hover:underline font-semibold decoration-emerald-500/50 underline-offset-4">
+            <Link key={index} href={toInternalPath(match[2])} className="text-emerald-400 hover:underline font-semibold decoration-emerald-500/50 underline-offset-4">
               {match[1]}
-            </a>
+            </Link>
           );
         }
       }

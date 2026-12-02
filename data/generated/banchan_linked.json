@@ -34,10 +34,13 @@
     "translations": {
       "ko": {
         "name": "계란말이",
+        "alt_names": [
+          "달걀말이"
+        ],
         "description": "명란이나 치즈를 넣은 변형 레시피가 인기임. 단백질 보충을 위한 대표 반찬.",
         "ingredients": [
-          "계란 4알, 대파 1/4대",
-          "소금 1/2t, 맛술 1T"
+          "[계란](/ko/ingredients/main/egg) 4알, [대파](/ko/ingredients/seasoning/green-onion) 1/4대",
+          "[소금](/ko/ingredients/seasoning/salt) 1/2t, 맛술 1T"
         ],
         "instructions": [
           {
@@ -103,8 +106,8 @@
         "name": "멸치볶음",
         "description": "칼슘의 왕. 견과류를 넣어 염도를 낮추는 건강식 레시피가 유행.",
         "ingredients": [
-          "잔멸치 100g, 아몬드/호두",
-          "간장 1T, 올리고당 2T, 통깨"
+          "잔[멸치](/ko/ingredients/main/anchovy) 100g, 아몬드/[호두](/ko/ingredients/garnish/walnut)",
+          "[간장](/ko/ingredients/seasoning/ganjang) 1T, 올리고당 2T, [통깨](/ko/ingredients/garnish/whole-sesame)"
         ],
         "instructions": [
           {
@@ -170,8 +173,8 @@
         "name": "두부조림",
         "description": "사찰 음식 유래 고단백 반찬. 들기름을 섞어 풍미를 올리는 것이 팁.",
         "ingredients": [
-          "두부 1모, 양파 1/4개",
-          "간장 3T, 고춧가루 1T, 마늘"
+          "[두부](/ko/ingredients/seasoning/tofu) 1모, 양파 1/4개",
+          "[간장](/ko/ingredients/seasoning/ganjang) 3T, [고춧가루](/ko/ingredients/seasoning/chili-powder) 1T, [마늘](/ko/ingredients/seasoning/garlic)"
         ],
         "instructions": [
           {
@@ -238,7 +241,7 @@
         "description": "도시락 반찬의 대명사. 마요네즈 코팅으로 딱딱해지지 않게 만드는 법이 핵심.",
         "ingredients": [
           "진미채 150g",
-          "고추장 2T, 마요네즈 1T, 올리고당"
+          "[고추장](/ko/ingredients/seasoning/gochujang) 2T, 마요네즈 1T, 올리고당"
         ],
         "instructions": [
           {
@@ -304,8 +307,8 @@
         "name": "소고기장조림",
         "description": "기력 회복 보양 반찬. 꽈리고추나 마늘종을 함께 넣는 레시피가 인기.",
         "ingredients": [
-          "소고기 우둔살 300g, 메추리알",
-          "간장 1/2컵, 설탕 2T, 육수"
+          "[소고기](/ko/ingredients/main/beef) 우둔살 300g, [메추리알](/ko/ingredients/main/quail-egg)",
+          "[간장](/ko/ingredients/seasoning/ganjang) 1/2컵, [설탕](/ko/ingredients/seasoning/sugar) 2T, 육수"
         ],
         "instructions": [
           {
@@ -371,8 +374,8 @@
         "name": "콩나물무침",
         "description": "가성비 최고 반찬. 비린내를 잡기 위한 삶는 시간 조절이 포인트.",
         "ingredients": [
-          "콩나물 300g",
-          "국간장 1T, 다진 파/마늘, 참기름"
+          "[콩나물](/ko/ingredients/main/soybean-sprouts) 300g",
+          "[국간장](/ko/ingredients/seasoning/ganjang) 1T, 다진 [파](/ko/ingredients/seasoning/green-onion)/[마늘](/ko/ingredients/seasoning/garlic), [참기름](/ko/ingredients/seasoning/sesame-oil)"
         ],
         "instructions": [
           {
@@ -438,8 +441,8 @@
         "name": "시금치나물",
         "description": "데치는 시간이 맛을 결정함. 뿌리 부분 세척법이 기사로 자주 다뤄짐.",
         "ingredients": [
-          "시금치 1단",
-          "소금 1/2t, 다진 파/마늘, 참기름"
+          "[시금치](/ko/ingredients/main/spinach) 1단",
+          "[소금](/ko/ingredients/seasoning/salt) 1/2t, 다진 [파](/ko/ingredients/seasoning/green-onion)/[마늘](/ko/ingredients/seasoning/garlic), [참기름](/ko/ingredients/seasoning/sesame-oil)"
         ],
         "instructions": [
           {
@@ -505,8 +508,8 @@
         "name": "감자채볶음",
         "description": "전분기를 확실히 제거해야 식당처럼 깔끔한 비주얼이 나옴.",
         "ingredients": [
-          "감자 2개, 당근 약간",
-          "소금 1/2t, 후추, 다진 파"
+          "감자 2개, [당근](/ko/ingredients/main/carrot) 약간",
+          "[소금](/ko/ingredients/seasoning/salt) 1/2t, [후추](/ko/ingredients/seasoning/black-pepper), 다진 [파](/ko/ingredients/seasoning/green-onion)"
         ],
         "instructions": [
           {
@@ -573,7 +576,7 @@
         "description": "백종원의 '기름에 튀기듯 볶기' 비법이 유튜브와 블로그에서 화제.",
         "ingredients": [
           "사각어묵 4장, 양파 1/2개",
-          "간장 2T, 올리고당 1T, 다진 파/마늘"
+          "[간장](/ko/ingredients/seasoning/ganjang) 2T, 올리고당 1T, 다진 [파](/ko/ingredients/seasoning/green-onion)/[마늘](/ko/ingredients/seasoning/garlic)"
         ],
         "instructions": [
           {
@@ -639,8 +642,8 @@
         "name": "오이무침",
         "description": "여름철 입맛 돋우는 최고 반찬. 소금에 절여 물기를 꽉 짜는 것이 비결.",
         "ingredients": [
-          "오이 1개, 양파 1/2개",
-          "고춧가루 1T, 간장 1T, 식초 1T, 설탕"
+          "[오이](/ko/ingredients/main/cucumber) 1개, 양파 1/2개",
+          "[고춧가루](/ko/ingredients/seasoning/chili-powder) 1T, [간장](/ko/ingredients/seasoning/ganjang) 1T, [식초](/ko/ingredients/seasoning/vinegar) 1T, [설탕](/ko/ingredients/seasoning/sugar)"
         ],
         "instructions": [
           {
@@ -706,8 +709,8 @@
         "name": "애호박볶음",
         "description": "새우젓과의 영양 궁합이 우수하다는 건강 기사가 많음.",
         "ingredients": [
-          "애호박 1개, 대파 약간",
-          "새우젓 1T, 다진 마늘"
+          "[애호박](/ko/ingredients/main/squash) 1개, [대파](/ko/ingredients/seasoning/green-onion) 약간",
+          "새우젓 1T, [다진 마늘](/ko/ingredients/seasoning/garlic)"
         ],
         "instructions": [
           {
@@ -773,8 +776,8 @@
         "name": "가지나물",
         "description": "안토시아닌이 풍부해 항암 효과. 찌는 시간 조절이 핵심.",
         "ingredients": [
-          "가지 2개, 대파",
-          "국간장, 다진 마늘, 참기름"
+          "가지 2개, [대파](/ko/ingredients/seasoning/green-onion)",
+          "[국간장](/ko/ingredients/seasoning/ganjang), [다진 마늘](/ko/ingredients/seasoning/garlic), [참기름](/ko/ingredients/seasoning/sesame-oil)"
         ],
         "instructions": [
           {
@@ -841,7 +844,7 @@
         "description": "남은 김치 활용법 1순위. 설탕과 들기름의 황금 비율이 맛의 핵심.",
         "ingredients": [
           "신김치 1/4포기, 양파 약간",
-          "설탕 1T, 들기름 2T"
+          "[설탕](/ko/ingredients/seasoning/sugar) 1T, [들기름](/ko/ingredients/seasoning/perilla-oil) 2T"
         ],
         "instructions": [
           {
@@ -907,8 +910,8 @@
         "name": "메추리알조림",
         "description": "콜라를 넣어 색을 진하게 내는 간편 요리법이 온라인에서 화제.",
         "ingredients": [
-          "메추리알 1판",
-          "간장 1/2컵, 물 1컵"
+          "[메추리알](/ko/ingredients/main/quail-egg) 1판",
+          "[간장](/ko/ingredients/seasoning/ganjang) 1/2컵, 물 1컵"
         ],
         "instructions": [
           {
@@ -975,7 +978,7 @@
         "description": "캠핑 및 도시락 메뉴 인기 1위. 케첩과 고추장을 섞는 법이 꿀팁.",
         "ingredients": [
           "비엔나소시지 1봉, 야채(파프리카, 양파 등)",
-          "케첩 3T, 고추장 0.5T"
+          "케첩 3T, [고추장](/ko/ingredients/seasoning/gochujang) 0.5T"
         ],
         "instructions": [
           {
@@ -1041,8 +1044,8 @@
         "name": "무생채",
         "description": "소화 촉진 효과. 설탕 대신 매실청을 사용하는 건강 레시피 인기.",
         "ingredients": [
-          "무 1/3개",
-          "고춧가루 2T, 식초 2T"
+          "[무](/ko/ingredients/main/radish) 1/3개",
+          "[고춧가루](/ko/ingredients/seasoning/chili-powder) 2T, [식초](/ko/ingredients/seasoning/vinegar) 2T"
         ],
         "instructions": [
           {
@@ -1108,8 +1111,8 @@
         "name": "깻잎장아찌",
         "description": "깻잎 향 성분이 심신 안정에 도움. 정성이 강조되는 블로그 단골 소재.",
         "ingredients": [
-          "깻잎 30장",
-          "간장 5T, 고춧가루 1T"
+          "[깻잎](/ko/ingredients/main/perilla-leaf) 30장",
+          "[간장](/ko/ingredients/seasoning/ganjang) 5T, [고춧가루](/ko/ingredients/seasoning/chili-powder) 1T"
         ],
         "instructions": [
           {
@@ -1176,7 +1179,7 @@
         "description": "식이섬유 풍부. 비린내 제거를 위해 소금기를 충분히 빼는 것이 중요.",
         "ingredients": [
           "미역줄기 200g",
-          "다진 마늘 1T"
+          "[다진 마늘](/ko/ingredients/seasoning/garlic) 1T"
         ],
         "instructions": [
           {
@@ -1242,8 +1245,8 @@
         "name": "고사리나물",
         "description": "들깨가루를 넣어 고소함을 극대화하는 레시피가 블로그 인기.",
         "ingredients": [
-          "불린 고사리 200g",
-          "들기름 2T"
+          "불린 [고사리](/ko/ingredients/main/gosari) 200g",
+          "[들기름](/ko/ingredients/seasoning/perilla-oil) 2T"
         ],
         "instructions": [
           {
@@ -1309,8 +1312,8 @@
         "name": "도라지무침",
         "description": "기관지 건강에 좋아 미세먼지 시즌 인기. 쓴맛 제거법이 핵심 팁.",
         "ingredients": [
-          "도라지 150g",
-          "고추장 1T, 식초 1T"
+          "[도라지](/ko/ingredients/main/doraji) 150g",
+          "[고추장](/ko/ingredients/seasoning/gochujang) 1T, [식초](/ko/ingredients/seasoning/vinegar) 1T"
         ],
         "instructions": [
           {
@@ -1376,8 +1379,8 @@
         "name": "감자조림",
         "description": "포슬포슬한 식감이 관건. 물엿이나 올리고당으로 윤기를 내는 것이 포인트.",
         "ingredients": [
-          "깍둑썬 감자 2개, 대파 약간",
-          "간장 3T, 물 1/2컵, 설탕 1T"
+          "깍둑썬 감자 2개, [대파](/ko/ingredients/seasoning/green-onion) 약간",
+          "[간장](/ko/ingredients/seasoning/ganjang) 3T, 물 1/2컵, [설탕](/ko/ingredients/seasoning/sugar) 1T"
         ],
         "instructions": [
           {
@@ -1443,8 +1446,8 @@
         "name": "꽈리고추멸치볶음",
         "description": "꽈리고추 캡사이신 성분이 대사 증진에 도움을 준다는 기사가 있음.",
         "ingredients": [
-          "멸치 50g, 꽈리고추 1줌",
-          "간장 1T, 올리고당 1T"
+          "[멸치](/ko/ingredients/main/anchovy) 50g, 꽈리고추 1줌",
+          "[간장](/ko/ingredients/seasoning/ganjang) 1T, 올리고당 1T"
         ],
         "instructions": [
           {
@@ -1510,8 +1513,8 @@
         "name": "마늘종볶음",
         "description": "마늘종 알리신 성분이 면역력 강화에 좋음. 새우와의 궁합 강조.",
         "ingredients": [
-          "마늘종 100g, 건새우 1줌",
-          "간장 2T, 설탕 1T"
+          "마늘종 100g, 건[새우](/ko/ingredients/main/shrimp) 1줌",
+          "[간장](/ko/ingredients/seasoning/ganjang) 2T, [설탕](/ko/ingredients/seasoning/sugar) 1T"
         ],
         "instructions": [
           {
@@ -1577,8 +1580,8 @@
         "name": "무말랭이무침",
         "description": "꼬들꼬들한 식감 덕분에 해장 반찬으로 인기. 숙성 과정이 중요.",
         "ingredients": [
-          "불린 무말랭이 1줌",
-          "액젓 1T, 고춧가루 2T"
+          "불린 [무말랭이](/ko/ingredients/main/radish) 1줌",
+          "액젓 1T, [고춧가루](/ko/ingredients/seasoning/chili-powder) 2T"
         ],
         "instructions": [
           {
@@ -1711,8 +1714,8 @@
         "name": "배추겉절이",
         "description": "즉석 요리의 대명사. 칼칼한 맛을 살려 캠핑 요리로 추천됨.",
         "ingredients": [
-          "배추 1/2포기",
-          "고춧가루 3T, 액젓 1T"
+          "[배추](/ko/ingredients/main/napa-cabbage) 1/2포기",
+          "[고춧가루](/ko/ingredients/seasoning/chili-powder) 3T, 액젓 1T"
         ],
         "instructions": [
           {
@@ -1778,8 +1781,8 @@
         "name": "양파장아찌",
         "description": "고기 요리 파트너. 간장/식초/설탕 1:1:1 공식이 널리 공유됨.",
         "ingredients": [
-          "양파 2개, 고추/마늘",
-          "간장, 식초, 설탕 (1:1:1 비율)"
+          "양파 2개, [고추](/ko/ingredients/seasoning/red-chili-pepper)/[마늘](/ko/ingredients/seasoning/garlic)",
+          "[간장](/ko/ingredients/seasoning/ganjang), [식초](/ko/ingredients/seasoning/vinegar), [설탕](/ko/ingredients/seasoning/sugar) (1:1:1 비율)"
         ],
         "instructions": [
           {
@@ -1845,8 +1848,8 @@
         "name": "꼬막무침",
         "description": "원기 회복에 좋은 아미노산 풍부. 해감법과 양념 비율이 핵심.",
         "ingredients": [
-          "삶은 꼬막 300g, 부추",
-          "간장 2T, 고춧가루 1T"
+          "삶은 꼬막 300g, [부추](/ko/ingredients/main/garlic-chives)",
+          "[간장](/ko/ingredients/seasoning/ganjang) 2T, [고춧가루](/ko/ingredients/seasoning/chili-powder) 1T"
         ],
         "instructions": [
           {
@@ -1913,7 +1916,7 @@
         "description": "다이어터 추천 1순위. 수분이 안 나오게 센 불에서 볶는 법이 중요.",
         "ingredients": [
           "버섯(느타리/새송이) 200g",
-          "소금 1/2t, 후추"
+          "[소금](/ko/ingredients/seasoning/salt) 1/2t, [후추](/ko/ingredients/seasoning/black-pepper)"
         ],
         "instructions": [
           {
@@ -1979,8 +1982,8 @@
         "name": "제육볶음",
         "description": "한국인이 가장 좋아하는 고기 반찬 1위. 불향 입히는 법이 인기.",
         "ingredients": [
-          "돼지고기 300g, 양파",
-          "고추장 2T, 고춧가루 1T"
+          "[돼지고기](/ko/ingredients/main/pork) 300g, 양파",
+          "[고추장](/ko/ingredients/seasoning/gochujang) 2T, [고춧가루](/ko/ingredients/seasoning/chili-powder) 1T"
         ],
         "instructions": [
           {
@@ -2046,8 +2049,8 @@
         "name": "오징어볶음",
         "description": "타우린 풍부. 채소 수분 조절로 질척이지 않게 볶는 것이 꿀팁.",
         "ingredients": [
-          "오징어 2마리, 양파 1/2개, 대파 1/2대",
-          "고추장 2T, 고춧가루 2T, 간장 2T, 설탕 1T"
+          "[오징어](/ko/ingredients/main/squid) 2마리, 양파 1/2개, [대파](/ko/ingredients/seasoning/green-onion) 1/2대",
+          "[고추장](/ko/ingredients/seasoning/gochujang) 2T, [고춧가루](/ko/ingredients/seasoning/chili-powder) 2T, [간장](/ko/ingredients/seasoning/ganjang) 2T, [설탕](/ko/ingredients/seasoning/sugar) 1T"
         ],
         "instructions": [
           {
@@ -2113,8 +2116,8 @@
         "name": "잡채",
         "description": "잔칫날 필수 메뉴. 초간단 레시피가 SNS에서 크게 유행 중.",
         "ingredients": [
-          "당면 150g, 돼지고기 100g, 야채",
-          "간장 3T, 설탕 1.5T, 참기름 1T"
+          "당면 150g, [돼지고기](/ko/ingredients/main/pork) 100g, 야채",
+          "[간장](/ko/ingredients/seasoning/ganjang) 3T, [설탕](/ko/ingredients/seasoning/sugar) 1.5T, [참기름](/ko/ingredients/seasoning/sesame-oil) 1T"
         ],
         "instructions": [
           {
@@ -2180,8 +2183,8 @@
         "name": "김치전",
         "description": "비 오는 날 최다 검색 메뉴. 김치 국물로 색과 간을 잡는 것이 비법.",
         "ingredients": [
-          "신김치 1/4포기, 부침가루",
-          "김치 국물 3T, 설탕 1/2T"
+          "신김치 1/4포기, [부침가루](/ko/ingredients/seasoning/wheat-flour)",
+          "김치 국물 3T, [설탕](/ko/ingredients/seasoning/sugar) 1/2T"
         ],
         "instructions": [
           {
@@ -2247,7 +2250,7 @@
         "name": "계란찜",
         "description": "아침 식사 대용 추천. 다시마 육수를 사용해 깊은 맛 내는 법 인기.",
         "ingredients": [
-          "계란 3알, 물 1컵",
+          "[계란](/ko/ingredients/main/egg) 3알, 물 1컵",
           "새우젓 1t, 맛술 1T"
         ],
         "instructions": [
@@ -2314,8 +2317,8 @@
         "name": "단무지무침",
         "description": "라면/김밥과 최고의 궁합. 물기를 확실히 짜는 것이 식감의 포인트.",
         "ingredients": [
-          "단무지 150g, 대파 약간",
-          "고춧가루 1t, 마늘, 설탕, 참기름"
+          "단무지 150g, [대파](/ko/ingredients/seasoning/green-onion) 약간",
+          "[고춧가루](/ko/ingredients/seasoning/chili-powder) 1t, [마늘](/ko/ingredients/seasoning/garlic), [설탕](/ko/ingredients/seasoning/sugar), [참기름](/ko/ingredients/seasoning/sesame-oil)"
         ],
         "instructions": [
           {
@@ -2382,7 +2385,7 @@
         "description": "당뇨 예방에 좋은 식이섬유 풍부. 아린 맛 제거 식초 활용법이 팁.",
         "ingredients": [
           "우엉 200g",
-          "간장 3T, 설탕 1T, 물엿 2T"
+          "[간장](/ko/ingredients/seasoning/ganjang) 3T, [설탕](/ko/ingredients/seasoning/sugar) 1T, [물엿](/ko/ingredients/seasoning/jocheong) 2T"
         ],
         "instructions": [
           {
@@ -2449,7 +2452,7 @@
         "description": "노화 방지에 좋은 항산화 성분 풍부. 마지막 올리고당이 비결.",
         "ingredients": [
           "연근 250g",
-          "간장 4T, 설탕, 올리고당, 식초"
+          "[간장](/ko/ingredients/seasoning/ganjang) 4T, [설탕](/ko/ingredients/seasoning/sugar), 올리고당, [식초](/ko/ingredients/seasoning/vinegar)"
         ],
         "instructions": [
           {
@@ -2515,8 +2518,8 @@
         "name": "북어포무침",
         "description": "고단백 저지방 다이어트 반찬. 마요네즈 선버무림이 최고 비법.",
         "ingredients": [
-          "북어채 50g",
-          "고추장 2T, 간장, 설탕, 마요네즈"
+          "[북어채](/ko/ingredients/main/pollack) 50g",
+          "[고추장](/ko/ingredients/seasoning/gochujang) 2T, [간장](/ko/ingredients/seasoning/ganjang), [설탕](/ko/ingredients/seasoning/sugar), 마요네즈"
         ],
         "instructions": [
           {
@@ -2582,8 +2585,8 @@
         "name": "톳나물무침",
         "description": "바다의 불로초. 칼슘과 철분 풍부. 담백함을 살리는 건강 레시피.",
         "ingredients": [
-          "생톳 150g, 두부 1/2모",
-          "된장 1T, 마늘, 참기름"
+          "생톳 150g, [두부](/ko/ingredients/seasoning/tofu) 1/2모",
+          "[된장](/ko/ingredients/seasoning/doenjang) 1T, [마늘](/ko/ingredients/seasoning/garlic), [참기름](/ko/ingredients/seasoning/sesame-oil)"
         ],
         "instructions": [
           {
@@ -2650,7 +2653,7 @@
         "description": "이소플라본 풍부해 여성 건강에 좋음. 딱딱하지 않게 조리는 불조절.",
         "ingredients": [
           "검은콩 1컵, 물 2컵",
-          "간장 5T, 설탕 2T, 올리고당 1T"
+          "[간장](/ko/ingredients/seasoning/ganjang) 5T, [설탕](/ko/ingredients/seasoning/sugar) 2T, 올리고당 1T"
         ],
         "instructions": [
           {
@@ -2717,7 +2720,7 @@
         "description": "뇌 건강에 좋은 오메가3 풍부. 껍질 제거 고급 레시피가 인기.",
         "ingredients": [
           "명란젓 3~4덩이, 청양고추",
-          "참기름 1T, 마늘, 통깨"
+          "[참기름](/ko/ingredients/seasoning/sesame-oil) 1T, [마늘](/ko/ingredients/seasoning/garlic), [통깨](/ko/ingredients/garnish/whole-sesame)"
         ],
         "instructions": [
           {
@@ -2783,8 +2786,8 @@
         "name": "청경채볶음",
         "description": "중국식 굴소스 활용법 인기. 비타민 C 많아 감기 예방에 좋음.",
         "ingredients": [
-          "청경채 4포기, 마늘 3알",
-          "굴소스 1T, 간장 1/2T"
+          "청경채 4포기, [마늘](/ko/ingredients/seasoning/garlic) 3알",
+          "굴소스 1T, [간장](/ko/ingredients/seasoning/ganjang) 1/2T"
         ],
         "instructions": [
           {
@@ -2850,8 +2853,8 @@
         "name": "탕평채",
         "description": "영조 임금이 즐기던 역사적 상징 음식. 어르신 반찬으로 자주 추천.",
         "ingredients": [
-          "청포묵 1모, 소고기 50g, 야채",
-          "간장 1T, 설탕, 참기름"
+          "[청포묵](/ko/ingredients/seasoning/cheongpomuk) 1모, [소고기](/ko/ingredients/main/beef) 50g, 야채",
+          "[간장](/ko/ingredients/seasoning/ganjang) 1T, [설탕](/ko/ingredients/seasoning/sugar), [참기름](/ko/ingredients/seasoning/sesame-oil)"
         ],
         "instructions": [
           {
@@ -2918,7 +2921,7 @@
         "description": "산에서 나는 고기. 면역력에 좋은 사포닌 성분이 풍부함.",
         "ingredients": [
           "더덕 200g",
-          "참기름, 간장, 고추장 양념"
+          "[참기름](/ko/ingredients/seasoning/sesame-oil), [간장](/ko/ingredients/seasoning/ganjang), [고추장](/ko/ingredients/seasoning/gochujang) 양념"
         ],
         "instructions": [
           {
@@ -2984,8 +2987,8 @@
         "name": "고추장아찌",
         "description": "입맛 없을 때 먹는 보약. 고추 끝 절단법 등이 생활 꿀팁으로 소개.",
         "ingredients": [
-          "풋고추 20개",
-          "간장, 식초, 설탕, 물 (1:1:1:1)"
+          "[풋고추](/ko/ingredients/seasoning/green-chili-pepper) 20개",
+          "[간장](/ko/ingredients/seasoning/ganjang), [식초](/ko/ingredients/seasoning/vinegar), [설탕](/ko/ingredients/seasoning/sugar), 물 (1:1:1:1)"
         ],
         "instructions": [
           {
@@ -3052,7 +3055,7 @@
         "description": "춘곤증 예방 뉴스 단골 소재. 된장과 무쳐 구수한 맛을 살림.",
         "ingredients": [
           "취나물 200g",
-          "된장 1T, 마늘, 들기름"
+          "[된장](/ko/ingredients/seasoning/doenjang) 1T, [마늘](/ko/ingredients/seasoning/garlic), [들기름](/ko/ingredients/seasoning/perilla-oil)"
         ],
         "instructions": [
           {
@@ -3118,8 +3121,8 @@
         "name": "마늘장아찌",
         "description": "살균 효과와 혈압 조절 기사가 많음. 녹변 현상 방지법이 핵심 질문.",
         "ingredients": [
-          "통마늘 20알",
-          "간장 1/2컵, 식초, 설탕"
+          "통[마늘](/ko/ingredients/seasoning/garlic) 20알",
+          "[간장](/ko/ingredients/seasoning/ganjang) 1/2컵, [식초](/ko/ingredients/seasoning/vinegar), [설탕](/ko/ingredients/seasoning/sugar)"
         ],
         "instructions": [
           {
@@ -3185,8 +3188,8 @@
         "name": "상추겉절이",
         "description": "비타민 보충 최고. 샐러드 형태의 현대적 레시피가 블로그 트렌드.",
         "ingredients": [
-          "상추 100g, 양파 1/4개",
-          "간장 2T, 고춧가루, 설탕, 식초"
+          "[상추](/ko/ingredients/main/lettuce) 100g, 양파 1/4개",
+          "[간장](/ko/ingredients/seasoning/ganjang) 2T, [고춧가루](/ko/ingredients/seasoning/chili-powder), [설탕](/ko/ingredients/seasoning/sugar), [식초](/ko/ingredients/seasoning/vinegar)"
         ],
         "instructions": [
           {
@@ -3252,8 +3255,8 @@
         "name": "도토리묵무침",
         "description": "낮은 칼로리 다이어트 필수템. 묵 데치기 팁이 온라인에서 화제.",
         "ingredients": [
-          "도토리묵 1모, 상추, 오이",
-          "간장 3T, 고춧가루, 설탕, 참기름"
+          "[도토리묵](/ko/ingredients/seasoning/dotorimuk) 1모, [상추](/ko/ingredients/main/lettuce), [오이](/ko/ingredients/main/cucumber)",
+          "[간장](/ko/ingredients/seasoning/ganjang) 3T, [고춧가루](/ko/ingredients/seasoning/chili-powder), [설탕](/ko/ingredients/seasoning/sugar), [참기름](/ko/ingredients/seasoning/sesame-oil)"
         ],
         "instructions": [
           {
@@ -3319,8 +3322,8 @@
         "name": "미나리나물",
         "description": "해독 작용과 간 건강 기사가 많음. 짧은 데침 타이밍이 승부처.",
         "ingredients": [
-          "미나리 150g",
-          "소금 1/2t, 마늘, 참기름"
+          "[미나리](/ko/ingredients/main/water-dropwort) 150g",
+          "[소금](/ko/ingredients/seasoning/salt) 1/2t, [마늘](/ko/ingredients/seasoning/garlic), [참기름](/ko/ingredients/seasoning/sesame-oil)"
         ],
         "instructions": [
           {

@@ -58,12 +58,12 @@ export default function HomePage({ params: { locale } }: Props) {
                 <p className="text-sm font-semibold text-slate-200 group-hover:text-white transition-colors">
                   {locale === "ko" && "실시간 테마별 한식 큐레이션: [에디터 큐레이션]을 만나보세요!"}
                   {locale === "en" && "Discover Korean food by theme: Explore [Editor's Curation] now!"}
-                  {locale === "ja" && "テーマ別韓国料理キュレーション: [人気おかず8選] を今すぐ発見！"}
-                  {locale === "zh" && "主题韩食推荐：立即探索 [人气伴餐8选]！"}
-                  {locale === "es" && "Comida coreana por temas: ¡Explore [Los 8 mejores platos] ahora!"}
-                  {locale === "ar" && "اكتشف الأطباق الكورية حسب الموضوع: استكشف [أفضل ٨ أطباق] الآن!"}
-                  {locale === "ru" && "Корейская кухня по темам: откройте для себя [8 лучших блюд]!"}
-                  {!["ko", "en", "ja", "zh", "es", "ar", "ru"].includes(locale) && "Discover Korean food by theme: Explore [Top 8 Dishes] now!"}
+                  {locale === "ja" && "テーマ別韓国料理キュレーション: [エディターセレクション] を今すぐ発見！"}
+                  {locale === "zh" && "主题韩食推荐：立即探索 [编辑精选]！"}
+                  {locale === "es" && "Comida coreana por temas: ¡Explore [Selección] ahora!"}
+                  {locale === "ar" && "اكتشف الأطباق الكورية حسب الموضوع: استكشف [اختيار المحرر] الآن!"}
+                  {locale === "ru" && "Корейская кухня по темам: откройте для себя [Выбор редакции]!"}
+                  {!["ko", "en", "ja", "zh", "es", "ar", "ru"].includes(locale) && "Discover Korean food by theme: Explore [Editor's Curation] now!"}
                 </p>
               </div>
             </div>
@@ -74,7 +74,7 @@ export default function HomePage({ params: { locale } }: Props) {
           </Link>
         </div>
 
-        {/* 2. 한식의 5대 특성 카드 섹션 */}
+        {/* 2. 한식의 철학 카드 섹션 */}
         <SecretCodeCards locale={locale} />
 
         {/* 3. 인기 반찬 8개 섹션 */}

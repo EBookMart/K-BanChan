@@ -4,6 +4,7 @@ const locales = ['ko', 'en', 'ja', 'zh', 'es', 'fr', 'ar', 'ru'];
 const baseUrl = 'https://k-banchan.net';
 
 import { getAllBanchan, getAllFoodGroups, getAllFoodTypes, getCountByFoodGroup, getCountByFoodType } from '@/lib/banchan-v2';
+import { getAllIngredients } from '@/lib/ingredients-v2';
 import type { Locale } from '@/types/banchan-v2';
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
@@ -114,6 +115,30 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
           changeFrequency: 'weekly',
           priority: 0.6,
           alternates: typeAlternates,
+        });
+      });
+    }
+  });
+
+  // 공개된 식재료 개별 페이지 (is_published=TRUE만 포함)
+  const publishedIngredientsKo = getAllIngredients('ko', { publishedOnly: true });
+  publishedIngredientsKo.forEach((ing) => {
+    const ingAlternates: { languages: Record<string, string> } = { languages: {} };
+    const availableLocales = locales.filter((loc) =>
+      getAllIngredients(loc as Locale, { publishedOnly: true }).some((x) => x.slug === ing.slug)
+    );
+    if (availableLocales.length > 0) {
+      availableLocales.forEach((loc) => {
+        ingAlternates.languages[loc] = `${baseUrl}/${loc}/ingredients/${ing.section}/${ing.slug}`;
+      });
+      ingAlternates.languages['x-default'] = `${baseUrl}/${availableLocales[0]}/ingredients/${ing.section}/${ing.slug}`;
+      availableLocales.forEach((loc) => {
+        sitemapEntries.push({
+          url: `${baseUrl}/${loc}/ingredients/${ing.section}/${ing.slug}`,
+          lastModified: new Date(),
+          changeFrequency: 'monthly',
+          priority: 0.6,
+          alternates: ingAlternates,
         });
       });
     }

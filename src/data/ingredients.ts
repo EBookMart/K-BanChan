@@ -192,14 +192,14 @@ export interface EditorialContent {
 export const ingredientsPageContent: EditorialContent = {
   slug: "ingredients",
   title: {
-    ko: "한식의 식재료",
-    en: "Korean Ingredients",
-    ja: "韓国の食材",
-    zh: "韩食食材",
-    es: "Ingredientes Coreanos",
-    fr: "Ingrédients Coréens",
-    ar: "المكونات الكورية",
-    ru: "Корейские ингредиенты"
+    ko: "한식의 식재료와 기본 조리법",
+    en: "Korean Ingredients & Basic Cooking Methods",
+    ja: "韓国料理の食材と基本調理法",
+    zh: "韩食的食材与基本烹饪法",
+    es: "Ingredientes y Métodos Básicos de Cocina Coreana",
+    fr: "Ingrédients et Méthodes de Base de la Cuisine Coréenne",
+    ar: "المكونات الكورية وطرق الطهي الأساسية",
+    ru: "Корейские ингредиенты и базовые способы приготовления"
   },
   excerpt: {
     ko: "산과 바다, 들과 발효의 시간이 한 상의 균형을 완성합니다. 한식의 식재료를 채소와 산나물, 해산물과 해조류, 육류와 가금류, 두류와 곡물, 발효와 보존 식재료로 나누어 한국 음식의 구조와 철학을 살펴봅니다.",

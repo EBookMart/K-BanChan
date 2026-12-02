@@ -115,18 +115,18 @@
     "editor_pick": "编辑推荐"
   },
   "hero": {
-    "title": "THE 5 CORE CHARACTERISTICS OF KOREAN CUISINE",
-    "subtitle": "探索韩国料理的五大特性",
+    "title": "KOREAN FOOD PHILOSOPHY",
+    "subtitle": "探索韩国料理的特性",
     "cta_banchan": "View Banchan Archive",
-    "cta_articles": "阅读五大特性",
+    "cta_articles": "韩食的哲学",
     "logo_alt": "K-BanChan - 优质韩食指南"
   },
   "nav": {
     "banchan": "Banchan Archive",
     "banchan_guide": "理解伴餐",
-    "articles": "韩食的五大特性",
+    "articles": "韩食的哲学",
     "hot": "编辑精选",
-    "ingredients": "韩食食材",
+    "ingredients": "韩食的食材与基本烹饪法",
     "experience": "韩食体验",
     "story": "韩食 故事与起源",
     "previous": "上一页",
@@ -194,8 +194,8 @@
     "current_element": "当前元素"
   },
   "articles": {
-    "title": "韩国料理的五大特性",
-    "subtitle": "通过五方色的方位与哲学领略韩国料理的五大特性",
+    "title": "韩食的哲学",
+    "subtitle": "通过五方色的方位与哲学领略韩国料理的特性",
     "index_title": "韩国料理的哲学与自然背景",
     "index_subtitle": "",
     "read_more": "阅读更多",

@@ -102,18 +102,18 @@
     "editor_pick": "おすすめ"
   },
   "hero": {
-    "title": "THE 5 CORE CHARACTERISTICS OF KOREAN CUISINE",
-    "subtitle": "韓国料理の5つの固有特性を発見してください",
+    "title": "韓国料理の哲学",
+    "subtitle": "韓国料理の固有特性を発見してください",
     "cta_banchan": "バンチャン アーカイブを見る",
-    "cta_articles": "5大特性を読む",
+    "cta_articles": "韓国料理の哲学",
     "logo_alt": "K-BanChan - プレミアム韓国料理ガイド"
   },
   "nav": {
     "banchan": "バンチャン アーカイブ",
     "banchan_guide": "おかずの理解",
-    "articles": "韓食の5大特性",
+    "articles": "韓国料理の哲学",
     "hot": "エディターセレクション",
-    "ingredients": "韓国の食材",
+    "ingredients": "韓国料理の食材と基本調理法",
     "experience": "韓国料理体験",
     "story": "韓国料理の裏話と歴史",
     "previous": "前へ",
@@ -181,8 +181,8 @@
     "current_element": "現在の元素"
   },
   "articles": {
-    "title": "韓国料理の5大特性",
-    "subtitle": "五方色の方位と哲学で出会う韓国料理의 5大特性",
+    "title": "韓国料理の哲学",
+    "subtitle": "五方色の方位と哲学で出会う韓国料理の哲学",
     "index_title": "韓国料理の哲学と自然的背景",
     "index_subtitle": "",
     "read_more": "詳細を読む",

@@ -68,7 +68,7 @@ export default function HeroSection() {
             <ArrowRight className="w-4 h-4" />
           </Link>
 
-          {/* 5대 특성 읽기 */}
+          {/* 한식의 철학 읽기 */}
           <Link
             href="/articles"
             className="flex items-center justify-center gap-2 w-full sm:w-auto px-8 py-3.5 rounded-full bg-slate-900 border border-slate-800 hover:bg-slate-850 hover:border-slate-700 text-slate-200 font-semibold transform hover:-translate-y-0.5 transition-all text-sm md:text-base"

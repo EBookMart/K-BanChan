@@ -1,6 +1,7 @@
 import React from "react";
 import { notFound } from "next/navigation";
-import Link from "next/link";
+import { Link } from "@/i18n/routing";
+import { toInternalPath } from "@/lib/locale-url";
 import { getTranslations } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import { getAllBanchan, getBanchanBySlug, getFoodTypeLabel, getFoodGroupLabel, getImageUrl, getRelatedBanchan } from "@/lib/banchan-v2";
@@ -13,6 +14,7 @@ import { ArrowLeft, BookOpen, Lightbulb, ListPlus } from "lucide-react";
 import { getAIImage } from "@/data/ai-images";
 import BanchanDetailHero from "@/components/banchan/BanchanDetailHero";
 import SimpleMarkdown from "@/components/SimpleMarkdown";
+import LinkedInlineText from "@/components/LinkedInlineText";
 import backRefsData from "../../../../../data/generated/back_references.json";
 
 function getPremiumBanchanImage(slug: string, locale: string) {
@@ -141,7 +143,7 @@ export default async function BanchanDetailPage({ params: { locale, slug } }: Pr
         <div className="container mx-auto px-4 max-w-5xl relative z-10">
           {/* 상단 뒤로가기 버튼 */}
           <Link
-            href={`/${locale}/banchan`}
+            href="/banchan"
             className="inline-flex items-center gap-2 text-sm text-slate-400 hover:text-amber-400 mb-8 transition-colors group"
           >
             <ArrowLeft className="w-4 h-4 transform group-hover:-translate-x-1 transition-transform" />
@@ -183,7 +185,14 @@ export default async function BanchanDetailPage({ params: { locale, slug } }: Pr
                 <div className="p-5 pt-0 border-t border-slate-800/50 mt-2">
                   <ul className="text-sm text-slate-300 leading-relaxed font-medium pt-2 space-y-2 list-disc list-inside">
                     {banchan.ingredients && banchan.ingredients.length > 0 ? (
-                      banchan.ingredients.map((ing, idx) => <li key={idx}>{ing}</li>)
+                      banchan.ingredients.map((ing, idx) => (
+                        <li key={idx}>
+                          <LinkedInlineText
+                            text={ing}
+                            linkClassName="text-amber-300 hover:text-amber-200 underline decoration-amber-500/50 underline-offset-4 font-semibold"
+                          />
+                        </li>
+                      ))
                     ) : (
                       <p className="text-slate-400 text-sm">재료 정보가 없습니다.</p>
                     )}
@@ -324,7 +333,7 @@ export default async function BanchanDetailPage({ params: { locale, slug } }: Pr
                         .filter(ref => ref.url.startsWith(`/${locale}/`))
                         .map((ref: { title: string; url: string; type: string }, idx: number) => (
                         <li key={idx}>
-                          <Link href={ref.url} className="text-emerald-400 hover:underline">
+                          <Link href={toInternalPath(ref.url)} className="text-emerald-400 hover:underline">
                             {ref.title}
                           </Link>
                         </li>

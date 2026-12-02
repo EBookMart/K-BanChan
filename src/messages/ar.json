@@ -115,18 +115,18 @@
     "editor_pick": "اختيار المحرر"
   },
   "hero": {
-    "title": "THE 5 CORE CHARACTERISTICS OF KOREAN CUISINE",
-    "subtitle": "اكتشف الخصائص الخمس للمطبخ الكوري",
+    "title": "KOREAN FOOD PHILOSOPHY",
+    "subtitle": "اكتشف خصائص المطبخ الكوري",
     "cta_banchan": "View Banchan Archive",
-    "cta_articles": "قراءة الخصائص الخمسة",
+    "cta_articles": "فلسفة الطعام الكوري",
     "logo_alt": "K-BanChan - دليل الطعام الكوري الممتاز"
   },
   "nav": {
     "banchan": "Banchan Archive",
     "banchan_guide": "فهم البانتشان",
-    "articles": "الخصائص الخمس",
+    "articles": "فلسفة الطعام الكوري",
     "hot": "مجموعات مختارة",
-    "ingredients": "المكونات الكورية",
+    "ingredients": "المكونات الكورية وطرق الطهي الأساسية",
     "experience": "تجربة الطعام الكوري",
     "story": "قصص وأسرار المطبخ الكوري",
     "previous": "السابق",
@@ -194,8 +194,8 @@
     "current_element": "العنصر الحالي"
   },
   "articles": {
-    "title": "الخصائص الخمس للطعام الكوري",
-    "subtitle": "اكتشف الخصائص الخمس للمطبخ الكوري من خلال فلسفة أوبانغ سيك",
+    "title": "فلسفة الطعام الكوري",
+    "subtitle": "اكتشف خصائص المطبخ الكوري من خلال فلسفة أوبانغساك",
     "index_title": "الفلسفة والأصول الطبيعية للمطبخ الكوري",
     "index_subtitle": "",
     "read_more": "اقرأ المزيد",

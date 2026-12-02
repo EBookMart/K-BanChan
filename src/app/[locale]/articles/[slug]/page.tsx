@@ -9,6 +9,8 @@ import Footer from "@/components/Footer";
 import BanchanCard from "@/components/BanchanCard";
 import MonetizationCTA from "@/components/MonetizationCTA";
 import { Link } from "@/i18n/routing";
+import { toInternalPath } from "@/lib/locale-url";
+import LinkedInlineText from "@/components/LinkedInlineText";
 import { ShoppingCart } from "lucide-react";
 import { getAIImage, AIImageKey } from "@/data/ai-images";
 import { generateArticleSchema, generatePhilosophyConcept } from "@/lib/schema/articles";
@@ -16,24 +18,6 @@ import type { Locale } from "@/types/banchan-v2";
 import conceptsData from "../../../../../data/generated/philosophy_concepts";
 import linkedArticlesContent from "../../../../../data/generated/articles_linked.json";
 import backRefsData from "../../../../../data/generated/back_references.json";
-
-const parseLinkedText = (text: string) => {
-  const parts = [];
-  const regex = /\[(.*?)\]\((.*?)\)/g;
-  let lastIdx = 0;
-  let match;
-  while ((match = regex.exec(text)) !== null) {
-    parts.push(<span key={lastIdx}>{text.substring(lastIdx, match.index)}</span>);
-    parts.push(
-      <Link key={match.index} href={match[2]} className="text-emerald-400 hover:underline font-semibold decoration-emerald-500/50 underline-offset-4">
-        {match[1]}
-      </Link>
-    );
-    lastIdx = match.index + match[0].length;
-  }
-  parts.push(<span key={lastIdx}>{text.substring(lastIdx)}</span>);
-  return parts;
-};
 
 const getArticleImageKey = (slug: string): AIImageKey | null => {
   if (slug === "yaksik-dongwon") return "yaksikDongwon";
@@ -270,7 +254,7 @@ export default async function ArticleDetailPage({ params: { locale, slug } }: Pr
                 .split('\n')
                 .filter((p: string) => p.trim() !== '')
                 .map((paragraph: string, index: number) => (
-                  <p key={index}>{parseLinkedText(paragraph.trim())}</p>
+                  <p key={index}><LinkedInlineText text={paragraph.trim()} /></p>
               ))}
             </article>
           ) : (
@@ -296,7 +280,7 @@ export default async function ArticleDetailPage({ params: { locale, slug } }: Pr
                   .filter(ref => ref.url.startsWith(`/${locale}/`))
                   .map((ref: { title: string; url: string; type: string }, idx: number) => (
                   <li key={idx} className="bg-slate-800/50 rounded-lg px-4 py-3 border border-slate-700/50 hover:bg-slate-700/50 transition-colors">
-                    <Link href={ref.url} className="text-emerald-400 hover:text-emerald-300 font-medium">
+                    <Link href={toInternalPath(ref.url)} className="text-emerald-400 hover:text-emerald-300 font-medium">
                       {ref.title}
                     </Link>
                   </li>

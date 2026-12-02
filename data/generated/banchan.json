@@ -34,6 +34,9 @@
     "translations": {
       "ko": {
         "name": "계란말이",
+        "alt_names": [
+          "달걀말이"
+        ],
         "description": "명란이나 치즈를 넣은 변형 레시피가 인기임. 단백질 보충을 위한 대표 반찬.",
         "ingredients": [
           "계란 4알, 대파 1/4대",

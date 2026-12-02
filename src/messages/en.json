@@ -118,18 +118,18 @@
     "editor_pick": "Editor's Picks"
   },
   "hero": {
-    "title": "THE 5 CORE CHARACTERISTICS OF KOREAN CUISINE",
-    "subtitle": "Discover the 5 Core Characteristics of Korean Cuisine",
+    "title": "KOREAN FOOD PHILOSOPHY",
+    "subtitle": "Discover Korean Food Philosophy",
     "cta_banchan": "View Banchan Archive",
-    "cta_articles": "Read 5 Characteristics",
-    "logo_alt": "K-BanChan - The 5 Characteristics of Korean Cuisine"
+    "cta_articles": "Korean Food Philosophy",
+    "logo_alt": "K-BanChan - Korean Food Philosophy"
   },
   "nav": {
     "banchan": "Banchan Archive",
     "banchan_guide": "Understanding Banchan",
-    "articles": "Philosophy",
+    "articles": "Korean Food Philosophy",
     "hot": "Editor's Collections",
-    "ingredients": "Korean Ingredients",
+    "ingredients": "Korean Ingredients & Basic Cooking Methods",
     "experience": "K-Food Experience",
     "story": "Korean Food Chronicles",
     "previous": "Previous",
@@ -197,8 +197,8 @@
     "current_element": "Current Element"
   },
   "articles": {
-    "title": "The Philosophy of K-Food",
-    "subtitle": "Discover the five characteristics of Korean food through Obangsaek philosophy",
+    "title": "Korean Food Philosophy",
+    "subtitle": "Discover Korean food philosophy through Obangsaek",
     "index_title": "Philosophy & Natural Origins of Korean Cuisine",
     "index_subtitle": "",
     "read_more": "Read More",

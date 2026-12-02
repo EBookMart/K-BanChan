@@ -60,7 +60,7 @@ export function generatePhilosophyTermSet(articles: Article[], locale: Locale) {
     "@type": "DefinedTermSet",
     "@id": "https://k-banchan.net/#philosophy",
     "name": locale === 'ko' ? "한식 미학·철학 개념" : "Korean Food Philosophy Concepts",
-    "description": locale === 'ko' ? "한식을 관통하는 5대 철학 체계" : "The 5 core philosophical systems of Korean cuisine",
+    "description": locale === 'ko' ? "한식을 관통하는 철학 체계" : "The core philosophical systems of Korean cuisine",
     "inLanguage": locale,
     "url": `https://k-banchan.net/${locale}/articles`,
     "hasDefinedTerm": articles.map(art => generatePhilosophyConcept(art.slug, art, locale))

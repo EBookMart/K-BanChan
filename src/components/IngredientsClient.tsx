@@ -39,7 +39,7 @@ export default function IngredientsClient({ locale, translations, banchans }: Pr
 
   return (
     <div className="w-full space-y-12">
-      {/* 5대 카테고리 탭 리스트 */}
+      {/* 핵심 카테고리 탭 리스트 */}
       <div className="flex flex-wrap justify-center gap-3 border-b border-slate-800 pb-6">
         {ingredientCategories.map((cat) => {
           const IconComponent = categoryIcons[cat.id] || Leaf;
@@ -98,7 +98,7 @@ export default function IngredientsClient({ locale, translations, banchans }: Pr
               return (
                 <Link
                   key={banchan.id}
-                  href={`/${locale}/banchan/${banchan.slug}`}
+                  href={`/banchan/${banchan.slug}`}
                 className="group relative flex flex-col justify-between bg-slate-900/35 border border-slate-800/70 rounded-2xl p-6 hover:border-emerald-500/50 hover:bg-slate-900/60 transition-all duration-300 transform hover:-translate-y-1 shadow-md hover:shadow-emerald-950/20 cursor-pointer"
               >
                 <div>

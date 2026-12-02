@@ -121,18 +121,18 @@
     "editor_pick": "추천 반찬"
   },
   "hero": {
-    "title": "THE 5 CORE CHARACTERISTICS OF KOREAN CUISINE",
-    "subtitle": "한식의 5가지 고유 특성을 발견하세요",
+    "title": "한식의 철학",
+    "subtitle": "한식의 고유 특성을 발견하세요",
     "cta_banchan": "반찬 아카이브 보기",
-    "cta_articles": "5대 특성 읽기",
+    "cta_articles": "한식의 철학",
     "logo_alt": "K-BanChan - 프리미엄 한식 가이드"
   },
   "nav": {
     "banchan": "반찬 아카이브",
     "banchan_guide": "반찬의 이해",
-    "articles": "한식의 5대 특성",
+    "articles": "한식의 철학",
     "hot": "에디터 큐레이션",
-    "ingredients": "한식의 식재료",
+    "ingredients": "한식의 식재료와 기본 조리법",
     "experience": "한식 체험",
     "story": "스토리 한식",
     "previous": "이전 창",
@@ -203,8 +203,8 @@
     "current_element": "현재 원소"
   },
   "articles": {
-    "title": "한식의 5대 특성",
-    "subtitle": "오방색 방위와 철학으로 만나는 한식의 5대 특성",
+    "title": "한식의 철학",
+    "subtitle": "오방색 방위와 철학으로 만나는 한식의 철학",
     "index_title": "한식의 철학과 자연적 배경",
     "index_subtitle": "",
     "read_more": "자세히 읽기",

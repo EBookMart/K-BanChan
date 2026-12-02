@@ -8,11 +8,13 @@ interface RecipeSchemaParams {
 }
 
 export function getRecipeSchema({ banchan, locale }: RecipeSchemaParams): Recipe {
-  // 1. Ingredients
-  // Assuming ingredients is an array of objects or strings, based on the recent prompt it might just be an array of strings
-  const recipeIngredient = banchan.ingredients ? 
-    // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    (typeof banchan.ingredients[0] === 'string' ? banchan.ingredients : banchan.ingredients.map((ing: any) => ing.name)) 
+  // 1. Ingredients (strip derived markdown links for clean Schema.org plain text)
+  const stripMdLinks = (s: string) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1");
+  const recipeIngredient = banchan.ingredients
+    ? typeof banchan.ingredients[0] === "string"
+      ? banchan.ingredients.map((ing) => stripMdLinks(ing))
+      : // eslint-disable-next-line @typescript-eslint/no-explicit-any
+        banchan.ingredients.map((ing: any) => stripMdLinks(String(ing.name || "")))
     : undefined;
   
   // 2. Nutrition and Diet
