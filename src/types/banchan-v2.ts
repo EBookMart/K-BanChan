@@ -63,10 +63,12 @@ export interface Banchan {
   meal_role?: string;
   image_file: string;
   image_url: string;
+  has_image?: boolean;
   image_source?: string;
   image_credit?: string;
   image_license?: string;
   rank?: number;
+  refs?: string[];
   is_published?: boolean;
   published_date?: string;
   modified_date?: string;

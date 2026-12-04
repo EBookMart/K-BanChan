@@ -4,13 +4,23 @@ import { Link } from "@/i18n/routing";
 import { toInternalPath } from "@/lib/locale-url";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
-import { getAllBanchan, getBanchanBySlug, getFoodTypeLabel, getFoodGroupLabel, getVerifiedImageUrl, getRelatedBanchan } from "@/lib/banchan-v2";
+import {
+  getAllBanchan,
+  getBanchanBySlug,
+  getFoodTypeLabel,
+  getFoodGroupLabel,
+  getVerifiedImageUrl,
+  getRelatedBanchan,
+  getBanchanMetaDescription,
+  formatStepDuration,
+} from "@/lib/banchan-v2";
 import type { Locale } from "@/types/banchan-v2";
 import { getRecipeSchema } from "@/lib/schema/recipe";
 import { SITE_URL } from "@/lib/site";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import BanchanCard from "@/components/BanchanCard";
+import ReferencesBlock from "@/components/basic-cooking/ReferencesBlock";
 import { ArrowLeft, BookOpen, Lightbulb, ListPlus } from "lucide-react";
 import BanchanDetailHero from "@/components/banchan/BanchanDetailHero";
 import SimpleMarkdown from "@/components/SimpleMarkdown";
@@ -43,13 +53,12 @@ export async function generateMetadata({ params: { locale, slug } }: Props) {
 
   const name = banchan.name;
   const rankText = locale === "ko" ? `${banchan.rank || 0}위` : `Rank #${banchan.rank || 0}`;
-  const bodySummary = banchan.summary || banchan.description;
   
   const title = `${name} (${rankText}) | K-BanChan Recipe`;
   const mainIng = banchan.ingredients && banchan.ingredients.length > 0 ? banchan.ingredients[0] : "Various ingredients";
-  const description = bodySummary
-    ? `${name} — ${bodySummary}`
-    : `${name} recipe & detailed information. Ingredients: ${mainIng}.`;
+  const description =
+    getBanchanMetaDescription(banchan) ||
+    `${name} recipe & detailed information. Ingredients: ${mainIng}.`;
 
   const verifiedImage = getVerifiedImageUrl(banchan);
   const ogImageUrl = verifiedImage || "/logos/logo-kbanchan-final.png";
@@ -232,7 +241,11 @@ export default async function BanchanDetailPage({ params: { locale, slug } }: Pr
                         <li key={idx} className="pl-2">
                           {step.name && <span className="font-bold text-emerald-400 mr-2">[{step.name}]</span>}
                           <span>{step.text}</span>
-                          {step.duration && <span className="text-xs text-slate-500 ml-2">({step.duration.replace('PT', '').replace('S', '초')})</span>}
+                          {step.duration && (
+                            <span className="text-xs text-slate-500 ml-2">
+                              ({formatStepDuration(step.duration)})
+                            </span>
+                          )}
                         </li>
                       ))
                     ) : (
@@ -329,6 +342,13 @@ export default async function BanchanDetailPage({ params: { locale, slug } }: Pr
             </div>
           </div>
 
+
+          {/* 참고문헌 블록 (기본 조리법 페이지와 동일한 컴포넌트·출처표기 형식) */}
+          {banchan.refs && banchan.refs.length > 0 && (
+            <div className="mb-12">
+              <ReferencesBlock locale={locale} refIds={banchan.refs} />
+            </div>
+          )}
 
           {/* 하단: 관련 반찬 추천 3선 */}
           <div className="border-t border-slate-900 pt-12">

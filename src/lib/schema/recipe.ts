@@ -1,5 +1,11 @@
 import { Recipe, HowToStep, RestrictedDiet, DefinedTerm } from "schema-dts";
-import { LocalizedBanchan, getFoodTypeLabel, getVerifiedImageUrl } from "../banchan-v2";
+import {
+  LocalizedBanchan,
+  getFoodTypeLabel,
+  getVerifiedImageUrl,
+  getBanchanMetaDescription,
+} from "../banchan-v2";
+import { buildCitationSchemas } from "@/lib/references";
 import { SITE_URL } from "@/lib/site";
 import type { Locale } from "@/types/banchan-v2";
 
@@ -11,12 +17,13 @@ interface RecipeSchemaParams {
 export function getRecipeSchema({ banchan, locale }: RecipeSchemaParams): Recipe {
   // 1. Ingredients (strip derived markdown links for clean Schema.org plain text)
   const stripMdLinks = (s: string) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1");
-  const recipeIngredient = banchan.ingredients
-    ? typeof banchan.ingredients[0] === "string"
-      ? banchan.ingredients.map((ing) => stripMdLinks(ing))
-      : // eslint-disable-next-line @typescript-eslint/no-explicit-any
-        banchan.ingredients.map((ing: any) => stripMdLinks(String(ing.name || "")))
-    : undefined;
+  const recipeIngredient =
+    banchan.ingredients && banchan.ingredients.length > 0
+      ? typeof banchan.ingredients[0] === "string"
+        ? banchan.ingredients.map((ing) => stripMdLinks(ing))
+        : // eslint-disable-next-line @typescript-eslint/no-explicit-any
+          banchan.ingredients.map((ing: any) => stripMdLinks(String(ing.name || "")))
+      : undefined;
   
   // 2. Nutrition and Diet
   let suitableForDiet: RestrictedDiet[] | undefined = undefined;
@@ -51,15 +58,18 @@ export function getRecipeSchema({ banchan, locale }: RecipeSchemaParams): Recipe
     });
   }
 
+  const categoryLabel = banchan.food_type ? getFoodTypeLabel(banchan.food_type, locale) : "";
   const recipe: Recipe = {
     "@type": "Recipe",
     "@id": `${SITE_URL}/${locale}/banchan/${banchan.slug}#recipe`,
     name: banchan.name,
-    recipeCategory: getFoodTypeLabel(banchan.food_type, locale),
+    ...(categoryLabel ? { recipeCategory: categoryLabel } : {}),
     recipeCuisine: "Korean",
-    recipeIngredient: recipeIngredient as string[],
-    suitableForDiet,
-    recipeInstructions,
+    ...(recipeIngredient && recipeIngredient.length > 0
+      ? { recipeIngredient: recipeIngredient as string[] }
+      : {}),
+    ...(suitableForDiet ? { suitableForDiet } : {}),
+    ...(recipeInstructions ? { recipeInstructions } : {}),
   };
 
   const verifiedImage = getVerifiedImageUrl(banchan);
@@ -67,9 +77,13 @@ export function getRecipeSchema({ banchan, locale }: RecipeSchemaParams): Recipe
     recipe.image = [`${SITE_URL}${verifiedImage}`];
   }
   
-  const recipeDesc = banchan.description || banchan.summary;
+  const recipeDesc = getBanchanMetaDescription(banchan);
   if (recipeDesc) {
     recipe.description = recipeDesc;
+  }
+
+  if (banchan.keywords && banchan.keywords.length > 0) {
+    recipe.keywords = banchan.keywords.join(", ");
   }
 
   if (banchan.modified_date) {
@@ -78,6 +92,14 @@ export function getRecipeSchema({ banchan, locale }: RecipeSchemaParams): Recipe
 
   if (banchan.total_time) recipe.totalTime = banchan.total_time;
   if (banchan.yield_description) recipe.recipeYield = banchan.yield_description;
+
+  if (banchan.refs && banchan.refs.length > 0) {
+    const citations = buildCitationSchemas(banchan.refs);
+    if (citations.length > 0) {
+      // eslint-disable-next-line @typescript-eslint/no-explicit-any
+      (recipe as any).citation = citations;
+    }
+  }
 
   return recipe;
 }
