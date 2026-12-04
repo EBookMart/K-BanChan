@@ -145,17 +145,14 @@ export function getAllFoodTypes(): FoodType[] {
   return foodTypes;
 }
 
-// 실제로 public/images/banchan/ 아래에 존재하는 이미지 파일 목록
-const EXISTING_BANCHAN_IMAGES = new Set<string>(["banchan-01.webp"]);
-
-export function getVerifiedImageUrl(item: Pick<Banchan, 'image_file'>): string | null {
-  if (item.image_file && EXISTING_BANCHAN_IMAGES.has(item.image_file)) {
+export function getVerifiedImageUrl(item: Pick<Banchan, 'image_file' | 'has_image'>): string | null {
+  if (item.has_image && item.image_file) {
     return `/images/banchan/${item.image_file}`;
   }
   return null;
 }
 
-export function getImageUrl(item: Pick<Banchan, 'image_file'>): string {
+export function getImageUrl(item: Pick<Banchan, 'image_file' | 'has_image'>): string {
   return getVerifiedImageUrl(item) || "";
 }
 

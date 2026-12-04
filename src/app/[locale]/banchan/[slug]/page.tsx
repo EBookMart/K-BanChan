@@ -11,6 +11,7 @@ import { SITE_URL } from "@/lib/site";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import BanchanCard from "@/components/BanchanCard";
+import ReferencesBlock from "@/components/basic-cooking/ReferencesBlock";
 import { ArrowLeft, BookOpen, Lightbulb, ListPlus } from "lucide-react";
 import BanchanDetailHero from "@/components/banchan/BanchanDetailHero";
 import SimpleMarkdown from "@/components/SimpleMarkdown";
@@ -329,6 +330,13 @@ export default async function BanchanDetailPage({ params: { locale, slug } }: Pr
             </div>
           </div>
 
+
+          {/* 참고문헌 블록 (기본 조리법 페이지와 동일한 컴포넌트·출처표기 형식) */}
+          {banchan.refs && banchan.refs.length > 0 && (
+            <div className="mb-12">
+              <ReferencesBlock locale={locale} refIds={banchan.refs} />
+            </div>
+          )}
 
           {/* 하단: 관련 반찬 추천 3선 */}
           <div className="border-t border-slate-900 pt-12">

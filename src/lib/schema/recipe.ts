@@ -1,5 +1,6 @@
 import { Recipe, HowToStep, RestrictedDiet, DefinedTerm } from "schema-dts";
 import { LocalizedBanchan, getFoodTypeLabel, getVerifiedImageUrl } from "../banchan-v2";
+import { buildCitationSchemas } from "@/lib/references";
 import { SITE_URL } from "@/lib/site";
 import type { Locale } from "@/types/banchan-v2";
 
@@ -78,6 +79,14 @@ export function getRecipeSchema({ banchan, locale }: RecipeSchemaParams): Recipe
 
   if (banchan.total_time) recipe.totalTime = banchan.total_time;
   if (banchan.yield_description) recipe.recipeYield = banchan.yield_description;
+
+  if (banchan.refs && banchan.refs.length > 0) {
+    const citations = buildCitationSchemas(banchan.refs);
+    if (citations.length > 0) {
+      // eslint-disable-next-line @typescript-eslint/no-explicit-any
+      (recipe as any).citation = citations;
+    }
+  }
 
   return recipe;
 }

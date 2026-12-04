@@ -72,11 +72,34 @@ function validate() {
   const seenSlugs = new Set<string>();
   const seenUkscCodes = new Set<string>();
 
+  // references.xlsx의 유효한 KBC 식별기호 목록 로드
+  const refsXlsxPath = path.join(process.cwd(), 'data/source/references.xlsx');
+  const validKbcIds = new Set<string>();
+  if (fs.existsSync(refsXlsxPath)) {
+    const refsWb = xlsx.readFile(refsXlsxPath);
+    const firstRows = xlsx.utils.sheet_to_json(refsWb.Sheets[refsWb.SheetNames[0]], { defval: '' }) as any[];
+    firstRows.forEach((rr) => {
+      const code = String(rr['식별기호'] || '').trim();
+      if (code) validKbcIds.add(code);
+    });
+  }
+
   metaSheet.forEach((row, i) => {
     const r = i + 2;
     const id = row.id || `Unknown(Row ${r})`;
     const isPub = String(row.is_published).toUpperCase() === 'TRUE';
     const koRow = koSheet.find(k => k.id === id);
+
+    // refs(KBC 식별기호) 무결성 검증 (공개·비공개 공통)
+    const refCodes = String(row.refs || '')
+      .split(';')
+      .map((s: string) => s.trim())
+      .filter(Boolean);
+    const badRefs = refCodes.filter((code: string) => !validKbcIds.has(code));
+    if (badRefs.length > 0) {
+      console.error(`[오류] _meta 시트 ${r}행, id=${id}: [refs] references.xlsx에 없는 KBC ID -> ${badRefs.join(', ')}`);
+      errors++;
+    }
 
     const status = getPublishStatus(row, koRow, foodTypes, cookingMethods, seenSlugs, seenUkscCodes, true);
 

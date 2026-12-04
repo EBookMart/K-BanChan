@@ -15,6 +15,7 @@
     "data:report": "ts-node data/scripts/report.ts",
     "data:format": "ts-node data/scripts/format-excel.ts",
     "data:template": "ts-node data/scripts/template-banchan.ts",
+    "content:import": "ts-node data/scripts/import-banchan-packet.ts",
     "content:translate": "ts-node data/scripts/translate-content.ts",
     "content:build": "ts-node data/scripts/build-content.ts",
     "content:link": "ts-node data/scripts/link-content.ts",

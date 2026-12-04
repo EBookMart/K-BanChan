@@ -153,10 +153,44 @@ const outAttributes = attributesSheet.map(row => {
   };
 });
 
+// references.xlsx에서 유효한 KBC 식별기호 목록 로드 (refs 무결성 검사용)
+function loadValidKbcIds(): Set<string> {
+  const refsPath = path.join(process.cwd(), 'data/source/references.xlsx');
+  if (!fs.existsSync(refsPath)) {
+    throw new Error(`[오류] references.xlsx 파일을 찾을 수 없습니다: ${refsPath}`);
+  }
+  const refsWb = xlsx.readFile(refsPath);
+  const firstSheet = refsWb.Sheets[refsWb.SheetNames[0]];
+  const rows = xlsx.utils.sheet_to_json(firstSheet, { defval: '' }) as any[];
+  const set = new Set<string>();
+  for (const r of rows) {
+    const code = String(r['식별기호'] || '').trim();
+    if (code) set.add(code);
+  }
+  return set;
+}
+
+const validKbcIds = loadValidKbcIds();
+const BANCHAN_IMG_DIR = path.join(process.cwd(), 'public/images/banchan');
+
 // Transform banchan
 const hashStore = loadContentHashStore();
 const outBanchan = metaSheet.map((row: any) => {
   const id = row.id;
+  const refs = String(row.refs || '')
+    .split(';')
+    .map((s: string) => s.trim())
+    .filter(Boolean);
+  const invalidRefs = refs.filter((code: string) => !validKbcIds.has(code));
+  if (invalidRefs.length > 0) {
+    throw new Error(
+      `[오류] banchan.xlsx (${id} / ${row.slug}): references.xlsx에 없는 KBC 식별기호 발견 -> ${invalidRefs.join(', ')}`
+    );
+  }
+
+  const imageFile = row.image_file ? String(row.image_file).trim() : '';
+  const hasImage = Boolean(imageFile && fs.existsSync(path.join(BANCHAN_IMG_DIR, imageFile)));
+
   const item: any = {
     id,
     slug: row.slug ? String(row.slug).trim() : '',
@@ -171,12 +205,14 @@ const outBanchan = metaSheet.map((row: any) => {
     storage_principle: row.storage_principle,
     serving_style: row.serving_style,
     meal_role: row.meal_role,
-    image_file: row.image_file ? String(row.image_file).trim() : '',
-    image_url: row.image_file ? `/images/banchan/${String(row.image_file).trim()}` : '',
+    image_file: imageFile,
+    image_url: imageFile ? `/images/banchan/${imageFile}` : '',
+    has_image: hasImage,
     image_source: row.image_source ? String(row.image_source).trim() : '',
     image_credit: row.image_credit ? String(row.image_credit).trim() : '',
     image_license: row.image_license ? String(row.image_license).trim() : '',
     rank: row.rank ? Number(row.rank) : undefined,
+    refs,
     is_published: parseBool(row.is_published),
     published_date: row.published_date,
     modified_date: row.modified_date,
@@ -215,8 +251,12 @@ const outBanchan = metaSheet.map((row: any) => {
         const steps = splitLines(lRow.instructions);
         trans.instructions = steps.map(s => {
           const parts = s.split('::').map(x => x.trim());
-          if (parts.length === 3) return { name: parts[0], text: parts[1], duration: `PT${parts[2]}S` };
-          if (parts.length === 2) return { name: parts[0], text: parts[1] };
+          if (parts.length >= 3 && parts[2] && /^\d+$/.test(parts[2])) {
+            return { name: parts[0], text: parts[1], duration: `PT${parts[2]}S` };
+          }
+          if (parts.length >= 2 && parts[1]) {
+            return { name: parts[0], text: parts[1] };
+          }
           return { text: parts[0] };
         });
       }
@@ -226,7 +266,7 @@ const outBanchan = metaSheet.map((row: any) => {
 
       item.translations[lang] = trans;
 
-      if (trans.name && trans.description && (trans.ingredients && trans.ingredients.length > 0) && (trans.instructions && trans.instructions.length > 0)) {
+      if (trans.name && (trans.description || trans.summary) && (trans.ingredients && trans.ingredients.length > 0) && (trans.instructions && trans.instructions.length > 0)) {
         availableLocales.push(lang);
       }
     }
@@ -258,6 +298,7 @@ const outBanchan = metaSheet.map((row: any) => {
     is_halal_possible: item.is_halal_possible,
     is_gluten_free: item.is_gluten_free,
     is_published: item.is_published,
+    ...(refs.length > 0 ? { refs } : {}),
     translations: item.translations,
   };
   const { modifiedDate } = resolveModifiedDate({
@@ -345,10 +386,12 @@ export interface Banchan {
   meal_role?: string;
   image_file: string;
   image_url: string;
+  has_image?: boolean;
   image_source?: string;
   image_credit?: string;
   image_license?: string;
   rank?: number;
+  refs?: string[];
   is_published?: boolean;
   published_date?: string;
   modified_date?: string;
