@@ -15,7 +15,7 @@ const BASE_URL = "https://k-banchan.net";
  * 공개 승인 후 is_published=TRUE 전환 시 공개 날짜(YYYY-MM-DD)를 설정합니다.
  * 미공개(is_published=FALSE) 상태에서는 Article의 datePublished/dateModified/author를 비워 둡니다.
  */
-export const BASIC_COOKING_PUBLISHED_DATE = "";
+export const BASIC_COOKING_PUBLISHED_DATE = "2026-12-05";
 
 const CUTTING_TERM_SET_NAMES: Record<Locale, string> = {
   ko: "한식 썰기 용어",
