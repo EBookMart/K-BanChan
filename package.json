@@ -20,6 +20,7 @@
     "content:build": "ts-node data/scripts/build-content.ts",
     "content:link": "ts-node data/scripts/link-content.ts",
     "content:report": "ts-node data/scripts/report.ts",
+    "content:status": "ts-node data/scripts/report.ts",
     "report": "ts-node data/scripts/report.ts"
   },
   "dependencies": {

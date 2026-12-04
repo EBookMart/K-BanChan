@@ -5,34 +5,42 @@
     "type_name": "국",
     "translations": {
       "ko": {
+        "label": "국",
         "criteria": "국물의 비중이 크고 일상 반상에서 밥에 곁들이는 비교적 묽은 음식. 맑은국, 토장국, 냉국 등을 포함한다.",
         "examples": "미역국, 콩나물국, 아욱국, 오이냉국"
       },
       "en": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ja": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "zh": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "es": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ar": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ru": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "fr": {
+        "label": "",
         "criteria": "",
         "examples": ""
       }
@@ -44,34 +52,42 @@
     "type_name": "탕·곰탕",
     "translations": {
       "ko": {
+        "label": "탕·곰탕",
         "criteria": "육류·어패류·뼈·내장 등을 충분히 끓여 맛을 우려낸 음식. 관습적 명칭을 우선하되 장시간 추출 여부를 속성으로 기록한다.",
         "examples": "갈비탕, 설렁탕, 곰탕, 삼계탕, 추어탕"
       },
       "en": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ja": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "zh": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "es": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ar": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ru": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "fr": {
+        "label": "",
         "criteria": "",
         "examples": ""
       }
@@ -83,34 +99,42 @@
     "type_name": "찌개",
     "translations": {
       "ko": {
+        "label": "찌개",
         "criteria": "국보다 국물이 적고 간이 진하며 건더기와 양념의 맛이 중심인 국물찬. 주방에서 완성하여 제공하는 것이 일반적이다.",
         "examples": "된장찌개, 김치찌개, 순두부찌개"
       },
       "en": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ja": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "zh": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "es": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ar": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ru": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "fr": {
+        "label": "",
         "criteria": "",
         "examples": ""
       }
@@ -122,34 +146,42 @@
     "type_name": "전골",
     "translations": {
       "ko": {
+        "label": "전골",
         "criteria": "여러 재료를 냄비나 전골틀에 배열하고 식탁에서 끓이며 공동으로 덜어 먹는 음식. 제공 방식이 핵심 기준이다.",
         "examples": "불고기전골, 버섯전골, 곱창전골, 신선로"
       },
       "en": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ja": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "zh": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "es": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ar": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ru": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "fr": {
+        "label": "",
         "criteria": "",
         "examples": ""
       }
@@ -161,34 +193,42 @@
     "type_name": "찜",
     "translations": {
       "ko": {
+        "label": "찜",
         "criteria": "수증기 또는 양념 국물로 익히는 음식. 증기찜과 양념국물찜을 구분한다.",
         "examples": "달걀찜, 생선찜, 갈비찜, 닭찜"
       },
       "en": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ja": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "zh": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "es": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ar": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ru": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "fr": {
+        "label": "",
         "criteria": "",
         "examples": ""
       }
@@ -200,34 +240,42 @@
     "type_name": "선",
     "translations": {
       "ko": {
+        "label": "선",
         "criteria": "채소·생선 등에 소를 넣거나 성형한 뒤 찌거나 익힌 전통 찬품. 구조적 특징이 핵심이다.",
         "examples": "오이선, 호박선, 가지선, 어선"
       },
       "en": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ja": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "zh": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "es": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ar": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ru": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "fr": {
+        "label": "",
         "criteria": "",
         "examples": ""
       }
@@ -239,34 +287,42 @@
     "type_name": "조림",
     "translations": {
       "ko": {
+        "label": "조림",
         "criteria": "소량의 양념 국물을 졸여 재료에 맛을 스며들게 하는 음식.",
         "examples": "고등어조림, 감자조림, 두부조림, 장조림"
       },
       "en": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ja": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "zh": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "es": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ar": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ru": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "fr": {
+        "label": "",
         "criteria": "",
         "examples": ""
       }
@@ -278,34 +334,42 @@
     "type_name": "초",
     "translations": {
       "ko": {
+        "label": "초",
         "criteria": "간장·당·식초 또는 전분 등을 사용해 윤기와 농도를 내는 전통 조림형 찬품.",
         "examples": "홍합초, 전복초, 연근초"
       },
       "en": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ja": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "zh": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "es": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ar": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ru": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "fr": {
+        "label": "",
         "criteria": "",
         "examples": ""
       }
@@ -317,34 +381,42 @@
     "type_name": "구이",
     "translations": {
       "ko": {
+        "label": "구이",
         "criteria": "직화, 석쇠, 팬, 오븐 등의 건열로 익히는 음식.",
         "examples": "불고기, 갈비구이, 생선구이, 더덕구이"
       },
       "en": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ja": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "zh": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "es": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ar": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ru": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "fr": {
+        "label": "",
         "criteria": "",
         "examples": ""
       }
@@ -356,34 +428,42 @@
     "type_name": "전·부침·지짐",
     "translations": {
       "ko": {
+        "label": "전·부침·지짐",
         "criteria": "재료에 가루·달걀옷을 입히거나 반죽하여 기름을 두른 팬에서 얇게 지진 음식.",
         "examples": "동태전, 호박전, 파전, 녹두전"
       },
       "en": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ja": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "zh": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "es": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ar": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ru": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "fr": {
+        "label": "",
         "criteria": "",
         "examples": ""
       }
@@ -395,34 +475,42 @@
     "type_name": "적",
     "translations": {
       "ko": {
+        "label": "적",
         "criteria": "재료를 꼬치에 꿰거나 일정한 형태로 배열하여 굽거나 지진 음식.",
         "examples": "산적, 누름적, 화양적"
       },
       "en": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ja": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "zh": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "es": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ar": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ru": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "fr": {
+        "label": "",
         "criteria": "",
         "examples": ""
       }
@@ -434,34 +522,42 @@
     "type_name": "볶음",
     "translations": {
       "ko": {
+        "label": "볶음",
         "criteria": "적은 양의 기름으로 재료를 저으며 익히는 음식. 국물을 졸이는 과정이 중심이면 조림으로 본다.",
         "examples": "멸치볶음, 제육볶음, 오징어볶음, 잡채"
       },
       "en": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ja": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "zh": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "es": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ar": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ru": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "fr": {
+        "label": "",
         "criteria": "",
         "examples": ""
       }
@@ -473,34 +569,42 @@
     "type_name": "튀김",
     "translations": {
       "ko": {
+        "label": "튀김",
         "criteria": "많은 기름 속에서 익히는 음식.",
         "examples": "새우튀김, 채소튀김"
       },
       "en": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ja": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "zh": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "es": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ar": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ru": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "fr": {
+        "label": "",
         "criteria": "",
         "examples": ""
       }
@@ -512,34 +616,42 @@
     "type_name": "부각·튀각",
     "translations": {
       "ko": {
+        "label": "부각·튀각",
         "criteria": "건조 전처리 후 튀기는 전통 저장찬. 부각은 풀옷을 바르고, 튀각은 재료 자체를 말려 튀긴다.",
         "examples": "김부각, 고추부각, 다시마튀각"
       },
       "en": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ja": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "zh": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "es": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ar": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ru": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "fr": {
+        "label": "",
         "criteria": "",
         "examples": ""
       }
@@ -551,34 +663,42 @@
     "type_name": "생채",
     "translations": {
       "ko": {
+        "label": "생채",
         "criteria": "주재료를 가열하지 않거나 생재료의 조직감이 중심이 되도록 양념한 음식.",
         "examples": "무생채, 오이생채, 봄동생채"
       },
       "en": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ja": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "zh": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "es": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ar": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ru": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "fr": {
+        "label": "",
         "criteria": "",
         "examples": ""
       }
@@ -590,34 +710,42 @@
     "type_name": "숙채",
     "translations": {
       "ko": {
+        "label": "숙채",
         "criteria": "데치기·삶기·찌기·볶기 등으로 가열한 채소·산채를 조미한 음식.",
         "examples": "시금치나물, 숙주나물, 가지나물"
       },
       "en": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ja": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "zh": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "es": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ar": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ru": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "fr": {
+        "label": "",
         "criteria": "",
         "examples": ""
       }
@@ -629,34 +757,42 @@
     "type_name": "나물볶음",
     "translations": {
       "ko": {
+        "label": "나물볶음",
         "criteria": "음식군은 나물이지만 주조리법이 볶음인 음식.",
         "examples": "고사리나물, 도라지나물, 취나물볶음"
       },
       "en": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ja": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "zh": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "es": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ar": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ru": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "fr": {
+        "label": "",
         "criteria": "",
         "examples": ""
       }
@@ -668,34 +804,42 @@
     "type_name": "비나물 무침",
     "translations": {
       "ko": {
+        "label": "비나물 무침",
         "criteria": "묵·육류·어패류·건어물 등 채소 이외의 재료를 양념해 버무린 음식.",
         "examples": "도토리묵무침, 오징어무침, 북어채무침"
       },
       "en": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ja": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "zh": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "es": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ar": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ru": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "fr": {
+        "label": "",
         "criteria": "",
         "examples": ""
       }
@@ -707,34 +851,42 @@
     "type_name": "생회",
     "translations": {
       "ko": {
+        "label": "생회",
         "criteria": "날생선·육류·패류 등을 썰어 양념장과 곁들이거나 양념한 음식.",
         "examples": "생선회, 육회, 굴회"
       },
       "en": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ja": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "zh": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "es": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ar": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ru": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "fr": {
+        "label": "",
         "criteria": "",
         "examples": ""
       }
@@ -746,34 +898,42 @@
     "type_name": "숙회·강회",
     "translations": {
       "ko": {
+        "label": "숙회·강회",
         "criteria": "재료를 데치거나 삶아 식힌 뒤 초장 등에 곁들이는 음식.",
         "examples": "오징어숙회, 문어숙회, 미나리강회"
       },
       "en": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ja": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "zh": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "es": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ar": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ru": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "fr": {
+        "label": "",
         "criteria": "",
         "examples": ""
       }
@@ -785,34 +945,42 @@
     "type_name": "냉채",
     "translations": {
       "ko": {
+        "label": "냉채",
         "criteria": "차게 준비한 복합 재료를 겨자·초·간장 계열 소스에 버무리거나 곁들인 음식.",
         "examples": "해파리냉채, 족발냉채"
       },
       "en": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ja": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "zh": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "es": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ar": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ru": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "fr": {
+        "label": "",
         "criteria": "",
         "examples": ""
       }
@@ -824,34 +992,42 @@
     "type_name": "수육·편육",
     "translations": {
       "ko": {
+        "label": "수육·편육",
         "criteria": "고기나 내장을 삶고, 필요하면 압착·냉각하여 썰어 내는 음식.",
         "examples": "보쌈 수육, 편육"
       },
       "en": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ja": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "zh": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "es": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ar": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ru": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "fr": {
+        "label": "",
         "criteria": "",
         "examples": ""
       }
@@ -863,34 +1039,42 @@
     "type_name": "족편",
     "translations": {
       "ko": {
+        "label": "족편",
         "criteria": "뼈·껍질 등을 오래 고아 젤라틴 성분을 굳힌 음식.",
         "examples": "소족편, 돼지족편"
       },
       "en": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ja": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "zh": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "es": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ar": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ru": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "fr": {
+        "label": "",
         "criteria": "",
         "examples": ""
       }
@@ -902,34 +1086,42 @@
     "type_name": "순대",
     "translations": {
       "ko": {
+        "label": "순대",
         "criteria": "식용 막에 곡물·채소·선지·고기 등을 충전하여 삶거나 찐 음식.",
         "examples": "토종순대, 아바이순대"
       },
       "en": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ja": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "zh": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "es": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ar": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ru": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "fr": {
+        "label": "",
         "criteria": "",
         "examples": ""
       }
@@ -941,34 +1133,42 @@
     "type_name": "묵·두부",
     "translations": {
       "ko": {
+        "label": "묵·두부",
         "criteria": "전분이나 단백질을 응고하여 만든 식품을 중심으로 한 찬. 후속 조리법을 별도 기록한다.",
         "examples": "도토리묵, 청포묵, 두부부침, 두부조림"
       },
       "en": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ja": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "zh": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "es": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ar": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ru": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "fr": {
+        "label": "",
         "criteria": "",
         "examples": ""
       }
@@ -980,34 +1180,42 @@
     "type_name": "김치",
     "translations": {
       "ko": {
+        "label": "김치",
         "criteria": "염장·양념·발효와 숙성을 포함하는 독립 음식군. 겉절이와 물김치를 하위 유형으로 둔다.",
         "examples": "배추김치, 깍두기, 오이소박이, 동치미"
       },
       "en": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ja": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "zh": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "es": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ar": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ru": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "fr": {
+        "label": "",
         "criteria": "",
         "examples": ""
       }
@@ -1019,34 +1227,42 @@
     "type_name": "장아찌·절임",
     "translations": {
       "ko": {
+        "label": "장아찌·절임",
         "criteria": "간장·된장·고추장·소금·식초 등에 담가 저장한 음식.",
         "examples": "마늘장아찌, 깻잎장아찌, 오이지"
       },
       "en": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ja": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "zh": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "es": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ar": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ru": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "fr": {
+        "label": "",
         "criteria": "",
         "examples": ""
       }
@@ -1058,34 +1274,42 @@
     "type_name": "젓갈",
     "translations": {
       "ko": {
+        "label": "젓갈",
         "criteria": "생선·패류·알·내장 등을 소금에 절여 발효·숙성한 음식.",
         "examples": "새우젓, 명란젓, 창난젓"
       },
       "en": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ja": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "zh": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "es": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ar": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ru": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "fr": {
+        "label": "",
         "criteria": "",
         "examples": ""
       }
@@ -1097,34 +1321,42 @@
     "type_name": "식해",
     "translations": {
       "ko": {
+        "label": "식해",
         "criteria": "생선과 곡물·엿기름 등을 함께 발효시킨 음식.",
         "examples": "가자미식해, 명태식해"
       },
       "en": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ja": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "zh": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "es": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ar": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ru": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "fr": {
+        "label": "",
         "criteria": "",
         "examples": ""
       }
@@ -1136,34 +1368,42 @@
     "type_name": "자반",
     "translations": {
       "ko": {
+        "label": "자반",
         "criteria": "생선·해조류 등을 염장·건조하거나 양념하여 저장성을 높인 음식.",
         "examples": "김자반, 생선자반"
       },
       "en": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ja": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "zh": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "es": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ar": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ru": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "fr": {
+        "label": "",
         "criteria": "",
         "examples": ""
       }
@@ -1175,34 +1415,42 @@
     "type_name": "포",
     "translations": {
       "ko": {
+        "label": "포",
         "criteria": "육류·생선을 얇게 떠 양념하고 말린 음식.",
         "examples": "육포, 어포"
       },
       "en": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ja": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "zh": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "es": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ar": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ru": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "fr": {
+        "label": "",
         "criteria": "",
         "examples": ""
       }
@@ -1214,34 +1462,700 @@
     "type_name": "마른반찬",
     "translations": {
       "ko": {
+        "label": "마른반찬",
         "criteria": "저수분·상비성이라는 운용상 범주. 실제 주조리법은 볶음·조림·무침으로 별도 기록한다.",
         "examples": "멸치볶음, 콩자반, 오징어채무침"
       },
       "en": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ja": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "zh": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "es": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ar": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "ru": {
+        "label": "",
         "criteria": "",
         "examples": ""
       },
       "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      }
+    }
+  },
+  {
+    "id": "R1",
+    "group_name": "밥",
+    "type_name": "곡물밥",
+    "translations": {
+      "ko": {
+        "label": "곡물밥",
+        "criteria": "쌀에 보리·조·수수·콩·팥 등 잡곡을 섞어 지은 밥",
+        "examples": "보리밥, 오곡밥, 콩밥, 팥밥"
+      },
+      "en": {
+        "label": "Grain & Mixed Rice",
+        "criteria": "",
+        "examples": ""
+      },
+      "ja": {
+        "label": "雑穀ご飯",
+        "criteria": "",
+        "examples": ""
+      },
+      "zh": {
+        "label": "杂粮饭",
+        "criteria": "",
+        "examples": ""
+      },
+      "es": {
+        "label": "Arroz con cereales",
+        "criteria": "",
+        "examples": ""
+      },
+      "ar": {
+        "label": "أرز بالحبوب",
+        "criteria": "",
+        "examples": ""
+      },
+      "ru": {
+        "label": "Рис со злаками",
+        "criteria": "",
+        "examples": ""
+      },
+      "fr": {
+        "label": "Riz aux céréales",
+        "criteria": "",
+        "examples": ""
+      }
+    }
+  },
+  {
+    "id": "R2",
+    "group_name": "밥",
+    "type_name": "채소밥",
+    "translations": {
+      "ko": {
+        "label": "채소밥",
+        "criteria": "나물·무·콩나물 등 채소를 쌀과 함께 안쳐 지은 밥",
+        "examples": "콩나물밥, 무밥, 곤드레밥, 시래기밥"
+      },
+      "en": {
+        "label": "Vegetable Rice",
+        "criteria": "",
+        "examples": ""
+      },
+      "ja": {
+        "label": "野菜ご飯",
+        "criteria": "",
+        "examples": ""
+      },
+      "zh": {
+        "label": "蔬菜饭",
+        "criteria": "",
+        "examples": ""
+      },
+      "es": {
+        "label": "Arroz con verduras",
+        "criteria": "",
+        "examples": ""
+      },
+      "ar": {
+        "label": "أرز بالخضروات",
+        "criteria": "",
+        "examples": ""
+      },
+      "ru": {
+        "label": "Рис с овощами",
+        "criteria": "",
+        "examples": ""
+      },
+      "fr": {
+        "label": "Riz aux légumes",
+        "criteria": "",
+        "examples": ""
+      }
+    }
+  },
+  {
+    "id": "R3",
+    "group_name": "밥",
+    "type_name": "해산물밥",
+    "translations": {
+      "ko": {
+        "label": "해산물밥",
+        "criteria": "굴·전복·홍합 등 해산물을 넣어 지은 밥",
+        "examples": "굴밥, 전복밥, 홍합밥"
+      },
+      "en": {
+        "label": "Seafood Rice",
+        "criteria": "",
+        "examples": ""
+      },
+      "ja": {
+        "label": "海鮮ご飯",
+        "criteria": "",
+        "examples": ""
+      },
+      "zh": {
+        "label": "海鲜饭",
+        "criteria": "",
+        "examples": ""
+      },
+      "es": {
+        "label": "Arroz con mariscos",
+        "criteria": "",
+        "examples": ""
+      },
+      "ar": {
+        "label": "أرز بالمأكولات البحرية",
+        "criteria": "",
+        "examples": ""
+      },
+      "ru": {
+        "label": "Рис с морепродуктами",
+        "criteria": "",
+        "examples": ""
+      },
+      "fr": {
+        "label": "Riz aux fruits de mer",
+        "criteria": "",
+        "examples": ""
+      }
+    }
+  },
+  {
+    "id": "R4",
+    "group_name": "밥",
+    "type_name": "견과·영양밥",
+    "translations": {
+      "ko": {
+        "label": "견과·영양밥",
+        "criteria": "밤·대추·은행·인삼·약재 등을 곁들여 지은 영양밥",
+        "examples": "영양돌솥밥, 약밥(식사용), 밤밥"
+      },
+      "en": {
+        "label": "Nut & Nutritious Rice",
+        "criteria": "",
+        "examples": ""
+      },
+      "ja": {
+        "label": "ナッツ・栄養ご飯",
+        "criteria": "",
+        "examples": ""
+      },
+      "zh": {
+        "label": "坚果药膳饭",
+        "criteria": "",
+        "examples": ""
+      },
+      "es": {
+        "label": "Arroz nutritivo con frutos secos",
+        "criteria": "",
+        "examples": ""
+      },
+      "ar": {
+        "label": "أرز مغذٍ بالمكسرات",
+        "criteria": "",
+        "examples": ""
+      },
+      "ru": {
+        "label": "Питательный рис с орехами",
+        "criteria": "",
+        "examples": ""
+      },
+      "fr": {
+        "label": "Riz nutritif aux noix",
+        "criteria": "",
+        "examples": ""
+      }
+    }
+  },
+  {
+    "id": "R5",
+    "group_name": "밥",
+    "type_name": "비빔밥",
+    "translations": {
+      "ko": {
+        "label": "비빔밥",
+        "criteria": "밥 위에 나물·고기·고명을 얹고 장에 비벼 먹는 밥",
+        "examples": "전주비빔밥, 돌솥비빔밥, 산채비빔밥, 멍게비빔밥"
+      },
+      "en": {
+        "label": "Bibimbap (Mixed Rice)",
+        "criteria": "",
+        "examples": ""
+      },
+      "ja": {
+        "label": "ビビンバ",
+        "criteria": "",
+        "examples": ""
+      },
+      "zh": {
+        "label": "拌饭（Bibimbap）",
+        "criteria": "",
+        "examples": ""
+      },
+      "es": {
+        "label": "Bibimbap (Arroz mezclado)",
+        "criteria": "",
+        "examples": ""
+      },
+      "ar": {
+        "label": "بيبيمباب (أرز مخلوط)",
+        "criteria": "",
+        "examples": ""
+      },
+      "ru": {
+        "label": "Пибимпап (смешанный рис)",
+        "criteria": "",
+        "examples": ""
+      },
+      "fr": {
+        "label": "Bibimbap (Riz mélangé)",
+        "criteria": "",
+        "examples": ""
+      }
+    }
+  },
+  {
+    "id": "R6",
+    "group_name": "밥",
+    "type_name": "탕반(국밥)",
+    "translations": {
+      "ko": {
+        "label": "탕반(국밥)",
+        "criteria": "국물·탕에 밥을 말아 함께 내는 한 그릇 밥",
+        "examples": "콩나물국밥, 돼지국밥, 소머리국밥, 장국밥"
+      },
+      "en": {
+        "label": "Gukbap (Rice in Broth)",
+        "criteria": "",
+        "examples": ""
+      },
+      "ja": {
+        "label": "クッパ（汁かけ飯）",
+        "criteria": "",
+        "examples": ""
+      },
+      "zh": {
+        "label": "汤饭（Gukbap）",
+        "criteria": "",
+        "examples": ""
+      },
+      "es": {
+        "label": "Gukbap (Arroz en caldo)",
+        "criteria": "",
+        "examples": ""
+      },
+      "ar": {
+        "label": "غوكباب (أرز في المرق)",
+        "criteria": "",
+        "examples": ""
+      },
+      "ru": {
+        "label": "Кукпап (рис в бульоне)",
+        "criteria": "",
+        "examples": ""
+      },
+      "fr": {
+        "label": "Gukbap (Riz en bouillon)",
+        "criteria": "",
+        "examples": ""
+      }
+    }
+  },
+  {
+    "id": "R7",
+    "group_name": "밥",
+    "type_name": "볶음밥·덮밥",
+    "translations": {
+      "ko": {
+        "label": "볶음밥·덮밥",
+        "criteria": "기름에 볶거나 밥 위에 익힌 반찬·소스를 얹은 밥",
+        "examples": "김치볶음밥, 오징어덮밥, 제육덮밥"
+      },
+      "en": {
+        "label": "Fried & Topped Rice",
+        "criteria": "",
+        "examples": ""
+      },
+      "ja": {
+        "label": "チャーハン・丼物",
+        "criteria": "",
+        "examples": ""
+      },
+      "zh": {
+        "label": "炒饭·盖饭",
+        "criteria": "",
+        "examples": ""
+      },
+      "es": {
+        "label": "Arroz frito y con cobertura",
+        "criteria": "",
+        "examples": ""
+      },
+      "ar": {
+        "label": "أرز مقلي ومغطى",
+        "criteria": "",
+        "examples": ""
+      },
+      "ru": {
+        "label": "Жареный рис и рис с топпингом",
+        "criteria": "",
+        "examples": ""
+      },
+      "fr": {
+        "label": "Riz sauté et garni",
+        "criteria": "",
+        "examples": ""
+      }
+    }
+  },
+  {
+    "id": "J1",
+    "group_name": "죽",
+    "type_name": "죽",
+    "translations": {
+      "ko": {
+        "label": "죽",
+        "criteria": "곡물이나 부재료를 물과 함께 오래 끓여 걸쭉하게 만든 음식",
+        "examples": "팥죽, 호박죽, 전복죽, 잣죽, 흑임자죽, 깨죽"
+      },
+      "en": {
+        "label": "Juk (Rice Porridge)",
+        "criteria": "",
+        "examples": ""
+      },
+      "ja": {
+        "label": "お粥",
+        "criteria": "",
+        "examples": ""
+      },
+      "zh": {
+        "label": "粥",
+        "criteria": "",
+        "examples": ""
+      },
+      "es": {
+        "label": "Gachas (Juk)",
+        "criteria": "",
+        "examples": ""
+      },
+      "ar": {
+        "label": "عصيدة (جوك)",
+        "criteria": "",
+        "examples": ""
+      },
+      "ru": {
+        "label": "Каша (чук)",
+        "criteria": "",
+        "examples": ""
+      },
+      "fr": {
+        "label": "Bouillie (Juk)",
+        "criteria": "",
+        "examples": ""
+      }
+    }
+  },
+  {
+    "id": "J2",
+    "group_name": "죽",
+    "type_name": "응이",
+    "translations": {
+      "ko": {
+        "label": "응이",
+        "criteria": "곡물·뿌리 녹말이나 갈분·율무 등을 물에 풀어 쑨 걸쭉한 죽",
+        "examples": "율무응이, 갈분응이, 찹쌀응이"
+      },
+      "en": {
+        "label": "Eungi (Starch Gruel)",
+        "criteria": "",
+        "examples": ""
+      },
+      "ja": {
+        "label": "ウンイ（澱粉粥）",
+        "criteria": "",
+        "examples": ""
+      },
+      "zh": {
+        "label": "淀粉糊粥（Eungi）",
+        "criteria": "",
+        "examples": ""
+      },
+      "es": {
+        "label": "Gachas de almidón (Eungi)",
+        "criteria": "",
+        "examples": ""
+      },
+      "ar": {
+        "label": "عصيدة النشا (إيونغي)",
+        "criteria": "",
+        "examples": ""
+      },
+      "ru": {
+        "label": "Крахмальная каша (ынги)",
+        "criteria": "",
+        "examples": ""
+      },
+      "fr": {
+        "label": "Bouillie d'amidon (Eungi)",
+        "criteria": "",
+        "examples": ""
+      }
+    }
+  },
+  {
+    "id": "J3",
+    "group_name": "죽",
+    "type_name": "미음",
+    "translations": {
+      "ko": {
+        "label": "미음",
+        "criteria": "쌀·곡물을 푹 끓여 체에 거르거나 알갱이를 최소화한 묽은 죽",
+        "examples": "쌀미음, 좁쌀미음, 대추미음"
+      },
+      "en": {
+        "label": "Mieum (Thin Rice Gruel)",
+        "criteria": "",
+        "examples": ""
+      },
+      "ja": {
+        "label": "ミウム（重湯）",
+        "criteria": "",
+        "examples": ""
+      },
+      "zh": {
+        "label": "米汤（Mieum）",
+        "criteria": "",
+        "examples": ""
+      },
+      "es": {
+        "label": "Caldo de arroz (Mieum)",
+        "criteria": "",
+        "examples": ""
+      },
+      "ar": {
+        "label": "حساء الأرز الخفيف (ميوم)",
+        "criteria": "",
+        "examples": ""
+      },
+      "ru": {
+        "label": "Жидкий рисовый отвар (миым)",
+        "criteria": "",
+        "examples": ""
+      },
+      "fr": {
+        "label": "Bouillie fluide de riz (Mieum)",
+        "criteria": "",
+        "examples": ""
+      }
+    }
+  },
+  {
+    "id": "M1",
+    "group_name": "면",
+    "type_name": "국수(온면)",
+    "translations": {
+      "ko": {
+        "label": "국수(온면)",
+        "criteria": "따뜻한 육수나 장국에 삶은 면을 말아 내는 면 요리",
+        "examples": "칼국수, 잔치국수, 장국수, 팥칼국수"
+      },
+      "en": {
+        "label": "Hot Broth Noodles (Onmyeon)",
+        "criteria": "",
+        "examples": ""
+      },
+      "ja": {
+        "label": "温麺・ククス",
+        "criteria": "",
+        "examples": ""
+      },
+      "zh": {
+        "label": "热汤面（温面）",
+        "criteria": "",
+        "examples": ""
+      },
+      "es": {
+        "label": "Fideos en caldo caliente",
+        "criteria": "",
+        "examples": ""
+      },
+      "ar": {
+        "label": "معكرونة بمرق ساخن",
+        "criteria": "",
+        "examples": ""
+      },
+      "ru": {
+        "label": "Лапша в горячем бульоне",
+        "criteria": "",
+        "examples": ""
+      },
+      "fr": {
+        "label": "Nouilles en bouillon chaud",
+        "criteria": "",
+        "examples": ""
+      }
+    }
+  },
+  {
+    "id": "M2",
+    "group_name": "면",
+    "type_name": "냉면·냉국수",
+    "translations": {
+      "ko": {
+        "label": "냉면·냉국수",
+        "criteria": "차가운 육수나 동치미·콩국에 말아 내는 면 요리",
+        "examples": "평양냉면, 함흥냉면, 콩국수, 초계국수, 막국수"
+      },
+      "en": {
+        "label": "Chilled Noodles (Naengmyeon)",
+        "criteria": "",
+        "examples": ""
+      },
+      "ja": {
+        "label": "冷麺・冷たい麺",
+        "criteria": "",
+        "examples": ""
+      },
+      "zh": {
+        "label": "冷面·凉面",
+        "criteria": "",
+        "examples": ""
+      },
+      "es": {
+        "label": "Fideos fríos (Naengmyeon)",
+        "criteria": "",
+        "examples": ""
+      },
+      "ar": {
+        "label": "معكرونة باردة (نينغميون)",
+        "criteria": "",
+        "examples": ""
+      },
+      "ru": {
+        "label": "Холодная лапша (нэнмён)",
+        "criteria": "",
+        "examples": ""
+      },
+      "fr": {
+        "label": "Nouilles froides (Naengmyeon)",
+        "criteria": "",
+        "examples": ""
+      }
+    }
+  },
+  {
+    "id": "M3",
+    "group_name": "면",
+    "type_name": "비빔면",
+    "translations": {
+      "ko": {
+        "label": "비빔면",
+        "criteria": "삶은 면에 양념장(고추장·간장 등)을 넣어 비벼 먹는 면 요리",
+        "examples": "비빔국수, 비빔냉면, 골뱅이소면, 쟁반국수"
+      },
+      "en": {
+        "label": "Mixed Noodles (Bibim-myeon)",
+        "criteria": "",
+        "examples": ""
+      },
+      "ja": {
+        "label": "ビビン麺",
+        "criteria": "",
+        "examples": ""
+      },
+      "zh": {
+        "label": "拌面",
+        "criteria": "",
+        "examples": ""
+      },
+      "es": {
+        "label": "Fideos picantes mezclados",
+        "criteria": "",
+        "examples": ""
+      },
+      "ar": {
+        "label": "معكرونة حارة مخلوطة",
+        "criteria": "",
+        "examples": ""
+      },
+      "ru": {
+        "label": "Острая лапша с соусом",
+        "criteria": "",
+        "examples": ""
+      },
+      "fr": {
+        "label": "Nouilles épicées mélangées",
+        "criteria": "",
+        "examples": ""
+      }
+    }
+  },
+  {
+    "id": "M4",
+    "group_name": "면",
+    "type_name": "수제비",
+    "translations": {
+      "ko": {
+        "label": "수제비",
+        "criteria": "반죽을 손으로 떼어 끓는 육수에 익혀 먹는 밀가루 국 요리",
+        "examples": "감자수제비, 들깨수제비, 바지락수제비"
+      },
+      "en": {
+        "label": "Sujebi (Hand-torn Dough Soup)",
+        "criteria": "",
+        "examples": ""
+      },
+      "ja": {
+        "label": "すいとん（スジェビ）",
+        "criteria": "",
+        "examples": ""
+      },
+      "zh": {
+        "label": "面片汤（Sujebi）",
+        "criteria": "",
+        "examples": ""
+      },
+      "es": {
+        "label": "Sujebi (Sopa de masa rasgada)",
+        "criteria": "",
+        "examples": ""
+      },
+      "ar": {
+        "label": "سوجيبي (حساء العجين المقطع)",
+        "criteria": "",
+        "examples": ""
+      },
+      "ru": {
+        "label": "Суджеби (суп с рваным тестом)",
+        "criteria": "",
+        "examples": ""
+      },
+      "fr": {
+        "label": "Sujebi (Soupe de pâte déchirée)",
         "criteria": "",
         "examples": ""
       }

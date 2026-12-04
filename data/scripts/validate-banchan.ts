@@ -43,7 +43,7 @@ function validate() {
   const ukscCodes = new Set<string>();
   
   // 그룹/타입 이름 및 criteria 검증
-  const codePattern = /^[A-H][1-9]?\s/;
+  const codePattern = /^([A-H]|[RJM])[1-9]?\s/;
   
   foodGroupsSheet.forEach((row, i) => {
     if (codePattern.test(row.group_name)) {

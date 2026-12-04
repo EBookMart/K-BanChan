@@ -66,15 +66,27 @@ export function getPublishStatus(
     }
   }
 
+  const courseRaw = metaRow.course ? String(metaRow.course).trim() : 'banchan';
+  if (!['banchan', 'staple', 'dessert'].includes(courseRaw)) {
+    addError('course', `허용되지 않는 대분류입니다 ('${courseRaw}', banchan|staple|dessert만 허용)`);
+  }
+
   const uksc = metaRow.uksc_code ? String(metaRow.uksc_code).trim() : '';
   if (!uksc) addMissingReq('uksc_code');
   else {
-    if (!/^UKSC-[A-H][1-9]-[0-9]{3}$/.test(uksc)) {
-      addError('uksc_code', '형식 위반 (UKSC-A~H1~9-NNN)');
+    // A~H: 반찬, R|J|M: 주식 (T|Q|U는 향후 후식용 예약)
+    if (!/^UKSC-([A-H]|[RJM])[1-9]-[0-9]{3}$/.test(uksc)) {
+      addError('uksc_code', '형식 위반 (UKSC-{A~H|R|J|M}1~9-NNN)');
     } else {
       const prefix = uksc.substring(0, 7); // UKSC-XX
       if (`UKSC-${metaRow.food_type}` !== prefix) {
         addError('uksc_code', `food_type(${metaRow.food_type})과 uksc_code 접두어(${prefix})가 불일치합니다.`);
+      }
+      const groupChar = uksc.charAt(5);
+      if (courseRaw === 'staple' && !/[RJM]/.test(groupChar)) {
+        addError('course', `course=staple 항목의 uksc_code(${uksc})는 R/J/M 분류여야 합니다.`);
+      } else if (courseRaw === 'banchan' && !/[A-H]/.test(groupChar)) {
+        addError('course', `course=banchan 항목의 uksc_code(${uksc})는 A~H 분류여야 합니다.`);
       }
     }
     if (checkDuplicates && ukscCodes.has(uksc)) {
