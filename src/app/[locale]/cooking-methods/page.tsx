@@ -71,6 +71,15 @@ const SECTION_STYLE: Record<
   },
 };
 
+const HUB_CARD_DESC_OVERRIDE: Partial<
+  Record<Locale, Partial<Record<BasicCookingSectionId, string>>>
+> = {
+  ko: {
+    measuring:
+      "계량컵·계량스푼의 표준 용량과 자주 쓰는 조미료의 무게, 가루·액체·장류를 정확히 재는 요령을 정리했습니다.",
+  },
+};
+
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
 }
@@ -220,6 +229,8 @@ export default function CookingMethodsHubPage({ params: { locale } }: Props) {
               secId,
               typedLocale
             ).length;
+            const cardDescription =
+              HUB_CARD_DESC_OVERRIDE[typedLocale]?.[secId] ?? sec.description;
 
             return (
               <Link
@@ -244,7 +255,7 @@ export default function CookingMethodsHubPage({ params: { locale } }: Props) {
                     {sec.name}
                   </h2>
                   <p className="text-sm text-slate-400 leading-relaxed">
-                    {sec.description}
+                    {cardDescription}
                   </p>
                 </div>
 
