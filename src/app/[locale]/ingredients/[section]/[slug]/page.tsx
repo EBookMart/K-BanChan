@@ -7,8 +7,10 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import SectionSwitcher from "@/components/ingredients/SectionSwitcher";
 import { getPortalCopy } from "@/data/i18n/ingredients-portal";
+import { getBasicCookingUiCopy } from "@/data/i18n/basic-cooking-ui";
 import {
   getCategoryLabel,
+  getCookingMethodsUsingIngredient,
   getDishesUsingIngredient,
   getIngredientBySlug,
   getIngredientStaticParams,
@@ -24,6 +26,7 @@ import {
   ArrowLeft,
   BookOpen,
   Calendar,
+  ChefHat,
   Info,
   Palette,
   Scissors,
@@ -95,6 +98,7 @@ export default function IngredientDetailPage({
   }
 
   const copy = getPortalCopy(locale);
+  const basicCookingCopy = getBasicCookingUiCopy(locale);
   const sectionLabel = getSectionLabel(section, typedLocale);
   const categoryLabel = getCategoryLabel(ingredient.category, typedLocale);
   const subcategoryLabel = getSubcategoryLabel(
@@ -103,6 +107,7 @@ export default function IngredientDetailPage({
   );
   const obangsaekMeta = getObangsaekMeta(ingredient.obangsaek);
   const dishes = getDishesUsingIngredient(slug, typedLocale);
+  const cookingMethods = getCookingMethodsUsingIngredient(slug, typedLocale);
 
   const schemaGraph = getIngredientSchemaGraph({
     ingredient,
@@ -276,6 +281,28 @@ export default function IngredientDetailPage({
             <p className="text-sm text-slate-400">{copy.usedInDishesEmpty}</p>
           )}
         </section>
+
+        {/* 이 재료를 쓰는 기본 조리법 (역참조 자동 생성) */}
+        {cookingMethods.length > 0 && (
+          <section className="rounded-2xl border border-slate-800 bg-slate-900/40 p-6 space-y-4">
+            <h2 className="text-lg font-bold text-white flex items-center gap-2">
+              <ChefHat className="w-5 h-5 text-amber-400" />
+              <span>{basicCookingCopy.usedInMethodsLabel}</span>
+            </h2>
+            <ul className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
+              {cookingMethods.map((method, idx) => (
+                <li key={idx}>
+                  <Link
+                    href={toInternalPath(method.url)}
+                    className="block rounded-xl border border-slate-800 bg-slate-950/70 px-4 py-3 text-sm font-semibold text-amber-300 hover:border-amber-500/50 transition-colors"
+                  >
+                    {method.title}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
 
         {/* 참고자료 (KBC-####) */}
         <section className="rounded-2xl border border-slate-800 bg-slate-900/30 p-6 space-y-3">

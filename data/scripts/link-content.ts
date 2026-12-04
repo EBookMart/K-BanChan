@@ -12,6 +12,10 @@ const ingredientsPath = path.join(GENERATED_DIR, 'ingredients.json');
 const ingredientsData = fs.existsSync(ingredientsPath)
   ? JSON.parse(fs.readFileSync(ingredientsPath, 'utf-8'))
   : [];
+const basicCookingPath = path.join(GENERATED_DIR, 'basic-cooking.json');
+const basicCookingData = fs.existsSync(basicCookingPath)
+  ? JSON.parse(fs.readFileSync(basicCookingPath, 'utf-8'))
+  : null;
 const philosophyConcepts = require('../generated/philosophy_concepts').default;
 const { articles: originalArticles } = require('../../src/data/articles');
 
@@ -19,15 +23,17 @@ interface DictEntry {
   term: string;
   url: string;
   targetId: string;
-  kind: 'banchan' | 'concept' | 'ingredient';
+  kind: 'banchan' | 'concept' | 'ingredient' | 'dish';
+  dishCategory?: 'banchan' | 'main_dish' | 'dessert';
 }
 
 interface LinkSourceInfo {
   id: string;
   title: string;
   url: string;
-  type: 'dish' | 'banchan' | 'article';
+  type: 'dish' | 'banchan' | 'article' | 'cooking_method';
   dishCategory?: 'banchan' | 'main_dish' | 'dessert';
+  section?: string;
 }
 
 const locales = ['ko', 'en', 'ja', 'zh', 'es', 'ar', 'ru', 'fr'];
@@ -291,8 +297,160 @@ originalArticles.forEach((art: any) => {
 
 fs.writeFileSync(path.join(GENERATED_DIR, 'banchan_linked.json'), JSON.stringify(linkedBanchanData, null, 2));
 fs.writeFileSync(path.join(GENERATED_DIR, 'articles_linked.json'), JSON.stringify(linkedArticlesContent, null, 2));
+
+// 3. Process Basic Cooking Methods (bidirectional ingredient backrefs, seasoning table links, published dish links)
+if (basicCookingData) {
+  const linkedBasicCooking = JSON.parse(JSON.stringify(basicCookingData));
+
+  // Build published-only dish dictionary (abstracted by dishCategory for future main_dish / dessert expansion)
+  const publishedDishDict: Record<string, DictEntry[]> = {
+    ko: [], en: [], ja: [], zh: [], es: [], ar: [], ru: [], fr: []
+  };
+  banchanData.forEach((b: any) => {
+    if (b.is_published !== true) return;
+    const avail = Array.isArray(b.availableLocales) ? b.availableLocales : [];
+    locales.forEach((lang) => {
+      if (!avail.includes(lang)) return;
+      const tr = b.translations?.[lang];
+      if (!tr?.name) return;
+      const targetUrl = buildLocaleUrl(lang, `/banchan/${b.slug}`);
+      publishedDishDict[lang].push({
+        term: tr.name,
+        url: targetUrl,
+        targetId: b.slug,
+        kind: 'dish',
+        dishCategory: 'banchan',
+      });
+      if (Array.isArray(tr.alt_names)) {
+        tr.alt_names.forEach((alt: string) => {
+          if (alt && alt.length >= 2) {
+            publishedDishDict[lang].push({
+              term: alt,
+              url: targetUrl,
+              targetId: b.slug,
+              kind: 'dish',
+              dishCategory: 'banchan',
+            });
+          }
+        });
+      }
+    });
+  });
+  locales.forEach((lang) => {
+    publishedDishDict[lang].sort((a, b) => b.term.length - a.term.length);
+  });
+
+  // 3-A. Register cooking_method back-references for every related_ingredients slug
+  (linkedBasicCooking.items || []).forEach((item: any) => {
+    const relIngs: string[] = Array.isArray(item.related_ingredients) ? item.related_ingredients : [];
+    locales.forEach((lang) => {
+      const tr = item.translations?.[lang] || {};
+      const koTr = item.translations?.ko || {};
+      const enTr = item.translations?.en || {};
+      const title =
+        tr.name ||
+        (lang !== 'ko' ? (enTr.aka?.[0] || koTr.name) : koTr.name) ||
+        item.slug;
+      const sourceInfo: LinkSourceInfo = {
+        id: item.slug,
+        title,
+        url: buildLocaleUrl(lang, `/cooking-methods/${item.section}/${item.slug}`),
+        type: 'cooking_method',
+        section: item.section,
+      };
+      relIngs.forEach((ingSlug) => {
+        addBackRef(ingSlug, sourceInfo);
+      });
+
+      // 3-B. Link published dishes in `uses` field (only is_published=true dishes!)
+      if (tr.uses && publishedDishDict[lang].length > 0) {
+        tr.uses = applyLinks(tr.uses, lang, sourceInfo, publishedDishDict[lang], {
+          maxLinks: 10,
+          allowCulinaryPrefix: false,
+        });
+      }
+    });
+  });
+
+  // 3-C. Link 4-1 기본 양념 이해하기 table rows to /ingredients/seasoning/{slug}
+  const SEASONING_TABLE_LINKS: [string, string][] = [
+    ['국간장', '/ko/ingredients/seasoning/ganjang'],
+    ['양조간장', '/ko/ingredients/seasoning/ganjang'],
+    ['진간장', '/ko/ingredients/seasoning/ganjang'],
+    ['된장', '/ko/ingredients/seasoning/doenjang'],
+    ['고추장', '/ko/ingredients/seasoning/gochujang'],
+    ['고춧가루', '/ko/ingredients/seasoning/chili-powder'],
+    ['설탕', '/ko/ingredients/seasoning/sugar'],
+    ['물엿·조청', '/ko/ingredients/seasoning/jocheong'],
+    ['꿀', '/ko/ingredients/seasoning/honey'],
+    ['참기름', '/ko/ingredients/seasoning/sesame-oil'],
+    ['들기름', '/ko/ingredients/seasoning/perilla-oil'],
+    ['깨소금', '/ko/ingredients/seasoning/sesame-seed'],
+    ['마늘', '/ko/ingredients/seasoning/garlic'],
+    ['생강', '/ko/ingredients/seasoning/ginger'],
+  ];
+
+  (linkedBasicCooking.tables || []).forEach((tbl: any) => {
+    if (tbl.table_id === 'TBL-SAU-01' && tbl.locale === 'ko' && tbl.markdown) {
+      const rows = tbl.markdown.split('\n');
+      tbl.markdown = rows
+        .map((line: string, idx: number) => {
+          if (idx < 2 || !line.startsWith('|')) return line;
+          const cells = line.split('|');
+          if (cells.length < 4) return line;
+          let col1 = cells[1];
+          // Special case: 향신채(파·마늘·생강) -> link 파, 마늘, 생강 individually
+          if (col1.includes('향신채(파·마늘·생강)')) {
+            col1 = col1.replace(
+              '향신채(파·마늘·생강)',
+              '향신채([파](/ko/ingredients/seasoning/green-onion)·[마늘](/ko/ingredients/seasoning/garlic)·[생강](/ko/ingredients/seasoning/ginger))'
+            );
+          } else {
+            for (const [term, url] of SEASONING_TABLE_LINKS) {
+              if (col1.includes(term) && !col1.includes(`[${term}](`)) {
+                col1 = col1.replace(term, `[${term}](${url})`);
+              }
+            }
+          }
+          cells[1] = col1;
+          return cells.join('|');
+        })
+        .join('\n');
+    }
+  });
+
+  // 3-D. Link Obangsaek garnishes mentioned in garnish-prep section tips
+  const garnishSec = (linkedBasicCooking.sections || []).find((s: any) => s.section_id === 'garnish-prep');
+  if (garnishSec?.translations?.ko?.tips?.length) {
+    const GARNISH_LINKS: [string, string][] = [
+      ['실고추', '/ko/ingredients/garnish/shredded-red-chili'],
+      ['잣', '/ko/ingredients/garnish/pine-nut'],
+      ['석이버섯', '/ko/ingredients/main/seogi-mushroom'],
+      ['석이채', '/ko/ingredients/main/seogi-mushroom'],
+      ['미나리', '/ko/ingredients/main/water-dropwort'],
+      ['대추', '/ko/ingredients/main/jujube'],
+      ['은행', '/ko/ingredients/garnish/ginkgo-nut'],
+    ];
+    garnishSec.translations.ko.tips = garnishSec.translations.ko.tips.map((t: string) => {
+      let out = t;
+      for (const [term, url] of GARNISH_LINKS) {
+        if (out.includes(term) && !out.includes(`[${term}](`)) {
+          out = out.replace(term, `[${term}](${url})`);
+        }
+      }
+      return out;
+    });
+  }
+
+  fs.writeFileSync(
+    path.join(GENERATED_DIR, 'basic-cooking_linked.json'),
+    JSON.stringify(linkedBasicCooking, null, 2)
+  );
+  console.log(`Saved: basic-cooking_linked.json (published dish terms KO=${publishedDishDict.ko.length})`);
+}
+
 fs.writeFileSync(path.join(GENERATED_DIR, 'back_references.json'), JSON.stringify(backRefs, null, 2));
 
 const duration = Date.now() - startTime;
 console.log(`=== Auto-Linking Completed in ${duration}ms ===`);
-console.log(`Saved: banchan_linked.json, articles_linked.json, back_references.json`);
+console.log(`Saved: banchan_linked.json, articles_linked.json, basic-cooking_linked.json, back_references.json`);

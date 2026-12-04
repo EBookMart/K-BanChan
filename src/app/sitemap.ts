@@ -5,6 +5,12 @@ const baseUrl = 'https://k-banchan.net';
 
 import { getAllBanchan, getAllFoodGroups, getAllFoodTypes, getCountByFoodGroup, getCountByFoodType } from '@/lib/banchan-v2';
 import { getAllIngredients } from '@/lib/ingredients-v2';
+import {
+  BASIC_COOKING_SECTION_IDS,
+  getAllBasicCookingItems,
+  getBasicCookingHub,
+  getBasicCookingSection,
+} from '@/lib/basic-cooking-v2';
 import type { Locale } from '@/types/banchan-v2';
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
@@ -139,6 +145,73 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
           changeFrequency: 'monthly',
           priority: 0.6,
           alternates: ingAlternates,
+        });
+      });
+    }
+  });
+
+  // 공개된 기본 조리법 허브·섹션·항목 (is_published=TRUE && 본문이 있는 언어만, 미번역 언어 hreflang 제외)
+  const hubKo = getBasicCookingHub('ko');
+  if (hubKo.is_published) {
+    const hubLocales = locales.filter((loc) => getBasicCookingHub(loc as Locale).hasBody);
+    if (hubLocales.length > 0) {
+      const hubAlternates: { languages: Record<string, string> } = { languages: {} };
+      hubLocales.forEach((loc) => {
+        hubAlternates.languages[loc] = `${baseUrl}/${loc}/cooking-methods`;
+      });
+      hubLocales.forEach((loc) => {
+        sitemapEntries.push({
+          url: `${baseUrl}/${loc}/cooking-methods`,
+          lastModified: new Date(),
+          changeFrequency: 'weekly',
+          priority: 0.8,
+          alternates: hubAlternates,
+        });
+      });
+    }
+  }
+
+  BASIC_COOKING_SECTION_IDS.forEach((secId) => {
+    const secKo = getBasicCookingSection(secId, 'ko');
+    if (!secKo?.is_published) return;
+    const secLocales = locales.filter((loc) => {
+      const s = getBasicCookingSection(secId, loc as Locale);
+      return Boolean(s?.is_published && s.hasBody);
+    });
+    if (secLocales.length > 0) {
+      const secAlternates: { languages: Record<string, string> } = { languages: {} };
+      secLocales.forEach((loc) => {
+        secAlternates.languages[loc] = `${baseUrl}/${loc}/cooking-methods/${secId}`;
+      });
+      secLocales.forEach((loc) => {
+        sitemapEntries.push({
+          url: `${baseUrl}/${loc}/cooking-methods/${secId}`,
+          lastModified: new Date(),
+          changeFrequency: 'weekly',
+          priority: 0.7,
+          alternates: secAlternates,
+        });
+      });
+    }
+  });
+
+  const publishedMethodsKo = getAllBasicCookingItems('ko', { publishedOnly: true });
+  publishedMethodsKo.forEach((item) => {
+    const itemLocales = locales.filter((loc) =>
+      (item.availableBodyLocales as string[]).includes(loc)
+    );
+    if (itemLocales.length > 0) {
+      const itemAlternates: { languages: Record<string, string> } = { languages: {} };
+      itemLocales.forEach((loc) => {
+        itemAlternates.languages[loc] = `${baseUrl}/${loc}/cooking-methods/${item.section}/${item.slug}`;
+      });
+      itemLocales.forEach((loc) => {
+        sitemapEntries.push({
+          url: `${baseUrl}/${loc}/cooking-methods/${item.section}/${item.slug}`,
+          lastModified: new Date(),
+          changeFrequency: 'monthly',
+          priority: 0.6,
+          alternates: itemAlternates,
         });
       });
     }

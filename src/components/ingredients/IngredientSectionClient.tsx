@@ -6,7 +6,8 @@ import type { Locale } from "@/types/banchan-v2";
 import type { IngredientSection } from "@/types/ingredients-v2";
 import type { LocalizedIngredient, ObangsaekMeta } from "@/lib/ingredients-v2";
 import { getPortalCopy } from "@/data/i18n/ingredients-portal";
-import { ArrowRight, Search, Sparkles } from "lucide-react";
+import { getBasicCookingUiCopy } from "@/data/i18n/basic-cooking-ui";
+import { ArrowRight, ChefHat, Search, Sparkles } from "lucide-react";
 
 export interface CategoryOption {
   key: string;
@@ -49,6 +50,7 @@ export default function IngredientSectionClient({
   obangsaekGroups,
 }: IngredientSectionClientProps) {
   const copy = getPortalCopy(locale);
+  const basicCookingCopy = getBasicCookingUiCopy(locale);
   const [selectedCategory, setSelectedCategory] = useState<string>("all");
   const [selectedSubcategory, setSelectedSubcategory] = useState<string>("all");
   const [searchQuery, setSearchQuery] = useState<string>("");
@@ -126,7 +128,7 @@ export default function IngredientSectionClient({
 
             return (
               <section key={group.meta.color} className="space-y-4">
-                <div className="flex items-center justify-between border-b border-slate-800/80 pb-3">
+                <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800/80 pb-3">
                   <div className="flex items-center gap-3">
                     <span className={`w-3.5 h-3.5 rounded-full ${group.meta.dotClass}`} />
                     <h2 className="text-xl md:text-2xl font-bold text-white">
@@ -136,9 +138,32 @@ export default function IngredientSectionClient({
                       {group.meta.hanja}
                     </span>
                   </div>
-                  <span className="text-xs text-slate-400 font-semibold">
-                    {visible.length} {copy.itemsUnit}
-                  </span>
+                  <div className="flex flex-wrap items-center gap-2">
+                    {(group.meta.color === "yellow" || group.meta.color === "white") && (
+                      <Link
+                        href="/cooking-methods/garnish-prep/dalgyal-jidan"
+                        title={basicCookingCopy.garnishPrepLinkLabel}
+                        className="inline-flex items-center gap-1.5 text-xs font-semibold px-2.5 py-1 rounded-lg bg-amber-500/15 border border-amber-500/40 text-amber-300 hover:bg-amber-500/25 transition-colors"
+                      >
+                        <ChefHat className="w-3.5 h-3.5" />
+                        <span>
+                          {locale === "ko" ? "달걀지단(황백지단)" : "Dalgyal jidan"}
+                        </span>
+                      </Link>
+                    )}
+                    {group.meta.color === "white" && (
+                      <Link
+                        href="/cooking-methods/garnish-prep/silkkae"
+                        className="inline-flex items-center gap-1.5 text-xs font-semibold px-2.5 py-1 rounded-lg bg-amber-500/15 border border-amber-500/40 text-amber-300 hover:bg-amber-500/25 transition-colors"
+                      >
+                        <ChefHat className="w-3.5 h-3.5" />
+                        <span>{locale === "ko" ? "실깨" : "Silkkae"}</span>
+                      </Link>
+                    )}
+                    <span className="text-xs text-slate-400 font-semibold">
+                      {visible.length} {copy.itemsUnit}
+                    </span>
+                  </div>
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">

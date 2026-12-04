@@ -303,24 +303,21 @@ export default function IngredientsPage({ params: { locale } }: Props) {
           </div>
         </div>
 
-        {/* [섹션 B] 기본 조리법 (준비 중) */}
-        <div className="rounded-2xl border border-slate-800 bg-slate-900/35 p-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
+        {/* [섹션 B] 기본 조리법 */}
+        <div className="rounded-2xl border border-amber-500/25 bg-slate-900/45 p-6 flex flex-col md:flex-row md:items-center justify-between gap-4 hover:border-amber-400/50 transition-colors">
           <div className="space-y-1.5">
             <div className="flex items-center gap-2.5">
               <ChefHat className="w-5 h-5 text-amber-400" />
               <span className="text-xs font-bold uppercase tracking-wider text-amber-400">
                 Section B
               </span>
-              <span className="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-slate-800 text-slate-300 border border-slate-700">
-                {copy.comingSoon}
-              </span>
             </div>
             <h2 className="text-xl font-bold text-white">{copy.sectionB}</h2>
-            <p className="text-sm text-slate-400">{copy.comingSoonDetail}</p>
+            <p className="text-sm text-slate-400">{copy.sectionBDesc}</p>
           </div>
           <Link
             href="/cooking-methods"
-            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-slate-700 bg-slate-900 text-slate-200 hover:border-amber-500/50 hover:text-amber-300 text-sm font-bold shrink-0 transition-colors"
+            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-amber-500/40 bg-amber-500/15 text-amber-300 hover:bg-amber-500/25 text-sm font-bold shrink-0 transition-colors"
           >
             <span>{copy.exploreSection}</span>
             <ArrowRight className={`w-4 h-4 ${isRtl ? "rotate-180" : ""}`} />

@@ -27,6 +27,7 @@ export interface DishBackReference {
   url: string;
   type: string;
   dishCategory?: "banchan" | "main_dish" | "dessert" | string;
+  section?: string;
 }
 
 const SECTION_LABELS: Record<IngredientSection, Record<Locale, string>> = {
@@ -346,5 +347,17 @@ export function getDishesUsingIngredient(slug: string, locale: Locale): DishBack
     (ref) =>
       ref.url.startsWith(`/${locale}/`) &&
       (ref.type === "dish" || ref.type === "banchan")
+  );
+}
+
+export function getCookingMethodsUsingIngredient(
+  slug: string,
+  locale: Locale
+): DishBackReference[] {
+  const map = backRefsData as unknown as Record<string, DishBackReference[]>;
+  const entries = map[slug] || map[`ing:${slug}`] || [];
+  return entries.filter(
+    (ref) =>
+      ref.url.startsWith(`/${locale}/`) && ref.type === "cooking_method"
   );
 }

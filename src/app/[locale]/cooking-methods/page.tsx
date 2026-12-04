@@ -4,12 +4,70 @@ import { Link, routing } from "@/i18n/routing";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import SectionSwitcher from "@/components/ingredients/SectionSwitcher";
+import ReferencesBlock from "@/components/basic-cooking/ReferencesBlock";
 import { getPortalCopy } from "@/data/i18n/ingredients-portal";
-import { buildBreadcrumbListSchema } from "@/lib/schema/ingredient";
-import { ArrowLeft, ChefHat, Clock } from "lucide-react";
+import { getBasicCookingUiCopy } from "@/data/i18n/basic-cooking-ui";
+import {
+  getBasicCookingHub,
+  getBasicCookingItemsBySection,
+  getBasicCookingSections,
+} from "@/lib/basic-cooking-v2";
+import { getBasicCookingCollectionGraph } from "@/lib/schema/basic-cooking";
+import type { Locale } from "@/types/banchan-v2";
+import type { BasicCookingSectionId } from "@/types/basic-cooking-v2";
+import {
+  ArrowRight,
+  Info,
+  Scale,
+  Scissors,
+  Soup,
+  Sparkles,
+  UtensilsCrossed,
+  Wrench,
+} from "lucide-react";
 
 type Props = {
   params: { locale: string };
+};
+
+const SECTION_STYLE: Record<
+  BasicCookingSectionId,
+  {
+    icon: React.ComponentType<{ className?: string }>;
+    accent: string;
+    badgeClass: string;
+  }
+> = {
+  measuring: {
+    icon: Scale,
+    accent: "border-sky-500/30 hover:border-sky-400/60",
+    badgeClass: "bg-sky-500/15 text-sky-300 border-sky-500/40",
+  },
+  tools: {
+    icon: Wrench,
+    accent: "border-slate-600/50 hover:border-slate-400/60",
+    badgeClass: "bg-slate-700/40 text-slate-200 border-slate-600/60",
+  },
+  cutting: {
+    icon: Scissors,
+    accent: "border-emerald-500/30 hover:border-emerald-400/60",
+    badgeClass: "bg-emerald-500/15 text-emerald-300 border-emerald-500/40",
+  },
+  stocks: {
+    icon: Soup,
+    accent: "border-amber-500/30 hover:border-amber-400/60",
+    badgeClass: "bg-amber-500/15 text-amber-300 border-amber-500/40",
+  },
+  sauces: {
+    icon: UtensilsCrossed,
+    accent: "border-rose-500/30 hover:border-rose-400/60",
+    badgeClass: "bg-rose-500/15 text-rose-300 border-rose-500/40",
+  },
+  "garnish-prep": {
+    icon: Sparkles,
+    accent: "border-violet-500/30 hover:border-violet-400/60",
+    badgeClass: "bg-violet-500/15 text-violet-300 border-violet-500/40",
+  },
 };
 
 export function generateStaticParams() {
@@ -19,15 +77,30 @@ export function generateStaticParams() {
 export async function generateMetadata({
   params: { locale },
 }: Props): Promise<Metadata> {
-  const copy = getPortalCopy(locale);
-  const title = `${copy.sectionB} (${copy.comingSoon}) | ${copy.categoryTitle} | K-BanChan`;
+  const typedLocale = locale as Locale;
+  const portalCopy = getPortalCopy(locale);
+  const hub = getBasicCookingHub(typedLocale);
+  const title = `${hub.name} | ${portalCopy.categoryTitle} | K-BanChan`;
+  const description = hub.description || portalCopy.sectionBDesc;
+  const shouldIndex = hub.is_published && hub.hasBody;
+
+  const languages: Record<string, string> = {};
+  if (shouldIndex) {
+    hub.availableBodyLocales.forEach((loc) => {
+      languages[loc] = `https://k-banchan.net/${loc}/cooking-methods`;
+    });
+  }
+
   return {
     title,
-    description: copy.comingSoonDetail,
-    robots: { index: false, follow: false },
+    description,
+    ...(!shouldIndex ? { robots: { index: false, follow: false } } : {}),
+    ...(Object.keys(languages).length > 0
+      ? { alternates: { languages } }
+      : {}),
     openGraph: {
       title,
-      description: copy.comingSoonDetail,
+      description,
       url: `https://k-banchan.net/${locale}/cooking-methods`,
       locale,
       siteName: "K-BanChan",
@@ -35,70 +108,160 @@ export async function generateMetadata({
   };
 }
 
-export default function CookingMethodsPage({ params: { locale } }: Props) {
-  const isRtl = locale === "ar";
-  const copy = getPortalCopy(locale);
+export default function CookingMethodsHubPage({ params: { locale } }: Props) {
+  const typedLocale = locale as Locale;
+  const isRtl = typedLocale === "ar";
+  const portalCopy = getPortalCopy(locale);
+  const uiCopy = getBasicCookingUiCopy(locale);
+  const hub = getBasicCookingHub(typedLocale);
+  const sections = getBasicCookingSections(typedLocale);
 
-  const breadcrumbSchema = {
-    "@context": "https://schema.org",
-    ...buildBreadcrumbListSchema([
-      { name: copy.homeLabel, url: `https://k-banchan.net/${locale}` },
+  const pageUrl = `https://k-banchan.net/${locale}/cooking-methods`;
+  const schemaGraph = getBasicCookingCollectionGraph({
+    locale: typedLocale,
+    url: pageUrl,
+    name: hub.name,
+    description: hub.description,
+    breadcrumbs: [
+      { name: portalCopy.homeLabel, url: `https://k-banchan.net/${locale}` },
       {
-        name: copy.categoryTitle,
+        name: portalCopy.categoryTitle,
         url: `https://k-banchan.net/${locale}/ingredients`,
       },
-      {
-        name: copy.sectionB,
-        url: `https://k-banchan.net/${locale}/cooking-methods`,
-      },
-    ]),
-  };
+      { name: hub.name, url: pageUrl },
+    ],
+    items: sections.map((sec) => ({
+      url: `https://k-banchan.net/${locale}/cooking-methods/${sec.slug}`,
+      name: sec.name,
+    })),
+    refIds: hub.refs,
+    webRefs: hub.web_refs,
+  });
 
   return (
     <div className="min-h-screen flex flex-col bg-slate-950 text-slate-100">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaGraph) }}
       />
       <Header />
       <SectionSwitcher locale={locale} activeArea="cooking-methods" />
 
       <main
-        className="flex-grow max-w-4xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-14 md:py-20 flex flex-col justify-center"
+        className="flex-grow max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-10 md:py-14 space-y-10"
         dir={isRtl ? "rtl" : "ltr"}
       >
-        <div className="rounded-3xl border border-slate-800 bg-slate-900/40 p-8 md:p-12 text-center space-y-6">
-          <div className="w-16 h-16 mx-auto rounded-2xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400">
-            <ChefHat className="w-8 h-8" />
-          </div>
+        {/* 브레드크럼 */}
+        <nav className="flex flex-wrap items-center gap-2 text-xs text-slate-400">
+          <Link href="/" className="hover:text-white transition-colors">
+            {portalCopy.homeLabel}
+          </Link>
+          <span>›</span>
+          <Link
+            href="/ingredients"
+            className="hover:text-white transition-colors"
+          >
+            {portalCopy.categoryTitle}
+          </Link>
+          <span>›</span>
+          <span className="text-amber-400 font-semibold">{hub.name}</span>
+        </nav>
 
-          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-slate-800 text-amber-300 text-xs font-bold border border-slate-700">
-            <Clock className="w-3.5 h-3.5" />
-            <span>{copy.comingSoon}</span>
-          </div>
-
-          <h1 className="text-3xl md:text-5xl font-extrabold text-white font-serif tracking-tight">
-            {copy.sectionB}
-          </h1>
-
-          <p className="text-base md:text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed">
-            {copy.sectionBDesc}
-          </p>
-
-          <p className="text-sm text-slate-400 max-w-xl mx-auto leading-relaxed border-t border-slate-800 pt-5">
-            {copy.comingSoonDetail}
-          </p>
-
-          <div className="pt-2">
+        {/* 비공개 초안 안내 또는 외국어 본문 준비 중 안내 */}
+        {locale !== "ko" && !hub.hasBody ? (
+          <div className="rounded-xl border border-amber-500/30 bg-amber-500/10 px-4 py-3 flex flex-wrap items-center justify-between gap-3 text-xs md:text-sm text-amber-200">
+            <div className="flex items-center gap-3">
+              <Info className="w-4 h-4 shrink-0 text-amber-400" />
+              <span>
+                <strong>{uiCopy.translationPreparingTitle}</strong> —{" "}
+                {uiCopy.translationPreparingBody}
+              </span>
+            </div>
             <Link
-              href="/ingredients"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-500/15 border border-emerald-500/40 text-emerald-300 hover:bg-emerald-500/25 text-sm font-bold transition-colors"
+              href="/cooking-methods"
+              locale="ko"
+              className="text-xs font-bold underline underline-offset-4 text-amber-300 hover:text-white"
             >
-              <ArrowLeft className={`w-4 h-4 ${isRtl ? "rotate-180" : ""}`} />
-              <span>{copy.sectionA}</span>
+              {uiCopy.viewKoreanOriginal}
             </Link>
           </div>
-        </div>
+        ) : !hub.is_published ? (
+          <div className="rounded-xl border border-amber-500/30 bg-amber-500/10 px-4 py-3 flex items-center gap-3 text-xs md:text-sm text-amber-200">
+            <Info className="w-4 h-4 shrink-0 text-amber-400" />
+            <span>{portalCopy.draftNotice}</span>
+          </div>
+        ) : null}
+
+        {/* 허브 헤더 & 리드 문단 */}
+        <header className="space-y-4 border-b border-slate-900 pb-8">
+          <span className="text-xs font-bold uppercase tracking-wider text-amber-400">
+            Section B
+          </span>
+          <h1 className="text-3xl md:text-5xl font-extrabold text-white font-serif tracking-tight">
+            {hub.name}
+          </h1>
+          <p className="text-base md:text-lg text-slate-300 max-w-4xl leading-relaxed">
+            {hub.description}
+          </p>
+        </header>
+
+        {/* 6개 하위 섹션 카드 (조리 흐름 순서) */}
+        <section className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          {sections.map((sec) => {
+            const secId = sec.section_id as BasicCookingSectionId;
+            const style = SECTION_STYLE[secId];
+            const Icon = style.icon;
+            const itemCount = getBasicCookingItemsBySection(
+              secId,
+              typedLocale
+            ).length;
+
+            return (
+              <Link
+                key={sec.section_id}
+                href={`/cooking-methods/${sec.slug}`}
+                className={`group rounded-2xl border bg-slate-900/45 p-6 transition-all hover:-translate-y-0.5 hover:bg-slate-900/70 flex flex-col justify-between ${style.accent}`}
+              >
+                <div>
+                  <div className="flex items-center justify-between mb-4">
+                    <div className="p-2.5 rounded-xl bg-slate-950 border border-slate-800 text-slate-200">
+                      <Icon className="w-5 h-5" />
+                    </div>
+                    <span
+                      className={`text-xs font-bold px-3 py-1 rounded-full border ${style.badgeClass}`}
+                    >
+                      {itemCount > 0
+                        ? `${itemCount} ${portalCopy.itemsUnit}`
+                        : uiCopy.sectionGuideBadge}
+                    </span>
+                  </div>
+                  <h2 className="text-xl font-bold text-white mb-2 group-hover:text-amber-300 transition-colors">
+                    {sec.name}
+                  </h2>
+                  <p className="text-sm text-slate-400 leading-relaxed">
+                    {sec.description}
+                  </p>
+                </div>
+
+                <div className="mt-5 pt-4 border-t border-slate-800/80 flex items-center justify-between text-xs font-bold text-amber-400">
+                  <span>{portalCopy.exploreSection}</span>
+                  <ArrowRight
+                    className={`w-4 h-4 transition-transform group-hover:translate-x-1 ${
+                      isRtl ? "rotate-180" : ""
+                    }`}
+                  />
+                </div>
+              </Link>
+            );
+          })}
+        </section>
+
+        {/* 참고문헌 (KBC 20종) */}
+        <ReferencesBlock
+          locale={locale}
+          refIds={hub.refs}
+          webRefs={hub.web_refs}
+        />
       </main>
 
       <Footer />
