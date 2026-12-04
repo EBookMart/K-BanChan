@@ -1,5 +1,5 @@
 import React from "react";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -31,6 +31,7 @@ export async function generateMetadata({ params: { locale, id } }: Props) {
 }
 
 export default async function StoryDetailPage({ params: { locale, id } }: Props) {
+  setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "story" });
   const stories = getAllStories();
   const story = stories.find((s) => s.id === id);

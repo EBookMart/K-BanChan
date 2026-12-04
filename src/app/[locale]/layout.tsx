@@ -2,7 +2,7 @@ import { ReactNode } from "react";
 import localFont from "next/font/local";
 import { notFound } from "next/navigation";
 import { NextIntlClientProvider } from "next-intl";
-import { getMessages, getTranslations } from "next-intl/server";
+import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import { getOrganizationSchema, getWebSiteSchema } from "@/lib/schema";
 import AntiCopyGuard from "@/components/AntiCopyGuard";
@@ -93,6 +93,9 @@ export default async function LocaleLayout({
     notFound();
   }
 
+  // 정적 렌더링(SSG) 및 서버 번역 API가 headers() 없이 로케일을 인식하도록 등록합니다.
+  setRequestLocale(locale);
+
   // 서버로부터 번역 데이터들을 받아옵니다.
   const messages = await getMessages();
 
@@ -127,7 +130,7 @@ export default async function LocaleLayout({
         className={`${geistSans.variable} ${geistMono.variable} antialiased min-h-screen flex flex-col bg-slate-950 text-slate-100 select-none`}
       >
         <AntiCopyGuard />
-        <NextIntlClientProvider messages={messages}>
+        <NextIntlClientProvider locale={locale} messages={messages}>
           {children}
         </NextIntlClientProvider>
       </body>

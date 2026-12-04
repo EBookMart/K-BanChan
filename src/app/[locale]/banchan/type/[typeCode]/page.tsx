@@ -2,7 +2,7 @@ import React from "react";
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Link, routing } from "@/i18n/routing";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { 
   getAllFoodTypes,
   getFoodTypeInfo,
@@ -74,6 +74,7 @@ export async function generateMetadata({ params: { locale, typeCode } }: Props):
 }
 
 export default async function BanchanTypePage({ params: { locale, typeCode } }: Props) {
+  setRequestLocale(locale);
   const typedLocale = locale as Locale;
   const t = await getTranslations("banchan");
   

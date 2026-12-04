@@ -1,6 +1,6 @@
 import React from "react";
 import { notFound } from "next/navigation";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import { getArticleBySlug, getAllArticles } from "@/data/articles";
 import { getAllBanchan, getTopBanchan, getFoodGroupLabel, getFoodTypeLabel } from "@/lib/banchan-v2";
@@ -81,6 +81,7 @@ export async function generateMetadata({ params: { locale, slug } }: Props) {
 }
 
 export default async function ArticleDetailPage({ params: { locale, slug } }: Props) {
+  setRequestLocale(locale);
   const art = getArticleBySlug(slug);
   if (!art) {
     notFound();

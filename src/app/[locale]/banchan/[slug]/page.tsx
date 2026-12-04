@@ -2,7 +2,7 @@ import React from "react";
 import { notFound } from "next/navigation";
 import { Link } from "@/i18n/routing";
 import { toInternalPath } from "@/lib/locale-url";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import { getAllBanchan, getBanchanBySlug, getFoodTypeLabel, getFoodGroupLabel, getImageUrl, getRelatedBanchan } from "@/lib/banchan-v2";
 import type { Locale } from "@/types/banchan-v2";
@@ -42,6 +42,8 @@ function getPremiumBanchanImage(slug: string, locale: string) {
 type Props = {
   params: { locale: string; slug: string };
 };
+
+export const dynamicParams = false;
 
 export function generateStaticParams() {
   const paths: { locale: string; slug: string }[] = [];
@@ -93,6 +95,7 @@ export async function generateMetadata({ params: { locale, slug } }: Props) {
 }
 
 export default async function BanchanDetailPage({ params: { locale, slug } }: Props) {
+  setRequestLocale(locale);
   const typedLocale = locale as Locale;
   const banchan = getBanchanBySlug(slug, typedLocale);
   

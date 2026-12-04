@@ -1,5 +1,5 @@
 import React from "react";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import SeasonalThemeBanner from "@/components/SeasonalThemeBanner";
@@ -20,6 +20,7 @@ export async function generateMetadata({ params: { locale } }: Props) {
 }
 
 export default async function StoryPage({ params: { locale } }: Props) {
+  setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "story" });
   const allStories = getAllStories();
 

@@ -1,5 +1,5 @@
 import React from "react";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { getAllArticles } from "@/data/articles";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -36,6 +36,7 @@ export async function generateMetadata({ params: { locale } }: Props) {
 }
 
 export default async function ArticlesIndexPage({ params: { locale } }: Props) {
+  setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "articles" });
   const articlesList = getAllArticles();
   

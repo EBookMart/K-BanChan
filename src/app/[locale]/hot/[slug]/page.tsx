@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { Link, routing } from "@/i18n/routing";
 import { getCurationBySlug, getBanchansForCuration, getAllCurations } from "@/data/hot-curations";
 import { getFoodGroupLabel, getFoodTypeLabel } from "@/lib/banchan-v2";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import BanchanCard from "@/components/BanchanCard";
 import { ArrowLeft, Flame } from "lucide-react";
 import { getCollectionPageSchema } from "@/lib/schema/collectionPage";
@@ -56,6 +56,7 @@ export async function generateMetadata({ params: { locale, slug } }: Props): Pro
 }
 
 export default async function HotCurationDetailPage({ params: { locale, slug } }: Props) {
+  setRequestLocale(locale);
   const curation = getCurationBySlug(slug);
   if (!curation) {
     notFound();

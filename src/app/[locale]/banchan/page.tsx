@@ -1,5 +1,5 @@
 import React, { Suspense } from "react";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { getAllBanchan, getFoodGroups, getFoodTypes } from "@/lib/banchan-v2";
 import type { Locale } from "@/types/banchan-v2";
 import BanchanGrid from "@/components/BanchanGrid";
@@ -28,6 +28,7 @@ export async function generateMetadata({ params: { locale } }: Props): Promise<M
 }
 
 export default async function BanchanListPage({ params: { locale } }: Props) {
+  setRequestLocale(locale);
   const typedLocale = locale as Locale;
   const t = await getTranslations("banchan");
   

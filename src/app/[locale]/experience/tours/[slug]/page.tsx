@@ -1,6 +1,6 @@
 import React from "react";
 import { Metadata } from "next";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import Header from "@/components/Header";
@@ -35,6 +35,7 @@ export async function generateMetadata({ params: { locale, slug } }: Props): Pro
 }
 
 export default async function CulinaryTourDetailPage({ params: { locale, slug } }: Props) {
+  setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "experience" });
   const isRtl = locale === "ar";
   

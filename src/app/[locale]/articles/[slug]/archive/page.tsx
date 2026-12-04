@@ -1,6 +1,6 @@
 import React from "react";
 import { notFound } from "next/navigation";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import { getArticleBySlug, getAllArticles } from "@/data/articles";
 import { getArchiveBySlug } from "@/data/archives";
@@ -56,6 +56,7 @@ export async function generateMetadata({ params: { locale, slug } }: Props) {
 }
 
 export default async function ArchiveDetailPage({ params: { locale, slug } }: Props) {
+  setRequestLocale(locale);
   const art = getArticleBySlug(slug);
   const archive = getArchiveBySlug(slug);
   const allArticles = getAllArticles();

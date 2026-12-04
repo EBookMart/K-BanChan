@@ -2,7 +2,7 @@ import React from "react";
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Link, routing } from "@/i18n/routing";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { 
   getAllFoodGroups,
   getFoodGroupInfo,
@@ -62,6 +62,7 @@ export async function generateMetadata({ params: { locale, groupCode } }: Props)
 }
 
 export default async function BanchanGroupPage({ params: { locale, groupCode } }: Props) {
+  setRequestLocale(locale);
   const typedLocale = locale as Locale;
   const t = await getTranslations("banchan");
   

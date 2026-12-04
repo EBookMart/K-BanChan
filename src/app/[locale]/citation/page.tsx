@@ -1,5 +1,5 @@
 import React from "react";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
@@ -11,7 +11,8 @@ export async function generateMetadata({ params: { locale } }: { params: { local
   };
 }
 
-export default function CitationPage() {
+export default function CitationPage({ params: { locale } }: { params: { locale: string } }) {
+  setRequestLocale(locale);
   return (
     <>
       <Header />
