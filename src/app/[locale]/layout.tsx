@@ -2,9 +2,10 @@ import { ReactNode } from "react";
 import localFont from "next/font/local";
 import { notFound } from "next/navigation";
 import { NextIntlClientProvider } from "next-intl";
-import { getMessages, getTranslations } from "next-intl/server";
+import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import { getOrganizationSchema, getWebSiteSchema } from "@/lib/schema";
+import { SITE_URL } from "@/lib/site";
 import AntiCopyGuard from "@/components/AntiCopyGuard";
 import "../globals.css";
 
@@ -52,9 +53,12 @@ export async function generateMetadata({ params: { locale } }: { params: { local
   const currentDesc = descriptions[locale] || descriptions.ko;
 
   return {
-    metadataBase: new URL("https://k-banchan.net"),
+    metadataBase: new URL(SITE_URL),
     title: currentTitle,
     description: currentDesc,
+    alternates: {
+      canonical: `${SITE_URL}/${locale}`,
+    },
     keywords: ["한식", "반찬", "Korean cuisine", "banchan", "K-food", "Hangyeol Media", "U-KSC"],
     authors: [{ name: "Hangyeol Media" }],
     creator: "Hangyeol Media",
@@ -66,7 +70,7 @@ export async function generateMetadata({ params: { locale } }: { params: { local
     openGraph: {
       title: currentTitle,
       description: currentDesc,
-      url: "https://k-banchan.net",
+      url: `${SITE_URL}/${locale}`,
       siteName: "K-BanChan",
       images: [{ url: "/logos/kbanchan-logo.png", width: 1200, height: 630 }],
       locale: locale,
@@ -92,6 +96,9 @@ export default async function LocaleLayout({
   if (!(routing.locales as readonly string[]).includes(locale)) {
     notFound();
   }
+
+  // 정적 렌더링(SSG) 및 서버 번역 API가 headers() 없이 로케일을 인식하도록 등록합니다.
+  setRequestLocale(locale);
 
   // 서버로부터 번역 데이터들을 받아옵니다.
   const messages = await getMessages();
@@ -127,7 +134,7 @@ export default async function LocaleLayout({
         className={`${geistSans.variable} ${geistMono.variable} antialiased min-h-screen flex flex-col bg-slate-950 text-slate-100 select-none`}
       >
         <AntiCopyGuard />
-        <NextIntlClientProvider messages={messages}>
+        <NextIntlClientProvider locale={locale} messages={messages}>
           {children}
         </NextIntlClientProvider>
       </body>

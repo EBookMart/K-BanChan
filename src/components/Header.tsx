@@ -31,7 +31,7 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-50 w-full bg-slate-950/80 backdrop-blur-md border-b border-slate-900/80 transition-all duration-300">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-14 md:h-16 flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 min-h-14 md:min-h-16 py-2 flex items-center justify-between gap-4">
         
         {/* 1. 좌측 로고 영역 삭제 (웹 접근성 준수를 위해 sr-only로 홈 링크만 보존) */}
         <Link href="/" className="sr-only">
@@ -39,7 +39,7 @@ export default function Header() {
         </Link>
 
         {/* 2. 네비게이션 링크 (데스크톱 전용, 좌측 정렬로 이동) */}
-        <nav className="hidden md:flex items-center gap-6 lg:gap-8 font-semibold text-sm mr-auto">
+        <nav className="hidden md:flex flex-wrap items-center gap-x-4 lg:gap-x-5 gap-y-1 font-semibold text-xs lg:text-sm mr-auto">
           <Link
             href="/articles"
             className={`tracking-wider transition-colors ${
@@ -63,7 +63,7 @@ export default function Header() {
           <Link
             href="/ingredients"
             className={`transition-colors ${
-              pathname.startsWith("/ingredients")
+              pathname.startsWith("/ingredients") || pathname.startsWith("/cooking-methods")
                 ? "text-emerald-400"
                 : "text-slate-300 hover:text-white"
             }`}
@@ -114,7 +114,7 @@ export default function Header() {
         </nav>
 
         {/* 3. 우측 다국어 선택기 & 모바일 햄버거 버튼 */}
-        <div className="flex items-center gap-4">
+        <div className="flex items-center gap-4 shrink-0">
           
           {/* 다국어 선택 드롭다운 (데스크톱 & 모바일 공통) */}
           <div className="relative">
@@ -203,7 +203,7 @@ export default function Header() {
               href="/ingredients"
               onClick={() => setIsMenuOpen(false)}
               className={`p-2 rounded-lg transition-colors ${
-                pathname.startsWith("/ingredients")
+                pathname.startsWith("/ingredients") || pathname.startsWith("/cooking-methods")
                   ? "bg-emerald-500/10 text-emerald-400"
                   : "text-slate-300 hover:bg-slate-900/50"
               }`}

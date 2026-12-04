@@ -1,14 +1,28 @@
 import React from "react";
-import { routing } from "@/i18n/routing";
+import { Link, routing } from "@/i18n/routing";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import IngredientsClient from "@/components/IngredientsClient";
 import SectionNavigation from "@/components/SectionNavigation";
-
 import SectionAccordion from "@/components/SectionAccordion";
 import SeasonalThemeBanner from "@/components/SeasonalThemeBanner";
+import SectionSwitcher from "@/components/ingredients/SectionSwitcher";
 import { ingredientsPageI18n } from "@/data/i18n";
 import { SupportedLocale } from "@/data/i18n/types";
+import { getPortalCopy } from "@/data/i18n/ingredients-portal";
+import { getAllBanchan } from "@/lib/banchan-v2";
+import {
+  getIngredientsBySection,
+  getSectionDescription,
+  getSectionLabel,
+} from "@/lib/ingredients-v2";
+import {
+  buildBreadcrumbListSchema,
+  getIngredientCollectionSchema,
+} from "@/lib/schema/ingredient";
+import { SITE_URL } from "@/lib/site";
+import type { Locale } from "@/types/banchan-v2";
+import { ArrowRight, ChefHat, Flame, Palette, Sprout } from "lucide-react";
 
 type Props = {
   params: { locale: string };
@@ -19,83 +33,191 @@ export function generateStaticParams() {
 }
 
 export async function generateMetadata({ params: { locale } }: Props) {
-  const contentLocale = (locale in ingredientsPageI18n.locales ? locale : "en") as SupportedLocale;
+  const copy = getPortalCopy(locale);
+  const contentLocale = (
+    locale in ingredientsPageI18n.locales ? locale : "en"
+  ) as SupportedLocale;
   const content = ingredientsPageI18n.locales[contentLocale];
-  const title = `${content.title} | K-BanChan`;
+  const title = `${copy.categoryTitle} | K-BanChan`;
   const description = content.excerpt;
 
   return {
     title,
     description,
+    alternates: {
+      canonical: `${SITE_URL}/${locale}/ingredients`,
+    },
     openGraph: {
       title,
       description,
-      url: `https://k-banchan.net/${locale}/ingredients`,
+      url: `${SITE_URL}/${locale}/ingredients`,
       locale,
-      siteName: "K-BanChan"
-    }
+      siteName: "K-BanChan",
+    },
   };
 }
 
 export default function IngredientsPage({ params: { locale } }: Props) {
-  const contentLocale = (locale in ingredientsPageI18n.locales ? locale : "en") as SupportedLocale;
+  const contentLocale = (
+    locale in ingredientsPageI18n.locales ? locale : "en"
+  ) as SupportedLocale;
+  const typedLocale = contentLocale as Locale;
   const isRtl = contentLocale === "ar";
+  const copy = getPortalCopy(contentLocale);
 
   const content = ingredientsPageI18n.locales[contentLocale];
-  const titleText = content.title;
+  const titleText = copy.categoryTitle;
   const excerptText = content.excerpt;
   const { intro, sections, conclusion } = content.body;
 
+  const allBanchans = getAllBanchan(typedLocale);
+  const mainItems = getIngredientsBySection("main", typedLocale);
+  const seasoningItems = getIngredientsBySection("seasoning", typedLocale);
+  const garnishItems = getIngredientsBySection("garnish", typedLocale);
+
   // 다국어 매핑 번역 라벨들
   const RELATED_BANCHAN_LABEL: Record<string, string> = {
-    ko: "관련 추천 반찬", en: "Recommended Side Dishes", ja: "関連するおすすめのおかず",
-    zh: "相关推荐小菜", es: "Acompañamientos relacionados", fr: "Plats d'Accompagnement Associés",
-    ar: "أطباق جانبية ذات صلة", ru: "Связанные закуски"
+    ko: "관련 추천 반찬",
+    en: "Recommended Side Dishes",
+    ja: "関連するおすすめのおかず",
+    zh: "相关推荐小菜",
+    es: "Acompañamientos relacionados",
+    fr: "Plats d'Accompagnement Associés",
+    ar: "أطباق جانبية ذات صلة",
+    ru: "Связанные закуски",
   };
   const VIEW_DETAIL_LABEL: Record<string, string> = {
-    ko: "자세히 보기", en: "View Details", ja: "詳細を見る", zh: "查看详情",
-    es: "Ver detalles", fr: "Voir les Détails", ar: "عرض التفاصيل", ru: "Подробнее"
+    ko: "자세히 보기",
+    en: "View Details",
+    ja: "詳細を見る",
+    zh: "查看详情",
+    es: "Ver detalles",
+    fr: "Voir les Détails",
+    ar: "عرض التفاصيل",
+    ru: "Подробнее",
   };
   const INTERACTIVE_MAP_TITLE: Record<string, string> = {
-    ko: "🔍 5대 핵심 식재료 & 관련 반찬 매핑",
-    en: "🔍 5 Core Categories & Banchan Mapping",
-    ja: "🔍 5大核心食材＆関連おかずマッピング",
-    zh: "🔍 五大核心食材与相关小菜关联",
-    es: "🔍 Mapeo de 5 ingredientes y acompañamientos",
-    fr: "🔍 Cartographie des 5 Ingrédients & Banchans",
-    ar: "🔍 رسم المكونات الخمسة الأساسية والبان تشان",
-    ru: "🔍 5 категорий ингредиентов и связанных закусок"
+    ko: "🔍 핵심 식재료 & 관련 반찬 매핑",
+    en: "🔍 Core Categories & Banchan Mapping",
+    ja: "🔍 核心食材＆関連おかずマッピング",
+    zh: "🔍 核心食材与相关小菜关联",
+    es: "🔍 Mapeo de ingredientes y acompañamientos",
+    fr: "🔍 Cartographie des Ingrédients & Banchans",
+    ar: "🔍 رسم المكونات الأساسية والبان تشان",
+    ru: "🔍 Картирование основных ингредиентов и банчанов",
   };
 
   const INTRO_NAV_LABEL: Record<string, string> = {
-    ko: "소개", en: "Introduction", fr: "Introduction", ar: "مقدمة",
-    ja: "はじめに", zh: "引言", es: "Introducción", ru: "Введение"
+    ko: "소개",
+    en: "Introduction",
+    fr: "Introduction",
+    ar: "مقدمة",
+    ja: "はじめに",
+    zh: "引言",
+    es: "Introducción",
+    ru: "Введение",
   };
   const CONCLUSION_NAV_LABEL: Record<string, string> = {
-    ko: "결론", en: "Conclusion", fr: "Conclusion", ar: "خاتمة",
-    ja: "おわりに", zh: "结语", es: "Conclusión", ru: "Заключение"
+    ko: "결론",
+    en: "Conclusion",
+    fr: "Conclusion",
+    ar: "خاتمة",
+    ja: "おわりに",
+    zh: "结语",
+    es: "Conclusión",
+    ru: "Заключение",
   };
 
   const clientTranslations = {
-    relatedBanchan: RELATED_BANCHAN_LABEL[contentLocale] || RELATED_BANCHAN_LABEL.en,
-    viewDetail: VIEW_DETAIL_LABEL[contentLocale] || VIEW_DETAIL_LABEL.en
+    relatedBanchan:
+      RELATED_BANCHAN_LABEL[contentLocale] || RELATED_BANCHAN_LABEL.en,
+    viewDetail: VIEW_DETAIL_LABEL[contentLocale] || VIEW_DETAIL_LABEL.en,
   };
 
-  // SectionNavigation 용 아이템 목록 구성
   const navItems = [
-    { id: "section-intro", label: INTRO_NAV_LABEL[contentLocale] || INTRO_NAV_LABEL.en },
+    {
+      id: "section-intro",
+      label: INTRO_NAV_LABEL[contentLocale] || INTRO_NAV_LABEL.en,
+    },
     ...sections.map((sec, idx) => ({
       id: `section-${idx}`,
       number: `${idx + 1}.`,
-      label: sec.heading
+      label: sec.heading,
     })),
-    { id: "section-conclusion", label: CONCLUSION_NAV_LABEL[contentLocale] || CONCLUSION_NAV_LABEL.en }
+    {
+      id: "section-conclusion",
+      label: CONCLUSION_NAV_LABEL[contentLocale] || CONCLUSION_NAV_LABEL.en,
+    },
   ];
+
+  const sectionCards = [
+    {
+      key: "main" as const,
+      href: "/ingredients/main",
+      count: mainItems.length,
+      icon: Sprout,
+      accent: "border-emerald-500/30 hover:border-emerald-400/60",
+      badgeClass: "bg-emerald-500/15 text-emerald-300 border-emerald-500/40",
+    },
+    {
+      key: "seasoning" as const,
+      href: "/ingredients/seasoning",
+      count: seasoningItems.length,
+      icon: Flame,
+      accent: "border-amber-500/30 hover:border-amber-400/60",
+      badgeClass: "bg-amber-500/15 text-amber-300 border-amber-500/40",
+    },
+    {
+      key: "garnish" as const,
+      href: "/ingredients/garnish",
+      count: garnishItems.length,
+      icon: Palette,
+      accent: "border-rose-500/30 hover:border-rose-400/60",
+      badgeClass: "bg-rose-500/15 text-rose-300 border-rose-500/40",
+    },
+  ];
+
+  const schemaGraph = {
+    "@context": "https://schema.org",
+    "@graph": [
+      buildBreadcrumbListSchema([
+        { name: copy.homeLabel, url: `${SITE_URL}/${locale}` },
+        { name: copy.categoryTitle, url: `${SITE_URL}/${locale}/ingredients` },
+      ]),
+      getIngredientCollectionSchema({
+        url: `${SITE_URL}/${locale}/ingredients`,
+        name: copy.categoryTitle,
+        description: copy.categorySubtitle,
+        items: [
+          {
+            url: `${SITE_URL}/${locale}/ingredients/main`,
+            name: getSectionLabel("main", typedLocale),
+          },
+          {
+            url: `${SITE_URL}/${locale}/ingredients/seasoning`,
+            name: getSectionLabel("seasoning", typedLocale),
+          },
+          {
+            url: `${SITE_URL}/${locale}/ingredients/garnish`,
+            name: getSectionLabel("garnish", typedLocale),
+          },
+          {
+            url: `${SITE_URL}/${locale}/cooking-methods`,
+            name: copy.sectionB,
+          },
+        ],
+      }),
+    ],
+  };
 
   return (
     <div className="min-h-screen flex flex-col bg-slate-950 text-slate-100 transition-colors duration-300">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaGraph) }}
+      />
       <Header />
-      
+
       {/* 상단 시즈널 테마 배너 */}
       <div className="w-full bg-slate-950 pt-6 px-4 relative z-20">
         <div className="max-w-5xl mx-auto">
@@ -107,25 +229,114 @@ export default function IngredientsPage({ params: { locale } }: Props) {
       <div className="relative w-full overflow-hidden border-b border-slate-900 bg-slate-950 pt-6 pb-10 md:pt-8 md:pb-12">
         <div className="absolute inset-0 bg-[url('/images/ai/articles/yaksik-dongwon.webp')] bg-cover bg-center opacity-15 blur-md scale-105 pointer-events-none" />
         <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/80 to-transparent pointer-events-none" />
-        
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center" dir={isRtl ? "rtl" : "ltr"}>
-          
-          <h1 className="text-4xl md:text-5xl lg:text-7xl font-extrabold tracking-tight text-white mb-5 font-serif leading-tight">
+
+        <div
+          className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center"
+          dir={isRtl ? "rtl" : "ltr"}
+        >
+          <h1 className="text-3xl md:text-5xl lg:text-6xl font-extrabold tracking-tight text-white mb-5 font-serif leading-tight">
             {titleText}
           </h1>
-          
+
           <p className="max-w-4xl mx-auto text-base md:text-lg lg:text-xl text-slate-300 font-normal leading-relaxed">
             {excerptText}
           </p>
         </div>
       </div>
 
+      {/* 2단 섹션 전환 바 (식재료[주재료/양념/고명] <-> 기본 조리법) */}
+      <SectionSwitcher locale={contentLocale} activeArea="hub" />
+
+      {/* 2단 섹션 카드 영역 */}
+      <section
+        className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-8 space-y-8"
+        dir={isRtl ? "rtl" : "ltr"}
+      >
+        {/* [섹션 A] 식재료 3대 서브섹션 */}
+        <div className="space-y-4">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+            <div>
+              <span className="text-xs font-bold uppercase tracking-wider text-emerald-400">
+                Section A
+              </span>
+              <h2 className="text-2xl md:text-3xl font-extrabold text-white">
+                {copy.sectionA}
+              </h2>
+            </div>
+            <p className="text-sm text-slate-400">{copy.sectionADesc}</p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+            {sectionCards.map((card) => {
+              const Icon = card.icon;
+              return (
+                <Link
+                  key={card.key}
+                  href={card.href}
+                  className={`group rounded-2xl border bg-slate-900/45 p-6 transition-all hover:-translate-y-0.5 hover:bg-slate-900/70 flex flex-col justify-between ${card.accent}`}
+                >
+                  <div>
+                    <div className="flex items-center justify-between mb-4">
+                      <div className="p-2.5 rounded-xl bg-slate-950 border border-slate-800 text-slate-200">
+                        <Icon className="w-5 h-5" />
+                      </div>
+                      <span
+                        className={`text-xs font-bold px-3 py-1 rounded-full border ${card.badgeClass}`}
+                      >
+                        {card.count} {copy.itemsUnit}
+                      </span>
+                    </div>
+                    <h3 className="text-xl font-bold text-white mb-2 group-hover:text-emerald-300 transition-colors">
+                      {getSectionLabel(card.key, typedLocale)}
+                    </h3>
+                    <p className="text-sm text-slate-400 leading-relaxed">
+                      {getSectionDescription(card.key, typedLocale)}
+                    </p>
+                  </div>
+                  <div className="mt-5 pt-4 border-t border-slate-800/80 flex items-center justify-between text-xs font-bold text-emerald-400">
+                    <span>{copy.exploreSection}</span>
+                    <ArrowRight
+                      className={`w-4 h-4 transition-transform group-hover:translate-x-1 ${
+                        isRtl ? "rotate-180" : ""
+                      }`}
+                    />
+                  </div>
+                </Link>
+              );
+            })}
+          </div>
+        </div>
+
+        {/* [섹션 B] 기본 조리법 */}
+        <div className="rounded-2xl border border-amber-500/25 bg-slate-900/45 p-6 flex flex-col md:flex-row md:items-center justify-between gap-4 hover:border-amber-400/50 transition-colors">
+          <div className="space-y-1.5">
+            <div className="flex items-center gap-2.5">
+              <ChefHat className="w-5 h-5 text-amber-400" />
+              <span className="text-xs font-bold uppercase tracking-wider text-amber-400">
+                Section B
+              </span>
+            </div>
+            <h2 className="text-xl font-bold text-white">{copy.sectionB}</h2>
+            <p className="text-sm text-slate-400">{copy.sectionBDesc}</p>
+          </div>
+          <Link
+            href="/cooking-methods"
+            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-amber-500/40 bg-amber-500/15 text-amber-300 hover:bg-amber-500/25 text-sm font-bold shrink-0 transition-colors"
+          >
+            <span>{copy.exploreSection}</span>
+            <ArrowRight className={`w-4 h-4 ${isRtl ? "rotate-180" : ""}`} />
+          </Link>
+        </div>
+      </section>
+
       {/* 2. 본문 서브 네비게이션 레이어 */}
       <SectionNavigation items={navItems} locale={contentLocale} />
 
-      {/* 3. 에디토리얼 칼럼 & 인터랙티브 맵핑 영역 (상단 패딩 축소: py-16 -> pt-8 pb-16) */}
-      <main className="flex-grow pt-8 pb-16 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto w-full space-y-16" dir={isRtl ? "rtl" : "ltr"}>
-        
+      {/* 3. 에디토리얼 칼럼 & 인터랙티브 맵핑 영역 */}
+      <main
+        className="flex-grow pt-8 pb-16 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto w-full space-y-16"
+        dir={isRtl ? "rtl" : "ltr"}
+      >
         {/* 본문 파트 1 (소개글) */}
         <SectionAccordion
           id="section-intro"
@@ -153,14 +364,18 @@ export default function IngredientsPage({ params: { locale } }: Props) {
           <h2 className="text-2xl md:text-3xl font-extrabold text-white font-serif tracking-tight text-center">
             {INTERACTIVE_MAP_TITLE[contentLocale] || INTERACTIVE_MAP_TITLE.en}
           </h2>
-          <IngredientsClient locale={contentLocale} translations={clientTranslations} />
+          <IngredientsClient
+            locale={contentLocale}
+            translations={clientTranslations}
+            banchans={allBanchans}
+          />
         </section>
 
         {/* 본문 파트 2 (나머지 섹션들) */}
         {sections.length > 1 && (
           <div className="space-y-12">
             {sections.slice(1).map((section, sIdx) => {
-              const currentIdx = sIdx + 1; // 1번 인덱스부터 시작하므로 +1
+              const currentIdx = sIdx + 1;
               const numLabel = `${currentIdx + 1}.`;
 
               return (
@@ -189,15 +404,6 @@ export default function IngredientsPage({ params: { locale } }: Props) {
             viewDetailLabel={clientTranslations.viewDetail}
           />
         )}
-
-        {/* 5. 수익화 (광고/협찬) 배너 영역 플레이스홀더 */}
-        <section className="border-t border-slate-900 pt-12">
-          <div className="w-full h-32 md:h-40 border border-dashed border-slate-800 rounded-2xl flex flex-col items-center justify-center bg-slate-900/20 text-slate-600 font-medium text-sm space-y-2">
-            <span className="text-emerald-500/50">Advertisement / Sponsorship Space</span>
-            <span>[추후 광고 및 협찬 수익화 아이템 노출 영역]</span>
-          </div>
-        </section>
-
       </main>
 
       <Footer />

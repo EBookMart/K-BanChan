@@ -1,25 +1,18 @@
-import {notFound} from 'next/navigation';
 import {getRequestConfig} from 'next-intl/server';
 import {routing} from './routing';
-import {headers} from 'next/headers';
 
-export default getRequestConfig(async ({locale}) => {
-  // Next.js 환경에 따라 locale 파라미터가 undefined로 들어올 경우,
-  // 미들웨어가 세팅해준 x-next-intl-locale 헤더나 기본 언어 설정(ko)을 바탕으로 로케일을 판별합니다.
-  const headersList = headers();
-  const currentLocale = locale || headersList.get('x-next-intl-locale') || routing.defaultLocale;
+export default getRequestConfig(async ({requestLocale}) => {
+  // URL의 [locale] 세그먼트 또는 setRequestLocale()로 설정된 로케일을 가져옵니다.
+  let locale = await requestLocale;
 
-  console.log("Resolved locale in requestConfig:", currentLocale);
-
-  // 판별된 언어가 우리가 지원하는 7개 언어 범위에 없다면 404를 내보냅니다.
-  if (!(routing.locales as readonly string[]).includes(currentLocale)) {
-    console.log("Locale not supported, throwing 404:", currentLocale);
-    notFound();
+  // 로케일이 없거나 지원 언어 목록에 없으면 기본 언어(ko)로 안전하게 폴백합니다.
+  if (!locale || !(routing.locales as readonly string[]).includes(locale)) {
+    locale = routing.defaultLocale;
   }
 
   return {
-    locale: currentLocale,
+    locale,
     // 알맞은 번역 json 데이터를 import하여 제공합니다.
-    messages: (await import(`../messages/${currentLocale}.json`)).default
+    messages: (await import(`../messages/${locale}.json`)).default
   };
 });

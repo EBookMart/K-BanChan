@@ -1,16 +1,25 @@
 [
   {
     "id": "banchan-01",
-    "slug": "gyeran-mari-01",
-    "uksc_code": "UKSC-JE-001",
-    "category": "JE",
+    "slug": "gyeran-mari",
+    "uksc_code": "UKSC-C2-001",
+    "food_type": "C2",
+    "main_cooking_method": "M41",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-01.webp",
     "image_url": "/images/banchan/banchan-01.webp",
-    "image_source": "own",
+    "image_source": "placeholder",
     "image_credit": "",
     "image_license": "",
     "rank": 1,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "total_time": "PT15M",
@@ -25,6 +34,9 @@
     "translations": {
       "ko": {
         "name": "계란말이",
+        "alt_names": [
+          "달걀말이"
+        ],
         "description": "명란이나 치즈를 넣은 변형 레시피가 인기임. 단백질 보충을 위한 대표 반찬.",
         "ingredients": [
           "계란 4알, 대파 1/4대",
@@ -61,20 +73,31 @@
         "name": "Omelette roulée coréenne (Gyeran-mari)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-02",
-    "slug": "myeolchi-bokkeum-02",
-    "uksc_code": "UKSC-BO-005",
-    "category": "BO",
+    "slug": "myeolchi-bokkeum",
+    "uksc_code": "UKSC-C4-005",
+    "food_type": "C4",
+    "main_cooking_method": "M42",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-02.webp",
     "image_url": "/images/banchan/banchan-02.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 2,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -117,20 +140,31 @@
         "name": "Anchois sautés (Myeolchi-bokkeum)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-03",
-    "slug": "dubu-jorim-03",
-    "uksc_code": "UKSC-JO-002",
-    "category": "JO",
+    "slug": "dubu-jorim",
+    "uksc_code": "UKSC-B3-002",
+    "food_type": "B3",
+    "main_cooking_method": "M15",
+    "pre_cooking_method": "M41",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-03.webp",
     "image_url": "/images/banchan/banchan-03.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 3,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -173,20 +207,31 @@
         "name": "Tofu braisé (Dubu-jorim)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-04",
-    "slug": "jinmichae-muchim-04",
-    "uksc_code": "UKSC-MU-010",
-    "category": "MU",
+    "slug": "jinmichae-muchim",
+    "uksc_code": "UKSC-D4-007",
+    "food_type": "D4",
+    "main_cooking_method": "M03",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-04.webp",
     "image_url": "/images/banchan/banchan-04.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 4,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -229,20 +274,31 @@
         "name": "Calamar séché effiloché piquant (Jinmichae-muchim)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-05",
-    "slug": "sogogi-jangjorim-05",
-    "uksc_code": "UKSC-JO-004",
-    "category": "JO",
+    "slug": "sogogi-jangjorim",
+    "uksc_code": "UKSC-B3-004",
+    "food_type": "B3",
+    "main_cooking_method": "M15",
+    "pre_cooking_method": "M12",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-05.webp",
     "image_url": "/images/banchan/banchan-05.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 5,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -285,20 +341,31 @@
         "name": "Bœuf braisé à la sauce soja (Sogogi-jangjorim)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-06",
-    "slug": "kongnamul-muchim-06",
-    "uksc_code": "UKSC-NA-007",
-    "category": "NA",
+    "slug": "kongnamul-muchim",
+    "uksc_code": "UKSC-D2-004",
+    "food_type": "D2",
+    "main_cooking_method": "M03",
+    "pre_cooking_method": "M12",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-06.webp",
     "image_url": "/images/banchan/banchan-06.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 6,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -341,20 +408,31 @@
         "name": "Pousses de soja assaisonnées (Kongnamul-muchim)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-07",
-    "slug": "sigeumchi-namul-07",
-    "uksc_code": "UKSC-NA-005",
-    "category": "NA",
+    "slug": "sigeumchi-namul",
+    "uksc_code": "UKSC-D2-003",
+    "food_type": "D2",
+    "main_cooking_method": "M03",
+    "pre_cooking_method": "M11",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-07.webp",
     "image_url": "/images/banchan/banchan-07.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 7,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -397,20 +475,31 @@
         "name": "Épinards assaisonnés (Sigeumchi-namul)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-08",
-    "slug": "gamjachae-bokkeum-08",
-    "uksc_code": "UKSC-BO-001",
-    "category": "BO",
+    "slug": "gamjachae-bokkeum",
+    "uksc_code": "UKSC-C4-001",
+    "food_type": "C4",
+    "main_cooking_method": "M42",
+    "pre_cooking_method": "M02",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-08.webp",
     "image_url": "/images/banchan/banchan-08.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 8,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -453,20 +542,31 @@
         "name": "Pommes de terre râpées sautées (Gamjachae-bokkeum)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-09",
-    "slug": "eomuk-bokkeum-09",
-    "uksc_code": "UKSC-BO-010",
-    "category": "BO",
+    "slug": "eomuk-bokkeum",
+    "uksc_code": "UKSC-C4-010",
+    "food_type": "C4",
+    "main_cooking_method": "M42",
+    "pre_cooking_method": "M02",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-09.webp",
     "image_url": "/images/banchan/banchan-09.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 9,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -509,20 +609,31 @@
         "name": "Gâteaux de poisson sautés (Eomuk-bokkeum)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-10",
-    "slug": "oi-muchim-10",
-    "uksc_code": "UKSC-MU-008",
-    "category": "MU",
+    "slug": "oi-muchim",
+    "uksc_code": "UKSC-D1-002",
+    "food_type": "D1",
+    "main_cooking_method": "M03",
+    "pre_cooking_method": "M02",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-10.webp",
     "image_url": "/images/banchan/banchan-10.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 10,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -565,20 +676,31 @@
         "name": "Salade de concombre piquante (Oi-muchim)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-11",
-    "slug": "aehobak-bokkeum-11",
-    "uksc_code": "UKSC-BO-009",
-    "category": "BO",
+    "slug": "aehobak-bokkeum",
+    "uksc_code": "UKSC-C4-009",
+    "food_type": "C4",
+    "main_cooking_method": "M42",
+    "pre_cooking_method": "M02",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-11.webp",
     "image_url": "/images/banchan/banchan-11.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 11,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -621,20 +743,31 @@
         "name": "Courgette coréenne sautée (Aehobak-bokkeum)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-12",
-    "slug": "gaji-namul-12",
-    "uksc_code": "UKSC-NA-001",
-    "category": "NA",
+    "slug": "gaji-namul",
+    "uksc_code": "UKSC-D2-001",
+    "food_type": "D2",
+    "main_cooking_method": "M03",
+    "pre_cooking_method": "M21",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-12.webp",
     "image_url": "/images/banchan/banchan-12.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 12,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -677,20 +810,31 @@
         "name": "Aubergines à la vapeur assaisonnées (Gaji-namul)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-13",
-    "slug": "kimchi-bokkeum-13",
-    "uksc_code": "UKSC-BO-002",
-    "category": "BO",
+    "slug": "kimchi-bokkeum",
+    "uksc_code": "UKSC-C4-003",
+    "food_type": "C4",
+    "main_cooking_method": "M42",
+    "pre_cooking_method": "M02",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-13.webp",
     "image_url": "/images/banchan/banchan-13.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 13,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -733,20 +877,31 @@
         "name": "Kimchi sauté (Kimchi-bokkeum)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-14",
-    "slug": "mechurial-jorim-14",
-    "uksc_code": "UKSC-JO-003",
-    "category": "JO",
+    "slug": "mechurial-jorim",
+    "uksc_code": "UKSC-B3-003",
+    "food_type": "B3",
+    "main_cooking_method": "M15",
+    "pre_cooking_method": "M12",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-14.webp",
     "image_url": "/images/banchan/banchan-14.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 14,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -789,20 +944,31 @@
         "name": "Œufs de caille braisés à la sauce soja (Mechurial-jorim)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-15",
-    "slug": "sosiji-yachae-bokkeum-15",
-    "uksc_code": "UKSC-BO-008",
-    "category": "BO",
+    "slug": "sosiji-yachae-bokkeum",
+    "uksc_code": "UKSC-C4-008",
+    "food_type": "C4",
+    "main_cooking_method": "M42",
+    "pre_cooking_method": "M02",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-15.webp",
     "image_url": "/images/banchan/banchan-15.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 15,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -845,20 +1011,31 @@
         "name": "Saucisses sautées aux légumes (Sosiji-yachae-bokkeum)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-16",
-    "slug": "musaengchae-16",
-    "uksc_code": "UKSC-MU-006",
-    "category": "MU",
+    "slug": "musaengchae",
+    "uksc_code": "UKSC-D1-001",
+    "food_type": "D1",
+    "main_cooking_method": "M03",
+    "pre_cooking_method": "M02",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-16.webp",
     "image_url": "/images/banchan/banchan-16.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 16,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -901,20 +1078,31 @@
         "name": "Salade de radis blanc râpé piquant (Musaengchae)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-17",
-    "slug": "kkaennip-jangajji-17",
-    "uksc_code": "UKSC-JA-002",
-    "category": "JA",
+    "slug": "kkaennip-jangajji",
+    "uksc_code": "UKSC-G2-002",
+    "food_type": "G2",
+    "main_cooking_method": "M05",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-17.webp",
     "image_url": "/images/banchan/banchan-17.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 17,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -957,20 +1145,31 @@
         "name": "Feuilles de pérille marinées (Kkaennip-jangajji)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-18",
-    "slug": "miyeokjulgi-bokkeum-18",
-    "uksc_code": "UKSC-BO-006",
-    "category": "BO",
+    "slug": "miyeokjulgi-bokkeum",
+    "uksc_code": "UKSC-C4-006",
+    "food_type": "C4",
+    "main_cooking_method": "M42",
+    "pre_cooking_method": "M11",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-18.webp",
     "image_url": "/images/banchan/banchan-18.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 18,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -1013,20 +1212,31 @@
         "name": "Tiges de wakamé sautées (Miyeokjulgi-bokkeum)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-19",
-    "slug": "gosari-namul-19",
-    "uksc_code": "UKSC-NA-002",
-    "category": "NA",
+    "slug": "gosari-namul",
+    "uksc_code": "UKSC-D3-001",
+    "food_type": "D3",
+    "main_cooking_method": "M42",
+    "pre_cooking_method": "M12",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-19.webp",
     "image_url": "/images/banchan/banchan-19.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 19,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -1069,20 +1279,31 @@
         "name": "Pousses de fougère assaisonnées (Gosari-namul)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-20",
-    "slug": "doraji-muchim-20",
-    "uksc_code": "UKSC-NA-003",
-    "category": "NA",
+    "slug": "doraji-muchim",
+    "uksc_code": "UKSC-D3-002",
+    "food_type": "D3",
+    "main_cooking_method": "M42",
+    "pre_cooking_method": "M12",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-20.webp",
     "image_url": "/images/banchan/banchan-20.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 20,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -1125,20 +1346,31 @@
         "name": "Racines de campanule assaisonnées piquantes (Doraji-muchim)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-21",
-    "slug": "gamja-jorim-21",
-    "uksc_code": "UKSC-JO-001",
-    "category": "JO",
+    "slug": "gamja-jorim",
+    "uksc_code": "UKSC-B3-001",
+    "food_type": "B3",
+    "main_cooking_method": "M15",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-21.webp",
     "image_url": "/images/banchan/banchan-21.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 21,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -1181,20 +1413,31 @@
         "name": "Pommes de terre braisées (Gamja-jorim)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-22",
-    "slug": "kwarigochu-myeolchi-bokkeum-22",
-    "uksc_code": "UKSC-BO-003",
-    "category": "BO",
+    "slug": "kkwarigochu-myeolchi-bokkeum",
+    "uksc_code": "UKSC-C4-002",
+    "food_type": "C4",
+    "main_cooking_method": "M42",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-22.webp",
     "image_url": "/images/banchan/banchan-22.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 22,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -1237,20 +1480,31 @@
         "name": "Anchois sautés aux piments shishito (Kwarigochu-myeolchi-bokkeum)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-23",
-    "slug": "maneuljong-bokkeum-23",
-    "uksc_code": "UKSC-BO-004",
-    "category": "BO",
+    "slug": "maneuljong-bokkeum",
+    "uksc_code": "UKSC-C4-004",
+    "food_type": "C4",
+    "main_cooking_method": "M42",
+    "pre_cooking_method": "M11",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-23.webp",
     "image_url": "/images/banchan/banchan-23.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 23,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -1293,20 +1547,31 @@
         "name": "Tiges d'ail sautées (Maneuljong-bokkeum)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-24",
-    "slug": "mumallangi-muchim-24",
-    "uksc_code": "UKSC-MU-005",
-    "category": "MU",
+    "slug": "mumallangi-muchim",
+    "uksc_code": "UKSC-D4-005",
+    "food_type": "D4",
+    "main_cooking_method": "M03",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-24.webp",
     "image_url": "/images/banchan/banchan-24.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 24,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -1349,20 +1614,31 @@
         "name": "Salade de radis séché piquant (Mumallangi-muchim)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-25",
-    "slug": "pa-kimchi-25",
-    "uksc_code": "UKSC-KI-003",
-    "category": "KI",
+    "slug": "pa-kimchi",
+    "uksc_code": "UKSC-G1-003",
+    "food_type": "G1",
+    "main_cooking_method": "M03",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-25.webp",
     "image_url": "/images/banchan/banchan-25.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 25,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -1405,20 +1681,31 @@
         "name": "Kimchi d'oignons verts (Pa-kimchi)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-26",
-    "slug": "baechu-geotjeori-26",
-    "uksc_code": "UKSC-KI-001",
-    "category": "KI",
+    "slug": "baechu-geotjeori",
+    "uksc_code": "UKSC-G1-001",
+    "food_type": "G1",
+    "main_cooking_method": "M03",
+    "pre_cooking_method": "M04",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-26.webp",
     "image_url": "/images/banchan/banchan-26.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 26,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -1461,20 +1748,31 @@
         "name": "Kimchi frais de chou chinois (Baechu-geotjeori)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-27",
-    "slug": "yangpa-jangajji-27",
-    "uksc_code": "UKSC-JA-004",
-    "category": "JA",
+    "slug": "yangpa-jangajji",
+    "uksc_code": "UKSC-G2-004",
+    "food_type": "G2",
+    "main_cooking_method": "M05",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-27.webp",
     "image_url": "/images/banchan/banchan-27.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 27,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -1517,20 +1815,31 @@
         "name": "Oignons marinés à la sauce soja (Yangpa-jangajji)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-28",
-    "slug": "kkomak-muchim-28",
-    "uksc_code": "UKSC-MU-001",
-    "category": "MU",
+    "slug": "kkomak-muchim",
+    "uksc_code": "UKSC-D4-001",
+    "food_type": "D4",
+    "main_cooking_method": "M03",
+    "pre_cooking_method": "M12",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-28.webp",
     "image_url": "/images/banchan/banchan-28.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 28,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -1573,20 +1882,31 @@
         "name": "Coques assaisonnées (Kkomak-muchim)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-29",
-    "slug": "beoseot-bokkeum-29",
-    "uksc_code": "UKSC-BO-007",
-    "category": "BO",
+    "slug": "beoseot-bokkeum",
+    "uksc_code": "UKSC-C4-007",
+    "food_type": "C4",
+    "main_cooking_method": "M42",
+    "pre_cooking_method": "M11",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-29.webp",
     "image_url": "/images/banchan/banchan-29.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 29,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -1629,20 +1949,31 @@
         "name": "Champignons sautés (Beoseot-bokkeum)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-30",
-    "slug": "jeyuk-bokkeum-30",
-    "uksc_code": "UKSC-BO-012",
-    "category": "BO",
+    "slug": "jeyuk-bokkeum",
+    "uksc_code": "UKSC-C4-013",
+    "food_type": "C4",
+    "main_cooking_method": "M42",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-30.webp",
     "image_url": "/images/banchan/banchan-30.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 30,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -1685,20 +2016,31 @@
         "name": "Porc sauté épicé (Jeyuk-bokkeum)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-31",
-    "slug": "ojingeo-bokkeum-31",
-    "uksc_code": "UKSC-BO-011",
-    "category": "BO",
+    "slug": "ojingeo-bokkeum",
+    "uksc_code": "UKSC-C4-011",
+    "food_type": "C4",
+    "main_cooking_method": "M42",
+    "pre_cooking_method": "M02",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-31.webp",
     "image_url": "/images/banchan/banchan-31.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 31,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -1741,20 +2083,31 @@
         "name": "Calamar sauté épicé (Ojingeo-bokkeum)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-32",
-    "slug": "japchae-32",
-    "uksc_code": "UKSC-MU-009",
-    "category": "MU",
+    "slug": "japchae",
+    "uksc_code": "UKSC-C4-012",
+    "food_type": "C4",
+    "main_cooking_method": "M42",
+    "pre_cooking_method": "M12",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-32.webp",
     "image_url": "/images/banchan/banchan-32.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 32,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -1797,20 +2150,31 @@
         "name": "Vermicelles de patate douce sautés aux légumes (Japchae)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-33",
-    "slug": "kimchijeon-33",
-    "uksc_code": "UKSC-JE-002",
-    "category": "JE",
+    "slug": "kimchijeon",
+    "uksc_code": "UKSC-C2-002",
+    "food_type": "C2",
+    "main_cooking_method": "M41",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-33.webp",
     "image_url": "/images/banchan/banchan-33.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 33,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -1853,20 +2217,31 @@
         "name": "Crêpe au kimchi (Kimchijeon)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-34",
-    "slug": "gyeranjjim-34",
-    "uksc_code": "UKSC-JJ-001",
-    "category": "JJ",
+    "slug": "gyeranjjim",
+    "uksc_code": "UKSC-B1-001",
+    "food_type": "B1",
+    "main_cooking_method": "M21",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-34.webp",
     "image_url": "/images/banchan/banchan-34.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 34,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -1909,20 +2284,31 @@
         "name": "Œufs au cuiseur-vapeur (Gyeranjjim)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-35",
-    "slug": "danmuji-muchim-35",
-    "uksc_code": "UKSC-MU-002",
-    "category": "MU",
+    "slug": "danmuji-muchim",
+    "uksc_code": "UKSC-D4-002",
+    "food_type": "D4",
+    "main_cooking_method": "M03",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-35.webp",
     "image_url": "/images/banchan/banchan-35.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 35,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -1965,20 +2351,31 @@
         "name": "Radis jaune saumuré assaisonné (Danmuji-muchim)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-36",
-    "slug": "uong-jorim-36",
-    "uksc_code": "UKSC-JO-006",
-    "category": "JO",
+    "slug": "ueong-jorim",
+    "uksc_code": "UKSC-B3-006",
+    "food_type": "B3",
+    "main_cooking_method": "M15",
+    "pre_cooking_method": "M11",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-36.webp",
     "image_url": "/images/banchan/banchan-36.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 36,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -2021,20 +2418,31 @@
         "name": "Racines de bardane braisées (Uong-jorim)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-37",
-    "slug": "yeongeun-jorim-37",
-    "uksc_code": "UKSC-JO-005",
-    "category": "JO",
+    "slug": "yeongeun-jorim",
+    "uksc_code": "UKSC-B3-005",
+    "food_type": "B3",
+    "main_cooking_method": "M15",
+    "pre_cooking_method": "M12",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-37.webp",
     "image_url": "/images/banchan/banchan-37.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 37,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -2077,20 +2485,31 @@
         "name": "Racines de lotus braisées (Yeongeun-jorim)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-38",
-    "slug": "bugeopo-muchim-38",
-    "uksc_code": "UKSC-MU-007",
-    "category": "MU",
+    "slug": "bugeopo-muchim",
+    "uksc_code": "UKSC-D4-006",
+    "food_type": "D4",
+    "main_cooking_method": "M03",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-38.webp",
     "image_url": "/images/banchan/banchan-38.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 38,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -2133,20 +2552,31 @@
         "name": "Colin séché effiloché piquant (Bugeopo-muchim)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-39",
-    "slug": "totnamul-muchim-39",
-    "uksc_code": "UKSC-NA-008",
-    "category": "NA",
+    "slug": "totnamul-muchim",
+    "uksc_code": "UKSC-D2-005",
+    "food_type": "D2",
+    "main_cooking_method": "M03",
+    "pre_cooking_method": "M11",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-39.webp",
     "image_url": "/images/banchan/banchan-39.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 39,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -2189,20 +2619,31 @@
         "name": "Algue hijiki assaisonnée (Totnamul-muchim)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-40",
-    "slug": "kongjaban-40",
-    "uksc_code": "UKSC-JO-007",
-    "category": "JO",
+    "slug": "kongjaban",
+    "uksc_code": "UKSC-B3-007",
+    "food_type": "B3",
+    "main_cooking_method": "M15",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-40.webp",
     "image_url": "/images/banchan/banchan-40.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 40,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -2245,20 +2686,31 @@
         "name": "Haricots noirs braisés sucrés-salés (Kongjaban)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-41",
-    "slug": "myeongranjeot-muchim-41",
-    "uksc_code": "UKSC-MU-004",
-    "category": "MU",
+    "slug": "myeongranjeot-muchim",
+    "uksc_code": "UKSC-D4-004",
+    "food_type": "D4",
+    "main_cooking_method": "M03",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-41.webp",
     "image_url": "/images/banchan/banchan-41.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 41,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -2301,20 +2753,31 @@
         "name": "Œufs de colin marinés et assaisonnés (Myeongranjeot-muchim)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-42",
-    "slug": "cheonggyeongchae-bokkeum-42",
-    "uksc_code": "UKSC-BO-013",
-    "category": "BO",
+    "slug": "cheonggyeongchae-bokkeum",
+    "uksc_code": "UKSC-C4-014",
+    "food_type": "C4",
+    "main_cooking_method": "M42",
+    "pre_cooking_method": "M11",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-42.webp",
     "image_url": "/images/banchan/banchan-42.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 42,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -2357,20 +2820,31 @@
         "name": "Bok choy sauté (Cheonggyeongchae-bokkeum)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-43",
-    "slug": "tangpyeongchae-43",
-    "uksc_code": "UKSC-MU-011",
-    "category": "MU",
+    "slug": "tangpyeongchae",
+    "uksc_code": "UKSC-D4-008",
+    "food_type": "D4",
+    "main_cooking_method": "M03",
+    "pre_cooking_method": "M02",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-43.webp",
     "image_url": "/images/banchan/banchan-43.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 43,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -2413,20 +2887,31 @@
         "name": "Salade de gelée de haricot mungo (Tangpyeongchae)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-44",
-    "slug": "deodeok-gui-44",
-    "uksc_code": "UKSC-GU-001",
-    "category": "GU",
+    "slug": "deodeok-gui",
+    "uksc_code": "UKSC-C1-001",
+    "food_type": "C1",
+    "main_cooking_method": "M33",
+    "pre_cooking_method": "M02",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-44.webp",
     "image_url": "/images/banchan/banchan-44.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 44,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -2469,20 +2954,31 @@
         "name": "Racines de deodeok grillées (Deodeok-gui)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-45",
-    "slug": "gochu-jangajji-45",
-    "uksc_code": "UKSC-JA-001",
-    "category": "JA",
+    "slug": "gochu-jangajji",
+    "uksc_code": "UKSC-G2-001",
+    "food_type": "G2",
+    "main_cooking_method": "M05",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-45.webp",
     "image_url": "/images/banchan/banchan-45.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 45,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -2525,20 +3021,31 @@
         "name": "Piments marinés (Gochu-jangajji)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-46",
-    "slug": "chwinamul-muchim-46",
-    "uksc_code": "UKSC-NA-006",
-    "category": "NA",
+    "slug": "chwinamul-muchim",
+    "uksc_code": "UKSC-D3-003",
+    "food_type": "D3",
+    "main_cooking_method": "M42",
+    "pre_cooking_method": "M12",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-46.webp",
     "image_url": "/images/banchan/banchan-46.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 46,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -2581,20 +3088,31 @@
         "name": "Chwinamul assaisonné (Chwinamul-muchim)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-47",
-    "slug": "maneul-jangajji-47",
-    "uksc_code": "UKSC-JA-003",
-    "category": "JA",
+    "slug": "maneul-jangajji",
+    "uksc_code": "UKSC-G2-003",
+    "food_type": "G2",
+    "main_cooking_method": "M05",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-47.webp",
     "image_url": "/images/banchan/banchan-47.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 47,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -2637,20 +3155,31 @@
         "name": "Gousses d'ail marinées (Maneul-jangajji)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-48",
-    "slug": "sangchu-geotjeori-48",
-    "uksc_code": "UKSC-KI-002",
-    "category": "KI",
+    "slug": "sangchu-geotjeori",
+    "uksc_code": "UKSC-G1-002",
+    "food_type": "G1",
+    "main_cooking_method": "M03",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-48.webp",
     "image_url": "/images/banchan/banchan-48.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 48,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -2693,20 +3222,31 @@
         "name": "Salade de laitue fraîche assaisonnée (Sangchu-geotjeori)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-49",
-    "slug": "dotorimuk-muchim-49",
-    "uksc_code": "UKSC-MU-003",
-    "category": "MU",
+    "slug": "dotorimuk-muchim",
+    "uksc_code": "UKSC-D4-003",
+    "food_type": "D4",
+    "main_cooking_method": "M03",
+    "pre_cooking_method": "M02",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-49.webp",
     "image_url": "/images/banchan/banchan-49.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 49,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -2749,20 +3289,31 @@
         "name": "Gelée de glands assaisonnée (Dotorimuk-muchim)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   },
   {
     "id": "banchan-50",
-    "slug": "minari-namul-50",
-    "uksc_code": "UKSC-NA-004",
-    "category": "NA",
+    "slug": "minari-namul",
+    "uksc_code": "UKSC-D2-002",
+    "food_type": "D2",
+    "main_cooking_method": "M03",
+    "pre_cooking_method": "M11",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
     "image_file": "banchan-50.webp",
     "image_url": "/images/banchan/banchan-50.webp",
     "image_source": "",
     "image_credit": "",
     "image_license": "",
     "rank": 50,
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-07-22",
     "spicy_level": 0,
@@ -2805,6 +3356,8 @@
         "name": "Oenanthe piquante assaisonnée (Minari-namul)"
       }
     },
-    "availableLocales": []
+    "availableLocales": [
+      "ko"
+    ]
   }
 ]

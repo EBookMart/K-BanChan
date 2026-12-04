@@ -1,60 +1,36 @@
 "use client";
 
-import React, { useState } from "react";
+import React from "react";
 import Link from "next/link";
 import ImageFallback from "@/components/ImageFallback";
-import { Banchan } from "../types/banchan";
+import { Clock, ChefHat } from "lucide-react";
+import { LocalizedBanchan, getVerifiedImageUrl } from "@/lib/banchan-v2";
 
 interface BanchanCardProps {
-  banchan: Banchan;
+  banchan: LocalizedBanchan;
   locale: string;
   categoryLabel: string;
 }
 
 export default function BanchanCard({ banchan, locale, categoryLabel }: BanchanCardProps) {
-
-  // 로케일에 따른 반찬 명칭 결정
-  // name_ko, name_en, name_ru 중 매칭되는 것을 꺼내고 없으면 ko를 기본값으로 함
-  const getNameByLocale = () => {
-    switch (locale) {
-      case "ko":
-        return banchan.name_ko;
-      case "en":
-        return banchan.name_en;
-      case "ru":
-        return banchan.name_ru;
-      case "ja":
-        return banchan.name_ja || banchan.name_en;
-      case "zh":
-        return banchan.name_zh || banchan.name_en;
-      case "es":
-        return banchan.name_es || banchan.name_en;
-      case "ar":
-        return banchan.name_ar || banchan.name_en;
-      default:
-        return banchan.name_en;
-    }
-  };
-
-  const displayName = getNameByLocale();
+  const displayName = banchan.name;
 
   // 매운맛 🌶️ 스트링 생성
-  const spicyString = banchan.spicy_level > 0 ? "🌶️".repeat(banchan.spicy_level) : "";
+  const spicyString = banchan.spicy_level && banchan.spicy_level > 0 ? "🌶️".repeat(banchan.spicy_level) : "";
+  const isVegan = banchan.is_vegan || banchan.is_vegetarian;
 
   return (
     <Link
       href={`/${locale}/banchan/${banchan.slug}`}
-      className="group flex flex-col bg-white rounded-2xl overflow-hidden border border-gray-100 hover:border-amber-200/50 hover:shadow-xl hover:shadow-amber-900/5 transition-all duration-300 transform hover:-translate-y-1"
+      className="group flex flex-col bg-white rounded-2xl overflow-hidden border border-gray-100 hover:border-amber-200/50 hover:shadow-xl hover:shadow-amber-900/5 transition-all duration-300 transform hover:-translate-y-1 h-full"
     >
       {/* 이미지 영역 */}
-      <div className="relative aspect-[4/3] w-full overflow-hidden bg-gray-100">
+      <div className="relative aspect-[4/3] w-full overflow-hidden bg-gray-100 shrink-0">
         {/* 순위 표시 뱃지 */}
-        <div className="absolute top-3 left-3 z-10 bg-black/70 backdrop-blur-md text-amber-400 text-xs font-bold px-2.5 py-1 rounded-full border border-amber-400/30">
-          Rank {banchan.rank}
-        </div>
+        {/* Removed Rank badge as per decision */}
 
         {/* 비건 뱃지 */}
-        {banchan.vegan && (
+        {isVegan && (
           <div className="absolute top-3 right-3 z-10 bg-emerald-600/90 backdrop-blur-sm text-white text-[10px] uppercase font-bold px-2 py-0.5 rounded-md tracking-wider">
             Vegan
           </div>
@@ -62,8 +38,9 @@ export default function BanchanCard({ banchan, locale, categoryLabel }: BanchanC
 
         {/* 메인 이미지 혹은 오방색 그라디언트 fallback */}
         <ImageFallback
-          src={banchan.image_url}
+          src={getVerifiedImageUrl(banchan) || ""}
           alt={displayName}
+          fallbackSubText={displayName}
           fill
           sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
           className="object-cover group-hover:scale-110 transition-transform duration-500"
@@ -71,34 +48,48 @@ export default function BanchanCard({ banchan, locale, categoryLabel }: BanchanC
       </div>
 
       {/* 정보 영역 */}
-      <div className="p-4 flex-1 flex flex-col justify-between">
-        <div>
-          {/* 카테고리 & 매운맛 */}
-          <div className="flex items-center justify-between mb-1.5">
-            <span className="text-[11px] font-semibold text-amber-700 bg-amber-50 px-2 py-0.5 rounded">
-              {categoryLabel}
+      <div className="p-4 flex-1 flex flex-col">
+        {/* 카테고리 & 매운맛 */}
+        <div className="flex items-center justify-between mb-2">
+          <span className="text-[11px] font-semibold text-amber-700 bg-amber-50 px-2 py-0.5 rounded truncate max-w-[80%]">
+            {categoryLabel}
+          </span>
+          {spicyString && (
+            <span className="text-xs font-medium text-red-600 shrink-0" title={`Spiciness: Level ${banchan.spicy_level}`}>
+              {spicyString}
             </span>
-            {spicyString && (
-              <span className="text-xs font-medium text-red-600" title={`Spiciness: Level ${banchan.spicy_level}`}>
-                {spicyString}
-              </span>
-            )}
-          </div>
+          )}
+        </div>
 
-          {/* 반찬명 */}
-          <h3 className="font-bold text-gray-900 group-hover:text-amber-700 transition-colors line-clamp-1 text-sm md:text-base">
-            {displayName}
-          </h3>
+        {/* 반찬명 */}
+        <h3 className="font-bold text-gray-900 group-hover:text-amber-700 transition-colors line-clamp-1 text-sm md:text-base mb-1">
+          {displayName}
+        </h3>
 
-          {/* 한글 보조명 (로케일이 영어/러시아어 등 다국어인 경우 한글명을 작게 띄워줍니다) */}
-          {locale !== "ko" && (
-            <p className="text-xs text-gray-400 mt-0.5 font-medium">{banchan.name_ko}</p>
+        {/* 한글 보조명 (로케일이 한국어가 아닌 경우만) */}
+        {locale !== "ko" && banchan.alt_names && banchan.alt_names.length > 0 && (
+          <p className="text-xs text-gray-400 font-medium line-clamp-1">{banchan.alt_names[0]}</p>
+        )}
+
+        {/* 난이도 및 조리시간 */}
+        <div className="flex items-center gap-3 mt-3 text-xs font-medium text-gray-500">
+          {banchan.total_time && (
+            <span className="flex items-center gap-1">
+              <Clock className="w-3.5 h-3.5" />
+              {banchan.total_time.replace('PT', '').replace('M', '분').replace('H', '시간')}
+            </span>
+          )}
+          {banchan.difficulty && (
+            <span className="flex items-center gap-1">
+              <ChefHat className="w-3.5 h-3.5" />
+              {banchan.difficulty}
+            </span>
           )}
         </div>
 
         {/* 한 줄 설명 */}
-        <p className="text-xs text-gray-500 line-clamp-2 mt-2 leading-relaxed">
-          {banchan.summary}
+        <p className="text-xs text-gray-500 line-clamp-2 mt-3 leading-relaxed border-t border-gray-100 pt-3">
+          {banchan.summary || banchan.description}
         </p>
       </div>
     </Link>

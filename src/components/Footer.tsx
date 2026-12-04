@@ -18,7 +18,7 @@ export default function Footer() {
           <div className="flex flex-col space-y-4">
             <div className="relative h-20 w-[240px]">
               <Image
-                src="/logos/hangyeol-logo.png"
+                src="/logos/logo-hangyeol-final.png"
                 alt="Hangyeol Media Logo"
                 fill
                 className="object-contain object-left"

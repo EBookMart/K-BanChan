@@ -29,15 +29,39 @@ function validate() {
   const wb = xlsx.readFile(EXCEL_PATH);
   
   const metaSheet = xlsx.utils.sheet_to_json(wb.Sheets['_meta'], { defval: '' }) as any[];
-  const categoriesSheet = xlsx.utils.sheet_to_json(wb.Sheets['_categories'], { defval: '' }) as any[];
+  const foodTypesSheet = xlsx.utils.sheet_to_json(wb.Sheets['_food_types'], { defval: '' }) as any[];
+  const cookingMethodsSheet = xlsx.utils.sheet_to_json(wb.Sheets['_cooking_methods'], { defval: '' }) as any[];
   const koSheet = xlsx.utils.sheet_to_json(wb.Sheets['ko'], { defval: '' }) as any[];
+  const foodGroupsSheet = xlsx.utils.sheet_to_json(wb.Sheets['_food_groups'], { defval: '' }) as any[];
 
   let errors = 0;
   let warnings = 0;
 
-  const categories = new Set(categoriesSheet.map(c => c.code));
+  const foodTypes = new Set(foodTypesSheet.map(c => c.id));
+  const cookingMethods = new Set(cookingMethodsSheet.map(c => c.id));
   const slugs = new Set<string>();
   const ukscCodes = new Set<string>();
+  
+  // 그룹/타입 이름 및 criteria 검증
+  const codePattern = /^[A-H][1-9]?\s/;
+  
+  foodGroupsSheet.forEach((row, i) => {
+    if (codePattern.test(row.group_name)) {
+      console.error(`[경고] _food_groups 시트 ${i+2}행: 이름에 코드가 섞였습니다 (${row.group_name})`);
+      warnings++;
+    }
+  });
+
+  foodTypesSheet.forEach((row, i) => {
+    if (codePattern.test(row.type_name)) {
+      console.error(`[경고] _food_types 시트 ${i+2}행: 이름에 코드가 섞였습니다 (${row.type_name})`);
+      warnings++;
+    }
+    if (!row.criteria_ko || row.criteria_ko.trim() === '') {
+      console.error(`[경고] _food_types 시트 ${i+2}행: criteria_ko가 비어 있습니다 (${row.id})`);
+      warnings++;
+    }
+  });
   
   // 1차 순회: 중복 검사용 세트 빌드
   metaSheet.forEach(row => {
@@ -54,7 +78,7 @@ function validate() {
     const isPub = String(row.is_published).toUpperCase() === 'TRUE';
     const koRow = koSheet.find(k => k.id === id);
 
-    const status = getPublishStatus(row, koRow, categories, seenSlugs, seenUkscCodes, true);
+    const status = getPublishStatus(row, koRow, foodTypes, cookingMethods, seenSlugs, seenUkscCodes, true);
 
     if (row.slug) seenSlugs.add(String(row.slug).trim());
     if (row.uksc_code) seenUkscCodes.add(String(row.uksc_code).trim());

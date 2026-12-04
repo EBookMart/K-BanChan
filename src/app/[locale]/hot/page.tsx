@@ -2,10 +2,11 @@ import React from "react";
 import { Metadata } from "next";
 import Image from "next/image";
 import { Link } from "@/i18n/routing";
-import { getAllCurations } from "@/data/hot-curations";
+import { getAllCurations, getBanchansForCuration } from "@/data/hot-curations";
 import { ArrowRight, Download } from "lucide-react";
 import MonetizationCTA from "@/components/MonetizationCTA";
 import { aiImages } from "@/data/ai-images";
+import { SITE_URL } from "@/lib/site";
 import SeasonalThemeBanner from "@/components/SeasonalThemeBanner";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -18,8 +19,8 @@ interface Props {
 
 export async function generateMetadata({ params: { locale } }: Props): Promise<Metadata> {
   const titles: Record<string, string> = {
-    ko: "🔥 인기 반찬 8선 - 한식 특별 큐레이션 | K-BanChan",
-    en: "🔥 Top 8 Dishes - Special Korean Food Curations | K-BanChan",
+    ko: "🔥 에디터 큐레이션 - 한식 특별 큐레이션 | K-BanChan",
+    en: "🔥 Editor's Curation - Special Korean Food Curations | K-BanChan",
     ja: "🔥 人気おかず8選 - 韓国料理特別キュレーション | K-BanChan",
     zh: "🔥 人气伴餐8选 - 韩食特别推荐 | K-BanChan",
     es: "🔥 Los 8 mejores platos - Curadurías Especiales de Comida Coreana | K-BanChan",
@@ -42,27 +43,36 @@ export async function generateMetadata({ params: { locale } }: Props): Promise<M
   return {
     title: titles[locale] || titles["en"],
     description: descriptions[locale] || descriptions["en"],
+    alternates: {
+      canonical: `${SITE_URL}/${locale}/hot`,
+    },
     openGraph: {
       title: titles[locale] || titles["en"],
       description: descriptions[locale] || descriptions["en"],
-      url: `https://k-banchan.net/${locale}/hot`,
+      url: `${SITE_URL}/${locale}/hot`,
       images: [{ url: "/images/ai/hot/hot8-hero.webp", width: 800, height: 600, alt: "HOT 8 DISHES" }],
     },
   };
 }
 
 export default function HotIndexPage({ params: { locale } }: Props) {
-  const curations = getAllCurations();
+  const typedLocale = locale as import("@/types/banchan-v2").Locale;
+  const allCurations = getAllCurations();
+  
+  // 1. 유효한 큐레이션만 필터링 (번역된 반찬이 2개 이상인 경우만 노출)
+  const validCurations = allCurations.filter((cur) => {
+    return getBanchansForCuration(cur, typedLocale).length >= 2;
+  });
 
   const pageTitles: Record<string, string> = {
-    ko: "인기 반찬 8선",
-    en: "Top 8 Dishes",
-    ja: "人気おかず8選",
-    zh: "人气伴餐8选",
-    es: "Los 8 mejores platos",
-    fr: "8 Meilleurs Plats",
-    ar: "أفضل ٨ أطباق",
-    ru: "8 лучших блюд",
+    ko: "에디터 큐레이션",
+    en: "Editor's Collections",
+    ja: "エディターセレクション",
+    zh: "编辑精选",
+    es: "Colecciones",
+    fr: "Sélections",
+    ar: "مجموعات مختارة",
+    ru: "Подборки",
   };
 
   const pageSubtitles: Record<string, string> = {
@@ -247,6 +257,28 @@ export default function HotIndexPage({ params: { locale } }: Props) {
   const subtitle = pageSubtitles[locale] || pageSubtitles["en"];
   const viewText = viewCollectionText[locale] || viewCollectionText["en"];
 
+  // 표시 가능한 큐레이션이 0개일 경우 Coming Soon 처리
+  if (validCurations.length === 0) {
+    return (
+      <div className="min-h-screen flex flex-col bg-slate-950">
+        <Header />
+        <main className="flex-grow flex flex-col items-center justify-center p-8 text-center mt-20">
+          <meta name="robots" content="noindex" />
+          <div className="w-24 h-24 mb-6 relative grayscale opacity-50">
+            <Image src="/images/ai/hot/hot8-hero.webp" alt="Coming Soon" fill className="object-cover rounded-full" />
+          </div>
+          <h2 className="text-3xl md:text-4xl font-black text-white mb-4 tracking-tight">
+            Coming Soon
+          </h2>
+          <p className="text-slate-400 max-w-md mx-auto leading-relaxed">
+            Content is currently being prepared for this language. Please check back later.
+          </p>
+        </main>
+        <Footer />
+      </div>
+    );
+  }
+
   return (
     <div className="min-h-screen flex flex-col bg-slate-950 text-slate-100 transition-colors duration-300">
       <Header />
@@ -281,7 +313,9 @@ export default function HotIndexPage({ params: { locale } }: Props) {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          {curations.map((cur) => {
+          {validCurations.map((cur) => {
+            const curBanchans = getBanchansForCuration(cur, typedLocale);
+            const actualCount = curBanchans.length;
             const curTitle = cur.title[locale] || cur.title["en"];
             const curDesc = cur.description[locale] || cur.description["en"];
             
@@ -307,7 +341,7 @@ export default function HotIndexPage({ params: { locale } }: Props) {
                     <span
                       className="text-[10px] font-bold tracking-widest uppercase text-slate-500"
                     >
-                      8 Items Mapping
+                      {actualCount} Items
                     </span>
                   </div>
 
@@ -467,7 +501,7 @@ export default function HotIndexPage({ params: { locale } }: Props) {
         <div className="mt-20 border-t border-slate-900 pt-16">
           <MonetizationCTA 
             title="계절별 반찬 큐레이션 북"
-            description="사계절 제철 식재료를 활용한 K-BanChan의 베스트 큐레이션을 PDF로 무료 다운로드하세요."
+            description="사계절 제철 식재료를 활용한 K-BanChan의 에디터 큐레이션을 PDF로 무료 다운로드하세요."
             buttonLabel="다운로드 받기"
             href="/archive"
             eventName="cta_click_guide_download"

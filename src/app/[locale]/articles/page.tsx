@@ -1,10 +1,13 @@
 import React from "react";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { getAllArticles } from "@/data/articles";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ArticleCard from "@/components/ArticleCard";
 import SeasonalThemeBanner from "@/components/SeasonalThemeBanner";
+import { generatePhilosophyTermSet } from "@/lib/schema/articles";
+import { SITE_URL } from "@/lib/site";
+import { Locale } from "@/types/banchan-v2";
 
 type Props = {
   params: { locale: string };
@@ -17,10 +20,13 @@ export async function generateMetadata({ params: { locale } }: Props) {
   return {
     title: `${t("index_title")} | K-BanChan`,
     description: t("index_title"),
+    alternates: {
+      canonical: `${SITE_URL}/${locale}/articles`,
+    },
     openGraph: {
       title: `${t("index_title")} | K-BanChan`,
       description: t("index_title"),
-      url: `https://k-banchan.net/${locale}/articles`,
+      url: `${SITE_URL}/${locale}/articles`,
       images: [
         {
           url: "/logos/kbanchan-logo.png",
@@ -34,11 +40,36 @@ export async function generateMetadata({ params: { locale } }: Props) {
 }
 
 export default async function ArticlesIndexPage({ params: { locale } }: Props) {
+  setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "articles" });
   const articlesList = getAllArticles();
+  
+  const typedLocale = locale as Locale;
+
+  const breadcrumbs = {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": `${SITE_URL}/${locale}` },
+      { "@type": "ListItem", "position": 2, "name": t("index_title"), "item": `${SITE_URL}/${locale}/articles` }
+    ]
+  };
+
+  const philosophySet = generatePhilosophyTermSet(articlesList, typedLocale);
+
+  const graph = {
+    "@context": "https://schema.org",
+    "@graph": [
+      breadcrumbs,
+      philosophySet
+    ]
+  };
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(graph) }}
+      />
       {/* 헤더 */}
       <Header />
 

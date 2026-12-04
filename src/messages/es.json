@@ -17,7 +17,7 @@
     "operated_by": "K-BanChan™ is operated by Hangyeol Media",
     "sitemap": "Mapa del sitio",
     "home": "Inicio",
-    "banchan": "50 Banchan",
+    "banchan": "Banchan Archive",
     "philosophy": "Filosofía",
     "contact": "Contacto",
     "legal": "Avisos Legales",
@@ -34,7 +34,7 @@
     "owner_section": "Propietario de los Derechos de Autor",
     "owner_section_desc": "Todo el contenido publicado en este sitio web (k-banchan.net) es propiedad de Hangyeol Media. Hangyeol Media es el titular legítimo de los derechos con marcas y derechos de autor registrados bajo las leyes de la República de Corea.\n- Operador: Hangyeol Media\n- Correo electrónico: copyright@k-banchan.net\n- Dirección: Seúl, República de Corea (Póngase en contacto para obtener la dirección detallada)",
     "protected_content": "Objeto de Protección",
-    "protected_content_desc": "Los elementos protegidos de la marca K-BanChan incluyen:\n- Logotipo y diseños de marca de K-BanChan\n- Todo el texto, imágenes y diseño de UI/UX en el sitio web\n- Base de datos de los 50 Banchan y materiales explicativos\n- Sistema de clasificación Universal Korean Side-dish Classification (U-KSC)\n- Imágenes generadas por IA y elementos de diseño creativo dentro de la plataforma",
+    "protected_content_desc": "Los elementos protegidos de la marca K-BanChan incluyen:\n- Logotipo y diseños de marca de K-BanChan\n- Todo el texto, imágenes y diseño de UI/UX en el sitio web\n- Base de datos de Banchan Archive y materiales explicativos\n- Sistema de clasificación Universal Korean Side-dish Classification (U-KSC)\n- Imágenes generadas por IA y elementos de diseño creativo dentro de la plataforma",
     "permitted_use": "Ámbito de Uso Permitido",
     "permitted_use_desc": "Los usuarios pueden utilizar el contenido únicamente para los siguientes fines no comerciales:\n- Estudio personal, investigación y consulta de información\n- Citación con mención clara de la fuente (citando K-Banchan.net) de acuerdo con los procedimientos legales\n- Compartir y distribuir libremente enlaces del sitio web",
     "prohibited_use": "Prohibiciones",
@@ -86,8 +86,8 @@
     "notice_desc": "Tras la revisión por parte del departamento correspondiente de Hangyeol Media, responderemos a su dirección de correo electrónico registrada en un plazo de 3 a 5 días hábiles. Escriba su dirección de correo electrónico con precisión y verifique su carpeta de correo no deseado."
   },
   "banchan": {
-    "title": "K-BanChan Top 50",
-    "subtitle": "Descubra las 5 características de 50 platos tradicionales coreanos (banchan), catalogados sistemáticamente para los entusiastas de la gastronomía mundial.",
+    "title": "K-Banchan Archive",
+    "subtitle": "Explore Korean side dishes organized by food groups using the U-KSC classification system.",
     "search_placeholder": "Buscar banchan por nombre o ingredientes...",
     "no_results": "No se encontraron resultados.",
     "filter": {
@@ -111,21 +111,23 @@
       "back_to_list": "Volver a la lista",
       "tips": "Consejos de cocina",
       "_reviewed": false
-    }
+    },
+    "coming_soon": "Estamos preparando el contenido de guarniciones en este idioma.",
+    "editor_pick": "Selección"
   },
   "hero": {
-    "title": "THE 5 CORE CHARACTERISTICS OF KOREAN CUISINE",
-    "subtitle": "Descubra las 5 características de la cocina coreana",
-    "cta_banchan": "Ver 50 Banchan",
-    "cta_articles": "Leer 5 Características",
+    "title": "KOREAN FOOD PHILOSOPHY",
+    "subtitle": "Descubra las características de la cocina coreana",
+    "cta_banchan": "View Banchan Archive",
+    "cta_articles": "Filosofía de la Comida Coreana",
     "logo_alt": "K-BanChan - Guía Premium de Comida Coreana"
   },
   "nav": {
-    "banchan": "50 Banchan",
+    "banchan": "Banchan Archive",
     "banchan_guide": "Comprender el Banchan",
-    "articles": "Las 5 características",
-    "hot": "Top 8 Platos",
-    "ingredients": "Ingredientes coreanos",
+    "articles": "Filosofía de la Comida Coreana",
+    "hot": "Colecciones",
+    "ingredients": "Ingredientes y Métodos Básicos de Cocina Coreana",
     "experience": "Experiencia de K-Food",
     "story": "Historias y Orígenes de la Comida Coreana",
     "previous": "Anterior",
@@ -193,8 +195,8 @@
     "current_element": "Elemento Actual"
   },
   "articles": {
-    "title": "Las 5 características de K-Food",
-    "subtitle": "Descubra las cinco características de la comida coreana a través de la filosofía Obangsaek",
+    "title": "Filosofía de la Comida Coreana",
+    "subtitle": "Descubra las características de la comida coreana a través de la filosofía Obangsaek",
     "index_title": "Filosofía y Origen Natural de la Cocina Coreana",
     "index_subtitle": "",
     "read_more": "Leer más",

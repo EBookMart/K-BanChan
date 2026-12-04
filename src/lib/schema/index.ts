@@ -8,3 +8,4 @@ export * from "./article";
 export * from "./definedTerm";
 export * from "./itemList";
 export * from "./faq";
+export * from "./ingredient";

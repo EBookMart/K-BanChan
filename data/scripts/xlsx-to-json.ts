@@ -55,7 +55,10 @@ if (metaSheet.length > 0) {
     if (missing.length > 0) throw new Error(`[오류] 필수 _meta 컬럼 누락: ${missing.join(', ')}`);
 }
 
-const categoriesSheet = xlsx.utils.sheet_to_json(wb.Sheets['_categories'], { defval: '' }) as any[];
+const foodTypesSheet = xlsx.utils.sheet_to_json(wb.Sheets['_food_types'] || [], { defval: '' }) as any[];
+const foodGroupsSheet = xlsx.utils.sheet_to_json(wb.Sheets['_food_groups'] || [], { defval: '' }) as any[];
+const cookingMethodsSheet = xlsx.utils.sheet_to_json(wb.Sheets['_cooking_methods'] || [], { defval: '' }) as any[];
+const attributesSheet = xlsx.utils.sheet_to_json(wb.Sheets['_attributes'] || [], { defval: '' }) as any[];
 
 const langs = ['ko', 'en', 'ja', 'zh', 'es', 'ar', 'ru', 'fr'];
 const langSheets: Record<string, any[]> = {};
@@ -86,26 +89,66 @@ const splitLines = (val: any) => {
   return String(val).split(/\r?\n/).map(x => x.trim()).filter(Boolean);
 };
 
-// Transform categories
-const outCategories = categoriesSheet.map(row => {
+// Transform food types
+const outFoodTypes = foodTypesSheet.map(row => {
+  const translations: any = {};
+  langs.forEach(lang => {
+    translations[lang] = {
+      criteria: row['criteria_' + lang] || '',
+      examples: row['examples_' + lang] || ''
+    };
+  });
   return {
-    code: row.code,
-    romanization: row.romanization,
-    sort_order: Number(row.sort_order),
-    labels: {
-      ko: row.ko || '',
-      en: row.en || '',
-      ja: row.ja || '',
-      zh: row.zh || '',
-      es: row.es || '',
-      ar: row.ar || '',
-      ru: row.ru || '',
-      fr: row.fr || ''
-    },
-    descriptions: {
-      ko: row.description_ko || '',
-      en: row.description_en || ''
-    }
+    id: row.id,
+    group_name: row.group_name,
+    type_name: row.type_name,
+    translations
+  };
+});
+
+// Transform food groups
+const outFoodGroups = foodGroupsSheet.map(row => {
+  const translations: any = {};
+  langs.forEach(lang => {
+    translations[lang] = {
+      description: row['description_' + lang] || ''
+    };
+  });
+  return {
+    id: row.id,
+    group_name: row.group_name,
+    translations
+  };
+});
+
+// Transform cooking methods
+const outCookingMethods = cookingMethodsSheet.map(row => {
+  const translations: any = {};
+  langs.forEach(lang => {
+    translations[lang] = {
+      description: row['description_' + lang] || ''
+    };
+  });
+  return {
+    id: row.id,
+    group: row.group,
+    method_name: row.method_name,
+    translations
+  };
+});
+
+// Transform attributes
+const outAttributes = attributesSheet.map(row => {
+  const translations: any = {};
+  langs.forEach(lang => {
+    translations[lang] = {
+      description: row['description_' + lang] || ''
+    };
+  });
+  return {
+    attribute_id: row.attribute_id,
+    allowed_values: row.allowed_values ? row.allowed_values.split(',').map((s: string) => s.trim()) : [],
+    translations
   };
 });
 
@@ -116,7 +159,16 @@ const outBanchan = metaSheet.map((row: any) => {
     id,
     slug: row.slug ? String(row.slug).trim() : '',
     uksc_code: row.uksc_code,
-    category: row.category,
+    food_type: row.food_type,
+    main_cooking_method: row.main_cooking_method,
+    pre_cooking_method: row.pre_cooking_method,
+    meal_function: row.meal_function,
+    main_ingredient: row.main_ingredient,
+    heating_state: row.heating_state,
+    moisture_state: row.moisture_state,
+    storage_principle: row.storage_principle,
+    serving_style: row.serving_style,
+    meal_role: row.meal_role,
     image_file: row.image_file ? String(row.image_file).trim() : '',
     image_url: row.image_file ? `/images/banchan/${String(row.image_file).trim()}` : '',
     image_source: row.image_source ? String(row.image_source).trim() : '',
@@ -172,7 +224,7 @@ const outBanchan = metaSheet.map((row: any) => {
 
       item.translations[lang] = trans;
 
-      if (trans.name && trans.description && (trans.ingredients && trans.ingredients.length > 0) && (trans.instructions && trans.instructions.length > 0) && item.is_published) {
+      if (trans.name && trans.description && (trans.ingredients && trans.ingredients.length > 0) && (trans.instructions && trans.instructions.length > 0)) {
         availableLocales.push(lang);
       }
     }
@@ -183,18 +235,41 @@ const outBanchan = metaSheet.map((row: any) => {
 });
 
 // Output JSON
-fs.writeFileSync(path.join(GENERATED_DIR, 'categories.json'), JSON.stringify(outCategories, null, 2));
+fs.writeFileSync(path.join(GENERATED_DIR, 'food_types.json'), JSON.stringify(outFoodTypes, null, 2));
+fs.writeFileSync(path.join(GENERATED_DIR, 'food_groups.json'), JSON.stringify(outFoodGroups, null, 2));
+fs.writeFileSync(path.join(GENERATED_DIR, 'cooking_methods.json'), JSON.stringify(outCookingMethods, null, 2));
+fs.writeFileSync(path.join(GENERATED_DIR, 'attributes.json'), JSON.stringify(outAttributes, null, 2));
 fs.writeFileSync(path.join(GENERATED_DIR, 'banchan.json'), JSON.stringify(outBanchan, null, 2));
 
 // Generate TypeScript definitions
 const tsCode = `// 자동 생성 파일. 직접 수정하지 마라.
 
-export interface BanchanCategory {
-  code: string;
-  romanization: string;
-  sort_order: number;
-  labels: Record<string, string>;
-  descriptions: Record<string, string>;
+export type Locale = 'ko' | 'en' | 'ja' | 'zh' | 'es' | 'ar' | 'ru' | 'fr';
+
+export interface FoodType {
+  id: string;
+  group_name: string;
+  type_name: string;
+  translations: Record<string, { criteria: string; examples: string; }>;
+}
+
+export interface FoodGroup {
+  id: string;
+  group_name: string;
+  translations: Record<string, { description: string; }>;
+}
+
+export interface CookingMethod {
+  id: string;
+  group: string;
+  method_name: string;
+  translations: Record<string, { description: string; }>;
+}
+
+export interface Attribute {
+  attribute_id: string;
+  allowed_values: string[];
+  translations: Record<string, { description: string; }>;
 }
 
 export interface BanchanInstructionStep {
@@ -220,7 +295,16 @@ export interface Banchan {
   id: string;
   slug: string;
   uksc_code: string;
-  category: string;
+  food_type: string;
+  main_cooking_method?: string;
+  pre_cooking_method?: string;
+  meal_function?: string;
+  main_ingredient?: string;
+  heating_state?: string;
+  moisture_state?: string;
+  storage_principle?: string;
+  serving_style?: string;
+  meal_role?: string;
   image_file: string;
   image_url: string;
   image_source?: string;
@@ -244,7 +328,7 @@ export interface Banchan {
 }
 `;
 
-fs.writeFileSync(path.join(TYPES_DIR, 'banchan.ts'), tsCode);
+fs.writeFileSync(path.join(TYPES_DIR, 'banchan-v2.ts'), tsCode);
 
 // Generate checksum
 const fileBuffer = fs.readFileSync(EXCEL_PATH);

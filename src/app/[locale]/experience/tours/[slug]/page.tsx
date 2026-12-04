@@ -1,8 +1,9 @@
 import React from "react";
 import { Metadata } from "next";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
+import { SITE_URL } from "@/lib/site";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { culinaryToursData } from "@/data/experience";
@@ -31,10 +32,14 @@ export async function generateMetadata({ params: { locale, slug } }: Props): Pro
   return {
     title: `${title} | K-BanChan Experience`,
     description: summary,
+    alternates: {
+      canonical: `${SITE_URL}/${locale}/experience/tours/${slug}`,
+    },
   };
 }
 
 export default async function CulinaryTourDetailPage({ params: { locale, slug } }: Props) {
+  setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "experience" });
   const isRtl = locale === "ar";
   

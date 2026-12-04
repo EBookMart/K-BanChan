@@ -1,7 +1,8 @@
 import React from "react";
 import { Metadata } from "next";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing, Link } from "@/i18n/routing";
+import { SITE_URL } from "@/lib/site";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import SeasonalThemeBanner from "@/components/SeasonalThemeBanner";
@@ -26,10 +27,14 @@ export async function generateMetadata({ params: { locale } }: Props): Promise<M
   return {
     title: `${t("title")} | K-BanChan`,
     description: t("intro"),
+    alternates: {
+      canonical: `${SITE_URL}/${locale}/experience`,
+    },
   };
 }
 
 export default async function ExperiencePage({ params: { locale } }: Props) {
+  setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "experience" });
   const isRtl = locale === "ar";
 

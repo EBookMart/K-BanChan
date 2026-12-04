@@ -23,15 +23,21 @@
       "tip": "약불에서 천천히 말아야 예쁩니다."
     },
     "summary": "명란이나 치즈를 넣은 변형 레시피가 인기임. 단백질 보충을 위한 대표 반찬.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/gyeran-mari.jpg",
     "featured": true,
-    "views_weekly": 28,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 37,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-02",
@@ -57,15 +63,21 @@
       "tip": "마지막에 불 끄고 올리고당을 넣으세요."
     },
     "summary": "칼슘의 왕. 견과류를 넣어 염도를 낮추는 건강식 레시피가 유행.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/myeolchi-bokkeum.jpg",
     "featured": true,
-    "views_weekly": 44,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 16,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-03",
@@ -91,15 +103,21 @@
       "tip": "두부 수분을 제거해야 부서지지 않아요."
     },
     "summary": "사찰 음식 유래 고단백 반찬. 들기름을 섞어 풍미를 올리는 것이 팁.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/dubu-jorim.jpg",
     "featured": true,
-    "views_weekly": 42,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 21,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-04",
@@ -125,15 +143,21 @@
       "tip": "마요네즈가 부드럽게 유지해줘요."
     },
     "summary": "도시락 반찬의 대명사. 마요네즈 코팅으로 딱딱해지지 않게 만드는 법이 핵심.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/jinmichae-muchim.jpg",
     "featured": true,
-    "views_weekly": 22,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 17,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-05",
@@ -159,15 +183,21 @@
       "tip": "고기를 결대로 찢어야 식감이 좋습니다."
     },
     "summary": "기력 회복 보양 반찬. 꽈리고추나 마늘종을 함께 넣는 레시피가 인기.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/sogogi-jangjorim.jpg",
     "featured": true,
-    "views_weekly": 56,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 57,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-06",
@@ -193,15 +223,21 @@
       "tip": "뚜껑을 닫고 삶거나 아예 열고 삶으세요."
     },
     "summary": "가성비 최고 반찬. 비린내를 잡기 위한 삶는 시간 조절이 포인트.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/kongnamul-muchim.jpg",
     "featured": true,
-    "views_weekly": 45,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 57,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-07",
@@ -227,15 +263,21 @@
       "tip": "물기를 너무 꽉 짜면 질겨집니다."
     },
     "summary": "데치는 시간이 맛을 결정함. 뿌리 부분 세척법이 기사로 자주 다뤄짐.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/sigeumchi-namul.jpg",
     "featured": true,
-    "views_weekly": 23,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 35,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-08",
@@ -261,15 +303,21 @@
       "tip": "전분기를 제거해야 팬에 안 눌어붙어요."
     },
     "summary": "전분기를 확실히 제거해야 식당처럼 깔끔한 비주얼이 나옴.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/gamjachae-bokkeum.jpg",
     "featured": true,
-    "views_weekly": 15,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 52,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-09",
@@ -295,15 +343,21 @@
       "tip": "마지막에 통깨를 뿌리면 고소합니다."
     },
     "summary": "백종원의 '기름에 튀기듯 볶기' 비법이 유튜브와 블로그에서 화제.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/eomuk-bokkeum.jpg",
     "featured": false,
-    "views_weekly": 48,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 24,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-10",
@@ -329,15 +383,21 @@
       "tip": "먹기 직전에 무쳐야 아삭합니다."
     },
     "summary": "여름철 입맛 돋우는 최고 반찬. 소금에 절여 물기를 꽉 짜는 것이 비결.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/oi-muchim.jpg",
     "featured": false,
-    "views_weekly": 45,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 58,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-11",
@@ -363,15 +423,21 @@
       "tip": "너무 오래 볶으면 물러집니다."
     },
     "summary": "새우젓과의 영양 궁합이 우수하다는 건강 기사가 많음.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/aehobak-bokkeum.jpg",
     "featured": false,
-    "views_weekly": 53,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 46,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-12",
@@ -397,15 +463,21 @@
       "tip": "찐 후 한김 식혀야 색이 살아납니다."
     },
     "summary": "안토시아닌이 풍부해 항암 효과. 찌는 시간 조절이 핵심.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/gaji-namul.jpg",
     "featured": false,
-    "views_weekly": 18,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 48,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-13",
@@ -431,15 +503,21 @@
       "tip": "설탕이 신맛을 잡아줍니다."
     },
     "summary": "남은 김치 활용법 1순위. 설탕과 들기름의 황금 비율이 맛의 핵심.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/kimchi-bokkeum.jpg",
     "featured": false,
-    "views_weekly": 15,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 56,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-14",
@@ -465,15 +543,21 @@
       "tip": "콜라를 조금 넣으면 색이 진해집니다."
     },
     "summary": "콜라를 넣어 색을 진하게 내는 간편 요리법이 온라인에서 화제.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/mechurial-jorim.jpg",
     "featured": false,
-    "views_weekly": 30,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 10,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-15",
@@ -499,15 +583,21 @@
       "tip": "칼집을 내면 양념이 잘 배어듭니다."
     },
     "summary": "캠핑 및 도시락 메뉴 인기 1위. 케첩과 고추장을 섞는 법이 꿀팁.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/sosiji-yachae-bokkeum.jpg",
     "featured": false,
-    "views_weekly": 52,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 39,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-16",
@@ -533,15 +623,21 @@
       "tip": "액젓을 약간 넣으면 감칠맛이 살아납니다."
     },
     "summary": "소화 촉진 효과. 설탕 대신 매실청을 사용하는 건강 레시피 인기.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/musaengchae.jpg",
     "featured": false,
-    "views_weekly": 41,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 36,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-17",
@@ -567,15 +663,21 @@
       "tip": "한 장씩 겹쳐 발라야 골고루 절여집니다."
     },
     "summary": "깻잎 향 성분이 심신 안정에 도움. 정성이 강조되는 블로그 단골 소재.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/kkaennip-jangajji.jpg",
     "featured": false,
-    "views_weekly": 37,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 12,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-18",
@@ -601,15 +703,21 @@
       "tip": "소금기를 충분히 빼야 짜지 않습니다."
     },
     "summary": "식이섬유 풍부. 비린내 제거를 위해 소금기를 충분히 빼는 것이 중요.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/miyeokjulgi-bokkeum.jpg",
     "featured": false,
-    "views_weekly": 51,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 27,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-19",
@@ -635,15 +743,21 @@
       "tip": "마지막에 들깨가루를 넣으면 더 고소합니다."
     },
     "summary": "들깨가루를 넣어 고소함을 극대화하는 레시피가 블로그 인기.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/gosari-namul.jpg",
     "featured": false,
-    "views_weekly": 58,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 18,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-20",
@@ -669,15 +783,21 @@
       "tip": "소금으로 박박 문질러 쓴맛을 빼주세요."
     },
     "summary": "기관지 건강에 좋아 미세먼지 시즌 인기. 쓴맛 제거법이 핵심 팁.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/doraji-muchim.jpg",
     "featured": false,
-    "views_weekly": 13,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 28,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-21",
@@ -703,15 +823,21 @@
       "tip": "푹 조려 맛이 배게 하세요."
     },
     "summary": "포슬포슬한 식감이 관건. 물엿이나 올리고당으로 윤기를 내는 것이 포인트.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/gamja-jorim.jpg",
     "featured": false,
-    "views_weekly": 56,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 52,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-22",
@@ -737,15 +863,21 @@
       "tip": "멸치 마른 팬에 먼저 볶으세요."
     },
     "summary": "꽈리고추 캡사이신 성분이 대사 증진에 도움을 준다는 기사가 있음.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/kwarigochu-myeolchi-bokkeum.jpg",
     "featured": false,
-    "views_weekly": 27,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 25,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-23",
@@ -771,15 +903,21 @@
       "tip": "마늘종 아삭함을 살려 볶으세요."
     },
     "summary": "마늘종 알리신 성분이 면역력 강화에 좋음. 새우와의 궁합 강조.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/maneuljong-bokkeum.jpg",
     "featured": false,
-    "views_weekly": 29,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 46,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-24",
@@ -805,15 +943,21 @@
       "tip": "무말랭이 충분히 불리세요."
     },
     "summary": "꼬들꼬들한 식감 덕분에 해장 반찬으로 인기. 숙성 과정이 중요.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/mumallangi-muchim.jpg",
     "featured": false,
-    "views_weekly": 24,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 30,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-25",
@@ -839,15 +983,21 @@
       "tip": "쪽파 하얀 부분 먼저 절이세요."
     },
     "summary": "쪽파 비타민 성분이 피로 회복에 좋음. 하얀 부분 선절임이 비결.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/pa-kimchi.jpg",
     "featured": false,
-    "views_weekly": 47,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 53,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-26",
@@ -873,15 +1023,21 @@
       "tip": "먹기 직전 무쳐야 아삭합니다."
     },
     "summary": "즉석 요리의 대명사. 칼칼한 맛을 살려 캠핑 요리로 추천됨.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/baechu-geotjeori.jpg",
     "featured": false,
-    "views_weekly": 52,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 22,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-27",
@@ -907,15 +1063,21 @@
       "tip": "하루 숙성 후 드시면 좋습니다."
     },
     "summary": "고기 요리 파트너. 간장/식초/설탕 1:1:1 공식이 널리 공유됨.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/yangpa-jangajji.jpg",
     "featured": false,
-    "views_weekly": 23,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 46,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-28",
@@ -941,15 +1103,21 @@
       "tip": "꼬막을 깨끗이 씻어 삶으세요."
     },
     "summary": "원기 회복에 좋은 아미노산 풍부. 해감법과 양념 비율이 핵심.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/kkomak-muchim.jpg",
     "featured": false,
-    "views_weekly": 22,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 50,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-29",
@@ -975,15 +1143,21 @@
       "tip": "센 불에 빠르게 볶으세요."
     },
     "summary": "다이어터 추천 1순위. 수분이 안 나오게 센 불에서 볶는 법이 중요.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/beoseot-bokkeum.jpg",
     "featured": false,
-    "views_weekly": 34,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 53,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-30",
@@ -1009,15 +1183,21 @@
       "tip": "고춧가루를 더하면 매콤해요."
     },
     "summary": "한국인이 가장 좋아하는 고기 반찬 1위. 불향 입히는 법이 인기.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/jeyuk-bokkeum.jpg",
     "featured": false,
-    "views_weekly": 22,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 47,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-31",
@@ -1043,15 +1223,21 @@
       "tip": "짧게 볶아야 식감이 탱글합니다."
     },
     "summary": "타우린 풍부. 채소 수분 조절로 질척이지 않게 볶는 것이 꿀팁.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/ojingeo-bokkeum.jpg",
     "featured": false,
-    "views_weekly": 56,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 38,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-32",
@@ -1077,15 +1263,21 @@
       "tip": "당면을 살짝 볶아주면 나중에 불지 않음."
     },
     "summary": "잔칫날 필수 메뉴. 초간단 레시피가 SNS에서 크게 유행 중.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/japchae.jpg",
     "featured": false,
-    "views_weekly": 45,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 56,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-33",
@@ -1111,15 +1303,21 @@
       "tip": "얼음물이나 탄산수를 쓰면 훨씬 바삭함."
     },
     "summary": "비 오는 날 최다 검색 메뉴. 김치 국물로 색과 간을 잡는 것이 비법.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/kimchijeon.jpg",
     "featured": false,
-    "views_weekly": 40,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 29,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-34",
@@ -1145,15 +1343,21 @@
       "tip": "멸치 육수를 쓰면 감칠맛이 깊어짐."
     },
     "summary": "아침 식사 대용 추천. 다시마 육수를 사용해 깊은 맛 내는 법 인기.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/gyeranjjim.jpg",
     "featured": false,
-    "views_weekly": 55,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 26,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-35",
@@ -1179,15 +1383,21 @@
       "tip": "식초 한 방울을 넣으면 산뜻합니다."
     },
     "summary": "라면/김밥과 최고의 궁합. 물기를 확실히 짜는 것이 식감의 포인트.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/danmuji-muchim.jpg",
     "featured": false,
-    "views_weekly": 45,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 22,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-36",
@@ -1213,15 +1423,21 @@
       "tip": "식초물에 담가두면 아린 맛이 제거됨."
     },
     "summary": "당뇨 예방에 좋은 식이섬유 풍부. 아린 맛 제거 식초 활용법이 팁.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/uong-jorim.jpg",
     "featured": false,
-    "views_weekly": 22,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 59,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-37",
@@ -1247,15 +1463,21 @@
       "tip": "마지막에 올리고당 넣고 센 불에 볶기."
     },
     "summary": "노화 방지에 좋은 항산화 성분 풍부. 마지막 올리고당이 비결.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/yeongeun-jorim.jpg",
     "featured": false,
-    "views_weekly": 25,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 33,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-38",
@@ -1281,15 +1503,21 @@
       "tip": "마요네즈로 먼저 버무리면 부드러움."
     },
     "summary": "고단백 저지방 다이어트 반찬. 마요네즈 선버무림이 최고 비법.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/bugeopo-muchim.jpg",
     "featured": false,
-    "views_weekly": 53,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 10,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-39",
@@ -1315,15 +1543,21 @@
       "tip": "두부 물기를 최대한 제거해야 함."
     },
     "summary": "바다의 불로초. 칼슘과 철분 풍부. 담백함을 살리는 건강 레시피.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/totnamul-muchim.jpg",
     "featured": false,
-    "views_weekly": 31,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 18,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-40",
@@ -1349,15 +1583,21 @@
       "tip": "콩 식감을 확인하며 조리하세요."
     },
     "summary": "이소플라본 풍부해 여성 건강에 좋음. 딱딱하지 않게 조리는 불조절.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/kongjaban.jpg",
     "featured": false,
-    "views_weekly": 38,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 29,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-41",
@@ -1383,15 +1623,21 @@
       "tip": "껍질을 제거하면 훨씬 부드럽습니다."
     },
     "summary": "뇌 건강에 좋은 오메가3 풍부. 껍질 제거 고급 레시피가 인기.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/myeongranjeot-muchim.jpg",
     "featured": false,
-    "views_weekly": 19,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 11,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-42",
@@ -1417,15 +1663,21 @@
       "tip": "밑동에 칼집을 내면 빨리 익습니다."
     },
     "summary": "중국식 굴소스 활용법 인기. 비타민 C 많아 감기 예방에 좋음.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/cheonggyeongchae-bokkeum.jpg",
     "featured": false,
-    "views_weekly": 14,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 18,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-43",
@@ -1451,15 +1703,21 @@
       "tip": "묵이 투명해질 때까지 데쳐야 쫄깃함."
     },
     "summary": "영조 임금이 즐기던 역사적 상징 음식. 어르신 반찬으로 자주 추천.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/tangpyeongchae.jpg",
     "featured": false,
-    "views_weekly": 22,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 18,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-44",
@@ -1485,15 +1743,21 @@
       "tip": "밀대로 살살 밀어주면 양념이 잘 뱀."
     },
     "summary": "산에서 나는 고기. 면역력에 좋은 사포닌 성분이 풍부함.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/deodeok-gui.jpg",
     "featured": false,
-    "views_weekly": 31,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 16,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-45",
@@ -1519,15 +1783,21 @@
       "tip": "포크로 찍어야 간이 잘 뱁니다."
     },
     "summary": "입맛 없을 때 먹는 보약. 고추 끝 절단법 등이 생활 꿀팁으로 소개.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/gochu-jangajji.jpg",
     "featured": false,
-    "views_weekly": 32,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 24,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-46",
@@ -1553,15 +1823,21 @@
       "tip": "다른 나물보다 충분히 데쳐야 부드러움."
     },
     "summary": "춘곤증 예방 뉴스 단골 소재. 된장과 무쳐 구수한 맛을 살림.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/chwinamul-muchim.jpg",
     "featured": false,
-    "views_weekly": 18,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 41,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-47",
@@ -1587,15 +1863,21 @@
       "tip": "서늘한 곳에서 2주 이상 숙성 필수."
     },
     "summary": "살균 효과와 혈압 조절 기사가 많음. 녹변 현상 방지법이 핵심 질문.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/maneul-jangajji.jpg",
     "featured": false,
-    "views_weekly": 53,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 34,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-48",
@@ -1621,15 +1903,21 @@
       "tip": "반드시 먹기 직전에 무치세요."
     },
     "summary": "비타민 보충 최고. 샐러드 형태의 현대적 레시피가 블로그 트렌드.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/sangchu-geotjeori.jpg",
     "featured": false,
-    "views_weekly": 40,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 30,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-49",
@@ -1655,15 +1943,21 @@
       "tip": "끓는 물에 살짝 데치면 탱글해짐."
     },
     "summary": "낮은 칼로리 다이어트 필수템. 묵 데치기 팁이 온라인에서 화제.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/dotorimuk-muchim.jpg",
     "featured": false,
-    "views_weekly": 37,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 38,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "banchan-50",
@@ -1689,14 +1983,20 @@
       "tip": "오래 데치면 질겨지니 주의하세요."
     },
     "summary": "해독 작용과 간 건강 기사가 많음. 짧은 데침 타이밍이 승부처.",
+    "purchase_guide": "",
     "vegan": false,
     "vegan_note": "",
     "u_ksc_code": "",
     "u_ksc_notes": "",
     "image_url": "/images/banchan/minari-namul.jpg",
     "featured": false,
-    "views_weekly": 16,
-    "created_at": "2026-07-22",
-    "updated_at": "2026-07-22"
+    "views_weekly": 51,
+    "affiliate": {
+      "coupang": "",
+      "amazon_us": "",
+      "rakuten_jp": ""
+    },
+    "created_at": "2026-08-03",
+    "updated_at": "2026-08-03"
   }
 ]

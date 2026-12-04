@@ -62,7 +62,7 @@ function getRomanization(name: string, seq: number) {
   }
 
   const strictRoman = romanize(name).replace(/\s+/g, '');
-  const strictSlug = `${strictRoman}-${seq}`;
+  const strictSlug = strictRoman;
 
   let smartRoman = '';
   if (overrides[name]) {
@@ -91,7 +91,7 @@ function getRomanization(name: string, seq: number) {
     }
   }
 
-  const smartSlug = `${smartRoman}-${seq}`;
+  const smartSlug = smartRoman;
 
   let smartReason = name.length <= 3 ? '한국어 3자 이하, 붙여쓰기 적용' : '한국어 4자 이상, 조리법 분리 적용';
   if (overrides[name]) smartReason = '관용 표기 사전 전체 적용';

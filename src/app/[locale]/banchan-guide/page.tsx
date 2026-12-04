@@ -1,6 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import { routing } from "@/i18n/routing";
+import { SITE_URL } from "@/lib/site";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import SeasonalThemeBanner from "@/components/SeasonalThemeBanner";
@@ -57,10 +58,13 @@ export async function generateMetadata({ params: { locale } }: Props) {
   return {
     title,
     description,
+    alternates: {
+      canonical: `${SITE_URL}/${locale}/banchan-guide`,
+    },
     openGraph: {
       title,
       description,
-      url: `https://k-banchan.net/${locale}/banchan-guide`,
+      url: `${SITE_URL}/${locale}/banchan-guide`,
       locale,
       siteName: "K-BanChan"
     }

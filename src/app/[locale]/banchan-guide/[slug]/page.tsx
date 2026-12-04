@@ -2,6 +2,7 @@ import React from "react";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { routing } from "@/i18n/routing";
+import { SITE_URL } from "@/lib/site";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { BANCHAN_GUIDE_ARTICLES, getArticleBySlug } from "@/data/banchan-guide";
@@ -80,21 +81,21 @@ export async function generateMetadata({ params: { locale, slug } }: Props) {
 
   const languages: Record<string, string> = {};
   routing.locales.forEach((loc) => {
-    languages[loc] = `https://k-banchan.net/${loc}/banchan-guide/${slug}`;
+    languages[loc] = `${SITE_URL}/${loc}/banchan-guide/${slug}`;
   });
-  languages["x-default"] = `https://k-banchan.net/en/banchan-guide/${slug}`;
+  languages["x-default"] = `${SITE_URL}/en/banchan-guide/${slug}`;
 
   return {
     title,
     description,
     alternates: {
-      canonical: `https://k-banchan.net/${locale}/banchan-guide/${slug}`,
+      canonical: `${SITE_URL}/${locale}/banchan-guide/${slug}`,
       languages
     },
     openGraph: {
       title,
       description,
-      url: `https://k-banchan.net/${locale}/banchan-guide/${slug}`,
+      url: `${SITE_URL}/${locale}/banchan-guide/${slug}`,
       locale,
       siteName: "K-BanChan",
       type: "article"
@@ -147,11 +148,11 @@ export default function BanchanGuideDetailPage({ params: { locale, slug } }: Pro
       "name": "K-BanChan",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://k-banchan.net/favicon.ico"
+        "url": `${SITE_URL}/favicon.ico`
       }
     },
     "datePublished": "2026-07-08T00:00:00+09:00",
-    "mainEntityOfPage": `https://k-banchan.net/${lang}/banchan-guide/${slug}`
+    "mainEntityOfPage": `${SITE_URL}/${lang}/banchan-guide/${slug}`
   };
 
   return (

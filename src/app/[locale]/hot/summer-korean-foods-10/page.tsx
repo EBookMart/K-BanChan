@@ -10,6 +10,7 @@ import { summerKoreanFoods10I18n, summerFoodsUiI18n } from "@/data/i18n";
 import { SupportedLocale } from "@/data/i18n/types";
 import SummerFoodNavigation from "@/components/SummerFoodNavigation";
 import SimpleMarkdown from "@/components/SimpleMarkdown";
+import { SITE_URL } from "@/lib/site";
 
 
 type Props = {
@@ -29,18 +30,21 @@ export async function generateMetadata({ params: { locale } }: Props) {
   return {
     title,
     description,
+    alternates: {
+      canonical: `${SITE_URL}/${locale}/hot/summer-korean-foods-10`,
+    },
     openGraph: {
       title,
       description,
       images: [
         {
-          url: "https://k-banchan.net/images/ai/hot/summer-foods-hero.png",
+          url: `${SITE_URL}/images/ai/hot/summer-foods-hero.png`,
           width: 1200,
           height: 630,
           alt: title
         }
       ],
-      url: `https://k-banchan.net/${locale}/hot/summer-korean-foods-10`,
+      url: `${SITE_URL}/${locale}/hot/summer-korean-foods-10`,
       locale,
       siteName: "K-BanChan"
     }

@@ -15,9 +15,11 @@ function reportBanchan() {
   const wb = xlsx.readFile(BANCHAN_PATH);
   const metaSheet = xlsx.utils.sheet_to_json(wb.Sheets['_meta'] || [], { defval: '' }) as any[];
   const koSheet = xlsx.utils.sheet_to_json(wb.Sheets['ko'] || [], { defval: '' }) as any[];
-  const categoriesSheet = xlsx.utils.sheet_to_json(wb.Sheets['_categories'] || [], { defval: '' }) as any[];
+  const foodTypesSheet = xlsx.utils.sheet_to_json(wb.Sheets['_food_types'] || [], { defval: '' }) as any[];
+  const cookingMethodsSheet = xlsx.utils.sheet_to_json(wb.Sheets['_cooking_methods'] || [], { defval: '' }) as any[];
   
-  const categories = new Set(categoriesSheet.map(c => c.code));
+  const foodTypes = new Set(foodTypesSheet.map(c => c.id));
+  const cookingMethods = new Set(cookingMethodsSheet.map(c => c.id));
 
   const total = metaSheet.length;
 
@@ -41,7 +43,7 @@ function reportBanchan() {
     const koRow = koSheet.find(k => k.id === id);
     const name = koRow ? koRow.name : '이름없음';
 
-    const status = getPublishStatus(row, koRow, categories, seenSlugs, seenUkscCodes, true);
+    const status = getPublishStatus(row, koRow, foodTypes, cookingMethods, seenSlugs, seenUkscCodes, true);
     if (row.slug) seenSlugs.add(String(row.slug).trim());
     if (row.uksc_code) seenUkscCodes.add(String(row.uksc_code).trim());
 

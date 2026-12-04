@@ -4,7 +4,7 @@ export const ingredientsPageI18n: LocalizedPageContent = {
   slug: 'ingredients',
   locales: {
     ko: {
-      title: '한식의 식재료',
+      title: '한식의 식재료와 기본 조리법',
       excerpt: '한식의 맛은 양념만이 아니라 제철의 채소, 바다의 해조류와 생선, 곡물과 두류, 그리고 발효 식재료의 층위에서 완성됩니다.',
       body: {
         intro: '한식의 식재료는 자연의 순환과 지역의 기후, 저장과 발효의 지혜를 함께 담고 있습니다. 한 상의 반찬은 단순한 곁들임이 아니라 계절과 땅, 바다와 사람의 감각이 모인 결과입니다.',
@@ -37,7 +37,7 @@ export const ingredientsPageI18n: LocalizedPageContent = {
       cta: { label: '대표 반찬 더 보기', href: '/ko/banchan' }
     },
     en: {
-      title: 'Korean Ingredients',
+      title: 'Korean Ingredients & Basic Cooking Methods',
       excerpt: 'The flavor of Korean food is shaped not only by seasoning, but also by seasonal vegetables, seafood and seaweed, grains and legumes, and the depth of fermented ingredients.',
       body: {
         intro: 'Korean ingredients reflect the cycle of nature, regional climate, and the wisdom of preservation and fermentation. A table of banchan is not a collection of side dishes alone, but a composition of season, land, sea, and human touch.',
@@ -70,7 +70,7 @@ export const ingredientsPageI18n: LocalizedPageContent = {
       cta: { label: 'Explore Signature Banchan', href: '/en/banchan' }
     },
     fr: {
-      title: 'Les ingrédients de la cuisine coréenne',
+      title: 'Ingrédients et Méthodes de Base de la Cuisine Coréenne',
       excerpt: 'La saveur de la cuisine coréenne ne repose pas seulement sur l’assaisonnement, mais aussi sur les légumes de saison, les produits de la mer, les céréales, les légumineuses et la profondeur des ingrédients fermentés.',
       body: {
         intro: 'Les ingrédients coréens reflètent le cycle de la nature, les climats régionaux et le savoir-faire de la conservation et de la fermentation. Une table de banchan n’est pas un simple assemblage d’accompagnements, mais une composition de saison, de terroir, de mer et de gestes humains.',
@@ -103,7 +103,7 @@ export const ingredientsPageI18n: LocalizedPageContent = {
       cta: { label: 'Voir les banchan emblématiques', href: '/fr/banchan' }
     },
     ar: {
-      title: 'مكوّنات المطبخ الكوري',
+      title: 'المكونات الكورية وطرق الطهي الأساسية',
       excerpt: 'لا تتكوّن نكهة الطعام الكوري من التتبيل فقط، بل من الخضروات الموسمية، والمأكولات البحرية والأعشاب البحرية، والحبوب والبقول، وعمق المكوّنات المخمّرة.',
       body: {
         intro: 'تعكس مكوّنات المطبخ الكوري دورة الطبيعة والمناخ المحلي وحكمة الحفظ والتخمير. ومائدة البانتشان ليست مجرد أطباق جانبية، بل بناء يجمع الموسم والأرض والبحر ولمسة الإنسان.',
@@ -136,7 +136,7 @@ export const ingredientsPageI18n: LocalizedPageContent = {
       cta: { label: 'استكشف أشهر أطباق البانتشان', href: '/ar/banchan' }
     },
     ja: {
-      title: '韓国料理의 食材',
+      title: '韓国料理の食材と基本調理法',
       excerpt: '韓国料理の味は、調味料だけでなく、旬の野菜、海の海藻や魚、穀物や豆類、그리고 発酵食材の深みによって完成されます。',
       body: {
         intro: '韓国の食材には、自然の循環、地域の気候、그리고 保存と発酵の知恵が息づいています。食卓を彩る「パンチャン（おかず）」は単なる添え物ではなく、季節、大地、海、그리고 人々の技と愛情が織りなす芸術です。',
@@ -169,7 +169,7 @@ export const ingredientsPageI18n: LocalizedPageContent = {
       cta: { label: '代表的なパンチャンを見る', href: '/ja/banchan' }
     },
     zh: {
-      title: '韩食的食材',
+      title: '韩食的食材与基本烹饪法',
       excerpt: '韩食的风味不仅源于调味，更在于时令蔬菜、海洋鱼介与海藻、谷物与豆类，以及发酵食材所构成的丰富层次。',
       body: {
         intro: '韩食的食材凝聚着自然循环、地域气候以及保存与发酵的智慧。餐桌上的一盘伴餐（Banchan）不仅是配菜，更是季节、土地、海洋与人文情感交织的结晶。',
@@ -202,7 +202,7 @@ export const ingredientsPageI18n: LocalizedPageContent = {
       cta: { label: '探索代表性伴餐', href: '/zh/banchan' }
     },
     es: {
-      title: 'Ingredientes Coreanos',
+      title: 'Ingredientes y Métodos Básicos de Cocina Coreana',
       excerpt: 'El sabor de la cocina coreana se define no solo por sus condimentos, sino también por las verduras de temporada, los pescados y algas, los granos y legumbres, y la profundidad de los ingredientes fermentados.',
       body: {
         intro: 'Los ingredientes coreanos reflejan el ciclo de la naturaleza, el clima regional y la sabiduría de la conservación y la fermentación. Una mesa de banchan no es solo un conjunto de acompañamientos, sino una composición de la estación, la tierra, el mar y el toque humano.',
@@ -235,7 +235,7 @@ export const ingredientsPageI18n: LocalizedPageContent = {
       cta: { label: 'Explorar Banchan Emblemáticos', href: '/es/banchan' }
     },
     ru: {
-      title: 'Ингредиенты корейской кухни',
+      title: 'Корейские ингредиенты и базовые способы приготовления',
       excerpt: 'Вкус корейской кухни формируется не только приправами, но и сезонными овощами, рыбой и морскими водорослями, злаками и бобовыми, а также глубиной ферментированных продуктов.',
       body: {
         intro: 'Корейские ингредиенты отражают природные циклы, особенности регионального климата и мудрость сохранения продуктов с помощью ферментации. Традиционный стол панчхан — это не просто набор закусок, а гармония времен года, земли, моря и заботливых рук человека.',

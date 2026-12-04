@@ -1,11 +1,31 @@
 // 자동 생성 파일. 직접 수정하지 마라.
 
-export interface BanchanCategory {
-  code: string;
-  romanization: string;
-  sort_order: number;
-  labels: Record<string, string>;
-  descriptions: Record<string, string>;
+export type Locale = 'ko' | 'en' | 'ja' | 'zh' | 'es' | 'ar' | 'ru' | 'fr';
+
+export interface FoodType {
+  id: string;
+  group_name: string;
+  type_name: string;
+  translations: Record<string, { criteria: string; examples: string; }>;
+}
+
+export interface FoodGroup {
+  id: string;
+  group_name: string;
+  translations: Record<string, { description: string; }>;
+}
+
+export interface CookingMethod {
+  id: string;
+  group: string;
+  method_name: string;
+  translations: Record<string, { description: string; }>;
+}
+
+export interface Attribute {
+  attribute_id: string;
+  allowed_values: string[];
+  translations: Record<string, { description: string; }>;
 }
 
 export interface BanchanInstructionStep {
@@ -31,7 +51,16 @@ export interface Banchan {
   id: string;
   slug: string;
   uksc_code: string;
-  category: string;
+  food_type: string;
+  main_cooking_method?: string;
+  pre_cooking_method?: string;
+  meal_function?: string;
+  main_ingredient?: string;
+  heating_state?: string;
+  moisture_state?: string;
+  storage_principle?: string;
+  serving_style?: string;
+  meal_role?: string;
   image_file: string;
   image_url: string;
   image_source?: string;

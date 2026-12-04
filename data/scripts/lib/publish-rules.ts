@@ -30,7 +30,8 @@ function hasGaejoche(text: string): boolean {
 export function getPublishStatus(
   metaRow: any,
   langRow: any,
-  categories: Set<string>,
+  foodTypes: Set<string>,
+  cookingMethods: Set<string>,
   slugs: Set<string>,
   ukscCodes: Set<string>,
   checkDuplicates: boolean = true
@@ -54,7 +55,10 @@ export function getPublishStatus(
   const slug = metaRow.slug ? String(metaRow.slug).trim() : '';
   if (!slug) addMissingReq('slug');
   else {
-    if (/[ \u3131-\u314e\u314f-\u3163\uac00-\ud7a3A-Z_]/.test(slug) || !/^[a-z0-9\-]+$/.test(slug)) {
+    const reservedSlugs = ['group', 'type'];
+    if (reservedSlugs.includes(slug.toLowerCase())) {
+      addError('slug', `예약어 사용 금지 ('${slug}')`);
+    } else if (/[ \u3131-\u314e\u314f-\u3163\uac00-\ud7a3A-Z_]/.test(slug) || !/^[a-z0-9\-]+$/.test(slug)) {
       addError('slug', '형식 위반 (소문자 영문, 숫자, 하이픈만 허용)');
     }
     if (checkDuplicates && slugs.has(slug)) {
@@ -65,19 +69,40 @@ export function getPublishStatus(
   const uksc = metaRow.uksc_code ? String(metaRow.uksc_code).trim() : '';
   if (!uksc) addMissingReq('uksc_code');
   else {
-    if (!/^UKSC-[A-Z]{2}-[0-9]{3}$/.test(uksc)) {
-      addError('uksc_code', '형식 위반 (UKSC-XX-NNN)');
+    if (!/^UKSC-[A-H][1-9]-[0-9]{3}$/.test(uksc)) {
+      addError('uksc_code', '형식 위반 (UKSC-A~H1~9-NNN)');
+    } else {
+      const prefix = uksc.substring(0, 7); // UKSC-XX
+      if (`UKSC-${metaRow.food_type}` !== prefix) {
+        addError('uksc_code', `food_type(${metaRow.food_type})과 uksc_code 접두어(${prefix})가 불일치합니다.`);
+      }
     }
     if (checkDuplicates && ukscCodes.has(uksc)) {
       addError('uksc_code', '중복되었습니다.');
     }
   }
 
-  const category = metaRow.category;
-  if (!category) addMissingReq('category');
+  const foodType = metaRow.food_type;
+  if (!foodType) addMissingReq('food_type');
   else {
-    if (!categories.has(category)) {
-      addError('category', '_categories 시트에 존재하지 않는 코드입니다.');
+    if (!foodTypes.has(foodType)) {
+      addError('food_type', '_food_types 시트에 존재하지 않는 코드입니다.');
+    }
+  }
+
+  const mainM = metaRow.main_cooking_method;
+  if (!mainM) addMissingReq('main_cooking_method');
+  else if (!cookingMethods.has(mainM)) {
+    addError('main_cooking_method', '_cooking_methods 시트에 존재하지 않는 코드입니다.');
+  }
+
+  const preM = metaRow.pre_cooking_method;
+  if (preM) {
+    const pres = String(preM).split(/\r?\n/).map(x => x.trim()).filter(Boolean);
+    for (const p of pres) {
+      if (!cookingMethods.has(p)) {
+        addError('pre_cooking_method', `_cooking_methods 시트에 존재하지 않는 코드입니다: ${p}`);
+      }
     }
   }
 

@@ -1,5 +1,6 @@
 import React from "react";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
+import { SITE_URL } from "@/lib/site";
 import { notFound } from "next/navigation";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -27,10 +28,14 @@ export async function generateMetadata({ params: { locale, id } }: Props) {
   return {
     title: `${t(story.titleKey)} | K-BanChan`,
     description: t(story.subtitleKey),
+    alternates: {
+      canonical: `${SITE_URL}/${locale}/story/${id}`,
+    },
   };
 }
 
 export default async function StoryDetailPage({ params: { locale, id } }: Props) {
+  setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "story" });
   const stories = getAllStories();
   const story = stories.find((s) => s.id === id);

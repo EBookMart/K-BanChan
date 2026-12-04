@@ -4,7 +4,7 @@
     "owner_section": "著作権者情報",
     "owner_section_desc": "本ウェブサイト（k-banchan.net）に掲載されているすべてのコンテンツの著作権は、Hangyeol Mediaに帰属します。Hangyeol Mediaは、大韓民国の法律に基づき、適法に商標登録および著作権登録を完了した著作権者です。\n- 運営会社: Hangyeol Media\n- メール: copyright@k-banchan.net\n- 住所: 大韓民国ソウル特別市（詳細な住所はお問い合わせください）",
     "protected_content": "保護の対象",
-    "protected_content_desc": "保護 of 対象には、K-BanChanブランドを構成する以下の要素が含まれます:\n- K-BanChanのロゴおよびブランドデザイン\n- ウェブサイト内のすべてのテキスト、画像、UI/UXデザイン\n- おかず50選のデータベースおよび説明資料\n- Universal Korean Side-dish Classification (U-KSC) 分類体系\n- プラットフォーム内でAIによって生成された画像および独創적인 デザイン要素",
+    "protected_content_desc": "保護 of 対象には、K-BanChanブランドを構成する以下の要素が含まれます:\n- K-BanChanのロゴおよびブランドデザイン\n- ウェブサイト内のすべてのテキスト、画像、UI/UXデザイン\n- バンチャン アーカイブのデータベースおよび説明資料\n- Universal Korean Side-dish Classification (U-KSC) 分類体系\n- プラットフォーム内でAIによって生成された画像および独創적인 デザイン要素",
     "permitted_use": "許容される利用範囲",
     "permitted_use_desc": "利用者は、以下の非商業的な目的に限り、コンテンツを利用することができます:\n- 個人的な学習および情報閲覧目的の利用\n- 合法的な引用手続きを遵守した出所の明記（K-Banchan.netの明記）後の引用\n- ウェブサイトリンクの自由な共有および配布",
     "prohibited_use": "禁止事項",
@@ -66,13 +66,14 @@
     "terms": "利用規約",
     "copyright": "著作権ポリシー",
     "contact": "お問い合わせ",
-    "desc": "K-BanChan.netは、韓国の伝統的なおかず「バンチャン(Banchan)」50選を通じて、韓国料理の深い哲学、五方色(Obangsaek)의 五行調和、そして自然がもたらす味覚의 インサイトを提供するキュレーションプラットフォームです。学術文献データベースと伝統の解釈をもとに、韓国料理の本質的価値を世界に伝えます。",
+    "desc": "K-BanChan.netは、韓国の伝統的なおかず「バンチャン(Banchan)」アーカイブを通じて、韓国料理の深い哲学、五方色(Obangsaek)の五行調和、そして自然がもたらす味覚のインサイトを提供するキュレーションプラットフォームです。学術文献データベースと伝統の解釈をもとに、韓国料理の本質的価値を世界に伝えます。",
     "copyright_text": "© 2026 Hangyeol Media. All rights reserved.",
-    "unauthorized_notice": "無断複製およびAIモデル学習目的での収集を禁じます。出典を明記した引用は歓迎します。"
+    "unauthorized_notice": "無断複製およびAIモデル学習目的での収集を禁じます。出典を明記した引用は歓迎します。",
+    "banchan": "バンチャン アーカイブ"
   },
   "banchan": {
-    "title": "K-おかず50選",
-    "subtitle": "世界中の美食家のために体系的に分類された50種の伝統的な韓国のおかずの5大特性を発見してください。",
+    "title": "K-バンチャン アーカイブ",
+    "subtitle": "U-KSC分類体系で整理された韓国のおかずを食品群別にご覧ください。",
     "search_placeholder": "おかずの名前や材料を入力して検索...",
     "no_results": "検索結果が見つかりません。",
     "filter": {
@@ -96,21 +97,23 @@
       "back_to_list": "リストに戻る",
       "tips": "調理のコツ",
       "_reviewed": false
-    }
+    },
+    "coming_soon": "この言語の副菜コンテンツを準備中です。",
+    "editor_pick": "おすすめ"
   },
   "hero": {
-    "title": "THE 5 CORE CHARACTERISTICS OF KOREAN CUISINE",
-    "subtitle": "韓国料理の5つの固有特性を発見してください",
-    "cta_banchan": "おかず50選を見る",
-    "cta_articles": "5大特性を読む",
+    "title": "韓国料理の哲学",
+    "subtitle": "韓国料理の固有特性を発見してください",
+    "cta_banchan": "バンチャン アーカイブを見る",
+    "cta_articles": "韓国料理の哲学",
     "logo_alt": "K-BanChan - プレミアム韓国料理ガイド"
   },
   "nav": {
-    "banchan": "おかず50選",
+    "banchan": "バンチャン アーカイブ",
     "banchan_guide": "おかずの理解",
-    "articles": "韓食の5大特性",
-    "hot": "人気おかず8選",
-    "ingredients": "韓国の食材",
+    "articles": "韓国料理の哲学",
+    "hot": "エディターセレクション",
+    "ingredients": "韓国料理の食材と基本調理法",
     "experience": "韓国料理体験",
     "story": "韓国料理の裏話と歴史",
     "previous": "前へ",
@@ -178,8 +181,8 @@
     "current_element": "現在の元素"
   },
   "articles": {
-    "title": "韓国料理の5大特性",
-    "subtitle": "五方色の方位と哲学で出会う韓国料理의 5大特性",
+    "title": "韓国料理の哲学",
+    "subtitle": "五方色の方位と哲学で出会う韓国料理の哲学",
     "index_title": "韓国料理の哲学と自然的背景",
     "index_subtitle": "",
     "read_more": "詳細を読む",

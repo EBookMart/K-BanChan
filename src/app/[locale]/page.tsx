@@ -1,6 +1,5 @@
 "use client";
 
-import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/routing";
 import { ArrowRight, Award } from "lucide-react";
 import Header from "@/components/Header";
@@ -8,7 +7,7 @@ import Footer from "@/components/Footer";
 import BanchanCard from "@/components/BanchanCard";
 import HeroSection from "@/components/HeroSection";
 import SecretCodeCards from "@/components/SecretCodeCards";
-import { getTopBanchan } from "@/lib/banchan";
+import { getTopBanchan, getFoodGroupLabel, getFoodTypeLabel } from "@/lib/banchan-v2";
 
 type Props = {
   params: { locale: string };
@@ -16,10 +15,9 @@ type Props = {
 
 export default function HomePage({ params: { locale } }: Props) {
   // 다국어 번역을 가져옵니다.
-  const tBanchan = useTranslations("banchan");
-
-  // 상위 인기 반찬 8개를 가져옵니다.
-  const topBanchans = getTopBanchan(8);
+  const typedLocale = locale as import("@/types/banchan-v2").Locale;
+  // 2. K-BanChan 에디터 추천 Top 8 (v2 헬퍼 사용)
+  const topBanchans = getTopBanchan(typedLocale, 8);
 
   // 우리가 지원하는 7개 언어의 정보 배열입니다.
   const languages = [
@@ -58,14 +56,14 @@ export default function HomePage({ params: { locale } }: Props) {
                   Featured Curation
                 </span>
                 <p className="text-sm font-semibold text-slate-200 group-hover:text-white transition-colors">
-                  {locale === "ko" && "실시간 테마별 한식 큐레이션: [인기 반찬 8선]을 만나보세요!"}
-                  {locale === "en" && "Discover Korean food by theme: Explore [Top 8 Dishes] now!"}
-                  {locale === "ja" && "テーマ別韓国料理キュレーション: [人気おかず8選] を今すぐ発見！"}
-                  {locale === "zh" && "主题韩食推荐：立即探索 [人气伴餐8选]！"}
-                  {locale === "es" && "Comida coreana por temas: ¡Explore [Los 8 mejores platos] ahora!"}
-                  {locale === "ar" && "اكتشف الأطباق الكورية حسب الموضوع: استكشف [أفضل ٨ أطباق] الآن!"}
-                  {locale === "ru" && "Корейская кухня по темам: откройте для себя [8 лучших блюд]!"}
-                  {!["ko", "en", "ja", "zh", "es", "ar", "ru"].includes(locale) && "Discover Korean food by theme: Explore [Top 8 Dishes] now!"}
+                  {locale === "ko" && "실시간 테마별 한식 큐레이션: [에디터 큐레이션]을 만나보세요!"}
+                  {locale === "en" && "Discover Korean food by theme: Explore [Editor's Curation] now!"}
+                  {locale === "ja" && "テーマ別韓国料理キュレーション: [エディターセレクション] を今すぐ発見！"}
+                  {locale === "zh" && "主题韩食推荐：立即探索 [编辑精选]！"}
+                  {locale === "es" && "Comida coreana por temas: ¡Explore [Selección] ahora!"}
+                  {locale === "ar" && "اكتشف الأطباق الكورية حسب الموضوع: استكشف [اختيار المحرر] الآن!"}
+                  {locale === "ru" && "Корейская кухня по темам: откройте для себя [Выбор редакции]!"}
+                  {!["ko", "en", "ja", "zh", "es", "ar", "ru"].includes(locale) && "Discover Korean food by theme: Explore [Editor's Curation] now!"}
                 </p>
               </div>
             </div>
@@ -76,7 +74,7 @@ export default function HomePage({ params: { locale } }: Props) {
           </Link>
         </div>
 
-        {/* 2. 한식의 5대 특성 카드 섹션 */}
+        {/* 2. 한식의 철학 카드 섹션 */}
         <SecretCodeCards locale={locale} />
 
         {/* 3. 인기 반찬 8개 섹션 */}
@@ -86,12 +84,12 @@ export default function HomePage({ params: { locale } }: Props) {
             <div>
               <h2 className="text-2xl md:text-3xl font-black text-white flex items-center gap-2">
                 <Award className="w-6 h-6 text-amber-400 animate-pulse" />
-                {locale === "ko" ? "실시간 인기 반찬 Top 8" : "Popular Banchan Top 8"}
+                {locale === "ko" ? "에디터 큐레이션" : "Editor's Curation"}
               </h2>
               <p className="text-sm text-slate-400 mt-1 font-light">
                 {locale === "ko" 
-                  ? "가장 많은 사랑을 받는 전통 한식 반찬의 영양 레시피를 소개합니다." 
-                  : "Discover recipes and instructions for the most beloved Korean side dishes."}
+                  ? "K-BanChan 에디터가 엄선한 전통 한식 반찬의 영양 레시피를 소개합니다." 
+                  : "Discover recipes and instructions for the Korean side dishes recommended by our editors."}
               </p>
             </div>
 
@@ -100,7 +98,7 @@ export default function HomePage({ params: { locale } }: Props) {
               href="/banchan"
               className="mt-4 md:mt-0 inline-flex items-center gap-2 text-sm font-semibold text-amber-400 hover:text-amber-300 transition-colors group"
             >
-              <span>{locale === "ko" ? "전체 50선 보기" : "View All 50 Dishes"}</span>
+              <span>{locale === "ko" ? "반찬 아카이브 보기" : "View Banchan Archive"}</span>
               <ArrowRight className="w-4 h-4 transform group-hover:translate-x-1 transition-transform" />
             </Link>
           </div>
@@ -112,18 +110,18 @@ export default function HomePage({ params: { locale } }: Props) {
                 key={item.id}
                 banchan={item}
                 locale={locale}
-                categoryLabel={tBanchan(`filter.${item.category}`)}
+                categoryLabel={`${getFoodGroupLabel(item.food_type.substring(0, 1), typedLocale)} › ${getFoodTypeLabel(item.food_type, typedLocale)}`}
               />
             ))}
           </div>
 
-          {/* 전체 50선으로 이동하는 중앙 강조형 버튼 */}
+          {/* 반찬 아카이브로 이동하는 중앙 강조형 버튼 */}
           <div className="flex justify-center mt-12">
             <Link
               href="/banchan"
               className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-slate-950 font-bold shadow-xl shadow-amber-950/20 hover:shadow-amber-950/30 transform hover:-translate-y-0.5 transition-all text-sm md:text-base"
             >
-              <span>{locale === "ko" ? "50선 레시피 전체 보기" : "Explore All 50 Recipes"}</span>
+              <span>{locale === "ko" ? "반찬 아카이브 전체 보기" : "Explore Banchan Archive"}</span>
               <ArrowRight className="w-5 h-5" />
             </Link>
           </div>

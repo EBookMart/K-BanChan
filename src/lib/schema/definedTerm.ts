@@ -1,4 +1,4 @@
-import { DefinedTermSet, DefinedTerm } from "schema-dts";
+import { DefinedTermSet } from "schema-dts";
 
 export function getDefinedTermSetSchema(): DefinedTermSet {
   return {
