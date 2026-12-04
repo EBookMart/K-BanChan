@@ -13,6 +13,7 @@ import {
   getBasicCookingSections,
 } from "@/lib/basic-cooking-v2";
 import { getBasicCookingCollectionGraph } from "@/lib/schema/basic-cooking";
+import { SITE_URL } from "@/lib/site";
 import type { Locale } from "@/types/banchan-v2";
 import type { BasicCookingSectionId } from "@/types/basic-cooking-v2";
 import {
@@ -87,21 +88,25 @@ export async function generateMetadata({
   const languages: Record<string, string> = {};
   if (shouldIndex) {
     hub.availableBodyLocales.forEach((loc) => {
-      languages[loc] = `https://k-banchan.net/${loc}/cooking-methods`;
+      languages[loc] = `${SITE_URL}/${loc}/cooking-methods`;
     });
   }
 
   return {
     title,
     description,
-    ...(!shouldIndex ? { robots: { index: false, follow: false } } : {}),
-    ...(Object.keys(languages).length > 0
-      ? { alternates: { languages } }
-      : {}),
+    ...(!shouldIndex
+      ? { robots: { index: false, follow: false } }
+      : {
+          alternates: {
+            canonical: `${SITE_URL}/${locale}/cooking-methods`,
+            ...(Object.keys(languages).length > 0 ? { languages } : {}),
+          },
+        }),
     openGraph: {
       title,
       description,
-      url: `https://k-banchan.net/${locale}/cooking-methods`,
+      url: `${SITE_URL}/${locale}/cooking-methods`,
       locale,
       siteName: "K-BanChan",
     },
@@ -116,22 +121,22 @@ export default function CookingMethodsHubPage({ params: { locale } }: Props) {
   const hub = getBasicCookingHub(typedLocale);
   const sections = getBasicCookingSections(typedLocale);
 
-  const pageUrl = `https://k-banchan.net/${locale}/cooking-methods`;
+  const pageUrl = `${SITE_URL}/${locale}/cooking-methods`;
   const schemaGraph = getBasicCookingCollectionGraph({
     locale: typedLocale,
     url: pageUrl,
     name: hub.name,
     description: hub.description,
     breadcrumbs: [
-      { name: portalCopy.homeLabel, url: `https://k-banchan.net/${locale}` },
+      { name: portalCopy.homeLabel, url: `${SITE_URL}/${locale}` },
       {
         name: portalCopy.categoryTitle,
-        url: `https://k-banchan.net/${locale}/ingredients`,
+        url: `${SITE_URL}/${locale}/ingredients`,
       },
       { name: hub.name, url: pageUrl },
     ],
     items: sections.map((sec) => ({
-      url: `https://k-banchan.net/${locale}/cooking-methods/${sec.slug}`,
+      url: `${SITE_URL}/${locale}/cooking-methods/${sec.slug}`,
       name: sec.name,
     })),
     refIds: hub.refs,

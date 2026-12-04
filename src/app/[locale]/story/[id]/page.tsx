@@ -1,5 +1,6 @@
 import React from "react";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import { SITE_URL } from "@/lib/site";
 import { notFound } from "next/navigation";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -27,6 +28,9 @@ export async function generateMetadata({ params: { locale, id } }: Props) {
   return {
     title: `${t(story.titleKey)} | K-BanChan`,
     description: t(story.subtitleKey),
+    alternates: {
+      canonical: `${SITE_URL}/${locale}/story/${id}`,
+    },
   };
 }
 

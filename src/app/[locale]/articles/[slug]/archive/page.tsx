@@ -2,6 +2,7 @@ import React from "react";
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
+import { SITE_URL } from "@/lib/site";
 import { getArticleBySlug, getAllArticles } from "@/data/articles";
 import { getArchiveBySlug } from "@/data/archives";
 import Header from "@/components/Header";
@@ -39,10 +40,13 @@ export async function generateMetadata({ params: { locale, slug } }: Props) {
   return {
     title: `${t("archive_hero_title")} - ${titleText} | ${t("title")}`,
     description: `${titleText}에 관한 학술적 분석 에세이 및 참고 논문 아카이브입니다.`,
+    alternates: {
+      canonical: `${SITE_URL}/${locale}/articles/${slug}/archive`,
+    },
     openGraph: {
       title: `${t("archive_hero_title")} - ${titleText} | ${t("title")}`,
       description: `${titleText}에 관한 학술적 분석 에세이 및 참고 논문 아카이브입니다.`,
-      url: `https://k-banchan.net/${locale}/articles/${slug}/archive`,
+      url: `${SITE_URL}/${locale}/articles/${slug}/archive`,
       images: [
         {
           url: "/logos/kbanchan-logo.png",

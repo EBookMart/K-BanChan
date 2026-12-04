@@ -5,6 +5,7 @@ import { NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import { getOrganizationSchema, getWebSiteSchema } from "@/lib/schema";
+import { SITE_URL } from "@/lib/site";
 import AntiCopyGuard from "@/components/AntiCopyGuard";
 import "../globals.css";
 
@@ -52,9 +53,12 @@ export async function generateMetadata({ params: { locale } }: { params: { local
   const currentDesc = descriptions[locale] || descriptions.ko;
 
   return {
-    metadataBase: new URL("https://k-banchan.net"),
+    metadataBase: new URL(SITE_URL),
     title: currentTitle,
     description: currentDesc,
+    alternates: {
+      canonical: `${SITE_URL}/${locale}`,
+    },
     keywords: ["한식", "반찬", "Korean cuisine", "banchan", "K-food", "Hangyeol Media", "U-KSC"],
     authors: [{ name: "Hangyeol Media" }],
     creator: "Hangyeol Media",
@@ -66,7 +70,7 @@ export async function generateMetadata({ params: { locale } }: { params: { local
     openGraph: {
       title: currentTitle,
       description: currentDesc,
-      url: "https://k-banchan.net",
+      url: `${SITE_URL}/${locale}`,
       siteName: "K-BanChan",
       images: [{ url: "/logos/kbanchan-logo.png", width: 1200, height: 630 }],
       locale: locale,

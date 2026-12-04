@@ -20,6 +20,7 @@ import {
   buildBreadcrumbListSchema,
   getIngredientCollectionSchema,
 } from "@/lib/schema/ingredient";
+import { SITE_URL } from "@/lib/site";
 import type { Locale } from "@/types/banchan-v2";
 import { ArrowRight, ChefHat, Flame, Palette, Sprout } from "lucide-react";
 
@@ -43,10 +44,13 @@ export async function generateMetadata({ params: { locale } }: Props) {
   return {
     title,
     description,
+    alternates: {
+      canonical: `${SITE_URL}/${locale}/ingredients`,
+    },
     openGraph: {
       title,
       description,
-      url: `https://k-banchan.net/${locale}/ingredients`,
+      url: `${SITE_URL}/${locale}/ingredients`,
       locale,
       siteName: "K-BanChan",
     },
@@ -177,28 +181,28 @@ export default function IngredientsPage({ params: { locale } }: Props) {
     "@context": "https://schema.org",
     "@graph": [
       buildBreadcrumbListSchema([
-        { name: copy.homeLabel, url: `https://k-banchan.net/${locale}` },
-        { name: copy.categoryTitle, url: `https://k-banchan.net/${locale}/ingredients` },
+        { name: copy.homeLabel, url: `${SITE_URL}/${locale}` },
+        { name: copy.categoryTitle, url: `${SITE_URL}/${locale}/ingredients` },
       ]),
       getIngredientCollectionSchema({
-        url: `https://k-banchan.net/${locale}/ingredients`,
+        url: `${SITE_URL}/${locale}/ingredients`,
         name: copy.categoryTitle,
         description: copy.categorySubtitle,
         items: [
           {
-            url: `https://k-banchan.net/${locale}/ingredients/main`,
+            url: `${SITE_URL}/${locale}/ingredients/main`,
             name: getSectionLabel("main", typedLocale),
           },
           {
-            url: `https://k-banchan.net/${locale}/ingredients/seasoning`,
+            url: `${SITE_URL}/${locale}/ingredients/seasoning`,
             name: getSectionLabel("seasoning", typedLocale),
           },
           {
-            url: `https://k-banchan.net/${locale}/ingredients/garnish`,
+            url: `${SITE_URL}/${locale}/ingredients/garnish`,
             name: getSectionLabel("garnish", typedLocale),
           },
           {
-            url: `https://k-banchan.net/${locale}/cooking-methods`,
+            url: `${SITE_URL}/${locale}/cooking-methods`,
             name: copy.sectionB,
           },
         ],

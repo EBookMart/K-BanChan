@@ -25,6 +25,7 @@ import {
   buildBreadcrumbListSchema,
   getIngredientCollectionSchema,
 } from "@/lib/schema/ingredient";
+import { SITE_URL } from "@/lib/site";
 import type { Locale } from "@/types/banchan-v2";
 import type { IngredientSection } from "@/types/ingredients-v2";
 import { ArrowLeft } from "lucide-react";
@@ -60,11 +61,13 @@ export async function generateMetadata({
   return {
     title: `${sectionLabel} | ${copy.categoryTitle} | K-BanChan`,
     description: sectionDesc,
-    ...(publishedCount === 0 ? { robots: { index: false, follow: false } } : {}),
+    ...(publishedCount === 0
+      ? { robots: { index: false, follow: false } }
+      : { alternates: { canonical: `${SITE_URL}/${locale}/ingredients/${section}` } }),
     openGraph: {
       title: `${sectionLabel} | ${copy.categoryTitle} | K-BanChan`,
       description: sectionDesc,
-      url: `https://k-banchan.net/${locale}/ingredients/${section}`,
+      url: `${SITE_URL}/${locale}/ingredients/${section}`,
       locale,
       siteName: "K-BanChan",
     },
@@ -145,15 +148,15 @@ export default function IngredientSectionPage({
         }))
       : undefined;
 
-  const pageUrl = `https://k-banchan.net/${locale}/ingredients/${section}`;
+  const pageUrl = `${SITE_URL}/${locale}/ingredients/${section}`;
   const schemaGraph = {
     "@context": "https://schema.org",
     "@graph": [
       buildBreadcrumbListSchema([
-        { name: copy.homeLabel, url: `https://k-banchan.net/${locale}` },
+        { name: copy.homeLabel, url: `${SITE_URL}/${locale}` },
         {
           name: copy.categoryTitle,
-          url: `https://k-banchan.net/${locale}/ingredients`,
+          url: `${SITE_URL}/${locale}/ingredients`,
         },
         { name: sectionLabel, url: pageUrl },
       ]),
@@ -162,7 +165,7 @@ export default function IngredientSectionPage({
         name: `${sectionLabel} — ${copy.categoryTitle}`,
         description: sectionDesc,
         items: rawItems.map((item) => ({
-          url: `https://k-banchan.net/${locale}/ingredients/${item.section}/${item.slug}`,
+          url: `${SITE_URL}/${locale}/ingredients/${item.section}/${item.slug}`,
           name: item.name,
         })),
       }),

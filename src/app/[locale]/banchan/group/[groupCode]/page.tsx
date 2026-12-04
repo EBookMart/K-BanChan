@@ -17,6 +17,7 @@ import Footer from "@/components/Footer";
 import { ArrowLeft, ChefHat } from "lucide-react";
 import { getCollectionPageSchema } from "@/lib/schema/collectionPage";
 import { getUkscGroupTerm } from "@/lib/schema/uksc";
+import { SITE_URL } from "@/lib/site";
 
 interface Props {
   params: {
@@ -50,10 +51,15 @@ export async function generateMetadata({ params: { locale, groupCode } }: Props)
   }
 
   const title = `${label} | 한식 반찬 분류 | K-BanChan`;
+  const banchans = getBanchanByFoodGroup(groupCode, typedLocale);
+  const isEmpty = banchans.length === 0;
   
   return {
     title,
     description: description || title,
+    ...(isEmpty
+      ? { robots: { index: false, follow: false } }
+      : { alternates: { canonical: `${SITE_URL}/${locale}/banchan/group/${groupCode}` } }),
     openGraph: {
       title,
       description: description || title,
@@ -181,19 +187,19 @@ export default async function BanchanGroupPage({ params: { locale, groupCode } }
                 {
                   "@type": "BreadcrumbList",
                   "itemListElement": [
-                    { "@type": "ListItem", "position": 1, "name": "Home", "item": `https://k-banchan.net/${locale}` },
-                    { "@type": "ListItem", "position": 2, "name": "Banchan", "item": `https://k-banchan.net/${locale}/banchan` },
-                    { "@type": "ListItem", "position": 3, "name": label, "item": `https://k-banchan.net/${locale}/banchan/group/${groupCode}` }
+                    { "@type": "ListItem", "position": 1, "name": "Home", "item": `${SITE_URL}/${locale}` },
+                    { "@type": "ListItem", "position": 2, "name": "Banchan", "item": `${SITE_URL}/${locale}/banchan` },
+                    { "@type": "ListItem", "position": 3, "name": label, "item": `${SITE_URL}/${locale}/banchan/group/${groupCode}` }
                   ]
                 },
                 getCollectionPageSchema({
-                  idUrl: `https://k-banchan.net/${locale}/banchan/group/${groupCode}`,
+                  idUrl: `${SITE_URL}/${locale}/banchan/group/${groupCode}`,
                   name: label,
                   description: description || `${label} 종류의 한식 반찬들입니다.`,
-                  aboutId: `https://k-banchan.net/#uksc-${groupCode}`,
-                  aboutUrl: `https://k-banchan.net/${locale}/banchan/group/${groupCode}`,
+                  aboutId: `${SITE_URL}/#uksc-${groupCode}`,
+                  aboutUrl: `${SITE_URL}/${locale}/banchan/group/${groupCode}`,
                   items: banchans.map(b => ({
-                    url: `https://k-banchan.net/${locale}/banchan/${b.slug}`,
+                    url: `${SITE_URL}/${locale}/banchan/${b.slug}`,
                     name: b.name
                   }))
                 }),

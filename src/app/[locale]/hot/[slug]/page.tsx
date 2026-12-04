@@ -10,6 +10,7 @@ import { ArrowLeft, Flame } from "lucide-react";
 import { getCollectionPageSchema } from "@/lib/schema/collectionPage";
 import { generatePhilosophyConcept } from "@/lib/schema/articles";
 import { getAllArticles } from "@/data/articles";
+import { SITE_URL } from "@/lib/site";
 
 interface Props {
   params: {
@@ -46,10 +47,13 @@ export async function generateMetadata({ params: { locale, slug } }: Props): Pro
   return {
     title: `${title} | K-BanChan`,
     description: description,
+    alternates: {
+      canonical: `${SITE_URL}/${locale}/hot/${slug}`,
+    },
     openGraph: {
       title: `${title} | K-BanChan`,
       description: description,
-      url: `https://k-banchan.net/${locale}/hot/${slug}`,
+      url: `${SITE_URL}/${locale}/hot/${slug}`,
       images: [{ url: "/logos/kbanchan-logo.png", width: 1200, height: 630 }],
     },
   };
@@ -90,12 +94,12 @@ export default async function HotCurationDetailPage({ params: { locale, slug } }
   }
 
   const collectionSchema = getCollectionPageSchema({
-    idUrl: `https://k-banchan.net/${locale}/hot/${slug}`,
+    idUrl: `${SITE_URL}/${locale}/hot/${slug}`,
     name: titleText,
     description: descText,
     aboutId: aboutSchema ? aboutSchema["@id"] : undefined,
     items: banchans.map(b => ({
-      url: `https://k-banchan.net/${locale}/banchan/${b.slug}`,
+      url: `${SITE_URL}/${locale}/banchan/${b.slug}`,
       name: b.name
     }))
   });
@@ -175,17 +179,17 @@ export default async function HotCurationDetailPage({ params: { locale, slug } }
               {
                 "@type": "BreadcrumbList",
                 "itemListElement": [
-                  { "@type": "ListItem", "position": 1, "name": "Home", "item": `https://k-banchan.net/${locale}` },
-                  { "@type": "ListItem", "position": 2, "name": "Hot", "item": `https://k-banchan.net/${locale}/hot` },
-                  { "@type": "ListItem", "position": 3, "name": titleText, "item": `https://k-banchan.net/${locale}/hot/${slug}` }
+                  { "@type": "ListItem", "position": 1, "name": "Home", "item": `${SITE_URL}/${locale}` },
+                  { "@type": "ListItem", "position": 2, "name": "Hot", "item": `${SITE_URL}/${locale}/hot` },
+                  { "@type": "ListItem", "position": 3, "name": titleText, "item": `${SITE_URL}/${locale}/hot/${slug}` }
                 ]
               },
               getCollectionPageSchema({
-                idUrl: `https://k-banchan.net/${locale}/hot/${slug}`,
+                idUrl: `${SITE_URL}/${locale}/hot/${slug}`,
                 name: titleText,
                 description: descText,
                 items: banchans.map(b => ({
-                  url: `https://k-banchan.net/${locale}/banchan/${b.slug}`,
+                  url: `${SITE_URL}/${locale}/banchan/${b.slug}`,
                   name: b.name
                 }))
               })

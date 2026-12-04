@@ -17,10 +17,11 @@ export default function ImageFallback({
   ...props
 }: ImageFallbackProps) {
   const [imgError, setImgError] = useState(false);
+  const hasValidSrc = Boolean(src && (typeof src !== "string" || src.trim() !== ""));
 
   return (
     <>
-      {!imgError ? (
+      {hasValidSrc && !imgError ? (
         <Image
           src={src}
           alt={alt}

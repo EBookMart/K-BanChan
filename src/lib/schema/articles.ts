@@ -1,5 +1,6 @@
 import type { Article } from "@/data/articles";
 import type { Locale } from "@/types/banchan-v2";
+import { SITE_URL } from "@/lib/site";
 import conceptsData from "../../../data/generated/philosophy_concepts";
 
 export function generatePhilosophyConcept(slug: string, article: Article, locale: Locale) {
@@ -45,12 +46,12 @@ export function generatePhilosophyConcept(slug: string, article: Article, locale
 
   return {
     "@type": "DefinedTerm",
-    "@id": `https://k-banchan.net/#concept-${slug}`,
+    "@id": `${SITE_URL}/#concept-${slug}`,
     "name": mappedName,
     "alternateName": altNames.length > 0 ? altNames : undefined,
     "description": mappedDesc,
     "inDefinedTermSet": {
-      "@id": "https://k-banchan.net/#philosophy"
+      "@id": `${SITE_URL}/#philosophy`
     }
   };
 }
@@ -58,11 +59,11 @@ export function generatePhilosophyConcept(slug: string, article: Article, locale
 export function generatePhilosophyTermSet(articles: Article[], locale: Locale) {
   return {
     "@type": "DefinedTermSet",
-    "@id": "https://k-banchan.net/#philosophy",
+    "@id": `${SITE_URL}/#philosophy`,
     "name": locale === 'ko' ? "한식 미학·철학 개념" : "Korean Food Philosophy Concepts",
     "description": locale === 'ko' ? "한식을 관통하는 철학 체계" : "The core philosophical systems of Korean cuisine",
     "inLanguage": locale,
-    "url": `https://k-banchan.net/${locale}/articles`,
+    "url": `${SITE_URL}/${locale}/articles`,
     "hasDefinedTerm": articles.map(art => generatePhilosophyConcept(art.slug, art, locale))
   };
 }
@@ -74,18 +75,18 @@ export function generateArticleSchema(article: Article, locale: Locale) {
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const schema: any = {
     "@type": "Article",
-    "@id": `https://k-banchan.net/${locale}/articles/${article.slug}#article`,
+    "@id": `${SITE_URL}/${locale}/articles/${article.slug}#article`,
     "headline": headline,
     "description": description,
     "inLanguage": locale,
     "publisher": {
-      "@id": "https://k-banchan.net/#organization"
+      "@id": `${SITE_URL}/#organization`
     },
     "isPartOf": {
-      "@id": "https://k-banchan.net/#website"
+      "@id": `${SITE_URL}/#website`
     },
     "about": {
-      "@id": `https://k-banchan.net/#concept-${article.slug}`
+      "@id": `${SITE_URL}/#concept-${article.slug}`
     }
   };
 

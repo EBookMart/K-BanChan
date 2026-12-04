@@ -6,6 +6,7 @@ import { getAllCurations, getBanchansForCuration } from "@/data/hot-curations";
 import { ArrowRight, Download } from "lucide-react";
 import MonetizationCTA from "@/components/MonetizationCTA";
 import { aiImages } from "@/data/ai-images";
+import { SITE_URL } from "@/lib/site";
 import SeasonalThemeBanner from "@/components/SeasonalThemeBanner";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -42,10 +43,13 @@ export async function generateMetadata({ params: { locale } }: Props): Promise<M
   return {
     title: titles[locale] || titles["en"],
     description: descriptions[locale] || descriptions["en"],
+    alternates: {
+      canonical: `${SITE_URL}/${locale}/hot`,
+    },
     openGraph: {
       title: titles[locale] || titles["en"],
       description: descriptions[locale] || descriptions["en"],
-      url: `https://k-banchan.net/${locale}/hot`,
+      url: `${SITE_URL}/${locale}/hot`,
       images: [{ url: "/images/ai/hot/hot8-hero.webp", width: 800, height: 600, alt: "HOT 8 DISHES" }],
     },
   };

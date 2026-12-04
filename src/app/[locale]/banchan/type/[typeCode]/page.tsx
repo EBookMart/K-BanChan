@@ -16,6 +16,7 @@ import Footer from "@/components/Footer";
 import { ArrowLeft, ArrowUpCircle, Utensils } from "lucide-react";
 import { getCollectionPageSchema } from "@/lib/schema/collectionPage";
 import { getUkscTypeTerm } from "@/lib/schema/uksc";
+import { SITE_URL } from "@/lib/site";
 
 interface Props {
   params: {
@@ -62,10 +63,15 @@ export async function generateMetadata({ params: { locale, typeCode } }: Props):
   const roman = romanMap[typeCode] ? ` (${romanMap[typeCode]})` : "";
   const title = `${label}${roman} | 한식 반찬 | K-BanChan`;
   const description = criteria || `${label} 종류의 한식 반찬들입니다. 대표적으로 ${examples} 등이 있습니다.`;
+  const banchans = getBanchanByFoodType(typeCode, typedLocale);
+  const isEmpty = banchans.length === 0;
   
   return {
     title,
     description,
+    ...(isEmpty
+      ? { robots: { index: false, follow: false } }
+      : { alternates: { canonical: `${SITE_URL}/${locale}/banchan/type/${typeCode}` } }),
     openGraph: {
       title,
       description,
@@ -193,20 +199,20 @@ export default async function BanchanTypePage({ params: { locale, typeCode } }: 
                 {
                   "@type": "BreadcrumbList",
                   "itemListElement": [
-                    { "@type": "ListItem", "position": 1, "name": "Home", "item": `https://k-banchan.net/${locale}` },
-                    { "@type": "ListItem", "position": 2, "name": "Banchan", "item": `https://k-banchan.net/${locale}/banchan` },
-                    { "@type": "ListItem", "position": 3, "name": groupLabel, "item": `https://k-banchan.net/${locale}/banchan/group/${groupCode}` },
-                    { "@type": "ListItem", "position": 4, "name": label, "item": `https://k-banchan.net/${locale}/banchan/type/${typeCode}` }
+                    { "@type": "ListItem", "position": 1, "name": "Home", "item": `${SITE_URL}/${locale}` },
+                    { "@type": "ListItem", "position": 2, "name": "Banchan", "item": `${SITE_URL}/${locale}/banchan` },
+                    { "@type": "ListItem", "position": 3, "name": groupLabel, "item": `${SITE_URL}/${locale}/banchan/group/${groupCode}` },
+                    { "@type": "ListItem", "position": 4, "name": label, "item": `${SITE_URL}/${locale}/banchan/type/${typeCode}` }
                   ]
                 },
                 getCollectionPageSchema({
-                  idUrl: `https://k-banchan.net/${locale}/banchan/type/${typeCode}`,
+                  idUrl: `${SITE_URL}/${locale}/banchan/type/${typeCode}`,
                   name: label,
                   description: criteria || `${label} 종류의 한식 반찬들입니다. 대표적으로 ${examples} 등이 있습니다.`,
-                  aboutId: `https://k-banchan.net/#uksc-${typeCode}`,
-                  aboutUrl: `https://k-banchan.net/${locale}/banchan/type/${typeCode}`,
+                  aboutId: `${SITE_URL}/#uksc-${typeCode}`,
+                  aboutUrl: `${SITE_URL}/${locale}/banchan/type/${typeCode}`,
                   items: banchans.map(b => ({
-                    url: `https://k-banchan.net/${locale}/banchan/${b.slug}`,
+                    url: `${SITE_URL}/${locale}/banchan/${b.slug}`,
                     name: b.name
                   }))
                 }),

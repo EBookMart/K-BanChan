@@ -1,4 +1,5 @@
 import { Organization, ImageObject } from "schema-dts";
+import { SITE_URL } from "@/lib/site";
 import { SCHEMA_IDS } from "./ids";
 
 interface OrganizationProps {
@@ -9,7 +10,7 @@ interface OrganizationProps {
 export function getOrganizationSchema({ alternateName, description }: OrganizationProps = {}): Organization {
   const logo: ImageObject = {
     "@type": "ImageObject",
-    url: "https://k-banchan.net/logos/logo-kbanchan-final.png",
+    url: `${SITE_URL}/logos/logo-kbanchan-final.png`,
     width: "2048",
     height: "2048"
   };
@@ -18,7 +19,7 @@ export function getOrganizationSchema({ alternateName, description }: Organizati
     "@type": "Organization",
     "@id": SCHEMA_IDS.ORGANIZATION,
     name: "K-BanChan",
-    url: "https://k-banchan.net",
+    url: SITE_URL,
     logo,
     parentOrganization: {
       "@type": "Organization",

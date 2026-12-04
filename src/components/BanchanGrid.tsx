@@ -24,17 +24,7 @@ export default function BanchanGrid({
   const searchParams = useSearchParams();
   const searchQuery = searchParams.get("q") || "";
 
-  // find first non-empty group for default selection
-  let defaultGroup = "all";
-  for (const group of foodGroups) {
-    const count = initialBanchan.filter((b: LocalizedBanchan) => b.food_type.startsWith(group.id)).length;
-    if (count > 0) {
-      defaultGroup = group.id;
-      break;
-    }
-  }
-
-  const [selectedGroup, setSelectedGroup] = useState<string>(defaultGroup);
+  const [selectedGroup, setSelectedGroup] = useState<string>("all");
   const [selectedType, setSelectedType] = useState<string>("all");
 
   // 그룹 클릭 핸들러

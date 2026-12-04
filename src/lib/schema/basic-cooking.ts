@@ -8,8 +8,9 @@ import { buildBreadcrumbListSchema } from "@/lib/schema/ingredient";
 import { getCollectionPageSchema } from "@/lib/schema/collectionPage";
 import { buildCitationSchemas } from "@/lib/references";
 import { SCHEMA_IDS } from "@/lib/schema/ids";
+import { SITE_URL } from "@/lib/site";
 
-const BASE_URL = "https://k-banchan.net";
+const BASE_URL = SITE_URL;
 
 /**
  * 공개 승인 후 is_published=TRUE 전환 시 공개 날짜(YYYY-MM-DD)를 설정합니다.

@@ -1,7 +1,8 @@
 import { MetadataRoute } from 'next';
+import { SITE_URL } from '@/lib/site';
 
 const locales = ['ko', 'en', 'ja', 'zh', 'es', 'fr', 'ar', 'ru'];
-const baseUrl = 'https://k-banchan.net';
+const baseUrl = SITE_URL;
 
 import { getAllBanchan, getAllFoodGroups, getAllFoodTypes, getCountByFoodGroup, getCountByFoodType } from '@/lib/banchan-v2';
 import { getAllIngredients } from '@/lib/ingredients-v2';
@@ -16,7 +17,6 @@ import type { Locale } from '@/types/banchan-v2';
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const routes = [
     '',
-    '/about',
     '/contact',
     '/ingredients',
     '/hot/summer-korean-foods-10',
@@ -121,6 +121,29 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
           changeFrequency: 'weekly',
           priority: 0.6,
           alternates: typeAlternates,
+        });
+      });
+    }
+  });
+
+  // 공개된 반찬 개별 페이지 (번역·공개된 언어만 포함)
+  const publishedBanchansKo = getAllBanchan('ko');
+  publishedBanchansKo.forEach((banchan) => {
+    const availableLocales = locales.filter((loc) =>
+      getAllBanchan(loc as Locale).some((x) => x.slug === banchan.slug)
+    );
+    if (availableLocales.length > 0) {
+      const itemAlternates: { languages: Record<string, string> } = { languages: {} };
+      availableLocales.forEach((loc) => {
+        itemAlternates.languages[loc] = `${baseUrl}/${loc}/banchan/${banchan.slug}`;
+      });
+      availableLocales.forEach((loc) => {
+        sitemapEntries.push({
+          url: `${baseUrl}/${loc}/banchan/${banchan.slug}`,
+          lastModified: new Date(),
+          changeFrequency: 'monthly',
+          priority: 0.7,
+          alternates: itemAlternates,
         });
       });
     }

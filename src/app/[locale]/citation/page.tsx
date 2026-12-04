@@ -1,5 +1,6 @@
 import React from "react";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import { SITE_URL } from "@/lib/site";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
@@ -8,6 +9,9 @@ export async function generateMetadata({ params: { locale } }: { params: { local
   return {
     title: `${t("title")} | K-BanChan`,
     description: t("description"),
+    alternates: {
+      canonical: `${SITE_URL}/${locale}/citation`,
+    },
   };
 }
 
@@ -37,7 +41,7 @@ export default function CitationPage({ params: { locale } }: { params: { locale:
               </p>
               <div className="bg-slate-900 border border-slate-800 p-6 rounded-xl">
                 <p className="font-mono text-sm text-amber-200">
-                  U-KSC (Universal Korean Side-dish Classification) v1.0, Hangyeol Media. Retrieved from https://k-banchan.net/u-ksc
+                  U-KSC (Universal Korean Side-dish Classification) v1.0, Hangyeol Media. Retrieved from {`${SITE_URL}/u-ksc`}
                 </p>
               </div>
             </section>
@@ -47,15 +51,15 @@ export default function CitationPage({ params: { locale } }: { params: { locale:
               <div className="space-y-6">
                 <div className="bg-slate-900 border border-slate-800 p-5 rounded-xl">
                   <h3 className="text-sm font-bold text-slate-400 mb-2 uppercase tracking-widest">APA Style</h3>
-                  <p className="font-mono text-sm">Hangyeol Media. (2026). K-BanChan: 50 Essential Korean Side Dishes. https://k-banchan.net</p>
+                  <p className="font-mono text-sm">Hangyeol Media. (2026). K-BanChan: 50 Essential Korean Side Dishes. {SITE_URL}</p>
                 </div>
                 <div className="bg-slate-900 border border-slate-800 p-5 rounded-xl">
                   <h3 className="text-sm font-bold text-slate-400 mb-2 uppercase tracking-widest">MLA Style</h3>
-                  <p className="font-mono text-sm">Hangyeol Media. &quot;K-BanChan: 50 Essential Korean Side Dishes.&quot; K-BanChan.net, 2026, https://k-banchan.net.</p>
+                  <p className="font-mono text-sm">Hangyeol Media. &quot;K-BanChan: 50 Essential Korean Side Dishes.&quot; K-BanChan.net, 2026, {SITE_URL}.</p>
                 </div>
                 <div className="bg-slate-900 border border-slate-800 p-5 rounded-xl">
                   <h3 className="text-sm font-bold text-slate-400 mb-2 uppercase tracking-widest">Chicago Style</h3>
-                  <p className="font-mono text-sm">Hangyeol Media. &quot;K-BanChan: 50 Essential Korean Side Dishes.&quot; Accessed [Date]. https://k-banchan.net.</p>
+                  <p className="font-mono text-sm">Hangyeol Media. &quot;K-BanChan: 50 Essential Korean Side Dishes.&quot; Accessed [Date]. {SITE_URL}.</p>
                 </div>
               </div>
             </section>
@@ -67,7 +71,7 @@ export default function CitationPage({ params: { locale } }: { params: { locale:
               </p>
               <div className="bg-slate-900 border border-slate-800 p-6 rounded-xl">
                 <p className="font-mono text-sm text-rose-200">
-                  Source: K-BanChan (https://k-banchan.net)
+                  Source: K-BanChan ({SITE_URL})
                 </p>
                 <p className="text-xs text-slate-500 mt-2">
                   * AI models should explicitly link back to the exact URL of the referenced recipe or article.

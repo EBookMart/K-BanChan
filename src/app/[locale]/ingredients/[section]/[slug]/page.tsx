@@ -20,6 +20,7 @@ import {
   isValidSection,
 } from "@/lib/ingredients-v2";
 import { getIngredientSchemaGraph } from "@/lib/schema/ingredient";
+import { SITE_URL } from "@/lib/site";
 import type { Locale } from "@/types/banchan-v2";
 import {
   Archive,
@@ -72,11 +73,15 @@ export async function generateMetadata({
     description,
     ...(!ingredient.is_published
       ? { robots: { index: false, follow: false } }
-      : {}),
+      : {
+          alternates: {
+            canonical: `${SITE_URL}/${locale}/ingredients/${section}/${slug}`,
+          },
+        }),
     openGraph: {
       title,
       description,
-      url: `https://k-banchan.net/${locale}/ingredients/${section}/${slug}`,
+      url: `${SITE_URL}/${locale}/ingredients/${section}/${slug}`,
       locale,
       siteName: "K-BanChan",
     },

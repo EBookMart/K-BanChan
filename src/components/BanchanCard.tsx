@@ -4,7 +4,7 @@ import React from "react";
 import Link from "next/link";
 import ImageFallback from "@/components/ImageFallback";
 import { Clock, ChefHat } from "lucide-react";
-import { LocalizedBanchan } from "@/lib/banchan-v2";
+import { LocalizedBanchan, getVerifiedImageUrl } from "@/lib/banchan-v2";
 
 interface BanchanCardProps {
   banchan: LocalizedBanchan;
@@ -38,8 +38,9 @@ export default function BanchanCard({ banchan, locale, categoryLabel }: BanchanC
 
         {/* 메인 이미지 혹은 오방색 그라디언트 fallback */}
         <ImageFallback
-          src={banchan.image_file ? `/images/banchan/${banchan.image_file}` : ""}
+          src={getVerifiedImageUrl(banchan) || ""}
           alt={displayName}
+          fallbackSubText={displayName}
           fill
           sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
           className="object-cover group-hover:scale-110 transition-transform duration-500"
@@ -88,7 +89,7 @@ export default function BanchanCard({ banchan, locale, categoryLabel }: BanchanC
 
         {/* 한 줄 설명 */}
         <p className="text-xs text-gray-500 line-clamp-2 mt-3 leading-relaxed border-t border-gray-100 pt-3">
-          {banchan.summary}
+          {banchan.summary || banchan.description}
         </p>
       </div>
     </Link>

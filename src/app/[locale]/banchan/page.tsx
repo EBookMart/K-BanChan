@@ -1,6 +1,7 @@
 import React, { Suspense } from "react";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { getAllBanchan, getFoodGroups, getFoodTypes } from "@/lib/banchan-v2";
+import { SITE_URL } from "@/lib/site";
 import type { Locale } from "@/types/banchan-v2";
 import BanchanGrid from "@/components/BanchanGrid";
 import Header from "@/components/Header";
@@ -24,7 +25,11 @@ export async function generateMetadata({ params: { locale } }: Props): Promise<M
       }
     };
   }
-  return {};
+  return {
+    alternates: {
+      canonical: `${SITE_URL}/${locale}/banchan`,
+    },
+  };
 }
 
 export default async function BanchanListPage({ params: { locale } }: Props) {

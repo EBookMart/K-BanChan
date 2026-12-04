@@ -14,6 +14,7 @@ import LinkedInlineText from "@/components/LinkedInlineText";
 import { ShoppingCart } from "lucide-react";
 import { getAIImage, AIImageKey } from "@/data/ai-images";
 import { generateArticleSchema, generatePhilosophyConcept } from "@/lib/schema/articles";
+import { SITE_URL } from "@/lib/site";
 import type { Locale } from "@/types/banchan-v2";
 import conceptsData from "../../../../../data/generated/philosophy_concepts";
 import linkedArticlesContent from "../../../../../data/generated/articles_linked.json";
@@ -64,10 +65,13 @@ export async function generateMetadata({ params: { locale, slug } }: Props) {
   return {
     title: `${titleText} | ${t("title")}`,
     description: summaryText,
+    alternates: {
+      canonical: `${SITE_URL}/${locale}/articles/${slug}`,
+    },
     openGraph: {
       title: `${titleText} | ${t("title")}`,
       description: summaryText,
-      url: `https://k-banchan.net/${locale}/articles/${slug}`,
+      url: `${SITE_URL}/${locale}/articles/${slug}`,
       images: [
         {
           url: imageUrl,
@@ -93,9 +97,9 @@ export default async function ArticleDetailPage({ params: { locale, slug } }: Pr
   const breadcrumbs = {
     "@type": "BreadcrumbList",
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Home", "item": `https://k-banchan.net/${locale}` },
-      { "@type": "ListItem", "position": 2, "name": t("index_title"), "item": `https://k-banchan.net/${locale}/articles` },
-      { "@type": "ListItem", "position": 3, "name": art.title[locale] || art.title["en"], "item": `https://k-banchan.net/${locale}/articles/${slug}` }
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": `${SITE_URL}/${locale}` },
+      { "@type": "ListItem", "position": 2, "name": t("index_title"), "item": `${SITE_URL}/${locale}/articles` },
+      { "@type": "ListItem", "position": 3, "name": art.title[locale] || art.title["en"], "item": `${SITE_URL}/${locale}/articles/${slug}` }
     ]
   };
 

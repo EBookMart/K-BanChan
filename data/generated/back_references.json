@@ -7166,6 +7166,13 @@
       "title": "약식동원 (藥食同源)",
       "url": "/ko/articles/yaksik-dongwon",
       "type": "article"
+    },
+    {
+      "id": "danmat-jorimjang",
+      "title": "단맛 조림장",
+      "url": "/ko/cooking-methods/sauces/danmat-jorimjang",
+      "type": "cooking_method",
+      "section": "sauces"
     }
   ],
   "jeyuk-bokkeum": [
@@ -7174,6 +7181,13 @@
       "title": "육미 (六味)와 손맛",
       "url": "/ko/articles/yukmi",
       "type": "article"
+    },
+    {
+      "id": "maeun-yangnyeomjang",
+      "title": "매운 양념장(제육·닭볶음탕)",
+      "url": "/ko/cooking-methods/sauces/maeun-yangnyeomjang",
+      "type": "cooking_method",
+      "section": "sauces"
     }
   ],
   "hairtail": [
@@ -7196,6 +7210,20 @@
       "title": "시각적 조화: 오방색 (五方色)과 오행",
       "url": "/ko/articles/obangsaek",
       "type": "article"
+    },
+    {
+      "id": "gogi-mitgan",
+      "title": "고기 밑간",
+      "url": "/ko/cooking-methods/sauces/gogi-mitgan",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "chae-sseolgi",
+      "title": "채썰기",
+      "url": "/ko/cooking-methods/cutting/chae-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
     }
   ],
   "gim": [
@@ -7606,6 +7634,15 @@
       "section": "garnish-prep"
     }
   ],
+  "ojingeo-bokkeum": [
+    {
+      "id": "maeun-yangnyeomjang",
+      "title": "매운 양념장(제육·닭볶음탕)",
+      "url": "/ko/cooking-methods/sauces/maeun-yangnyeomjang",
+      "type": "cooking_method",
+      "section": "sauces"
+    }
+  ],
   "sesame-seed": [
     {
       "id": "silkkae",
@@ -7836,6 +7873,24 @@
       "section": "stocks"
     }
   ],
+  "myeolchi-bokkeum": [
+    {
+      "id": "danmat-jorimjang",
+      "title": "단맛 조림장",
+      "url": "/ko/cooking-methods/sauces/danmat-jorimjang",
+      "type": "cooking_method",
+      "section": "sauces"
+    }
+  ],
+  "gamja-jorim": [
+    {
+      "id": "danmat-jorimjang",
+      "title": "단맛 조림장",
+      "url": "/ko/cooking-methods/sauces/danmat-jorimjang",
+      "type": "cooking_method",
+      "section": "sauces"
+    }
+  ],
   "shiitake-mushroom": [
     {
       "id": "chaesu",
@@ -8004,6 +8059,22 @@
       "url": "/fr/cooking-methods/cutting/jeomyeo-sseolgi",
       "type": "cooking_method",
       "section": "cutting"
+    }
+  ],
+  "dubu-jorim": [
+    {
+      "id": "maekomhan-jorimjang",
+      "title": "매콤한 조림장",
+      "url": "/ko/cooking-methods/sauces/maekomhan-jorimjang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "manneung-ganjang",
+      "title": "만능간장",
+      "url": "/ko/cooking-methods/sauces/manneung-ganjang",
+      "type": "cooking_method",
+      "section": "sauces"
     }
   ],
   "scallion": [
@@ -8180,6 +8251,69 @@
       "section": "stocks"
     }
   ],
+  "sogogi-jangjorim": [
+    {
+      "id": "jangjorimjang",
+      "title": "장조림장",
+      "url": "/ko/cooking-methods/sauces/jangjorimjang",
+      "type": "cooking_method",
+      "section": "sauces"
+    }
+  ],
+  "maneuljong-bokkeum": [
+    {
+      "id": "manneung-ganjang",
+      "title": "만능간장",
+      "url": "/ko/cooking-methods/sauces/manneung-ganjang",
+      "type": "cooking_method",
+      "section": "sauces"
+    }
+  ],
+  "kongnamul-muchim": [
+    {
+      "id": "gukganjang-namul-yangnyeom",
+      "title": "국간장 나물양념",
+      "url": "/ko/cooking-methods/sauces/gukganjang-namul-yangnyeom",
+      "type": "cooking_method",
+      "section": "sauces"
+    }
+  ],
+  "sigeumchi-namul": [
+    {
+      "id": "gukganjang-namul-yangnyeom",
+      "title": "국간장 나물양념",
+      "url": "/ko/cooking-methods/sauces/gukganjang-namul-yangnyeom",
+      "type": "cooking_method",
+      "section": "sauces"
+    }
+  ],
+  "gosari-namul": [
+    {
+      "id": "gukganjang-namul-yangnyeom",
+      "title": "국간장 나물양념",
+      "url": "/ko/cooking-methods/sauces/gukganjang-namul-yangnyeom",
+      "type": "cooking_method",
+      "section": "sauces"
+    }
+  ],
+  "oi-muchim": [
+    {
+      "id": "chomuchim-yangnyeom",
+      "title": "초무침양념",
+      "url": "/ko/cooking-methods/sauces/chomuchim-yangnyeom",
+      "type": "cooking_method",
+      "section": "sauces"
+    }
+  ],
+  "musaengchae": [
+    {
+      "id": "saengchae-yangnyeom",
+      "title": "생채양념",
+      "url": "/ko/cooking-methods/sauces/saengchae-yangnyeom",
+      "type": "cooking_method",
+      "section": "sauces"
+    }
+  ],
   "glutinous-rice-flour": [
     {
       "id": "kimchi-yangnyeom",
@@ -8236,6 +8370,15 @@
       "url": "/fr/cooking-methods/sauces/kimchi-yangnyeom",
       "type": "cooking_method",
       "section": "sauces"
+    }
+  ],
+  "ueong-jorim": [
+    {
+      "id": "kkakka-sseolgi",
+      "title": "깎아썰기",
+      "url": "/ko/cooking-methods/cutting/kkakka-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
     }
   ],
   "mustard": [

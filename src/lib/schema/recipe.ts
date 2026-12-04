@@ -1,5 +1,6 @@
 import { Recipe, HowToStep, RestrictedDiet, DefinedTerm } from "schema-dts";
-import { LocalizedBanchan, getFoodTypeLabel, getImageUrl } from "../banchan-v2";
+import { LocalizedBanchan, getFoodTypeLabel, getVerifiedImageUrl } from "../banchan-v2";
+import { SITE_URL } from "@/lib/site";
 import type { Locale } from "@/types/banchan-v2";
 
 interface RecipeSchemaParams {
@@ -52,18 +53,23 @@ export function getRecipeSchema({ banchan, locale }: RecipeSchemaParams): Recipe
 
   const recipe: Recipe = {
     "@type": "Recipe",
-    "@id": `https://k-banchan.net/${locale}/banchan/${banchan.slug}#recipe`,
+    "@id": `${SITE_URL}/${locale}/banchan/${banchan.slug}#recipe`,
     name: banchan.name,
-    image: [getImageUrl(banchan)],
     recipeCategory: getFoodTypeLabel(banchan.food_type, locale),
     recipeCuisine: "Korean",
     recipeIngredient: recipeIngredient as string[],
     suitableForDiet,
     recipeInstructions,
   };
+
+  const verifiedImage = getVerifiedImageUrl(banchan);
+  if (verifiedImage) {
+    recipe.image = [`${SITE_URL}${verifiedImage}`];
+  }
   
-  if (banchan.description) {
-    recipe.description = banchan.description;
+  const recipeDesc = banchan.description || banchan.summary;
+  if (recipeDesc) {
+    recipe.description = recipeDesc;
   }
 
   if (banchan.total_time) recipe.totalTime = banchan.total_time;

@@ -3,6 +3,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { getAllFoodGroups, getAllFoodTypes, getFoodGroupInfo, getFoodTypeInfo, getAllBanchan } from "@/lib/banchan-v2";
 import { getUkscDefinedTermSet } from "@/lib/schema/uksc";
+import { SITE_URL } from "@/lib/site";
 import type { Locale } from "@/types/banchan-v2";
 
 interface Props {
@@ -17,7 +18,7 @@ export async function generateMetadata({ params: { locale } }: Props): Promise<M
     title: "U-KSC 한식 반찬 분류 체계 | K-BanChan",
     description: "완성 음식형을 주분류로 하고 조리법·재료를 속성으로 기록하는 한식 반찬 3계층 분류 체계",
     alternates: {
-      canonical: `https://k-banchan.net/${locale}/u-ksc`,
+      canonical: `${SITE_URL}/${locale}/u-ksc`,
     },
     robots: {
       index: true,

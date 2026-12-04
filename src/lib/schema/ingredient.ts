@@ -8,8 +8,9 @@ import {
 } from "@/lib/ingredients-v2";
 import type { IngredientSection } from "@/types/ingredients-v2";
 import { SCHEMA_IDS } from "./ids";
+import { SITE_URL } from "@/lib/site";
 
-const BASE_URL = "https://k-banchan.net";
+const BASE_URL = SITE_URL;
 
 export interface BreadcrumbItemInput {
   name: string;

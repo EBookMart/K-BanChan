@@ -1,7 +1,8 @@
 import referencesData from "../../data/generated/references.json";
+import { SITE_URL } from "@/lib/site";
 import type { ReferenceEntry, WebReference } from "@/types/basic-cooking-v2";
 
-const BASE_URL = "https://k-banchan.net";
+const BASE_URL = SITE_URL;
 const referencesMap = referencesData as Record<string, ReferenceEntry>;
 
 export function getReferenceById(id: string): ReferenceEntry | undefined {

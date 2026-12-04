@@ -6,6 +6,7 @@ import Footer from "@/components/Footer";
 import ArticleCard from "@/components/ArticleCard";
 import SeasonalThemeBanner from "@/components/SeasonalThemeBanner";
 import { generatePhilosophyTermSet } from "@/lib/schema/articles";
+import { SITE_URL } from "@/lib/site";
 import { Locale } from "@/types/banchan-v2";
 
 type Props = {
@@ -19,10 +20,13 @@ export async function generateMetadata({ params: { locale } }: Props) {
   return {
     title: `${t("index_title")} | K-BanChan`,
     description: t("index_title"),
+    alternates: {
+      canonical: `${SITE_URL}/${locale}/articles`,
+    },
     openGraph: {
       title: `${t("index_title")} | K-BanChan`,
       description: t("index_title"),
-      url: `https://k-banchan.net/${locale}/articles`,
+      url: `${SITE_URL}/${locale}/articles`,
       images: [
         {
           url: "/logos/kbanchan-logo.png",
@@ -45,8 +49,8 @@ export default async function ArticlesIndexPage({ params: { locale } }: Props) {
   const breadcrumbs = {
     "@type": "BreadcrumbList",
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Home", "item": `https://k-banchan.net/${locale}` },
-      { "@type": "ListItem", "position": 2, "name": t("index_title"), "item": `https://k-banchan.net/${locale}/articles` }
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": `${SITE_URL}/${locale}` },
+      { "@type": "ListItem", "position": 2, "name": t("index_title"), "item": `${SITE_URL}/${locale}/articles` }
     ]
   };
 

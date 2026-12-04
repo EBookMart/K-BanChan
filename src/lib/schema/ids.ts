@@ -1,7 +1,9 @@
+import { SITE_URL } from "@/lib/site";
+
 export const SCHEMA_IDS = {
-  ORGANIZATION: "https://k-banchan.net/#organization",
-  PARENT_ORGANIZATION: "https://k-banchan.net/#parent-organization",
-  WEBSITE: "https://k-banchan.net/#website",
-  UKSC: "https://k-banchan.net/#uksc",
-  CUTTING_METHODS: "https://k-banchan.net/#korean-cutting-methods",
+  ORGANIZATION: `${SITE_URL}/#organization`,
+  PARENT_ORGANIZATION: `${SITE_URL}/#parent-organization`,
+  WEBSITE: `${SITE_URL}/#website`,
+  UKSC: `${SITE_URL}/#uksc`,
+  CUTTING_METHODS: `${SITE_URL}/#korean-cutting-methods`,
 } as const;

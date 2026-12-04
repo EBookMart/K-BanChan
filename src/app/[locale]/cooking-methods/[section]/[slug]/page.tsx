@@ -21,6 +21,7 @@ import {
 } from "@/lib/basic-cooking-v2";
 import { getIngredientBySlug, getObangsaekMeta } from "@/lib/ingredients-v2";
 import { getBasicCookingItemGraph } from "@/lib/schema/basic-cooking";
+import { SITE_URL } from "@/lib/site";
 import type { Locale } from "@/types/banchan-v2";
 import {
   ArrowLeft,
@@ -74,21 +75,25 @@ export async function generateMetadata({
   if (shouldIndex) {
     item.availableBodyLocales.forEach((loc) => {
       languages[loc] =
-        `https://k-banchan.net/${loc}/cooking-methods/${section}/${slug}`;
+        `${SITE_URL}/${loc}/cooking-methods/${section}/${slug}`;
     });
   }
 
   return {
     title,
     description,
-    ...(!shouldIndex ? { robots: { index: false, follow: false } } : {}),
-    ...(Object.keys(languages).length > 0
-      ? { alternates: { languages } }
-      : {}),
+    ...(!shouldIndex
+      ? { robots: { index: false, follow: false } }
+      : {
+          alternates: {
+            canonical: `${SITE_URL}/${locale}/cooking-methods/${section}/${slug}`,
+            ...(Object.keys(languages).length > 0 ? { languages } : {}),
+          },
+        }),
     openGraph: {
       title,
       description,
-      url: `https://k-banchan.net/${locale}/cooking-methods/${section}/${slug}`,
+      url: `${SITE_URL}/${locale}/cooking-methods/${section}/${slug}`,
       locale,
       siteName: "K-BanChan",
     },

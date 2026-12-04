@@ -22,6 +22,7 @@ import {
   isValidBasicCookingSection,
 } from "@/lib/basic-cooking-v2";
 import { getBasicCookingCollectionGraph } from "@/lib/schema/basic-cooking";
+import { SITE_URL } from "@/lib/site";
 import type { Locale } from "@/types/banchan-v2";
 import { ArrowLeft, Info, Palette } from "lucide-react";
 
@@ -56,21 +57,25 @@ export async function generateMetadata({
   const languages: Record<string, string> = {};
   if (shouldIndex) {
     sec.availableBodyLocales.forEach((loc) => {
-      languages[loc] = `https://k-banchan.net/${loc}/cooking-methods/${section}`;
+      languages[loc] = `${SITE_URL}/${loc}/cooking-methods/${section}`;
     });
   }
 
   return {
     title,
     description,
-    ...(!shouldIndex ? { robots: { index: false, follow: false } } : {}),
-    ...(Object.keys(languages).length > 0
-      ? { alternates: { languages } }
-      : {}),
+    ...(!shouldIndex
+      ? { robots: { index: false, follow: false } }
+      : {
+          alternates: {
+            canonical: `${SITE_URL}/${locale}/cooking-methods/${section}`,
+            ...(Object.keys(languages).length > 0 ? { languages } : {}),
+          },
+        }),
     openGraph: {
       title,
       description,
-      url: `https://k-banchan.net/${locale}/cooking-methods/${section}`,
+      url: `${SITE_URL}/${locale}/cooking-methods/${section}`,
       locale,
       siteName: "K-BanChan",
     },
@@ -115,23 +120,23 @@ export default function BasicCookingSectionPage({
     })
   );
 
-  const pageUrl = `https://k-banchan.net/${locale}/cooking-methods/${section}`;
+  const pageUrl = `${SITE_URL}/${locale}/cooking-methods/${section}`;
   const schemaGraph = getBasicCookingCollectionGraph({
     locale: typedLocale,
     url: pageUrl,
     name: `${sec.name} — ${hub.name}`,
     description: sec.description,
     breadcrumbs: [
-      { name: portalCopy.homeLabel, url: `https://k-banchan.net/${locale}` },
+      { name: portalCopy.homeLabel, url: `${SITE_URL}/${locale}` },
       {
         name: portalCopy.categoryTitle,
-        url: `https://k-banchan.net/${locale}/ingredients`,
+        url: `${SITE_URL}/${locale}/ingredients`,
       },
-      { name: hub.name, url: `https://k-banchan.net/${locale}/cooking-methods` },
+      { name: hub.name, url: `${SITE_URL}/${locale}/cooking-methods` },
       { name: sec.name, url: pageUrl },
     ],
     items: rawItems.map((item) => ({
-      url: `https://k-banchan.net/${locale}/cooking-methods/${section}/${item.slug}`,
+      url: `${SITE_URL}/${locale}/cooking-methods/${section}/${item.slug}`,
       name: item.name,
     })),
     refIds: sec.refs,
@@ -140,7 +145,7 @@ export default function BasicCookingSectionPage({
       ? {
           cuttingTermIds: rawItems.map(
             (item) =>
-              `https://k-banchan.net/${locale}/cooking-methods/cutting/${item.slug}#term`
+              `${SITE_URL}/${locale}/cooking-methods/cutting/${item.slug}#term`
           ),
         }
       : {}),

@@ -3,7 +3,7 @@ import BanchanDetailImage from "@/components/BanchanDetailImage";
 import { Flame, Leaf } from "lucide-react";
 
 interface Props {
-  imageUrl: string;
+  imageUrl?: string | null;
   imageAlt: string;
   displayName: string;
   subName?: string;
@@ -35,20 +35,24 @@ export default function BanchanDetailHero({
   objectPositionMobile,
   objectPositionDesktop
 }: Props) {
+  const hasImage = Boolean(imageUrl && imageUrl.trim() !== "");
+
   return (
     <div className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 items-center mb-12">
-      {/* 좌측: 반찬 이미지 */}
-      <div className="md:col-span-5 w-full">
-        <BanchanDetailImage
-          src={imageUrl}
-          alt={imageAlt}
-          objectPositionMobile={objectPositionMobile}
-          objectPositionDesktop={objectPositionDesktop}
-        />
-      </div>
+      {/* 좌측: 반찬 이미지 (실제 파일이 있을 때만 표시) */}
+      {hasImage && (
+        <div className="md:col-span-5 w-full">
+          <BanchanDetailImage
+            src={imageUrl!}
+            alt={imageAlt}
+            objectPositionMobile={objectPositionMobile}
+            objectPositionDesktop={objectPositionDesktop}
+          />
+        </div>
+      )}
 
       {/* 우측: 요약 타이틀 및 주요 메타 */}
-      <div className="md:col-span-7 space-y-6">
+      <div className={`${hasImage ? "md:col-span-7" : "md:col-span-12"} space-y-6`}>
         <div className="flex flex-wrap items-center gap-3">
           {/* 카테고리 뱃지 */}
           <span className="px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-semibold">

@@ -4,40 +4,18 @@ import { Link } from "@/i18n/routing";
 import { toInternalPath } from "@/lib/locale-url";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
-import { getAllBanchan, getBanchanBySlug, getFoodTypeLabel, getFoodGroupLabel, getImageUrl, getRelatedBanchan } from "@/lib/banchan-v2";
+import { getAllBanchan, getBanchanBySlug, getFoodTypeLabel, getFoodGroupLabel, getVerifiedImageUrl, getRelatedBanchan } from "@/lib/banchan-v2";
 import type { Locale } from "@/types/banchan-v2";
 import { getRecipeSchema } from "@/lib/schema/recipe";
+import { SITE_URL } from "@/lib/site";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import BanchanCard from "@/components/BanchanCard";
 import { ArrowLeft, BookOpen, Lightbulb, ListPlus } from "lucide-react";
-import { getAIImage } from "@/data/ai-images";
 import BanchanDetailHero from "@/components/banchan/BanchanDetailHero";
 import SimpleMarkdown from "@/components/SimpleMarkdown";
 import LinkedInlineText from "@/components/LinkedInlineText";
 import backRefsData from "../../../../../data/generated/back_references.json";
-
-function getPremiumBanchanImage(slug: string, locale: string) {
-  if (slug === "kimchi" || slug === "baechu-geotjeori-26") {
-    const aiImageObj = getAIImage("kimchi");
-    return {
-      src: aiImageObj.src,
-      alt: aiImageObj.alt[locale as keyof typeof aiImageObj.alt] || aiImageObj.alt.en,
-      objectPositionMobile: aiImageObj.objectPositionMobile,
-      objectPositionDesktop: aiImageObj.objectPositionDesktop
-    };
-  }
-  if (slug === "japchae" || slug === "japchae-32") {
-    const aiImageObj = getAIImage("japchae");
-    return {
-      src: aiImageObj.src,
-      alt: aiImageObj.alt[locale as keyof typeof aiImageObj.alt] || aiImageObj.alt.en,
-      objectPositionMobile: aiImageObj.objectPositionMobile,
-      objectPositionDesktop: aiImageObj.objectPositionDesktop
-    };
-  }
-  return null;
-}
 
 type Props = {
   params: { locale: string; slug: string };
@@ -65,31 +43,37 @@ export async function generateMetadata({ params: { locale, slug } }: Props) {
 
   const name = banchan.name;
   const rankText = locale === "ko" ? `${banchan.rank || 0}위` : `Rank #${banchan.rank || 0}`;
+  const bodySummary = banchan.summary || banchan.description;
   
   const title = `${name} (${rankText}) | K-BanChan Recipe`;
   const mainIng = banchan.ingredients && banchan.ingredients.length > 0 ? banchan.ingredients[0] : "Various ingredients";
-  const description = `${name} recipe & detailed information. Ingredients: ${mainIng}. Cultural context: ${banchan.summary}`;
+  const description = bodySummary
+    ? `${name} — ${bodySummary}`
+    : `${name} recipe & detailed information. Ingredients: ${mainIng}.`;
 
-  const premiumImg = getPremiumBanchanImage(slug, locale);
-  const imageUrl = premiumImg ? premiumImg.src : getImageUrl(banchan);
-  const imageAlt = premiumImg ? premiumImg.alt : name;
+  const verifiedImage = getVerifiedImageUrl(banchan);
+  const ogImageUrl = verifiedImage || "/logos/logo-kbanchan-final.png";
+  const canonicalUrl = `${SITE_URL}/${locale}/banchan/${slug}`;
 
   return {
     title,
     description,
+    alternates: {
+      canonical: canonicalUrl,
+    },
     openGraph: {
       title,
       description,
-      url: `https://k-banchan.net/${locale}/banchan/${slug}`,
+      url: canonicalUrl,
       siteName: "K-BanChan",
-      images: [{ url: imageUrl, width: 800, height: 600, alt: imageAlt }],
+      images: [{ url: ogImageUrl, width: 800, height: 600, alt: name }],
       locale: locale,
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
-      images: [imageUrl],
+      images: [ogImageUrl],
     },
   };
 }
@@ -105,12 +89,10 @@ export default async function BanchanDetailPage({ params: { locale, slug } }: Pr
 
   const t = await getTranslations("banchan");
   const displayName = banchan.name;
+  const storyText = banchan.summary || banchan.description;
 
-  const premiumImg = getPremiumBanchanImage(slug, locale);
-  const imageUrl = premiumImg ? premiumImg.src : getImageUrl(banchan);
-  const imageAlt = premiumImg ? premiumImg.alt : displayName;
-  const objectPositionMobile = premiumImg?.objectPositionMobile;
-  const objectPositionDesktop = premiumImg?.objectPositionDesktop;
+  const imageUrl = getVerifiedImageUrl(banchan);
+  const imageAlt = displayName;
 
   const spicyString = (banchan.spicy_level || 0) > 0 ? "🌶️".repeat(banchan.spicy_level || 0) : "";
 
@@ -165,8 +147,6 @@ export default async function BanchanDetailPage({ params: { locale, slug } }: Pr
             spicyLabel={t("detail.spicy")}
             spicyString={spicyString}
             locale={locale}
-            objectPositionMobile={objectPositionMobile}
-            objectPositionDesktop={objectPositionDesktop}
           />
 
           {/* 콘텐츠 상세 영역 (Grid 1열 -> md:12열) */}
@@ -305,8 +285,8 @@ export default async function BanchanDetailPage({ params: { locale, slug } }: Pr
                 </summary>
                 <div className="p-5 pt-0 border-t border-slate-800/50 mt-2">
                   <div className="text-sm text-slate-300 leading-relaxed font-light mt-2 prose prose-invert prose-p:text-slate-300 prose-headings:text-slate-200">
-                    {banchan.summary ? (
-                      <SimpleMarkdown text={banchan.summary} />
+                    {storyText ? (
+                      <SimpleMarkdown text={storyText} />
                     ) : (
                       <p className="text-slate-400 text-sm">상세 스토리를 준비 중입니다.</p>
                     )}
@@ -375,11 +355,11 @@ export default async function BanchanDetailPage({ params: { locale, slug } }: Pr
               "@context": "https://schema.org",
               "@type": "BreadcrumbList",
               "itemListElement": [
-                { "@type": "ListItem", "position": 1, "name": "Home", "item": `https://k-banchan.net/${locale}` },
-                { "@type": "ListItem", "position": 2, "name": "Banchan", "item": `https://k-banchan.net/${locale}/banchan` },
-                { "@type": "ListItem", "position": 3, "name": groupLabel, "item": `https://k-banchan.net/${locale}/banchan/group/${groupCode}` },
-                { "@type": "ListItem", "position": 4, "name": typeLabel, "item": `https://k-banchan.net/${locale}/banchan/type/${typeCode}` },
-                { "@type": "ListItem", "position": 5, "name": displayName, "item": `https://k-banchan.net/${locale}/banchan/${banchan.slug}` }
+                { "@type": "ListItem", "position": 1, "name": "Home", "item": `${SITE_URL}/${locale}` },
+                { "@type": "ListItem", "position": 2, "name": "Banchan", "item": `${SITE_URL}/${locale}/banchan` },
+                { "@type": "ListItem", "position": 3, "name": groupLabel, "item": `${SITE_URL}/${locale}/banchan/group/${groupCode}` },
+                { "@type": "ListItem", "position": 4, "name": typeLabel, "item": `${SITE_URL}/${locale}/banchan/type/${typeCode}` },
+                { "@type": "ListItem", "position": 5, "name": displayName, "item": `${SITE_URL}/${locale}/banchan/${banchan.slug}` }
               ]
             })
           }}
