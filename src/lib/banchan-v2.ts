@@ -156,6 +156,86 @@ export function getImageUrl(item: Pick<Banchan, 'image_file' | 'has_image'>): st
   return getVerifiedImageUrl(item) || "";
 }
 
+/**
+ * <meta name="description">, og:description, Recipe.description 전용 요약문 반환:
+ * - ko.description이 있으면 그대로 사용 (155자 이내 권장)
+ * - description이 비어 있으면 summary 앞부분을 문장 단위로 155자 안에서 자름
+ */
+export function getBanchanMetaDescription(
+  item: Pick<LocalizedBanchan, 'description' | 'summary'>,
+  maxLength: number = 155
+): string {
+  const desc = (item.description || "").trim();
+  if (desc) {
+    return desc;
+  }
+
+  const rawSummary = (item.summary || "").trim();
+  if (!rawSummary) return "";
+
+  // 마크다운 기호 및 줄바꿈 정리
+  const plain = rawSummary
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
+    .replace(/[#*_`>~]/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+
+  if (plain.length <= maxLength) return plain;
+
+  // 문장 단위로 분리해 maxLength 이내로 최대한 포함
+  const sentences = plain.match(/[^.!?。！？]+[.!?。！？]+|[^.!?。！？]+$/g) || [plain];
+  let acc = "";
+  for (const s of sentences) {
+    const piece = s.trim();
+    if (!piece) continue;
+    const candidate = acc ? `${acc} ${piece}` : piece;
+    if (candidate.length <= maxLength) {
+      acc = candidate;
+    } else {
+      break;
+    }
+  }
+  if (acc) return acc;
+
+  // 첫 문장 자체가 maxLength를 초과하는 경우 단어 경계에서 155자 이내로 절단
+  const slice = plain.slice(0, maxLength - 1);
+  const lastSpace = slice.lastIndexOf(" ");
+  const cut = lastSpace > Math.floor(maxLength * 0.6) ? slice.slice(0, lastSpace) : slice;
+  return `${cut.trim()}…`;
+}
+
+/**
+ * ISO 8601 소요 시간(예: PT45S, PT180S, PT4500S)을 화면 표시용 한국어 시간으로 변환
+ * - 60초 미만: "N초"
+ * - 60초 이상 ~ 1시간 미만: "N분" (나머지 초가 있으면 "N분 M초")
+ * - 1시간 이상: "N시간" 또는 "N시간 M분"
+ */
+export function formatStepDuration(duration?: string): string {
+  if (!duration) return "";
+  const secMatch = duration.match(/^PT(\d+)S$/i);
+  if (secMatch) {
+    const totalSec = Number(secMatch[1]);
+    if (totalSec < 60) return `${totalSec}초`;
+    if (totalSec < 3600) {
+      const mins = Math.floor(totalSec / 60);
+      const remSec = totalSec % 60;
+      return remSec > 0 ? `${mins}분 ${remSec}초` : `${mins}분`;
+    }
+    const hours = Math.floor(totalSec / 3600);
+    const remMins = Math.floor((totalSec % 3600) / 60);
+    return remMins > 0 ? `${hours}시간 ${remMins}분` : `${hours}시간`;
+  }
+  const minMatch = duration.match(/^PT(\d+)M$/i);
+  if (minMatch) {
+    const totalMin = Number(minMatch[1]);
+    if (totalMin < 60) return `${totalMin}분`;
+    const hours = Math.floor(totalMin / 60);
+    const remMins = totalMin % 60;
+    return remMins > 0 ? `${hours}시간 ${remMins}분` : `${hours}시간`;
+  }
+  return duration.replace(/^PT/i, "").replace(/H/i, "시간 ").replace(/M/i, "분 ").replace(/S/i, "초").trim();
+}
+
 export function getTopBanchan(locale: Locale, count: number = 8): LocalizedBanchan[] {
   return getAllBanchan(locale)
     .filter(b => b.rank && b.rank > 0)

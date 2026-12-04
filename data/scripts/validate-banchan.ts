@@ -101,6 +101,13 @@ function validate() {
       errors++;
     }
 
+    // description 155자 초과 경고 (메타 설명 권장 길이)
+    const koDesc = String(koRow?.description || '').trim();
+    if (koDesc.length > 155) {
+      console.warn(`[경고] ko 시트 id=${id}: description이 155자를 초과합니다 (${koDesc.length}자).`);
+      warnings++;
+    }
+
     const status = getPublishStatus(row, koRow, foodTypes, cookingMethods, seenSlugs, seenUkscCodes, true);
 
     if (row.slug) seenSlugs.add(String(row.slug).trim());

@@ -151,3 +151,7 @@ temp_zip/
 
 temp_zip/
 .env.local
+
+# Local backups & archive
+data/source/_backup/
+archive/
