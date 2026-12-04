@@ -8,7 +8,7 @@ export const KNOWN_META_COLS = [
     'id', 'slug', 'uksc_code', 'food_type', 'main_cooking_method', 'pre_cooking_method', 'meal_function', 'main_ingredient', 'heating_state', 'moisture_state', 'storage_principle', 'serving_style', 'meal_role', 'is_published', 'published_date', 'modified_date',
     'total_time', 'difficulty', 'spicy_level', 'storage_days', 'season',
     'is_vegetarian', 'is_vegan', 'is_halal_possible', 'is_gluten_free',
-    'image_file', 'image_source', 'image_credit', 'image_license', 'rank', 'featured', 'refs'
+    'image_file', 'image_source', 'image_credit', 'image_license', 'image_source_url', 'rank', 'featured', 'refs'
 ];
 
 export const KNOWN_LANG_COLS = [

@@ -211,6 +211,7 @@ const outBanchan = metaSheet.map((row: any) => {
     image_source: row.image_source ? String(row.image_source).trim() : '',
     image_credit: row.image_credit ? String(row.image_credit).trim() : '',
     image_license: row.image_license ? String(row.image_license).trim() : '',
+    image_source_url: row.image_source_url ? String(row.image_source_url).trim() : '',
     rank: row.rank ? Number(row.rank) : undefined,
     refs,
     is_published: parseBool(row.is_published),
@@ -288,6 +289,9 @@ const outBanchan = metaSheet.map((row: any) => {
     serving_style: item.serving_style,
     meal_role: item.meal_role,
     image_file: item.image_file,
+    ...(item.image_credit ? { image_credit: item.image_credit } : {}),
+    ...(item.image_license ? { image_license: item.image_license } : {}),
+    ...(item.image_source_url ? { image_source_url: item.image_source_url } : {}),
     total_time: item.total_time,
     difficulty: item.difficulty,
     season: item.season,
@@ -390,6 +394,7 @@ export interface Banchan {
   image_source?: string;
   image_credit?: string;
   image_license?: string;
+  image_source_url?: string;
   rank?: number;
   refs?: string[];
   is_published?: boolean;

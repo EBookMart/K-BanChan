@@ -156,6 +156,9 @@ export default async function BanchanDetailPage({ params: { locale, slug } }: Pr
             spicyLabel={t("detail.spicy")}
             spicyString={spicyString}
             locale={locale}
+            imageCredit={banchan.image_credit}
+            imageLicense={banchan.image_license}
+            imageSourceUrl={banchan.image_source_url}
           />
 
           {/* 콘텐츠 상세 영역 (Grid 1열 -> md:12열) */}
