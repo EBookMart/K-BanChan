@@ -3,6 +3,7 @@ const path = require('path');
 const nodeCrypto = require('crypto');
 const xlsx = require('xlsx');
 const { KNOWN_META_COLS, KNOWN_LANG_COLS } = require('./excel-guard');
+const { loadContentHashStore, saveContentHashStore, resolveModifiedDate } = require('./lib/content-hash');
 
 const EXCEL_PATH = path.join(process.cwd(), 'data/source/banchan.xlsx');
 const GENERATED_DIR = path.join(process.cwd(), 'data/generated');
@@ -153,6 +154,7 @@ const outAttributes = attributesSheet.map(row => {
 });
 
 // Transform banchan
+const hashStore = loadContentHashStore();
 const outBanchan = metaSheet.map((row: any) => {
   const id = row.id;
   const item: any = {
@@ -231,8 +233,44 @@ const outBanchan = metaSheet.map((row: any) => {
   });
 
   item.availableLocales = availableLocales;
+
+  const hashPayload = {
+    slug: item.slug,
+    uksc_code: item.uksc_code,
+    food_type: item.food_type,
+    main_cooking_method: item.main_cooking_method,
+    pre_cooking_method: item.pre_cooking_method,
+    meal_function: item.meal_function,
+    main_ingredient: item.main_ingredient,
+    heating_state: item.heating_state,
+    moisture_state: item.moisture_state,
+    storage_principle: item.storage_principle,
+    serving_style: item.serving_style,
+    meal_role: item.meal_role,
+    image_file: item.image_file,
+    total_time: item.total_time,
+    difficulty: item.difficulty,
+    season: item.season,
+    storage_days: item.storage_days,
+    spicy_level: item.spicy_level,
+    is_vegetarian: item.is_vegetarian,
+    is_vegan: item.is_vegan,
+    is_halal_possible: item.is_halal_possible,
+    is_gluten_free: item.is_gluten_free,
+    is_published: item.is_published,
+    translations: item.translations,
+  };
+  const { modifiedDate } = resolveModifiedDate({
+    store: hashStore,
+    key: `banchan:${id}`,
+    payload: hashPayload,
+    excelModifiedDate: row.modified_date,
+  });
+  item.modified_date = modifiedDate;
+
   return item;
 });
+saveContentHashStore(hashStore);
 
 // Output JSON
 fs.writeFileSync(path.join(GENERATED_DIR, 'food_types.json'), JSON.stringify(outFoodTypes, null, 2));

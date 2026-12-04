@@ -10,6 +10,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "멥쌀",
@@ -116,6 +117,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "찹쌀",
@@ -220,6 +222,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "보리",
@@ -324,6 +327,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "밀",
@@ -428,6 +432,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "팥",
@@ -532,6 +537,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "녹두",
@@ -636,6 +642,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "완두",
@@ -742,6 +749,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "강낭콩",
@@ -846,6 +854,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "대두",
@@ -953,6 +962,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "수수",
@@ -1057,6 +1067,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "배추",
@@ -1161,6 +1172,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "상추",
@@ -1265,6 +1277,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "시금치",
@@ -1369,6 +1382,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "들깻잎",
@@ -1475,6 +1489,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "쑥갓",
@@ -1579,6 +1594,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "미나리",
@@ -1683,6 +1699,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "부추",
@@ -1787,6 +1804,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "호박",
@@ -1893,6 +1911,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "오이",
@@ -1997,6 +2016,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "무",
@@ -2101,6 +2121,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "당근",
@@ -2205,6 +2226,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "도라지",
@@ -2309,6 +2331,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "고사리",
@@ -2413,6 +2436,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "콩나물",
@@ -2517,6 +2541,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "숙주",
@@ -2623,6 +2648,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "능이버섯",
@@ -2729,6 +2755,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "송이버섯",
@@ -2835,6 +2862,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "표고버섯",
@@ -2941,6 +2969,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "석이버섯",
@@ -3047,6 +3076,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "배",
@@ -3151,6 +3181,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "유자",
@@ -3255,6 +3286,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "오미자",
@@ -3359,6 +3391,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "석류",
@@ -3463,6 +3496,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "대추",
@@ -3567,6 +3601,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "곶감",
@@ -3671,6 +3706,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "쇠고기",
@@ -3777,6 +3813,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "돼지고기",
@@ -3881,6 +3918,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "닭고기",
@@ -3985,6 +4023,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "달걀",
@@ -4091,6 +4130,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "메추리알",
@@ -4195,6 +4235,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "명태",
@@ -4303,6 +4344,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "고등어",
@@ -4407,6 +4449,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "대구",
@@ -4511,6 +4554,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "가자미",
@@ -4615,6 +4659,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "삼치",
@@ -4719,6 +4764,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "낙지",
@@ -4823,6 +4869,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "멸치",
@@ -4927,6 +4974,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "갈치",
@@ -5031,6 +5079,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "조기",
@@ -5137,6 +5186,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "꽁치",
@@ -5241,6 +5291,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "전갱이",
@@ -5345,6 +5396,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "홍어",
@@ -5449,6 +5501,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "준치",
@@ -5553,6 +5606,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "도미",
@@ -5659,6 +5713,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "민어",
@@ -5763,6 +5818,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "오징어",
@@ -5867,6 +5923,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "굴",
@@ -5971,6 +6028,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "전복",
@@ -6075,6 +6133,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "모시조개",
@@ -6179,6 +6238,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "대합",
@@ -6283,6 +6343,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "맛조개",
@@ -6387,6 +6448,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "바지락",
@@ -6491,6 +6553,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "다슬기",
@@ -6595,6 +6658,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "게",
@@ -6701,6 +6765,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "새우",
@@ -6805,6 +6870,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "가재",
@@ -6909,6 +6975,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "김",
@@ -7013,6 +7080,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "다시마",
@@ -7117,6 +7185,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "미역",
@@ -7221,6 +7290,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "파래",
@@ -7325,6 +7395,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "감태",
@@ -7429,6 +7500,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "톳",
@@ -7533,6 +7605,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "매생이",
@@ -7637,6 +7710,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "우뭇가사리",
@@ -7741,6 +7815,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "소금",
@@ -7847,6 +7922,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "식초",
@@ -7951,6 +8027,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "간장",
@@ -8058,6 +8135,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "된장",
@@ -8162,6 +8240,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "고추장",
@@ -8266,6 +8345,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "막장",
@@ -8370,6 +8450,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "청국장",
@@ -8474,6 +8555,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "담북장",
@@ -8578,6 +8660,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "마늘",
@@ -8684,6 +8767,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "홍고추",
@@ -8790,6 +8874,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "풋고추",
@@ -8894,6 +8979,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "참깨",
@@ -9000,6 +9086,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "산초",
@@ -9104,6 +9191,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "생강",
@@ -9208,6 +9296,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "대파",
@@ -9314,6 +9403,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "실파",
@@ -9418,6 +9508,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "계피",
@@ -9522,6 +9613,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "겨자",
@@ -9626,6 +9718,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "들기름",
@@ -9730,6 +9823,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "참기름",
@@ -9834,6 +9928,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "설탕",
@@ -9938,6 +10033,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "조청",
@@ -10044,6 +10140,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "꿀",
@@ -10148,6 +10245,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "고춧가루",
@@ -10252,6 +10350,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "후춧가루",
@@ -10358,6 +10457,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "멥쌀가루",
@@ -10464,6 +10564,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "찹쌀가루",
@@ -10568,6 +10669,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "밀가루",
@@ -10674,6 +10776,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "두부",
@@ -10782,6 +10885,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "청포묵",
@@ -10886,6 +10990,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "도토리묵",
@@ -10990,6 +11095,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "한천",
@@ -11094,6 +11200,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "국수",
@@ -11200,6 +11307,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "실고추",
@@ -11304,6 +11412,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "은행",
@@ -11408,6 +11517,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "계란 노른자 지단",
@@ -11514,6 +11624,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "계란 흰자 지단",
@@ -11620,6 +11731,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "통깨",
@@ -11724,6 +11836,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "잣",
@@ -11828,6 +11941,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "밤",
@@ -11932,6 +12046,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "호두",
@@ -12036,6 +12151,7 @@
     "image_url": "",
     "refs": [],
     "is_published": false,
+    "modified_date": "2026-12-05",
     "translations": {
       "ko": {
         "name": "흑임자",

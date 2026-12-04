@@ -276,6 +276,7 @@ export function getBasicCookingHub(locale: Locale): LocalizedBasicCookingSection
       refs: [],
       web_refs: [],
       is_published: false,
+      modified_date: "",
       availableBodyLocales: [],
       name: SECTION_SHORT_DESCRIPTIONS.hub[locale] ? "Basic Cooking Methods" : "hub",
       description: SECTION_SHORT_DESCRIPTIONS.hub[locale] || "",

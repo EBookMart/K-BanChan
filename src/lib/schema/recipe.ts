@@ -72,6 +72,10 @@ export function getRecipeSchema({ banchan, locale }: RecipeSchemaParams): Recipe
     recipe.description = recipeDesc;
   }
 
+  if (banchan.modified_date) {
+    recipe.dateModified = banchan.modified_date;
+  }
+
   if (banchan.total_time) recipe.totalTime = banchan.total_time;
   if (banchan.yield_description) recipe.recipeYield = banchan.yield_description;
 

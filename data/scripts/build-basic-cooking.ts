@@ -1,6 +1,9 @@
 const fs = require('fs');
 const path = require('path');
 const xlsx = require('xlsx');
+const { loadContentHashStore, saveContentHashStore, resolveModifiedDate } = require('./lib/content-hash');
+
+const BASIC_COOKING_DEFAULT_DATE = '2026-12-05';
 
 const EXCEL_PATH = path.join(process.cwd(), 'data/source/basic-cooking.xlsx');
 const REFERENCES_PATH = path.join(process.cwd(), 'data/source/references.xlsx');
@@ -279,6 +282,21 @@ function buildBasicCooking() {
 
   const sectionRefsMap: Record<string, string[]> = {};
 
+  const hashStore = loadContentHashStore();
+
+  const outTables = tblRows
+    .map((row) => ({
+      table_id: String(row.table_id || '').trim(),
+      section: String(row.section || '').trim(),
+      locale: String(row.locale || 'ko').trim(),
+      placement: (String(row.placement || 'top').trim() as 'top' | 'bottom'),
+      order: Number(row.order || 0),
+      title: String(row.title || '').trim(),
+      markdown: String(row.markdown || '').trim(),
+    }))
+    .filter((t) => Boolean(t.table_id && t.markdown))
+    .sort((a, b) => a.order - b.order);
+
   const outSections = secRows
     .map((row) => {
       const section_id = String(row.section_id || '').trim();
@@ -297,30 +315,31 @@ function buildBasicCooking() {
         if (hasContent) availableBodyLocales.push(lang);
       }
 
+      const web_refs = parseWebRefs(row.web_refs);
+      const is_published = parseBool(row.is_published);
+      const slug = String(row.slug || '').trim();
+      const secTables = outTables.filter((t) => t.section === section_id);
+
+      const { modifiedDate } = resolveModifiedDate({
+        store: hashStore,
+        key: `basic-cooking:section:${section_id}`,
+        payload: { slug, refs, web_refs, is_published, translations, tables: secTables },
+        excelModifiedDate: row.modified_date,
+        defaultDate: BASIC_COOKING_DEFAULT_DATE,
+      });
+
       return {
         section_id,
-        slug: String(row.slug || '').trim(),
+        slug,
         order: Number(row.order || 0),
         refs,
-        web_refs: parseWebRefs(row.web_refs),
-        is_published: parseBool(row.is_published),
+        web_refs,
+        is_published,
+        modified_date: modifiedDate,
         translations,
         availableBodyLocales,
       };
     })
-    .sort((a, b) => a.order - b.order);
-
-  const outTables = tblRows
-    .map((row) => ({
-      table_id: String(row.table_id || '').trim(),
-      section: String(row.section || '').trim(),
-      locale: String(row.locale || 'ko').trim(),
-      placement: (String(row.placement || 'top').trim() as 'top' | 'bottom'),
-      order: Number(row.order || 0),
-      title: String(row.title || '').trim(),
-      markdown: String(row.markdown || '').trim(),
-    }))
-    .filter((t) => Boolean(t.table_id && t.markdown))
     .sort((a, b) => a.order - b.order);
 
   // If a section has tables in a locale (e.g. measuring), mark that locale as having body content
@@ -354,25 +373,54 @@ function buildBasicCooking() {
         if (hasContent) availableBodyLocales.push(lang);
       }
 
+      const slug = String(row.slug || '').trim();
+      const group = String(row.group || '').trim();
+      const related_ingredients = splitComma(row.related_ingredients);
+      const related_methods = splitComma(row.related_methods);
+      const web_refs = parseWebRefs(row.web_refs);
+      const is_published = parseBool(row.is_published);
+
+      const { modifiedDate } = resolveModifiedDate({
+        store: hashStore,
+        key: `basic-cooking:item:${id}`,
+        payload: {
+          slug,
+          section,
+          group,
+          related_ingredients,
+          related_methods,
+          image_file: imageFile,
+          refs: effectiveRefs,
+          web_refs,
+          is_published,
+          translations,
+        },
+        excelModifiedDate: row.modified_date,
+        defaultDate: BASIC_COOKING_DEFAULT_DATE,
+      });
+
       return {
         id,
-        slug: String(row.slug || '').trim(),
+        slug,
         section,
-        group: String(row.group || '').trim(),
+        group,
         order: Number(row.order || 0),
-        related_ingredients: splitComma(row.related_ingredients),
-        related_methods: splitComma(row.related_methods),
+        related_ingredients,
+        related_methods,
         image_file: imageFile,
         image_url: imageFile ? `/images/cooking-methods/${imageFile}` : '',
         refs: effectiveRefs,
         refs_inherited: ownRefs.length === 0,
-        web_refs: parseWebRefs(row.web_refs),
-        is_published: parseBool(row.is_published),
+        web_refs,
+        is_published,
+        modified_date: modifiedDate,
         translations,
         availableBodyLocales,
       };
     })
     .sort((a, b) => a.order - b.order);
+
+  saveContentHashStore(hashStore);
 
   const output = {
     sections: outSections,
@@ -451,6 +499,7 @@ export interface BasicCookingSection {
   refs: string[];
   web_refs: WebReference[];
   is_published: boolean;
+  modified_date: string;
   translations: Record<string, BasicCookingTranslation>;
   availableBodyLocales: Locale[] | string[];
 }
@@ -469,6 +518,7 @@ export interface BasicCookingItem {
   refs_inherited: boolean;
   web_refs: WebReference[];
   is_published: boolean;
+  modified_date: string;
   translations: Record<string, BasicCookingTranslation>;
   availableBodyLocales: Locale[] | string[];
 }

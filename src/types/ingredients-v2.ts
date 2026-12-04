@@ -27,6 +27,7 @@ export interface Ingredient {
   image_url: string;
   refs: string[];
   is_published: boolean;
+  modified_date: string;
   translations: Record<string, IngredientTranslation>;
   availableLocales: Locale[] | string[];
 }

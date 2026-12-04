@@ -1,6 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 const xlsx = require('xlsx');
+const { loadContentHashStore, saveContentHashStore, resolveModifiedDate } = require('./lib/content-hash');
 
 const EXCEL_PATH = path.join(process.cwd(), 'data/source/ingredients.xlsx');
 const GENERATED_DIR = path.join(process.cwd(), 'data/generated');
@@ -91,6 +92,7 @@ function buildIngredients() {
     langSheets[l] = data;
   });
 
+  const hashStore = loadContentHashStore();
   const outIngredients = metaSheet.map((row: any) => {
     const id = String(row.id || '').trim();
     const imageFile = row.image_file ? String(row.image_file).trim() : '';
@@ -106,6 +108,7 @@ function buildIngredients() {
       image_url: imageFile ? `/images/ingredients/${imageFile}` : '',
       refs: splitLines(row.refs),
       is_published: parseBool(row.is_published),
+      modified_date: '',
       translations: {} as Record<string, any>,
       availableLocales: [] as string[],
     };
@@ -130,8 +133,27 @@ function buildIngredients() {
       }
     });
 
+    const { modifiedDate } = resolveModifiedDate({
+      store: hashStore,
+      key: `ingredient:${id}`,
+      payload: {
+        slug: item.slug,
+        section: item.section,
+        category: item.category,
+        subcategory: item.subcategory,
+        obangsaek: item.obangsaek,
+        image_file: item.image_file,
+        refs: item.refs,
+        is_published: item.is_published,
+        translations: item.translations,
+      },
+      excelModifiedDate: row.modified_date,
+    });
+    item.modified_date = modifiedDate;
+
     return item;
   });
+  saveContentHashStore(hashStore);
 
   fs.writeFileSync(
     path.join(GENERATED_DIR, 'ingredients.json'),
@@ -168,6 +190,7 @@ export interface Ingredient {
   image_url: string;
   refs: string[];
   is_published: boolean;
+  modified_date: string;
   translations: Record<string, IngredientTranslation>;
   availableLocales: Locale[] | string[];
 }

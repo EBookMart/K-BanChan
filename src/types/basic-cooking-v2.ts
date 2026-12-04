@@ -63,6 +63,7 @@ export interface BasicCookingSection {
   refs: string[];
   web_refs: WebReference[];
   is_published: boolean;
+  modified_date: string;
   translations: Record<string, BasicCookingTranslation>;
   availableBodyLocales: Locale[] | string[];
 }
@@ -81,6 +82,7 @@ export interface BasicCookingItem {
   refs_inherited: boolean;
   web_refs: WebReference[];
   is_published: boolean;
+  modified_date: string;
   translations: Record<string, BasicCookingTranslation>;
   availableBodyLocales: Locale[] | string[];
 }

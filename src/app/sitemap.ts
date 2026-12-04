@@ -4,17 +4,37 @@ import { SITE_URL } from '@/lib/site';
 const locales = ['ko', 'en', 'ja', 'zh', 'es', 'fr', 'ar', 'ru'];
 const baseUrl = SITE_URL;
 
-import { getAllBanchan, getAllFoodGroups, getAllFoodTypes, getCountByFoodGroup, getCountByFoodType } from '@/lib/banchan-v2';
+import {
+  getAllBanchan,
+  getAllFoodGroups,
+  getAllFoodTypes,
+  getBanchanByFoodGroup,
+  getBanchanByFoodType,
+  getCountByFoodGroup,
+  getCountByFoodType,
+} from '@/lib/banchan-v2';
 import { getAllIngredients } from '@/lib/ingredients-v2';
 import {
   BASIC_COOKING_SECTION_IDS,
   getAllBasicCookingItems,
   getBasicCookingHub,
+  getBasicCookingItemsBySection,
   getBasicCookingSection,
 } from '@/lib/basic-cooking-v2';
+import { BASIC_COOKING_PUBLISHED_DATE } from '@/lib/schema/basic-cooking';
 import type { Locale } from '@/types/banchan-v2';
 
+function latestDate(dates: (string | undefined)[], fallback?: string): string | undefined {
+  const valid = dates
+    .filter((d): d is string => Boolean(d && /^\d{4}-\d{2}-\d{2}/.test(d)))
+    .map((d) => d.slice(0, 10))
+    .sort();
+  if (valid.length > 0) return valid[valid.length - 1];
+  return fallback || undefined;
+}
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  // 수정일 데이터가 없는 고정 페이지 (32개 = 4경로 x 8언어): lastModified 생략
   const routes = [
     '',
     '/contact',
@@ -24,7 +44,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const sitemapEntries: MetadataRoute.Sitemap = [];
 
-  // 기본 라우트들 처리
   routes.forEach((route) => {
     const alternates: { languages: Record<string, string> } = {
       languages: {},
@@ -33,13 +52,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     locales.forEach((locale) => {
       alternates.languages[locale] = `${baseUrl}/${locale}${route}`;
     });
-    
+
     alternates.languages['x-default'] = `${baseUrl}/ko${route}`;
 
     locales.forEach((locale) => {
       sitemapEntries.push({
         url: `${baseUrl}/${locale}${route}`,
-        lastModified: new Date(),
         changeFrequency: 'weekly',
         priority: route === '' ? 1 : 0.8,
         alternates,
@@ -47,19 +65,19 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     });
   });
 
-  // /banchan 라우트 특별 처리 (번역된 반찬이 있는 언어만)
+  // /banchan 목록 페이지 (번역·공개된 반찬이 있는 언어만, 소속 반찬 중 최신 modified_date)
   const banchanAlternates: { languages: Record<string, string> } = {
     languages: {},
   };
 
-  const banchanAvailableLocales = locales.filter(locale => {
+  const banchanAvailableLocales = locales.filter((locale) => {
     return getAllBanchan(locale as Locale).length > 0;
   });
 
   banchanAvailableLocales.forEach((locale) => {
     banchanAlternates.languages[locale] = `${baseUrl}/${locale}/banchan`;
   });
-  
+
   if (banchanAvailableLocales.includes('ko')) {
     banchanAlternates.languages['x-default'] = `${baseUrl}/ko/banchan`;
   } else if (banchanAvailableLocales.length > 0) {
@@ -67,32 +85,41 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }
 
   banchanAvailableLocales.forEach((locale) => {
+    const banchansInLocale = getAllBanchan(locale as Locale);
+    const lastMod = latestDate(banchansInLocale.map((b) => b.modified_date));
     sitemapEntries.push({
       url: `${baseUrl}/${locale}/banchan`,
-      lastModified: new Date(),
+      ...(lastMod ? { lastModified: lastMod } : {}),
       changeFrequency: 'weekly',
       priority: 0.8,
       alternates: banchanAlternates,
     });
   });
 
-  // Food Group 라우트 특별 처리
+  // Food Group 라우트 (소속 반찬 중 최신 modified_date)
   const foodGroups = getAllFoodGroups();
   foodGroups.forEach((group) => {
     const groupAlternates: { languages: Record<string, string> } = { languages: {} };
-    const groupAvailableLocales = locales.filter(locale => getCountByFoodGroup(group.id, locale as Locale) > 0);
-    
+    const groupAvailableLocales = locales.filter(
+      (locale) => getCountByFoodGroup(group.id, locale as Locale) > 0
+    );
+
     if (groupAvailableLocales.length > 0) {
       groupAvailableLocales.forEach((locale) => {
         groupAlternates.languages[locale] = `${baseUrl}/${locale}/banchan/group/${group.id}`;
       });
-      if (groupAvailableLocales.includes('ko')) groupAlternates.languages['x-default'] = `${baseUrl}/ko/banchan/group/${group.id}`;
-      else groupAlternates.languages['x-default'] = `${baseUrl}/${groupAvailableLocales[0]}/banchan/group/${group.id}`;
-      
+      if (groupAvailableLocales.includes('ko')) {
+        groupAlternates.languages['x-default'] = `${baseUrl}/ko/banchan/group/${group.id}`;
+      } else {
+        groupAlternates.languages['x-default'] = `${baseUrl}/${groupAvailableLocales[0]}/banchan/group/${group.id}`;
+      }
+
       groupAvailableLocales.forEach((locale) => {
+        const items = getBanchanByFoodGroup(group.id, locale as Locale);
+        const lastMod = latestDate(items.map((b) => b.modified_date));
         sitemapEntries.push({
           url: `${baseUrl}/${locale}/banchan/group/${group.id}`,
-          lastModified: new Date(),
+          ...(lastMod ? { lastModified: lastMod } : {}),
           changeFrequency: 'weekly',
           priority: 0.7,
           alternates: groupAlternates,
@@ -101,23 +128,30 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }
   });
 
-  // Food Type 라우트 특별 처리
+  // Food Type 라우트 (소속 반찬 중 최신 modified_date)
   const foodTypes = getAllFoodTypes();
   foodTypes.forEach((type) => {
     const typeAlternates: { languages: Record<string, string> } = { languages: {} };
-    const typeAvailableLocales = locales.filter(locale => getCountByFoodType(type.id, locale as Locale) > 0);
-    
+    const typeAvailableLocales = locales.filter(
+      (locale) => getCountByFoodType(type.id, locale as Locale) > 0
+    );
+
     if (typeAvailableLocales.length > 0) {
       typeAvailableLocales.forEach((locale) => {
         typeAlternates.languages[locale] = `${baseUrl}/${locale}/banchan/type/${type.id}`;
       });
-      if (typeAvailableLocales.includes('ko')) typeAlternates.languages['x-default'] = `${baseUrl}/ko/banchan/type/${type.id}`;
-      else typeAlternates.languages['x-default'] = `${baseUrl}/${typeAvailableLocales[0]}/banchan/type/${type.id}`;
-      
+      if (typeAvailableLocales.includes('ko')) {
+        typeAlternates.languages['x-default'] = `${baseUrl}/ko/banchan/type/${type.id}`;
+      } else {
+        typeAlternates.languages['x-default'] = `${baseUrl}/${typeAvailableLocales[0]}/banchan/type/${type.id}`;
+      }
+
       typeAvailableLocales.forEach((locale) => {
+        const items = getBanchanByFoodType(type.id, locale as Locale);
+        const lastMod = latestDate(items.map((b) => b.modified_date));
         sitemapEntries.push({
           url: `${baseUrl}/${locale}/banchan/type/${type.id}`,
-          lastModified: new Date(),
+          ...(lastMod ? { lastModified: lastMod } : {}),
           changeFrequency: 'weekly',
           priority: 0.6,
           alternates: typeAlternates,
@@ -126,7 +160,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }
   });
 
-  // 공개된 반찬 개별 페이지 (번역·공개된 언어만 포함)
+  // 공개된 반찬 개별 페이지 (각 항목의 modified_date)
   const publishedBanchansKo = getAllBanchan('ko');
   publishedBanchansKo.forEach((banchan) => {
     const availableLocales = locales.filter((loc) =>
@@ -137,10 +171,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       availableLocales.forEach((loc) => {
         itemAlternates.languages[loc] = `${baseUrl}/${loc}/banchan/${banchan.slug}`;
       });
+      const lastMod = latestDate([banchan.modified_date]);
       availableLocales.forEach((loc) => {
         sitemapEntries.push({
           url: `${baseUrl}/${loc}/banchan/${banchan.slug}`,
-          lastModified: new Date(),
+          ...(lastMod ? { lastModified: lastMod } : {}),
           changeFrequency: 'monthly',
           priority: 0.7,
           alternates: itemAlternates,
@@ -149,7 +184,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }
   });
 
-  // 공개된 식재료 개별 페이지 (is_published=TRUE만 포함)
+  // 공개된 식재료 개별 페이지 (is_published=TRUE만 포함, 항목별 modified_date)
   const publishedIngredientsKo = getAllIngredients('ko', { publishedOnly: true });
   publishedIngredientsKo.forEach((ing) => {
     const ingAlternates: { languages: Record<string, string> } = { languages: {} };
@@ -161,10 +196,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         ingAlternates.languages[loc] = `${baseUrl}/${loc}/ingredients/${ing.section}/${ing.slug}`;
       });
       ingAlternates.languages['x-default'] = `${baseUrl}/${availableLocales[0]}/ingredients/${ing.section}/${ing.slug}`;
+      const lastMod = latestDate([ing.modified_date]);
       availableLocales.forEach((loc) => {
         sitemapEntries.push({
           url: `${baseUrl}/${loc}/ingredients/${ing.section}/${ing.slug}`,
-          lastModified: new Date(),
+          ...(lastMod ? { lastModified: lastMod } : {}),
           changeFrequency: 'monthly',
           priority: 0.6,
           alternates: ingAlternates,
@@ -173,7 +209,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }
   });
 
-  // 공개된 기본 조리법 허브·섹션·항목 (is_published=TRUE && 본문이 있는 언어만, 미번역 언어 hreflang 제외)
+  // 공개된 기본 조리법 허브·섹션·항목 (항목별 modified_date, 없으면 BASIC_COOKING_PUBLISHED_DATE)
+  const publishedMethodsKo = getAllBasicCookingItems('ko', { publishedOnly: true });
   const hubKo = getBasicCookingHub('ko');
   if (hubKo.is_published) {
     const hubLocales = locales.filter((loc) => getBasicCookingHub(loc as Locale).hasBody);
@@ -182,10 +219,17 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       hubLocales.forEach((loc) => {
         hubAlternates.languages[loc] = `${baseUrl}/${loc}/cooking-methods`;
       });
+      const sectionDates = BASIC_COOKING_SECTION_IDS.map(
+        (id) => getBasicCookingSection(id, 'ko')?.modified_date
+      );
+      const hubLastMod = latestDate(
+        [hubKo.modified_date, ...sectionDates, ...publishedMethodsKo.map((i) => i.modified_date)],
+        BASIC_COOKING_PUBLISHED_DATE
+      );
       hubLocales.forEach((loc) => {
         sitemapEntries.push({
           url: `${baseUrl}/${loc}/cooking-methods`,
-          lastModified: new Date(),
+          ...(hubLastMod ? { lastModified: hubLastMod } : {}),
           changeFrequency: 'weekly',
           priority: 0.8,
           alternates: hubAlternates,
@@ -206,10 +250,15 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       secLocales.forEach((loc) => {
         secAlternates.languages[loc] = `${baseUrl}/${loc}/cooking-methods/${secId}`;
       });
+      const secItems = getBasicCookingItemsBySection(secId, 'ko', { publishedOnly: true });
+      const secLastMod = latestDate(
+        [secKo.modified_date, ...secItems.map((i) => i.modified_date)],
+        BASIC_COOKING_PUBLISHED_DATE
+      );
       secLocales.forEach((loc) => {
         sitemapEntries.push({
           url: `${baseUrl}/${loc}/cooking-methods/${secId}`,
-          lastModified: new Date(),
+          ...(secLastMod ? { lastModified: secLastMod } : {}),
           changeFrequency: 'weekly',
           priority: 0.7,
           alternates: secAlternates,
@@ -218,7 +267,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }
   });
 
-  const publishedMethodsKo = getAllBasicCookingItems('ko', { publishedOnly: true });
   publishedMethodsKo.forEach((item) => {
     const itemLocales = locales.filter((loc) =>
       (item.availableBodyLocales as string[]).includes(loc)
@@ -228,10 +276,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       itemLocales.forEach((loc) => {
         itemAlternates.languages[loc] = `${baseUrl}/${loc}/cooking-methods/${item.section}/${item.slug}`;
       });
+      const itemLastMod = latestDate([item.modified_date], BASIC_COOKING_PUBLISHED_DATE);
       itemLocales.forEach((loc) => {
         sitemapEntries.push({
           url: `${baseUrl}/${loc}/cooking-methods/${item.section}/${item.slug}`,
-          lastModified: new Date(),
+          ...(itemLastMod ? { lastModified: itemLastMod } : {}),
           changeFrequency: 'monthly',
           priority: 0.6,
           alternates: itemAlternates,

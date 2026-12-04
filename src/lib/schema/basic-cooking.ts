@@ -88,11 +88,15 @@ export function buildBasicCookingRecipeSkeleton(params: {
   pageUrl: string;
 }): Recipe {
   const { item, pageUrl } = params;
+  const effectiveModifiedDate = item.modified_date || BASIC_COOKING_PUBLISHED_DATE;
   return {
     "@type": "Recipe",
     "@id": `${pageUrl}#recipe`,
     name: item.name,
     recipeCuisine: "Korean",
+    ...(item.is_published && effectiveModifiedDate
+      ? { dateModified: effectiveModifiedDate }
+      : {}),
     ...(item.description ? { description: item.description } : {}),
     ...(item.image_url ? { image: [`${BASE_URL}${item.image_url}`] } : {}),
     ...(item.ingredients_amount.length > 0
@@ -183,10 +187,13 @@ export function getBasicCookingItemGraph(params: {
   };
 
   if (item.is_published) {
+    const effectiveModifiedDate = item.modified_date || BASIC_COOKING_PUBLISHED_DATE;
     articleSchema.author = { "@id": SCHEMA_IDS.ORGANIZATION };
     if (BASIC_COOKING_PUBLISHED_DATE) {
       articleSchema.datePublished = BASIC_COOKING_PUBLISHED_DATE;
-      articleSchema.dateModified = BASIC_COOKING_PUBLISHED_DATE;
+    }
+    if (effectiveModifiedDate) {
+      articleSchema.dateModified = effectiveModifiedDate;
     }
   }
   if (item.description) articleSchema.description = item.description;

@@ -28,6 +28,7 @@
       ],
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "기본 조리법",
@@ -158,6 +159,7 @@
       ],
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "계량의 기초",
@@ -309,6 +311,7 @@
         }
       ],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "조리도구",
@@ -456,6 +459,7 @@
         }
       ],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "썰기",
@@ -616,6 +620,7 @@
         }
       ],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "육수 내기",
@@ -764,6 +769,7 @@
         }
       ],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "양념장",
@@ -900,6 +906,7 @@
       ],
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "고명 만들기",
@@ -1056,6 +1063,7 @@
         }
       ],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "칼",
@@ -1213,6 +1221,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "통(둥글)썰기",
@@ -1373,6 +1382,7 @@
         }
       ],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "멸치다시마 육수",
@@ -1541,6 +1551,7 @@
         }
       ],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "간장 양념장(불고기·갈비)",
@@ -1704,6 +1715,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "달걀지단(황백지단)",
@@ -1864,6 +1876,7 @@
         }
       ],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "도마",
@@ -2016,6 +2029,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "반달썰기",
@@ -2167,6 +2181,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "소고기 육수(양지·사태)",
@@ -2336,6 +2351,7 @@
         }
       ],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "매운 양념장(제육·닭볶음탕)",
@@ -2500,6 +2516,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "실깨",
@@ -2651,6 +2668,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "행주",
@@ -2800,6 +2818,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "은행잎썰기",
@@ -2954,6 +2973,7 @@
         }
       ],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "사골 육수",
@@ -3109,6 +3129,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "고기 밑간",
@@ -3261,6 +3282,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "가열 조리도구",
@@ -3411,6 +3433,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "얄팍썰기(편썰기)",
@@ -3560,6 +3583,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "닭 육수",
@@ -3724,6 +3748,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "단맛 조림장",
@@ -3881,6 +3906,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "그 밖의 도구",
@@ -4032,6 +4058,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "어슷썰기",
@@ -4185,6 +4212,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "채소 육수(채수)",
@@ -4348,6 +4376,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "매콤한 조림장",
@@ -4508,6 +4537,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "송송썰기",
@@ -4658,6 +4688,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "조개 육수",
@@ -4812,6 +4843,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "장조림장",
@@ -4970,6 +5002,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "골패썰기",
@@ -5122,6 +5155,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "황태(북어) 육수",
@@ -5280,6 +5314,7 @@
         }
       ],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "만능간장",
@@ -5433,6 +5468,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "나박썰기",
@@ -5592,6 +5628,7 @@
         }
       ],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "만능(김장) 육수",
@@ -5740,6 +5777,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "국간장 나물양념",
@@ -5899,6 +5937,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "깍둑썰기",
@@ -6050,6 +6089,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "된장 나물양념",
@@ -6209,6 +6249,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "막대썰기",
@@ -6362,6 +6403,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "초무침양념",
@@ -6526,6 +6568,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "채썰기",
@@ -6679,6 +6722,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "생채양념",
@@ -6841,6 +6885,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "다지기(다져썰기)",
@@ -6991,6 +7036,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "겉절이 양념",
@@ -7149,6 +7195,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "마구(돌려)썰기",
@@ -7303,6 +7350,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "배추김치 양념(소)",
@@ -7462,6 +7510,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "깎아썰기",
@@ -7613,6 +7662,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "초간장",
@@ -7767,6 +7817,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "저며썰기",
@@ -7918,6 +7969,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "양념간장",
@@ -8071,6 +8123,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "한입 크기 썰기",
@@ -8227,6 +8280,7 @@
         }
       ],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "초고추장",
@@ -8382,6 +8436,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "돌려깎기",
@@ -8531,6 +8586,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "겨자장",
@@ -8685,6 +8741,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "도려내어 썰기",
@@ -8834,6 +8891,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "쌈장",
@@ -8991,6 +9049,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "솔방울 칼집",
@@ -9142,6 +9201,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "약고추장",
@@ -9296,6 +9356,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "칼집 넣기",
@@ -9444,6 +9505,7 @@
       "refs_inherited": true,
       "web_refs": [],
       "is_published": true,
+      "modified_date": "2026-12-05",
       "translations": {
         "ko": {
           "name": "꽃모양 썰기",
