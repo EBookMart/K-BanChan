@@ -284,6 +284,16 @@
     "excelModifiedDate": "",
     "modifiedDate": "2026-12-05"
   },
+  "banchan:banchan-58": {
+    "contentHash": "18a8db8b496c19bedefddcad68b94aea7e8319953d2e8a710d61f3150ba4b1a7",
+    "excelModifiedDate": "",
+    "modifiedDate": "2026-12-05"
+  },
+  "banchan:banchan-59": {
+    "contentHash": "55b3f02c2ecdea2ad2b87c433b0f1d9e9489ed927302d95a61ce600b19233cec",
+    "excelModifiedDate": "",
+    "modifiedDate": "2026-12-05"
+  },
   "basic-cooking:item:KCM-CUT-001": {
     "contentHash": "51552c3d2f8a1a42d8197e3d672dd8d31a2f55180038fc75d7dc7960475f246c",
     "excelModifiedDate": "",
@@ -1211,6 +1221,16 @@
   },
   "story:story-16": {
     "contentHash": "0f4c49039004fba16243e2a6023a21176214396e0f40e2f45a36d8af2762c89d",
+    "excelModifiedDate": "",
+    "modifiedDate": "2026-12-05"
+  },
+  "story:story-17": {
+    "contentHash": "bc913410a0b9048bdc5b19a041b59cda1936c32643876ca4c1631af195b8b27c",
+    "excelModifiedDate": "",
+    "modifiedDate": "2026-12-05"
+  },
+  "story:story-18": {
+    "contentHash": "f54a791c1b79870df0213790dbdf0c78380f7a2465d0fbb39aa8d582ac8c32ce",
     "excelModifiedDate": "",
     "modifiedDate": "2026-12-05"
   },

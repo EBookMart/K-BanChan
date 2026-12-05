@@ -83,6 +83,12 @@
       "url": "/fr/cooking-methods/garnish-prep/dalgyal-jidan",
       "type": "cooking_method",
       "section": "garnish-prep"
+    },
+    {
+      "id": "story-17",
+      "title": "바다가 키운 검은 반도체: 김 한 장에 담긴 600년의 과학과 역사",
+      "url": "/ko/story/gim-sea-forest",
+      "type": "article"
     }
   ],
   "green-onion": [
@@ -444,6 +450,32 @@
       "url": "/ko/banchan/gim-bugak",
       "type": "dish",
       "dishCategory": "banchan"
+    },
+    {
+      "id": "patjuk",
+      "title": "팥죽",
+      "url": "/ko/staple/patjuk",
+      "type": "dish",
+      "dishCategory": "main_dish"
+    },
+    {
+      "id": "dongchimi",
+      "title": "동치미",
+      "url": "/ko/banchan/dongchimi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "story-17",
+      "title": "바다가 키운 검은 반도체: 김 한 장에 담긴 600년의 과학과 역사",
+      "url": "/ko/story/gim-sea-forest",
+      "type": "article"
+    },
+    {
+      "id": "story-18",
+      "title": "팥죽 한 그릇의 위로: 고려 시인의 비취 사발에서 가짜 왕의 밤참까지",
+      "url": "/ko/story/patjuk-bowl-of-comfort",
+      "type": "article"
     }
   ],
   "anchovy": [
@@ -1720,6 +1752,13 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "dongchimi",
+      "title": "동치미",
+      "url": "/ko/banchan/dongchimi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "yukmi",
       "title": "육미 (六味)와 손맛",
       "url": "/ko/articles/yukmi",
@@ -2269,6 +2308,13 @@
       "id": "yukhoe",
       "title": "육회",
       "url": "/ko/banchan/yukhoe",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "dongchimi",
+      "title": "동치미",
+      "url": "/ko/banchan/dongchimi",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -3229,6 +3275,13 @@
       "url": "/ko/banchan/gim-bugak",
       "type": "dish",
       "dishCategory": "banchan"
+    },
+    {
+      "id": "patjuk",
+      "title": "팥죽",
+      "url": "/ko/staple/patjuk",
+      "type": "dish",
+      "dishCategory": "main_dish"
     },
     {
       "id": "ganjang-yangnyeomjang",
@@ -5374,6 +5427,12 @@
       "url": "/fr/cooking-methods/sauces/gyeojajang",
       "type": "cooking_method",
       "section": "sauces"
+    },
+    {
+      "id": "story-17",
+      "title": "바다가 키운 검은 반도체: 김 한 장에 담긴 600년의 과학과 역사",
+      "url": "/ko/story/gim-sea-forest",
+      "type": "article"
     }
   ],
   "squash": [
@@ -5539,6 +5598,13 @@
       "id": "mumallangi-muchim",
       "title": "무말랭이무침",
       "url": "/ko/banchan/mumallangi-muchim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "dongchimi",
+      "title": "동치미",
+      "url": "/ko/banchan/dongchimi",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -6706,6 +6772,13 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "dongchimi",
+      "title": "동치미",
+      "url": "/ko/banchan/dongchimi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "obangsaek",
       "title": "시각적 조화: 오방색 (五方色)과 오행",
       "url": "/ko/articles/obangsaek",
@@ -7635,6 +7708,12 @@
       "url": "/ko/banchan/suyuk-bossam",
       "type": "dish",
       "dishCategory": "banchan"
+    },
+    {
+      "id": "story-18",
+      "title": "팥죽 한 그릇의 위로: 고려 시인의 비취 사발에서 가짜 왕의 밤참까지",
+      "url": "/ko/story/patjuk-bowl-of-comfort",
+      "type": "article"
     }
   ],
   "ginger": [
@@ -7642,6 +7721,13 @@
       "id": "suyuk-bossam",
       "title": "돼지고기 수육",
       "url": "/ko/banchan/suyuk-bossam",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "dongchimi",
+      "title": "동치미",
+      "url": "/ko/banchan/dongchimi",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -7911,6 +7997,12 @@
       "title": "된장찌개 100년: 기름진 조치에서 해물 된장찌개까지",
       "url": "/ko/story/doenjang-jjigae-100-years",
       "type": "article"
+    },
+    {
+      "id": "story-18",
+      "title": "팥죽 한 그릇의 위로: 고려 시인의 비취 사발에서 가짜 왕의 밤참까지",
+      "url": "/ko/story/patjuk-bowl-of-comfort",
+      "type": "article"
     }
   ],
   "matsutake-mushroom": [
@@ -8077,6 +8169,13 @@
       "id": "yukhoe",
       "title": "육회",
       "url": "/ko/banchan/yukhoe",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "dongchimi",
+      "title": "동치미",
+      "url": "/ko/banchan/dongchimi",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -8558,6 +8657,12 @@
       "url": "/fr/cooking-methods/stocks/manneung-yuksu",
       "type": "cooking_method",
       "section": "stocks"
+    },
+    {
+      "id": "story-17",
+      "title": "바다가 키운 검은 반도체: 김 한 장에 담긴 600년의 과학과 역사",
+      "url": "/ko/story/gim-sea-forest",
+      "type": "article"
     }
   ],
   "obangsaek": [
@@ -8565,6 +8670,13 @@
       "id": "yukhoe",
       "title": "육회",
       "url": "/ko/banchan/yukhoe",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "dongchimi",
+      "title": "동치미",
+      "url": "/ko/banchan/dongchimi",
       "type": "dish",
       "dishCategory": "banchan"
     }
@@ -8594,6 +8706,13 @@
       "url": "/ko/banchan/gim-bugak",
       "type": "dish",
       "dishCategory": "banchan"
+    },
+    {
+      "id": "patjuk",
+      "title": "팥죽",
+      "url": "/ko/staple/patjuk",
+      "type": "dish",
+      "dishCategory": "main_dish"
     },
     {
       "id": "kimchi-yangnyeom",
@@ -8650,6 +8769,137 @@
       "url": "/fr/cooking-methods/sauces/kimchi-yangnyeom",
       "type": "cooking_method",
       "section": "sauces"
+    }
+  ],
+  "dongchimi": [
+    {
+      "id": "patjuk",
+      "title": "팥죽",
+      "url": "/ko/staple/patjuk",
+      "type": "dish",
+      "dishCategory": "main_dish"
+    },
+    {
+      "id": "story-18",
+      "title": "팥죽 한 그릇의 위로: 고려 시인의 비취 사발에서 가짜 왕의 밤참까지",
+      "url": "/ko/story/patjuk-bowl-of-comfort",
+      "type": "article"
+    }
+  ],
+  "rice": [
+    {
+      "id": "patjuk",
+      "title": "팥죽",
+      "url": "/ko/staple/patjuk",
+      "type": "dish",
+      "dishCategory": "main_dish"
+    }
+  ],
+  "red-bean": [
+    {
+      "id": "patjuk",
+      "title": "팥죽",
+      "url": "/ko/staple/patjuk",
+      "type": "dish",
+      "dishCategory": "main_dish"
+    }
+  ],
+  "patjuk": [
+    {
+      "id": "dongchimi",
+      "title": "동치미",
+      "url": "/ko/banchan/dongchimi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "story-18",
+      "title": "팥죽 한 그릇의 위로: 고려 시인의 비취 사발에서 가짜 왕의 밤참까지",
+      "url": "/ko/story/patjuk-bowl-of-comfort",
+      "type": "article"
+    }
+  ],
+  "yuja": [
+    {
+      "id": "dongchimi",
+      "title": "동치미",
+      "url": "/ko/banchan/dongchimi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    }
+  ],
+  "pomegranate": [
+    {
+      "id": "dongchimi",
+      "title": "동치미",
+      "url": "/ko/banchan/dongchimi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    }
+  ],
+  "scallion": [
+    {
+      "id": "dongchimi",
+      "title": "동치미",
+      "url": "/ko/banchan/dongchimi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "songsong-sseolgi",
+      "title": "송송썰기",
+      "url": "/ko/cooking-methods/cutting/songsong-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "songsong-sseolgi",
+      "title": "Songsong-sseolgi",
+      "url": "/en/cooking-methods/cutting/songsong-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "songsong-sseolgi",
+      "title": "Songsong-sseolgi",
+      "url": "/ja/cooking-methods/cutting/songsong-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "songsong-sseolgi",
+      "title": "Songsong-sseolgi",
+      "url": "/zh/cooking-methods/cutting/songsong-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "songsong-sseolgi",
+      "title": "Songsong-sseolgi",
+      "url": "/es/cooking-methods/cutting/songsong-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "songsong-sseolgi",
+      "title": "Songsong-sseolgi",
+      "url": "/ar/cooking-methods/cutting/songsong-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "songsong-sseolgi",
+      "title": "Songsong-sseolgi",
+      "url": "/ru/cooking-methods/cutting/songsong-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "songsong-sseolgi",
+      "title": "Songsong-sseolgi",
+      "url": "/fr/cooking-methods/cutting/songsong-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
     }
   ],
   "doraji-muchim": [
@@ -8972,64 +9222,6 @@
       "section": "sauces"
     }
   ],
-  "scallion": [
-    {
-      "id": "songsong-sseolgi",
-      "title": "송송썰기",
-      "url": "/ko/cooking-methods/cutting/songsong-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "songsong-sseolgi",
-      "title": "Songsong-sseolgi",
-      "url": "/en/cooking-methods/cutting/songsong-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "songsong-sseolgi",
-      "title": "Songsong-sseolgi",
-      "url": "/ja/cooking-methods/cutting/songsong-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "songsong-sseolgi",
-      "title": "Songsong-sseolgi",
-      "url": "/zh/cooking-methods/cutting/songsong-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "songsong-sseolgi",
-      "title": "Songsong-sseolgi",
-      "url": "/es/cooking-methods/cutting/songsong-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "songsong-sseolgi",
-      "title": "Songsong-sseolgi",
-      "url": "/ar/cooking-methods/cutting/songsong-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "songsong-sseolgi",
-      "title": "Songsong-sseolgi",
-      "url": "/ru/cooking-methods/cutting/songsong-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "songsong-sseolgi",
-      "title": "Songsong-sseolgi",
-      "url": "/fr/cooking-methods/cutting/songsong-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    }
-  ],
   "manila-clam": [
     {
       "id": "jogae-yuksu",
@@ -9290,6 +9482,54 @@
       "url": "/fr/cooking-methods/sauces/yakgochujang",
       "type": "cooking_method",
       "section": "sauces"
+    }
+  ],
+  "gim-bugak": [
+    {
+      "id": "story-17",
+      "title": "바다가 키운 검은 반도체: 김 한 장에 담긴 600년의 과학과 역사",
+      "url": "/ko/story/gim-sea-forest",
+      "type": "article"
+    }
+  ],
+  "miyeok": [
+    {
+      "id": "story-17",
+      "title": "바다가 키운 검은 반도체: 김 한 장에 담긴 600년의 과학과 역사",
+      "url": "/ko/story/gim-sea-forest",
+      "type": "article"
+    }
+  ],
+  "green-laver": [
+    {
+      "id": "story-17",
+      "title": "바다가 키운 검은 반도체: 김 한 장에 담긴 600년의 과학과 역사",
+      "url": "/ko/story/gim-sea-forest",
+      "type": "article"
+    }
+  ],
+  "nanum": [
+    {
+      "id": "story-18",
+      "title": "팥죽 한 그릇의 위로: 고려 시인의 비취 사발에서 가짜 왕의 밤참까지",
+      "url": "/ko/story/patjuk-bowl-of-comfort",
+      "type": "article"
+    }
+  ],
+  "jujube": [
+    {
+      "id": "story-18",
+      "title": "팥죽 한 그릇의 위로: 고려 시인의 비취 사발에서 가짜 왕의 밤참까지",
+      "url": "/ko/story/patjuk-bowl-of-comfort",
+      "type": "article"
+    }
+  ],
+  "cinnamon": [
+    {
+      "id": "story-18",
+      "title": "팥죽 한 그릇의 위로: 고려 시인의 비취 사발에서 가짜 왕의 밤참까지",
+      "url": "/ko/story/patjuk-bowl-of-comfort",
+      "type": "article"
     }
   ]
 }
