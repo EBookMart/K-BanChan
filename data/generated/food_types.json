@@ -3,6 +3,7 @@
     "id": "A1",
     "group_name": "A 국물찬류",
     "type_name": "국",
+    "name_roman": "Guk",
     "translations": {
       "ko": {
         "label": "국",
@@ -50,6 +51,7 @@
     "id": "A2",
     "group_name": "A 국물찬류",
     "type_name": "탕·곰탕",
+    "name_roman": "Tang·Gomtang",
     "translations": {
       "ko": {
         "label": "탕·곰탕",
@@ -97,6 +99,7 @@
     "id": "A3",
     "group_name": "A 국물찬류",
     "type_name": "찌개",
+    "name_roman": "Jjigae",
     "translations": {
       "ko": {
         "label": "찌개",
@@ -144,6 +147,7 @@
     "id": "A4",
     "group_name": "A 국물찬류",
     "type_name": "전골",
+    "name_roman": "Jeongol",
     "translations": {
       "ko": {
         "label": "전골",
@@ -191,6 +195,7 @@
     "id": "B1",
     "group_name": "B 습열 조리찬",
     "type_name": "찜",
+    "name_roman": "Jjim",
     "translations": {
       "ko": {
         "label": "찜",
@@ -238,6 +243,7 @@
     "id": "B2",
     "group_name": "B 습열 조리찬",
     "type_name": "선",
+    "name_roman": "Seon",
     "translations": {
       "ko": {
         "label": "선",
@@ -285,6 +291,7 @@
     "id": "B3",
     "group_name": "B 습열 조리찬",
     "type_name": "조림",
+    "name_roman": "Jorim",
     "translations": {
       "ko": {
         "label": "조림",
@@ -332,6 +339,7 @@
     "id": "B4",
     "group_name": "B 습열 조리찬",
     "type_name": "초",
+    "name_roman": "Cho",
     "translations": {
       "ko": {
         "label": "초",
@@ -379,6 +387,7 @@
     "id": "C1",
     "group_name": "C 건열·유지 조리찬",
     "type_name": "구이",
+    "name_roman": "Gui",
     "translations": {
       "ko": {
         "label": "구이",
@@ -426,6 +435,7 @@
     "id": "C2",
     "group_name": "C 건열·유지 조리찬",
     "type_name": "전·부침·지짐",
+    "name_roman": "Jeon·Buchim·Jijim",
     "translations": {
       "ko": {
         "label": "전·부침·지짐",
@@ -473,6 +483,7 @@
     "id": "C3",
     "group_name": "C 건열·유지 조리찬",
     "type_name": "적",
+    "name_roman": "Jeok",
     "translations": {
       "ko": {
         "label": "적",
@@ -520,6 +531,7 @@
     "id": "C4",
     "group_name": "C 건열·유지 조리찬",
     "type_name": "볶음",
+    "name_roman": "Bokkeum",
     "translations": {
       "ko": {
         "label": "볶음",
@@ -567,6 +579,7 @@
     "id": "C5",
     "group_name": "C 건열·유지 조리찬",
     "type_name": "튀김",
+    "name_roman": "Twigim",
     "translations": {
       "ko": {
         "label": "튀김",
@@ -614,6 +627,7 @@
     "id": "C6",
     "group_name": "C 건열·유지 조리찬",
     "type_name": "부각·튀각",
+    "name_roman": "Bugak·Twigak",
     "translations": {
       "ko": {
         "label": "부각·튀각",
@@ -661,6 +675,7 @@
     "id": "D1",
     "group_name": "D 나물·무침찬",
     "type_name": "생채",
+    "name_roman": "Saengchae",
     "translations": {
       "ko": {
         "label": "생채",
@@ -708,6 +723,7 @@
     "id": "D2",
     "group_name": "D 나물·무침찬",
     "type_name": "숙채",
+    "name_roman": "Sukchae",
     "translations": {
       "ko": {
         "label": "숙채",
@@ -755,6 +771,7 @@
     "id": "D3",
     "group_name": "D 나물·무침찬",
     "type_name": "나물볶음",
+    "name_roman": "Namul-bokkeum",
     "translations": {
       "ko": {
         "label": "나물볶음",
@@ -802,6 +819,7 @@
     "id": "D4",
     "group_name": "D 나물·무침찬",
     "type_name": "비나물 무침",
+    "name_roman": "Muchim",
     "translations": {
       "ko": {
         "label": "비나물 무침",
@@ -849,6 +867,7 @@
     "id": "E1",
     "group_name": "E 생식·냉제찬",
     "type_name": "생회",
+    "name_roman": "Saenghoe",
     "translations": {
       "ko": {
         "label": "생회",
@@ -896,6 +915,7 @@
     "id": "E2",
     "group_name": "E 생식·냉제찬",
     "type_name": "숙회·강회",
+    "name_roman": "Sukhoe·Ganghoe",
     "translations": {
       "ko": {
         "label": "숙회·강회",
@@ -943,6 +963,7 @@
     "id": "E3",
     "group_name": "E 생식·냉제찬",
     "type_name": "냉채",
+    "name_roman": "Naengchae",
     "translations": {
       "ko": {
         "label": "냉채",
@@ -990,6 +1011,7 @@
     "id": "F1",
     "group_name": "F 성형·응고찬",
     "type_name": "수육·편육",
+    "name_roman": "Suyuk·Pyeonyuk",
     "translations": {
       "ko": {
         "label": "수육·편육",
@@ -1037,6 +1059,7 @@
     "id": "F2",
     "group_name": "F 성형·응고찬",
     "type_name": "족편",
+    "name_roman": "Jokpyeon",
     "translations": {
       "ko": {
         "label": "족편",
@@ -1084,6 +1107,7 @@
     "id": "F3",
     "group_name": "F 성형·응고찬",
     "type_name": "순대",
+    "name_roman": "Sundae",
     "translations": {
       "ko": {
         "label": "순대",
@@ -1131,6 +1155,7 @@
     "id": "F4",
     "group_name": "F 성형·응고찬",
     "type_name": "묵·두부",
+    "name_roman": "Muk·Dubu",
     "translations": {
       "ko": {
         "label": "묵·두부",
@@ -1178,6 +1203,7 @@
     "id": "G1",
     "group_name": "G 발효·절임찬",
     "type_name": "김치",
+    "name_roman": "Kimchi",
     "translations": {
       "ko": {
         "label": "김치",
@@ -1225,6 +1251,7 @@
     "id": "G2",
     "group_name": "G 발효·절임찬",
     "type_name": "장아찌·절임",
+    "name_roman": "Jangajji·Jeorim",
     "translations": {
       "ko": {
         "label": "장아찌·절임",
@@ -1272,6 +1299,7 @@
     "id": "G3",
     "group_name": "G 발효·절임찬",
     "type_name": "젓갈",
+    "name_roman": "Jeotgal",
     "translations": {
       "ko": {
         "label": "젓갈",
@@ -1319,6 +1347,7 @@
     "id": "G4",
     "group_name": "G 발효·절임찬",
     "type_name": "식해",
+    "name_roman": "Sikhae",
     "translations": {
       "ko": {
         "label": "식해",
@@ -1366,6 +1395,7 @@
     "id": "H1",
     "group_name": "H 건조·상비찬",
     "type_name": "자반",
+    "name_roman": "Jaban",
     "translations": {
       "ko": {
         "label": "자반",
@@ -1413,6 +1443,7 @@
     "id": "H2",
     "group_name": "H 건조·상비찬",
     "type_name": "포",
+    "name_roman": "Po",
     "translations": {
       "ko": {
         "label": "포",
@@ -1460,6 +1491,7 @@
     "id": "H3",
     "group_name": "H 건조·상비찬",
     "type_name": "마른반찬",
+    "name_roman": "Mareun-banchan",
     "translations": {
       "ko": {
         "label": "마른반찬",
@@ -1507,6 +1539,7 @@
     "id": "R1",
     "group_name": "밥",
     "type_name": "곡물밥",
+    "name_roman": "Gongmul-bap",
     "translations": {
       "ko": {
         "label": "곡물밥",
@@ -1554,6 +1587,7 @@
     "id": "R2",
     "group_name": "밥",
     "type_name": "채소밥",
+    "name_roman": "Chaesobap",
     "translations": {
       "ko": {
         "label": "채소밥",
@@ -1601,6 +1635,7 @@
     "id": "R3",
     "group_name": "밥",
     "type_name": "해산물밥",
+    "name_roman": "Haesanmul-bap",
     "translations": {
       "ko": {
         "label": "해산물밥",
@@ -1648,6 +1683,7 @@
     "id": "R4",
     "group_name": "밥",
     "type_name": "견과·영양밥",
+    "name_roman": "Gyeongwa·Yeongyang-bap",
     "translations": {
       "ko": {
         "label": "견과·영양밥",
@@ -1695,6 +1731,7 @@
     "id": "R5",
     "group_name": "밥",
     "type_name": "비빔밥",
+    "name_roman": "Bibimbap",
     "translations": {
       "ko": {
         "label": "비빔밥",
@@ -1742,6 +1779,7 @@
     "id": "R6",
     "group_name": "밥",
     "type_name": "탕반(국밥)",
+    "name_roman": "Tangban (Gukbap)",
     "translations": {
       "ko": {
         "label": "탕반(국밥)",
@@ -1789,6 +1827,7 @@
     "id": "R7",
     "group_name": "밥",
     "type_name": "볶음밥·덮밥",
+    "name_roman": "Bokkeumbap·Deopbap",
     "translations": {
       "ko": {
         "label": "볶음밥·덮밥",
@@ -1836,6 +1875,7 @@
     "id": "J1",
     "group_name": "죽",
     "type_name": "죽",
+    "name_roman": "Juk",
     "translations": {
       "ko": {
         "label": "죽",
@@ -1883,6 +1923,7 @@
     "id": "J2",
     "group_name": "죽",
     "type_name": "응이",
+    "name_roman": "Eungi",
     "translations": {
       "ko": {
         "label": "응이",
@@ -1930,6 +1971,7 @@
     "id": "J3",
     "group_name": "죽",
     "type_name": "미음",
+    "name_roman": "Mieum",
     "translations": {
       "ko": {
         "label": "미음",
@@ -1977,6 +2019,7 @@
     "id": "M1",
     "group_name": "면",
     "type_name": "국수(온면)",
+    "name_roman": "Guksu (Onmyeon)",
     "translations": {
       "ko": {
         "label": "국수(온면)",
@@ -2024,6 +2067,7 @@
     "id": "M2",
     "group_name": "면",
     "type_name": "냉면·냉국수",
+    "name_roman": "Naengmyeon·Naengguksu",
     "translations": {
       "ko": {
         "label": "냉면·냉국수",
@@ -2071,6 +2115,7 @@
     "id": "M3",
     "group_name": "면",
     "type_name": "비빔면",
+    "name_roman": "Bibim-myeon",
     "translations": {
       "ko": {
         "label": "비빔면",
@@ -2118,6 +2163,7 @@
     "id": "M4",
     "group_name": "면",
     "type_name": "수제비",
+    "name_roman": "Sujebi",
     "translations": {
       "ko": {
         "label": "수제비",

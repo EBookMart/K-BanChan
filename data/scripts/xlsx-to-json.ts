@@ -105,6 +105,7 @@ const outFoodTypes = foodTypesSheet.map(row => {
     id: row.id,
     group_name: row.group_name,
     type_name: row.type_name,
+    name_roman: row.name_roman ? String(row.name_roman).trim() : '',
     translations
   };
 });
@@ -372,6 +373,7 @@ export interface FoodType {
   id: string;
   group_name: string;
   type_name: string;
+  name_roman?: string;
   translations: Record<string, { label?: string; criteria: string; examples: string; }>;
 }
 

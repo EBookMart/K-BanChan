@@ -212,14 +212,15 @@ export function getFoodGroupInfo(groupCode: string, locale: Locale): { label: st
   };
 }
 
-export function getFoodTypeInfo(typeCode: string, locale: Locale): { label: string, criteria: string, examples: string } {
+export function getFoodTypeInfo(typeCode: string, locale: Locale): { label: string, nameRoman: string, criteria: string, examples: string } {
   const t = foodTypes.find(x => x.id === typeCode);
-  if (!t) return { label: typeCode, criteria: '', examples: '' };
+  if (!t) return { label: typeCode, nameRoman: '', criteria: '', examples: '' };
   
   const trans = t.translations?.[locale] || t.translations?.['en'] || {};
   const label = t.translations?.[locale]?.label || t.type_name || typeCode;
   return {
     label,
+    nameRoman: t.name_roman || '',
     criteria: trans.criteria || '',
     examples: trans.examples || ''
   };

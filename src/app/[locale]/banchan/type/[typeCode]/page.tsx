@@ -43,24 +43,13 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params: { locale, typeCode } }: Props): Promise<Metadata> {
   const typedLocale = locale as Locale;
-  const { label, criteria, examples } = getFoodTypeInfo(typeCode, typedLocale);
+  const { label, nameRoman, criteria, examples } = getFoodTypeInfo(typeCode, typedLocale);
   
   if (!label) {
     return { title: "Not Found" };
   }
 
-  // 간단한 로마자 매핑 (추후 자동화 또는 데이터 확충 가능성 고려)
-  const romanMap: Record<string, string> = {
-    "C1": "Gui", "C2": "Jeon", "C3": "Twigim", "C4": "Bokkeum",
-    "A1": "Guk", "A2": "Tang", "A3": "Jjigae", "A4": "Jeongol",
-    "B1": "Jjim", "B2": "Seon", "B3": "Jorim",
-    "D1": "Saengchae", "D2": "Namul", "D3": "Muchim",
-    "E1": "Kimchi", "E2": "Jangajji", "E3": "Jeotgal",
-    "F1": "Mari", "F2": "Ssam",
-    "G1": "Hoe", "G2": "Pyeonyuk", "G3": "Jokbal"
-  };
-
-  const roman = romanMap[typeCode] ? ` (${romanMap[typeCode]})` : "";
+  const roman = nameRoman ? ` (${nameRoman})` : "";
   const title = `${label}${roman} | 한식 반찬 | K-BanChan`;
   const description = criteria || `${label} 종류의 한식 반찬들입니다. 대표적으로 ${examples} 등이 있습니다.`;
   const banchans = getBanchanByFoodType(typeCode, typedLocale);
