@@ -38,7 +38,7 @@ export const ingredientsPageI18n: LocalizedPageContent = {
     },
     en: {
       title: 'Korean Ingredients & Basic Cooking Methods',
-      excerpt: 'The flavor of Korean food is shaped not only by seasoning, but also by seasonal vegetables, seafood and seaweed, grains and legumes, and the depth of fermented ingredients.',
+      excerpt: 'Explore Korean ingredients across main items, seasonings, and garnishes—how they shape taste, aroma, and texture.',
       body: {
         intro: 'Korean ingredients reflect the cycle of nature, regional climate, and the wisdom of preservation and fermentation. A table of banchan is not a collection of side dishes alone, but a composition of season, land, sea, and human touch.',
         introDetail: ``,
@@ -71,7 +71,7 @@ export const ingredientsPageI18n: LocalizedPageContent = {
     },
     fr: {
       title: 'Ingrédients et Méthodes de Base de la Cuisine Coréenne',
-      excerpt: 'La saveur de la cuisine coréenne ne repose pas seulement sur l’assaisonnement, mais aussi sur les légumes de saison, les produits de la mer, les céréales, les légumineuses et la profondeur des ingrédients fermentés.',
+      excerpt: 'Découvrez les ingrédients coréens essentiels—produits de base, assaisonnements et garnitures—qui façonnent la cuisine coréenne.',
       body: {
         intro: 'Les ingrédients coréens reflètent le cycle de la nature, les climats régionaux et le savoir-faire de la conservation et de la fermentation. Une table de banchan n’est pas un simple assemblage d’accompagnements, mais une composition de saison, de terroir, de mer et de gestes humains.',
         introDetail: ``,
@@ -203,7 +203,7 @@ export const ingredientsPageI18n: LocalizedPageContent = {
     },
     es: {
       title: 'Ingredientes y Métodos Básicos de Cocina Coreana',
-      excerpt: 'El sabor de la cocina coreana se define no solo por sus condimentos, sino también por las verduras de temporada, los pescados y algas, los granos y legumbres, y la profundidad de los ingredientes fermentados.',
+      excerpt: 'Explora ingredientes coreanos entre básicos, condimentos y guarniciones, y descubre cómo definen el sabor y la textura.',
       body: {
         intro: 'Los ingredientes coreanos reflejan el ciclo de la naturaleza, el clima regional y la sabiduría de la conservación y la fermentación. Una mesa de banchan no es solo un conjunto de acompañamientos, sino una composición de la estación, la tierra, el mar y el toque humano.',
         introDetail: ``,
@@ -236,7 +236,7 @@ export const ingredientsPageI18n: LocalizedPageContent = {
     },
     ru: {
       title: 'Корейские ингредиенты и базовые способы приготовления',
-      excerpt: 'Вкус корейской кухни формируется не только приправами, но и сезонными овощами, рыбой и морскими водорослями, злаками и бобовыми, а также глубиной ферментированных продуктов.',
+      excerpt: 'Откройте для себя корейские ингредиенты: основные продукты, приправы и украшения, формирующие вкус и текстуру блюд.',
       body: {
         intro: 'Корейские ингредиенты отражают природные циклы, особенности регионального климата и мудрость сохранения продуктов с помощью ферментации. Традиционный стол панчхан — это не просто набор закусок, а гармония времен года, земли, моря и заботливых рук человека.',
         introDetail: ``,

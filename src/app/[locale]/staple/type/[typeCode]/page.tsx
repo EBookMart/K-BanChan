@@ -54,7 +54,17 @@ export async function generateMetadata({ params: { locale, typeCode } }: Props):
     ...(isEmpty
       ? { robots: { index: false, follow: false } }
       : { alternates: { canonical: `${SITE_URL}/${locale}/staple/type/${typeCode}` } }),
-    openGraph: { title, description },
+    openGraph: {
+      title,
+      description,
+      images: [{ url: `${SITE_URL}/logos/kbanchan-logo.png`, width: 1200, height: 630 }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: [`${SITE_URL}/logos/kbanchan-logo.png`],
+    },
   };
 }
 

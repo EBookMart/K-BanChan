@@ -63,7 +63,14 @@ export async function generateMetadata({ params: { locale, groupCode } }: Props)
     openGraph: {
       title,
       description: description || title,
-    }
+      images: [{ url: `${SITE_URL}/logos/kbanchan-logo.png`, width: 1200, height: 630 }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description: description || title,
+      images: [`${SITE_URL}/logos/kbanchan-logo.png`],
+    },
   };
 }
 

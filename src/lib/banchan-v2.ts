@@ -176,13 +176,14 @@ export function getStapleFoodTypes(groupCode?: string): FoodType[] {
   return types;
 }
 
-export function getSectionInfo(sectionId: string, locale: Locale): { name: string; description: string } {
+export function getSectionInfo(sectionId: string, locale: Locale): { name: string; description: string; metaDescription: string } {
   const s = sections.find(x => x.id === sectionId);
-  if (!s) return { name: sectionId, description: '' };
+  if (!s) return { name: sectionId, description: '', metaDescription: '' };
   const tr = s.translations?.[locale] || s.translations?.ko || s.translations?.en;
   return {
     name: tr?.name || s.translations?.ko?.name || sectionId,
     description: tr?.description || s.translations?.ko?.description || '',
+    metaDescription: tr?.meta_description || s.translations?.ko?.meta_description || '',
   };
 }
 

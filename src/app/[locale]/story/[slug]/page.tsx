@@ -48,6 +48,13 @@ export async function generateMetadata({ params: { locale, slug } }: Props) {
       title,
       description: story.description,
       url: `${SITE_URL}/${locale}/story/${slug}`,
+      images: [{ url: `${SITE_URL}/logos/kbanchan-logo.png`, width: 1200, height: 630 }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description: story.description,
+      images: [`${SITE_URL}/logos/kbanchan-logo.png`],
     },
   };
 }

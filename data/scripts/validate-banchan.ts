@@ -129,6 +129,35 @@ function validate() {
     }
   });
 
+  // _sections 메타 설명 155자 초과 검사
+  const sectionsRows = xlsx.utils.sheet_to_json(wb.Sheets['_sections'] || [], { defval: '' }) as any[];
+  for (const sRow of sectionsRows) {
+    const sId = String(sRow.id || '').trim();
+    const effectiveDesc = String(sRow.meta_description_ko || sRow.description_ko || '').trim();
+    if (effectiveDesc.length > 155) {
+      console.error(`[오류] _sections id=${sId}: 메타 설명이 155자를 초과합니다 (${effectiveDesc.length}자).`);
+      errors++;
+    }
+  }
+
+  // openGraph가 정의된 페이지에 images(og:image) 누락 여부 검사
+  const appLocaleDir = path.join(process.cwd(), 'src', 'app', '[locale]');
+  const checkOgDir = (dir: string) => {
+    for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
+      const full = path.join(dir, ent.name);
+      if (ent.isDirectory()) {
+        checkOgDir(full);
+      } else if (ent.name === 'page.tsx' || ent.name === 'layout.tsx') {
+        const src = fs.readFileSync(full, 'utf8');
+        if (src.includes('openGraph:') && !src.includes('images:')) {
+          console.error(`[오류] ${path.relative(process.cwd(), full)}: openGraph에 images(og:image)가 누락되었습니다.`);
+          errors++;
+        }
+      }
+    }
+  };
+  if (fs.existsSync(appLocaleDir)) checkOgDir(appLocaleDir);
+
   if (errors > 0) {
     process.exit(1);
   } else {

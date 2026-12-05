@@ -51,7 +51,7 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/philosophy" className="hover:text-emerald-400 transition-colors">
+                <Link href="/articles" className="hover:text-emerald-400 transition-colors">
                   {t("philosophy")}
                 </Link>
               </li>

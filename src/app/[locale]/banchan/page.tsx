@@ -25,9 +25,33 @@ export async function generateMetadata({ params: { locale } }: Props): Promise<M
       }
     };
   }
+  const title =
+    locale === "ko"
+      ? "반찬 아카이브: 한국 반찬 만드는 법과 유래 | K-BanChan"
+      : "Banchan Archive | K-BanChan";
+  const description =
+    locale === "ko"
+      ? "국·찌개부터 나물·김치·전까지, 조리법에 따라 분류한 한국 반찬을 모았습니다. 반찬마다 만드는 법, 실패하지 않는 요령, 문헌으로 확인한 유래를 소개합니다."
+      : "Explore authentic Korean side dishes (banchan) organized by cooking method, with recipes, practical tips, and documented culinary history.";
+  const ogImage = `${SITE_URL}/logos/kbanchan-logo.png`;
+
   return {
+    title,
+    description,
     alternates: {
       canonical: `${SITE_URL}/${locale}/banchan`,
+    },
+    openGraph: {
+      title,
+      description,
+      url: `${SITE_URL}/${locale}/banchan`,
+      images: [{ url: ogImage, width: 1200, height: 630 }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: [ogImage],
     },
   };
 }

@@ -30,29 +30,39 @@ const STAPLE_SECTION_KEY_BY_GROUP: Record<"R" | "J" | "M", string> = {
 function getStapleGroupMeta(groupCode: "R" | "J" | "M", typedLocale: Locale) {
   const groupInfo = getFoodGroupInfo(groupCode, typedLocale);
   const sectionInfo = getSectionInfo(STAPLE_SECTION_KEY_BY_GROUP[groupCode], typedLocale);
+  const description = groupInfo.description || sectionInfo.description || "";
   return {
     label: groupInfo.label,
-    description: groupInfo.description || sectionInfo.description || "",
+    description,
+    metaDescription: sectionInfo.metaDescription || description,
   };
 }
 
 export function buildStapleGroupMetadata(locale: string, groupCode: "R" | "J" | "M"): Metadata {
   const typedLocale = locale as Locale;
-  const { label, description } = getStapleGroupMeta(groupCode, typedLocale);
+  const { label, metaDescription } = getStapleGroupMeta(groupCode, typedLocale);
   const groupSlug = STAPLE_CODE_TO_SLUG[groupCode];
   const title = `${label} | K-BanChan`;
   const items = getStaplesByFoodGroup(groupCode, typedLocale);
   const isEmpty = items.length === 0;
+  const ogImage = `${SITE_URL}/logos/kbanchan-logo.png`;
 
   return {
     title,
-    description: description || title,
+    description: metaDescription || title,
     ...(isEmpty
       ? { robots: { index: false, follow: false } }
       : { alternates: { canonical: `${SITE_URL}/${locale}/staple/${groupSlug}` } }),
     openGraph: {
       title,
-      description: description || title,
+      description: metaDescription || title,
+      images: [{ url: ogImage, width: 1200, height: 630 }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description: metaDescription || title,
+      images: [ogImage],
     },
   };
 }
