@@ -102,6 +102,9 @@ export default async function DishDetailView({ dish, locale }: DishDetailViewPro
             spicyLabel={t("detail.spicy")}
             spicyString={spicyString}
             locale={locale}
+            imageCredit={dish.image_credit}
+            imageLicense={dish.image_license}
+            imageSourceUrl={dish.image_source_url}
           />
 
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 mb-16">

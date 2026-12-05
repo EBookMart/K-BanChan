@@ -74,6 +74,7 @@ export interface Banchan {
   image_source?: string;
   image_credit?: string;
   image_license?: string;
+  image_source_url?: string;
   rank?: number;
   refs?: string[];
   is_published?: boolean;

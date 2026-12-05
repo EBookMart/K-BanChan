@@ -18,6 +18,9 @@ interface Props {
   veganNoteLabel?: string;
   objectPositionMobile?: string;
   objectPositionDesktop?: string;
+  imageCredit?: string;
+  imageLicense?: string;
+  imageSourceUrl?: string;
 }
 
 export default function BanchanDetailHero({
@@ -33,9 +36,13 @@ export default function BanchanDetailHero({
   veganNote,
   veganNoteLabel,
   objectPositionMobile,
-  objectPositionDesktop
+  objectPositionDesktop,
+  imageCredit,
+  imageLicense,
+  imageSourceUrl
 }: Props) {
   const hasImage = Boolean(imageUrl && imageUrl.trim() !== "");
+  const creditLabel = imageCredit?.trim() || imageLicense?.trim() || "";
 
   return (
     <div className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 items-center mb-12">
@@ -48,6 +55,22 @@ export default function BanchanDetailHero({
             objectPositionMobile={objectPositionMobile}
             objectPositionDesktop={objectPositionDesktop}
           />
+          {creditLabel && (
+            <p className="mt-2 text-xs text-slate-400 text-right">
+              {imageSourceUrl ? (
+                <a
+                  href={imageSourceUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline decoration-slate-600 hover:text-slate-200 transition-colors"
+                >
+                  {creditLabel}
+                </a>
+              ) : (
+                <span>{creditLabel}</span>
+              )}
+            </p>
+          )}
         </div>
       )}
 

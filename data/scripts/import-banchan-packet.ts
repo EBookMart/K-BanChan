@@ -37,6 +37,7 @@ const META_FIELDS = new Set([
   'image_source',
   'image_credit',
   'image_license',
+  'image_source_url',
   'rank',
   'featured',
   'refs',
