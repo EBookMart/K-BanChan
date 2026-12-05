@@ -24,6 +24,7 @@ import BanchanDetailHero from "@/components/banchan/BanchanDetailHero";
 import SimpleMarkdown from "@/components/SimpleMarkdown";
 import LinkedInlineText from "@/components/LinkedInlineText";
 import { getStoryBySlug } from "@/lib/stories";
+import { getCollectionsForDish } from "@/lib/collections";
 import backRefsData from "../../../data/generated/back_references.json";
 
 interface DishDetailViewProps {
@@ -79,6 +80,7 @@ export default async function DishDetailView({ dish, locale }: DishDetailViewPro
   const relatedStory = dish.related_story
     ? getStoryBySlug(dish.related_story, typedLocale)
     : null;
+  const relatedCollections = getCollectionsForDish(dish.slug, typedLocale);
 
   const sectionBreadName = isStaple ? "Staple" : "Banchan";
   const groupBreadItem = `${SITE_URL}/${locale}${groupHref}`;
@@ -288,6 +290,24 @@ export default async function DishDetailView({ dish, locale }: DishDetailViewPro
                   </Link>
                 </div>
               )}
+
+              {relatedCollections.map((col) => (
+                <Link
+                  key={col.slug}
+                  href={`/hot/${col.slug}`}
+                  className="group flex items-center justify-between border border-amber-500/30 bg-amber-950/20 hover:border-amber-400/50 rounded-2xl p-5 shadow-lg transition-colors"
+                >
+                  <div>
+                    <div className="text-xs font-bold text-amber-300 uppercase tracking-wider mb-1">
+                      에디터 큐레이션
+                    </div>
+                    <div className="text-base font-bold text-white group-hover:text-amber-300 transition-colors">
+                      {col.slug === "dongji" ? "동지 상차림 모아 보기" : col.title}
+                    </div>
+                  </div>
+                  <span className="text-sm font-bold text-amber-400 group-hover:translate-x-1 transition-transform">→</span>
+                </Link>
+              ))}
 
               {(backRefsData as Record<string, { title: string; url: string; type: string }[]>)[dish.slug] &&
                 (backRefsData as Record<string, { title: string; url: string; type: string }[]>)[dish.slug].filter(r => r.url.startsWith(`/${locale}/`)).length > 0 && (

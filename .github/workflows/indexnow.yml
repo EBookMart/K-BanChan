@@ -1,0 +1,24 @@
+name: IndexNow Submit on Main Push
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Wait for Vercel deployment
+        run: sleep 90
+
+      - name: Submit today's published/updated URLs to IndexNow
+        run: npx ts-node data/scripts/indexnow-submit.ts
