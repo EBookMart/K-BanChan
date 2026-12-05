@@ -37,7 +37,10 @@ export async function generateMetadata({ params: { locale, slug } }: Props) {
   if (!staple) return {};
 
   const name = staple.name;
-  const title = `${name} | K-BanChan Recipe`;
+  const title =
+    locale === "ko"
+      ? `${name} 만드는 법과 유래 | K-BanChan`
+      : `${name} | K-BanChan Recipe`;
   const mainIng = staple.ingredients && staple.ingredients.length > 0 ? staple.ingredients[0] : "Various ingredients";
   const description =
     getBanchanMetaDescription(staple) ||
