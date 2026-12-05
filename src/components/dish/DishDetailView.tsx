@@ -109,7 +109,15 @@ export default async function DishDetailView({ dish, locale }: DishDetailViewPro
             displayName={displayName}
             subName={dish.alt_names && dish.alt_names.length > 0 ? dish.alt_names.join(", ") : undefined}
             categoryLabel={categoryLabel}
-            vegan={dish.is_vegan || dish.is_vegetarian || false}
+            vegan={dish.is_vegan || false}
+            veganLabel={t("detail.vegan")}
+            vegetarian={dish.is_vegetarian || false}
+            vegetarianLabel={t("detail.vegetarian")}
+            glutenFree={dish.is_gluten_free || false}
+            glutenFreeLabel={t("detail.gluten_free")}
+            halalPossible={dish.is_halal_possible || false}
+            halalLabel={t("detail.halal_possible")}
+            halalTooltip={t("detail.halal_tooltip")}
             spicyLevel={dish.spicy_level || 0}
             spicyLabel={t("detail.spicy")}
             spicyString={spicyString}

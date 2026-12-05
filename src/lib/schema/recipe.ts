@@ -29,9 +29,9 @@ export function getRecipeSchema({ banchan, locale }: RecipeSchemaParams): Recipe
   // 2. Nutrition and Diet
   let suitableForDiet: RestrictedDiet[] | undefined = undefined;
   const diets: RestrictedDiet[] = [];
-  if (banchan.is_halal_possible) diets.push("HalalDiet");
-  if (banchan.is_gluten_free) diets.push("GlutenFreeDiet");
+  if (banchan.is_vegetarian) diets.push("VegetarianDiet");
   if (banchan.is_vegan) diets.push("VeganDiet");
+  if (banchan.is_gluten_free) diets.push("GlutenFreeDiet");
   if (diets.length > 0) {
     suitableForDiet = diets;
   }
