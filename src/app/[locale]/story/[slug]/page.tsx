@@ -1,0 +1,195 @@
+import React from "react";
+import { notFound } from "next/navigation";
+import { getTranslations, setRequestLocale } from "next-intl/server";
+import { routing } from "@/i18n/routing";
+import { SITE_URL } from "@/lib/site";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
+import SimpleMarkdown from "@/components/SimpleMarkdown";
+import BanchanCard from "@/components/BanchanCard";
+import ReferencesBlock from "@/components/basic-cooking/ReferencesBlock";
+import { getPublishedStories, getStoryBySlug, getLinkedStoryBody } from "@/lib/stories";
+import { getDishBySlug, getFoodGroupLabel, getFoodTypeLabel, type LocalizedBanchan } from "@/lib/banchan-v2";
+import type { Locale } from "@/types/banchan-v2";
+import { BookOpen, Clock, ArrowLeft } from "lucide-react";
+import { Link } from "@/i18n/routing";
+
+type Props = {
+  params: { locale: string; slug: string };
+};
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  const paths: { locale: string; slug: string }[] = [];
+  routing.locales.forEach((locale) => {
+    const published = getPublishedStories(locale as Locale);
+    published.forEach((s) => {
+      paths.push({ locale, slug: s.slug });
+    });
+  });
+  return paths;
+}
+
+export async function generateMetadata({ params: { locale, slug } }: Props) {
+  const story = getStoryBySlug(slug, locale as Locale);
+  if (!story) return {};
+
+  const title = `${story.title} | K-BanChan`;
+  return {
+    title,
+    description: story.description,
+    alternates: {
+      canonical: `${SITE_URL}/${locale}/story/${slug}`,
+    },
+    openGraph: {
+      title,
+      description: story.description,
+      url: `${SITE_URL}/${locale}/story/${slug}`,
+    },
+  };
+}
+
+export default async function StoryDetailPage({ params: { locale, slug } }: Props) {
+  setRequestLocale(locale);
+  const typedLocale = locale as Locale;
+  const story = getStoryBySlug(slug, typedLocale);
+  if (!story) {
+    notFound();
+  }
+
+  const t = await getTranslations({ locale, namespace: "story" });
+  const tNav = await getTranslations({ locale, namespace: "nav" });
+  const isRtl = locale === "ar";
+  const linkedBody = getLinkedStoryBody(slug, typedLocale);
+
+  const relatedDishes: LocalizedBanchan[] = story.related_dishes
+    .map((dishSlug) => getDishBySlug(dishSlug, typedLocale))
+    .filter((d): d is LocalizedBanchan => Boolean(d));
+
+  const storyUrl = `${SITE_URL}/${locale}/story/${slug}`;
+
+  const schema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/${locale}` },
+          { "@type": "ListItem", position: 2, name: tNav("story"), item: `${SITE_URL}/${locale}/story` },
+          { "@type": "ListItem", position: 3, name: story.title, item: storyUrl },
+        ],
+      },
+      {
+        "@type": "Article",
+        "@id": `${storyUrl}#article`,
+        headline: story.title,
+        description: story.description,
+        inLanguage: locale,
+        author: {
+          "@type": "Organization",
+          name: story.author || "K-BanChan 편집부",
+        },
+        publisher: {
+          "@id": `${SITE_URL}/#organization`,
+        },
+        isPartOf: {
+          "@id": `${SITE_URL}/#website`,
+        },
+        mainEntityOfPage: storyUrl,
+        datePublished: story.published_date || "2026-12-05",
+        ...(story.modified_date ? { dateModified: story.modified_date } : {}),
+        ...(story.refs.length > 0
+          ? { citation: story.refs.map((code) => `${storyUrl}#ref-${code}`) }
+          : {}),
+        ...(relatedDishes.length > 0
+          ? {
+              about: relatedDishes.map((d) => ({
+                "@id": `${SITE_URL}/${locale}/${d.course === "staple" ? "staple" : "banchan"}/${d.slug}#recipe`,
+              })),
+            }
+          : {}),
+      },
+    ],
+  };
+
+  return (
+    <>
+      <Header />
+      <main
+        className="flex-grow pt-8 pb-20 bg-slate-950 text-slate-100 min-h-screen relative overflow-hidden"
+        dir={isRtl ? "rtl" : "ltr"}
+      >
+        <div className="absolute top-20 left-1/4 w-96 h-96 bg-indigo-500/5 rounded-full blur-[120px] pointer-events-none" />
+        <div className="absolute bottom-20 right-1/4 w-72 h-72 bg-violet-500/5 rounded-full blur-[100px] pointer-events-none" />
+
+        <div className="container mx-auto px-4 max-w-3xl relative z-10">
+          <div className="mb-8">
+            <Link
+              href="/story"
+              className="inline-flex items-center gap-2 text-slate-400 hover:text-indigo-400 transition-colors text-sm font-medium group"
+            >
+              <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
+              {t("back_to_list")}
+            </Link>
+          </div>
+
+          <header className="mb-10 border-b border-slate-800 pb-8">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-xs font-bold uppercase tracking-wider mb-5">
+              <BookOpen className="w-3.5 h-3.5" />
+              {t("title")}
+            </div>
+            <h1 className="text-2xl md:text-4xl font-black text-white leading-snug mb-4 tracking-tight">
+              {story.title}
+            </h1>
+            {story.description && (
+              <p className="text-base md:text-lg text-slate-400 font-medium mb-6 leading-relaxed">
+                {story.description}
+              </p>
+            )}
+            <div className="flex items-center gap-3 text-slate-500 text-sm">
+              <span className="font-semibold text-slate-400">{story.author}</span>
+              <span>·</span>
+              <span className="inline-flex items-center gap-1.5">
+                <Clock className="w-3.5 h-3.5" />
+                {story.published_date || "2026-12-05"}
+              </span>
+            </div>
+          </header>
+
+          <article className="mb-14">
+            <SimpleMarkdown text={linkedBody} />
+          </article>
+
+          {story.refs.length > 0 && (
+            <div className="mb-14">
+              <ReferencesBlock locale={locale} refIds={story.refs} />
+            </div>
+          )}
+
+          {relatedDishes.length > 0 && (
+            <section className="border-t border-slate-800 pt-10">
+              <h2 className="text-xl font-black text-white mb-6">관련 요리 레시피</h2>
+              <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+                {relatedDishes.map((dish) => (
+                  <BanchanCard
+                    key={dish.slug}
+                    banchan={dish}
+                    locale={locale}
+                    categoryLabel={`${getFoodGroupLabel(dish.food_type.substring(0, 1), typedLocale)} › ${getFoodTypeLabel(dish.food_type, typedLocale)}`}
+                  />
+                ))}
+              </div>
+            </section>
+          )}
+        </div>
+
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+        />
+      </main>
+      <Footer />
+    </>
+  );
+}

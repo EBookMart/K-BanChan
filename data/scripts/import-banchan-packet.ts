@@ -197,9 +197,19 @@ async function main() {
   const args = process.argv.slice(2).filter((a) => a !== '--');
   const rawPath = args[0];
   if (!rawPath) {
-    console.error('사용법: npm run content:import -- <패킷.xlsx 경로>');
+    console.error('사용법: npm run content:import -- <패킷.xlsx 또는 story_*.md 경로>');
     console.error('예시:   npm run content:import -- data/templates/banchan_packet_template.xlsx');
     process.exit(1);
+  }
+
+  if (rawPath.toLowerCase().endsWith('.md')) {
+    const tsNodeBin =
+      process.platform === 'win32' ? '.\\node_modules\\.bin\\ts-node.cmd' : './node_modules/.bin/ts-node';
+    execSync(`${tsNodeBin} data/scripts/import-story-packet.ts "${rawPath}"`, {
+      cwd: process.cwd(),
+      stdio: 'inherit',
+    });
+    return;
   }
 
   const packetPath = path.resolve(process.cwd(), rawPath);

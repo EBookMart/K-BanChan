@@ -114,6 +114,11 @@ export function getStapleBySlug(slug: string, locale: Locale, includeDrafts: boo
   return item ? localizeBanchan(item, locale) : undefined;
 }
 
+export function getDishBySlug(slug: string, locale: Locale, includeDrafts: boolean = false): LocalizedBanchan | undefined {
+  const item = banchans.find(b => b.slug === slug && isAvailableInLocale(b, locale, includeDrafts));
+  return item ? localizeBanchan(item, locale) : undefined;
+}
+
 export function getStaplesByFoodType(typeCode: string, locale: Locale, includeDrafts: boolean = false): LocalizedBanchan[] {
   return banchans
     .filter(b => isStapleCourse(b) && b.food_type === typeCode && isAvailableInLocale(b, locale, includeDrafts))

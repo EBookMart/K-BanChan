@@ -558,6 +558,12 @@
       "url": "/fr/cooking-methods/stocks/manneung-yuksu",
       "type": "cooking_method",
       "section": "stocks"
+    },
+    {
+      "id": "story-16",
+      "title": "된장찌개 100년: 기름진 조치에서 해물 된장찌개까지",
+      "url": "/ko/story/doenjang-jjigae-100-years",
+      "type": "article"
     }
   ],
   "walnut": [
@@ -2764,6 +2770,12 @@
       "url": "/fr/cooking-methods/sauces/yakgochujang",
       "type": "cooking_method",
       "section": "sauces"
+    },
+    {
+      "id": "story-16",
+      "title": "된장찌개 100년: 기름진 조치에서 해물 된장찌개까지",
+      "url": "/ko/story/doenjang-jjigae-100-years",
+      "type": "article"
     }
   ],
   "quail-egg": [
@@ -2992,6 +3004,12 @@
       "url": "/fr/cooking-methods/sauces/yakgochujang",
       "type": "cooking_method",
       "section": "sauces"
+    },
+    {
+      "id": "story-16",
+      "title": "된장찌개 100년: 기름진 조치에서 해물 된장찌개까지",
+      "url": "/ko/story/doenjang-jjigae-100-years",
+      "type": "article"
     }
   ],
   "sugar": [
@@ -3859,6 +3877,12 @@
       "url": "/fr/cooking-methods/sauces/gukganjang-namul-yangnyeom",
       "type": "cooking_method",
       "section": "sauces"
+    },
+    {
+      "id": "story-16",
+      "title": "된장찌개 100년: 기름진 조치에서 해물 된장찌개까지",
+      "url": "/ko/story/doenjang-jjigae-100-years",
+      "type": "article"
     }
   ],
   "spinach": [
@@ -6397,6 +6421,12 @@
       "url": "/fr/cooking-methods/stocks/manneung-yuksu",
       "type": "cooking_method",
       "section": "stocks"
+    },
+    {
+      "id": "story-16",
+      "title": "된장찌개 100년: 기름진 조치에서 해물 된장찌개까지",
+      "url": "/ko/story/doenjang-jjigae-100-years",
+      "type": "article"
     }
   ],
   "napa-cabbage": [
@@ -7149,6 +7179,12 @@
       "url": "/fr/cooking-methods/stocks/manneung-yuksu",
       "type": "cooking_method",
       "section": "stocks"
+    },
+    {
+      "id": "story-16",
+      "title": "된장찌개 100년: 기름진 조치에서 해물 된장찌개까지",
+      "url": "/ko/story/doenjang-jjigae-100-years",
+      "type": "article"
     }
   ],
   "doenjang": [
@@ -7445,6 +7481,12 @@
       "url": "/fr/cooking-methods/cutting/songsong-sseolgi",
       "type": "cooking_method",
       "section": "cutting"
+    },
+    {
+      "id": "story-16",
+      "title": "된장찌개 100년: 기름진 조치에서 해물 된장찌개까지",
+      "url": "/ko/story/doenjang-jjigae-100-years",
+      "type": "article"
     }
   ],
   "lettuce": [
@@ -7744,6 +7786,12 @@
       "url": "/ko/cooking-methods/stocks/hwangtae-yuksu",
       "type": "cooking_method",
       "section": "stocks"
+    },
+    {
+      "id": "story-16",
+      "title": "된장찌개 100년: 기름진 조치에서 해물 된장찌개까지",
+      "url": "/ko/story/doenjang-jjigae-100-years",
+      "type": "article"
     }
   ],
   "matsutake-mushroom": [
@@ -7753,6 +7801,12 @@
       "url": "/ko/banchan/sanjeok",
       "type": "dish",
       "dishCategory": "banchan"
+    },
+    {
+      "id": "story-16",
+      "title": "된장찌개 100년: 기름진 조치에서 해물 된장찌개까지",
+      "url": "/ko/story/doenjang-jjigae-100-years",
+      "type": "article"
     }
   ],
   "pine-nut": [
@@ -8125,6 +8179,12 @@
       "url": "/fr/cooking-methods/cutting/jeomyeo-sseolgi",
       "type": "cooking_method",
       "section": "cutting"
+    },
+    {
+      "id": "story-16",
+      "title": "된장찌개 100년: 기름진 조치에서 해물 된장찌개까지",
+      "url": "/ko/story/doenjang-jjigae-100-years",
+      "type": "article"
     }
   ],
   "dashima": [
@@ -8455,6 +8515,12 @@
       "url": "/ko/cooking-methods/stocks/jogae-yuksu",
       "type": "cooking_method",
       "section": "stocks"
+    },
+    {
+      "id": "story-16",
+      "title": "된장찌개 100년: 기름진 조치에서 해물 된장찌개까지",
+      "url": "/ko/story/doenjang-jjigae-100-years",
+      "type": "article"
     }
   ],
   "egg-yolk-jidan": [

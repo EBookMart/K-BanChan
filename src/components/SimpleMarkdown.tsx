@@ -139,13 +139,19 @@ export default function SimpleMarkdown({ text }: Props) {
           );
         }
         
-        // • 리스트 기호 처리
-        if (trimmed.startsWith('•')) {
+        // --- 구분선 처리
+        if (/^-{3,}$/.test(trimmed)) {
+          return <hr key={i} className="my-8 border-slate-800" />;
+        }
+
+        // • 또는 - 리스트 기호 처리
+        if (trimmed.startsWith('•') || trimmed.startsWith('- ')) {
+          const itemText = trimmed.startsWith('•') ? trimmed.slice(1).trim() : trimmed.slice(2).trim();
           return (
             <div key={i} className="flex pl-4 mt-1">
               <span className="mr-2 text-slate-500">•</span>
               <p className="leading-relaxed text-slate-400 text-sm">
-                {renderInline(trimmed.slice(1).trim())}
+                {renderInline(itemText)}
               </p>
             </div>
           );

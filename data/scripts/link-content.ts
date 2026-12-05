@@ -453,6 +453,34 @@ if (basicCookingData) {
   console.log(`Saved: basic-cooking_linked.json (published dish terms KO=${publishedDishDict.ko.length})`);
 }
 
+// 4. Process Stories
+const storiesFile = path.join(GENERATED_DIR, 'stories.json');
+if (fs.existsSync(storiesFile)) {
+  const rawStories = JSON.parse(fs.readFileSync(storiesFile, 'utf8'));
+  const linkedStories: Record<string, Record<string, string>> = {};
+  for (const story of rawStories) {
+    if (story.status !== 'published') continue;
+    linkedStories[story.slug] = {};
+    for (const lang of Object.keys(story.translations || {})) {
+      const tr = story.translations[lang];
+      if (!tr || !tr.body) continue;
+      linkedStories[story.slug][lang] = applyLinks(
+        tr.body,
+        lang,
+        {
+          id: story.id,
+          title: tr.title || '',
+          url: buildLocaleUrl(lang, `/story/${story.slug}`),
+          type: 'article',
+        },
+        dict[lang] || [],
+        { maxLinks: 12 }
+      );
+    }
+  }
+  fs.writeFileSync(path.join(GENERATED_DIR, 'stories_linked.json'), JSON.stringify(linkedStories, null, 2));
+}
+
 fs.writeFileSync(path.join(GENERATED_DIR, 'back_references.json'), JSON.stringify(backRefs, null, 2));
 
 const duration = Date.now() - startTime;

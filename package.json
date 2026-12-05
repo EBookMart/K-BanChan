@@ -9,7 +9,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "data:build": "ts-node data/scripts/xlsx-to-json.ts && ts-node data/scripts/build-ingredients.ts && ts-node data/scripts/build-basic-cooking.ts && ts-node data/scripts/link-content.ts",
+    "data:build": "ts-node data/scripts/xlsx-to-json.ts && ts-node data/scripts/build-ingredients.ts && ts-node data/scripts/build-basic-cooking.ts && ts-node data/scripts/build-stories.ts && ts-node data/scripts/link-content.ts",
     "data:validate": "ts-node data/scripts/validate-banchan.ts && ts-node data/scripts/validate-ingredients.ts && ts-node data/scripts/validate-basic-cooking.ts",
     "data:check": "npm run data:build && npm run data:validate",
     "data:report": "ts-node data/scripts/report.ts",
