@@ -37,9 +37,10 @@ export async function generateMetadata({ params: { locale, slug } }: Props) {
   if (!banchan) return {};
 
   const name = banchan.name;
-  const rankText = locale === "ko" ? `${banchan.rank || 0}위` : `Rank #${banchan.rank || 0}`;
-
-  const title = `${name} (${rankText}) | K-BanChan Recipe`;
+  const title =
+    locale === "ko"
+      ? `${name} 만드는 법과 유래 | K-BanChan`
+      : `${name} | K-BanChan Recipe`;
   const mainIng = banchan.ingredients && banchan.ingredients.length > 0 ? banchan.ingredients[0] : "Various ingredients";
   const description =
     getBanchanMetaDescription(banchan) ||
