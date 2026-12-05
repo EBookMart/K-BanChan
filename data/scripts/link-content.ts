@@ -72,6 +72,8 @@ banchanData.forEach((b: any) => {
       }
       if (b.translations[lang].alt_names) {
         b.translations[lang].alt_names.forEach((alt: string) => {
+          // 한국어 본문에서 로마자/영어 별명(예: Gim-bugak, Patjuk)이 일반 영문자·경로에 오탐되지 않도록 제외
+          if (lang === 'ko' && !/[가-힣]/.test(alt)) return;
           if (alt.length >= 2) {
             dict[lang].push({
               term: alt,
@@ -179,7 +181,8 @@ function applyLinks(
   let linkedTermsCount = 0;
 
   const parts: { text: string; linkable: boolean }[] = [];
-  const skipRegex = /\[.*?\]\(.*?\)|`.*?`|^#+ .*$/gm;
+  // 마크다운 링크 [...](...), 코드 블록/인라인 코드, http(s) URL, /로 시작하는 경로, 마크다운 제목은 자동 링크 제외
+  const skipRegex = /```[\s\S]*?```|`[^`\n]*`|\[[^\]\n]*\]\([^)\n]*\)|https?:\/\/[^\s)>\]"']+|(?<=^|[\s(\["'=:>])\/[a-zA-Z0-9_-][a-zA-Z0-9._~:/?#[\]@!$&'()*+,;=-]*|^#+ .*$/gm;
   let lastIdx = 0;
   let match: RegExpExecArray | null;
   while ((match = skipRegex.exec(text)) !== null) {
@@ -327,6 +330,7 @@ if (basicCookingData) {
       });
       if (Array.isArray(tr.alt_names)) {
         tr.alt_names.forEach((alt: string) => {
+          if (lang === 'ko' && !/[가-힣]/.test(alt)) return;
           if (alt && alt.length >= 2) {
             publishedDishDict[lang].push({
               term: alt,
