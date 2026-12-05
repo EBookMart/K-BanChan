@@ -156,6 +156,14 @@ function getSeasonKey(mmdd: string): "spring" | "summer" | "autumn" | "winter" {
   return "winter";
 }
 
+// 계절 큐레이션 공개 여부 및 요리 1개 이상 포함 여부 (현재 여름 10선만 공개·요리 10개 포함)
+const SEASONAL_CURATION_READY: Record<"spring" | "summer" | "autumn" | "winter", boolean> = {
+  spring: false,
+  summer: true,
+  autumn: false,
+  winter: false,
+};
+
 export default function SeasonalThemeBanner({ locale }: SeasonalThemeBannerProps) {
   const pathname = usePathname();
   const router = useRouter();
@@ -181,10 +189,11 @@ export default function SeasonalThemeBanner({ locale }: SeasonalThemeBannerProps
     const mmdd = getKoreaMonthDay();
     const allowDev = process.env.NODE_ENV === "development";
 
-    // 우선순위 1: 특별 큐레이션 기간 (collections.json의 feature_from ~ feature_to)
+    // 우선순위 1: 특별 큐레이션 기간 (공개 상태이고 요리가 1개 이상이며 feature_from ~ feature_to에 해당)
     const activeCollection = allCollections.find((col) => {
       if (col.status !== "published") return false;
       if (!col.is_published && !allowDev) return false;
+      if (!col.items || col.items.length < 1) return false;
       const tr = col.translations?.[locale as keyof typeof col.translations];
       if (!tr?.title?.trim()) return false;
       return isMonthDayInRange(mmdd, col.feature_from || "", col.feature_to || "");
@@ -211,8 +220,12 @@ export default function SeasonalThemeBanner({ locale }: SeasonalThemeBannerProps
       };
     }
 
-    // 우선순위 2: 사계절 기간 (봄 03-01~05-31, 여름 06-01~08-31, 가을 09-01~11-30, 겨울 12-01~02-말일)
-    return seasonalConfig.themes[getSeasonKey(mmdd)];
+    // 우선순위 2: 사계절 기간 (공개 상태이고 요리가 1개 이상인 경우만 표시, 그 외에는 기본 배너 hot8)
+    const seasonKey = getSeasonKey(mmdd);
+    if (SEASONAL_CURATION_READY[seasonKey]) {
+      return seasonalConfig.themes[seasonKey];
+    }
+    return seasonalConfig.themes.hot8;
   }, [isSpecialPage, locale]);
 
   const t = theme.texts[locale] || theme.texts["en"] || Object.values(theme.texts)[0];

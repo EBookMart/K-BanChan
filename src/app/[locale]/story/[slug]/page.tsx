@@ -10,6 +10,7 @@ import BanchanCard from "@/components/BanchanCard";
 import ReferencesBlock from "@/components/basic-cooking/ReferencesBlock";
 import { getPublishedStories, getStoryBySlug, getLinkedStoryBody } from "@/lib/stories";
 import { getCollectionsForStory } from "@/lib/collections";
+import { stripDuplicateLeadingHeading, stripMarkdownLinks } from "@/lib/markdown-utils";
 import { getDishBySlug, getFoodGroupLabel, getFoodTypeLabel, type LocalizedBanchan } from "@/lib/banchan-v2";
 import type { Locale } from "@/types/banchan-v2";
 import { BookOpen, Clock, ArrowLeft } from "lucide-react";
@@ -62,7 +63,10 @@ export default async function StoryDetailPage({ params: { locale, slug } }: Prop
   const t = await getTranslations({ locale, namespace: "story" });
   const tNav = await getTranslations({ locale, namespace: "nav" });
   const isRtl = locale === "ar";
-  const linkedBody = getLinkedStoryBody(slug, typedLocale);
+  const linkedBody = stripDuplicateLeadingHeading(
+    getLinkedStoryBody(slug, typedLocale),
+    story.title
+  );
 
   const relatedDishes: LocalizedBanchan[] = story.related_dishes
     .map((dishSlug) => getDishBySlug(dishSlug, typedLocale))
@@ -84,8 +88,8 @@ export default async function StoryDetailPage({ params: { locale, slug } }: Prop
       {
         "@type": "Article",
         "@id": `${storyUrl}#article`,
-        headline: story.title,
-        description: story.description,
+        headline: stripMarkdownLinks(story.title),
+        description: stripMarkdownLinks(story.description),
         inLanguage: locale,
         author: {
           "@type": "Organization",

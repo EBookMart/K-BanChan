@@ -3,7 +3,7 @@
     "id": "collection-1",
     "slug": "dongji",
     "status": "published",
-    "is_published": false,
+    "is_published": true,
     "season": "winter",
     "months": "12",
     "feature_from": "12-01",

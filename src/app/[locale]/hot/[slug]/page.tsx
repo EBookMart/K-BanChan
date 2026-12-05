@@ -11,6 +11,7 @@ import {
   type LocalizedBanchan,
 } from "@/lib/banchan-v2";
 import { getAllCollections, getCollectionBySlug } from "@/lib/collections";
+import { stripDuplicateLeadingHeading, stripMarkdownLinks } from "@/lib/markdown-utils";
 import { getStoryBySlug } from "@/lib/stories";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import BanchanCard from "@/components/BanchanCard";
@@ -131,7 +132,7 @@ export default async function HotCurationDetailPage({ params: { locale, slug } }
       "@id": `${pageUrl}#collection`,
       url: pageUrl,
       name: collection.title,
-      description: collection.description,
+      description: stripMarkdownLinks(collection.description),
       inLanguage: locale,
       ...(collection.published_date ? { datePublished: collection.published_date } : {}),
       ...(collection.modified_date ? { dateModified: collection.modified_date } : {}),
@@ -161,14 +162,16 @@ export default async function HotCurationDetailPage({ params: { locale, slug } }
             "@type": "FAQPage",
             mainEntity: collection.faqs.map((faq) => ({
               "@type": "Question",
-              name: faq.question,
+              name: stripMarkdownLinks(faq.question),
               acceptedAnswer: {
                 "@type": "Answer",
-                text: faq.answer,
+                text: stripMarkdownLinks(faq.answer),
               },
             })),
           }
         : null;
+
+    const cleanBody = stripDuplicateLeadingHeading(collection.body, collection.title);
 
     const jsonLd = {
       "@context": "https://schema.org",
@@ -216,7 +219,7 @@ export default async function HotCurationDetailPage({ params: { locale, slug } }
             </header>
 
             <article className="mb-14">
-              <SimpleMarkdown text={collection.body} />
+              <SimpleMarkdown text={cleanBody} />
             </article>
 
             {/* 2. 요리 카드 */}
