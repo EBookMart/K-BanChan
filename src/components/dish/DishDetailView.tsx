@@ -196,7 +196,7 @@ export default async function DishDetailView({ dish, locale }: DishDetailViewPro
                     </div>
                     <h2 className="text-lg font-bold text-slate-200 group-hover:text-white transition-colors">{t("detail.cooking_summary")}</h2>
                   </div>
-                  <div className="text-slate-400 text-xs font-bold px-3 py-1.5 rounded-lg border border-slate-700 group-open:bg-emerald-600 group-open:text-white group-open:border-emerald-500 transition-colors">
+                  <div className="text-slate-400 text-xs font-bold px-3 py-1.5 rounded-lg border border-slate-700 group-open:bg-emerald-400 group-open:text-slate-950 group-open:border-emerald-400 transition-colors">
                     <span className="group-open:hidden">열기</span>
                     <span className="hidden group-open:inline">닫기</span>
                   </div>
@@ -230,7 +230,7 @@ export default async function DishDetailView({ dish, locale }: DishDetailViewPro
                     </div>
                     <h2 className="text-lg font-bold text-slate-200 group-hover:text-white transition-colors">응용 조리법</h2>
                   </div>
-                  <div className="text-slate-400 text-xs font-bold px-3 py-1.5 rounded-lg border border-slate-700 group-open:bg-blue-600 group-open:text-white group-open:border-blue-500 transition-colors">
+                  <div className="text-slate-400 text-xs font-bold px-3 py-1.5 rounded-lg border border-slate-700 group-open:bg-blue-400 group-open:text-slate-950 group-open:border-blue-400 transition-colors">
                     <span className="group-open:hidden">열기</span>
                     <span className="hidden group-open:inline">닫기</span>
                   </div>
@@ -256,7 +256,7 @@ export default async function DishDetailView({ dish, locale }: DishDetailViewPro
                     </div>
                     <h3 className="text-base font-bold text-slate-200 group-hover:text-white transition-colors">{t("detail.cultural_note")}</h3>
                   </div>
-                  <div className="text-slate-400 text-xs font-bold px-3 py-1.5 rounded-lg border border-slate-700 group-open:bg-indigo-600 group-open:text-white group-open:border-indigo-500 transition-colors">
+                  <div className="text-slate-400 text-xs font-bold px-3 py-1.5 rounded-lg border border-slate-700 group-open:bg-indigo-400 group-open:text-slate-950 group-open:border-indigo-400 transition-colors">
                     <span className="group-open:hidden">열기</span>
                     <span className="hidden group-open:inline">닫기</span>
                   </div>
@@ -321,7 +321,7 @@ export default async function DishDetailView({ dish, locale }: DishDetailViewPro
                         {isStaple ? "이 음식이 언급된 글" : "이 반찬이 언급된 글"}
                       </h3>
                     </div>
-                    <div className="text-slate-400 text-xs font-bold px-3 py-1.5 rounded-lg border border-slate-700 group-open:bg-pink-600 group-open:text-white group-open:border-pink-500 transition-colors">
+                    <div className="text-slate-400 text-xs font-bold px-3 py-1.5 rounded-lg border border-slate-700 group-open:bg-pink-400 group-open:text-slate-950 group-open:border-pink-400 transition-colors">
                       <span className="group-open:hidden">열기</span>
                       <span className="hidden group-open:inline">닫기</span>
                     </div>

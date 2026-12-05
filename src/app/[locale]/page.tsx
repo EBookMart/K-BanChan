@@ -61,9 +61,10 @@ export default function HomePage({ params: { locale } }: Props) {
                   {locale === "ja" && "テーマ別韓国料理キュレーション: [エディターセレクション] を今すぐ発見！"}
                   {locale === "zh" && "主题韩食推荐：立即探索 [编辑精选]！"}
                   {locale === "es" && "Comida coreana por temas: ¡Explore [Selección] ahora!"}
+                  {locale === "fr" && "Découvrez la cuisine coréenne par thème : explorez [Sélection de la rédaction] !"}
                   {locale === "ar" && "اكتشف الأطباق الكورية حسب الموضوع: استكشف [اختيار المحرر] الآن!"}
                   {locale === "ru" && "Корейская кухня по темам: откройте для себя [Выбор редакции]!"}
-                  {!["ko", "en", "ja", "zh", "es", "ar", "ru"].includes(locale) && "Discover Korean food by theme: Explore [Editor's Curation] now!"}
+                  {!["ko", "en", "ja", "zh", "es", "fr", "ar", "ru"].includes(locale) && "Discover Korean food by theme: Explore [Editor's Curation] now!"}
                 </p>
               </div>
             </div>

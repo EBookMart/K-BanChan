@@ -70,7 +70,11 @@
     "analytics": "Google Analytics",
     "analytics_desc": "We use Google Analytics to statistically analyze visitor behavior and improve the website. The data collected is anonymized and cannot identify specific individuals.",
     "third_party": "Services Tiers",
-    "third_party_desc": "Pour le bon fonctionnement du site, nous utilisons des services de partenaires d'infrastructure mondiaux de confiance, au cours desquels des données réseau peuvent être traitées :\n- Vercel (hébergement et hébergement serverless)\n- Cloudflare (réseau de diffusion de contenu et amélioration de la sécurité)\n- Google (analyse web et publicité)"
+    "third_party_desc": "Pour le bon fonctionnement du site, nous utilisons des services de partenaires d'infrastructure mondiaux de confiance, au cours desquels des données réseau peuvent être traitées :\n- Vercel (hébergement et hébergement serverless)\n- Cloudflare (réseau de diffusion de contenu et amélioration de la sécurité)\n- Google (analyse web et publicité)",
+    "user_rights": "Droits des utilisateurs",
+    "user_rights_desc": "Vous pouvez réinitialiser vos informations à tout moment en supprimant les cookies de votre navigateur. Pour bloquer la collecte et l'analyse de données, vous pouvez utiliser des extensions telles que le module complémentaire de navigateur pour la désactivation de Google Analytics.",
+    "officer": "Responsable de la protection des données",
+    "officer_desc": "Hangyeol Media désigne un responsable pour traiter les demandes et réclamations liées aux données personnelles.\n- E-mail : contact@k-banchan.net"
   },
   "contact_page": {
     "title": "Contact",
@@ -94,7 +98,10 @@
       "jorim": "Braisés",
       "muchim": "Assaisonnés",
       "namul": "Namuls",
-      "gita": "Autres"
+      "gita": "Autres",
+      "soup_stew": "Soupes · Ragoûts · Marmites",
+      "steamed_grilled": "Vapeur · Grillades · Galettes",
+      "kimchi_pickled": "Kimchi · Marinades · Jeotgal"
     },
     "detail": {
       "ingredients": "Ingrédients Principaux",
@@ -179,7 +186,10 @@
       "host": "Hôte",
       "location": "Emplacement",
       "why_visit": "Pourquoi Visiter",
-      "category": "Catégorie"
+      "category": "Catégorie",
+      "load_more_festivals": "Voir plus de festivals",
+      "load_more_tours": "Voir plus de circuits",
+      "load_more_academic": "Voir plus d'événements"
     }
   },
   "directions": {
@@ -205,7 +215,7 @@
     "title": "Philosophie de la cuisine coréenne",
     "subtitle": "Découvrez les caractéristiques de la cuisine coréenne à travers la philosophie d'Obangsaek",
     "index_title": "Philosophie & Origines Naturelles de la Cuisine Coréenne",
-    "index_subtitle": "",
+    "index_subtitle": "Explorez la culture, la philosophie, l'histoire et la science de la cuisine coréenne.",
     "read_more": "Lire la Suite",
     "direction": "Direction",
     "element": "Élément",

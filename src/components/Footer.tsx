@@ -2,10 +2,13 @@
 
 import Image from "next/image";
 import { Link } from "@/i18n/routing";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
+import { getMenuVisibility } from "@/lib/menu-visibility";
 
 export default function Footer() {
   const t = useTranslations("footer");
+  const currentLocale = useLocale();
+  const { showBanchan, showArticles } = getMenuVisibility(currentLocale);
 
   return (
     <footer className="w-full bg-slate-950 text-slate-400 border-t border-slate-900/80 pt-16 pb-12 transition-all duration-300">
@@ -45,16 +48,20 @@ export default function Footer() {
                   {t("home")}
                 </Link>
               </li>
-              <li>
-                <Link href="/banchan" className="hover:text-emerald-400 transition-colors">
-                  {t("banchan")}
-                </Link>
-              </li>
-              <li>
-                <Link href="/articles" className="hover:text-emerald-400 transition-colors">
-                  {t("philosophy")}
-                </Link>
-              </li>
+              {showBanchan && (
+                <li>
+                  <Link href="/banchan" className="hover:text-emerald-400 transition-colors">
+                    {t("banchan")}
+                  </Link>
+                </li>
+              )}
+              {showArticles && (
+                <li>
+                  <Link href="/articles" className="hover:text-emerald-400 transition-colors">
+                    {t("philosophy")}
+                  </Link>
+                </li>
+              )}
               <li>
                 <Link href="/contact" className="hover:text-emerald-400 transition-colors">
                   {t("contact")}
