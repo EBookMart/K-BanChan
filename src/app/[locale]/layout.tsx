@@ -44,7 +44,7 @@ export async function generateMetadata({ params: { locale } }: { params: { local
     ja: "Hangyeol Mediaが運営するグローバル韓国料理おかず分類標準プラットフォームK-BanChanです。最高水準の韓国料理を紹介します。",
     zh: "K-BanChan 是韩结媒体（Hangyeol Media）运营的全球韩食伴餐分类标准平台。发现最好的韩食。",
     es: "K-BanChan es una plataforma estándar global de clasificación de platos de acompañamiento coreanos operada por Hangyeol Media.",
-    fr: "K-BanChan est la plateforme mondiale standardisée de classification des plats d'accompagnement coréens (banchans) gérée par Hangyeol Media. Découvrez le meilleur de la cuisine coréenne.",
+    fr: "K-BanChan est la plateforme mondiale de référence pour la classification des banchans coréens, gérée par Hangyeol Media.",
     ar: "K-BanChan هي منصة عالمية لتصنيف الأطباق الجانبية الكورية تشغلها Hangyeol Media.",
     ru: "K-BanChan — это глобальная платформа стандартизации корейских закусок, управляемая Hangyeol Media.",
   };

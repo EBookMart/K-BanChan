@@ -51,7 +51,7 @@ export const summerKoreanFoods10I18n: LocalizedPageContent = {
     },
     fr: {
       title: '10 plats coréens pour l’été',
-      excerpt: 'En été, la cuisine coréenne prend soin du corps de deux façons: restaurer l’énergie avec des plats chauds ou rafraîchir l’organisme avec des saveurs froides.',
+      excerpt: 'Découvrez 10 plats coréens d\'été pour supporter la chaleur : bouillons froids, plats toniques et desserts traditionnels.',
       body: {
         intro: 'La cuisine coréenne d’été ne se limite pas aux plats froids. Elle comprend aussi la sagesse du iyeolchiyeol, qui consiste à reprendre des forces avec des plats chauds comme le samgyetang, tout en proposant des mets rafraîchissants comme le naengmyeon ou le kongguksu.',
         sections: [
@@ -159,7 +159,7 @@ export const summerKoreanFoods10I18n: LocalizedPageContent = {
     },
     es: {
       title: '10 Platillos Coreanos para el Verano',
-      excerpt: 'La comida de verano en Corea cuida el equilibrio del cuerpo de dos formas: restaurando la energía con platos calientes o refrescando el organismo con sabores fríos.',
+      excerpt: 'Descubre 10 platos coreanos de verano para equilibrar el calor: sopas frías, caldos nutritivos y postres tradicionales.',
       body: {
         intro: 'La gastronomía coreana de verano no se limita a platos fríos. Combina la sabiduría del "iyeolchiyeol" (combatir el calor con calor), restaurando las fuerzas con platos calientes como el samgyetang, junto con la lógica refrescante de platos como el naengmyeon y el kongguksu.',
         sections: [
