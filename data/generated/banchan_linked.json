@@ -44,8 +44,8 @@
         ],
         "description": "명란이나 치즈를 넣은 변형 레시피가 인기임. 단백질 보충을 위한 대표 반찬.",
         "ingredients": [
-          "[계란](/ko/ingredients/main/egg) 4알, [대파](/ko/ingredients/seasoning/green-onion) 1/4대",
-          "[소금](/ko/ingredients/seasoning/salt) 1/2t, 맛술 1T"
+          "계란 4알, 대파 1/4대",
+          "소금 1/2t, 맛술 1T"
         ],
         "instructions": [
           {
@@ -116,8 +116,8 @@
         "name": "멸치볶음",
         "description": "칼슘의 왕. 견과류를 넣어 염도를 낮추는 건강식 레시피가 유행.",
         "ingredients": [
-          "잔[멸치](/ko/ingredients/main/anchovy) 100g, 아몬드/[호두](/ko/ingredients/garnish/walnut)",
-          "[간장](/ko/ingredients/seasoning/ganjang) 1T, 올리고당 2T, [통깨](/ko/ingredients/garnish/whole-sesame)"
+          "잔멸치 100g, 아몬드/호두",
+          "간장 1T, 올리고당 2T, 통깨"
         ],
         "instructions": [
           {
@@ -188,8 +188,8 @@
         "name": "두부조림",
         "description": "사찰 음식 유래 고단백 반찬. 들기름을 섞어 풍미를 올리는 것이 팁.",
         "ingredients": [
-          "[두부](/ko/ingredients/seasoning/tofu) 1모, 양파 1/4개",
-          "[간장](/ko/ingredients/seasoning/ganjang) 3T, [고춧가루](/ko/ingredients/seasoning/chili-powder) 1T, [마늘](/ko/ingredients/seasoning/garlic)"
+          "두부 1모, 양파 1/4개",
+          "간장 3T, 고춧가루 1T, 마늘"
         ],
         "instructions": [
           {
@@ -261,7 +261,7 @@
         "description": "도시락 반찬의 대명사. 마요네즈 코팅으로 딱딱해지지 않게 만드는 법이 핵심.",
         "ingredients": [
           "진미채 150g",
-          "[고추장](/ko/ingredients/seasoning/gochujang) 2T, 마요네즈 1T, 올리고당"
+          "고추장 2T, 마요네즈 1T, 올리고당"
         ],
         "instructions": [
           {
@@ -332,8 +332,8 @@
         "name": "소고기장조림",
         "description": "기력 회복 보양 반찬. 꽈리고추나 마늘종을 함께 넣는 레시피가 인기.",
         "ingredients": [
-          "[소고기](/ko/ingredients/main/beef) 우둔살 300g, [메추리알](/ko/ingredients/main/quail-egg)",
-          "[간장](/ko/ingredients/seasoning/ganjang) 1/2컵, [설탕](/ko/ingredients/seasoning/sugar) 2T, 육수"
+          "소고기 우둔살 300g, 메추리알",
+          "간장 1/2컵, 설탕 2T, 육수"
         ],
         "instructions": [
           {
@@ -404,8 +404,8 @@
         "name": "콩나물무침",
         "description": "가성비 최고 반찬. 비린내를 잡기 위한 삶는 시간 조절이 포인트.",
         "ingredients": [
-          "[콩나물](/ko/ingredients/main/soybean-sprouts) 300g",
-          "[국간장](/ko/ingredients/seasoning/ganjang) 1T, 다진 [파](/ko/ingredients/seasoning/green-onion)/[마늘](/ko/ingredients/seasoning/garlic), [참기름](/ko/ingredients/seasoning/sesame-oil)"
+          "콩나물 300g",
+          "국간장 1T, 다진 파/마늘, 참기름"
         ],
         "instructions": [
           {
@@ -476,8 +476,8 @@
         "name": "시금치나물",
         "description": "데치는 시간이 맛을 결정함. 뿌리 부분 세척법이 기사로 자주 다뤄짐.",
         "ingredients": [
-          "[시금치](/ko/ingredients/main/spinach) 1단",
-          "[소금](/ko/ingredients/seasoning/salt) 1/2t, 다진 [파](/ko/ingredients/seasoning/green-onion)/[마늘](/ko/ingredients/seasoning/garlic), [참기름](/ko/ingredients/seasoning/sesame-oil)"
+          "시금치 1단",
+          "소금 1/2t, 다진 파/마늘, 참기름"
         ],
         "instructions": [
           {
@@ -548,8 +548,8 @@
         "name": "감자채볶음",
         "description": "전분기를 확실히 제거해야 식당처럼 깔끔한 비주얼이 나옴.",
         "ingredients": [
-          "감자 2개, [당근](/ko/ingredients/main/carrot) 약간",
-          "[소금](/ko/ingredients/seasoning/salt) 1/2t, [후추](/ko/ingredients/seasoning/black-pepper), 다진 [파](/ko/ingredients/seasoning/green-onion)"
+          "감자 2개, 당근 약간",
+          "소금 1/2t, 후추, 다진 파"
         ],
         "instructions": [
           {
@@ -621,7 +621,7 @@
         "description": "백종원의 '기름에 튀기듯 볶기' 비법이 유튜브와 블로그에서 화제.",
         "ingredients": [
           "사각어묵 4장, 양파 1/2개",
-          "[간장](/ko/ingredients/seasoning/ganjang) 2T, 올리고당 1T, 다진 [파](/ko/ingredients/seasoning/green-onion)/[마늘](/ko/ingredients/seasoning/garlic)"
+          "간장 2T, 올리고당 1T, 다진 파/마늘"
         ],
         "instructions": [
           {
@@ -692,8 +692,8 @@
         "name": "오이무침",
         "description": "여름철 입맛 돋우는 최고 반찬. 소금에 절여 물기를 꽉 짜는 것이 비결.",
         "ingredients": [
-          "[오이](/ko/ingredients/main/cucumber) 1개, 양파 1/2개",
-          "[고춧가루](/ko/ingredients/seasoning/chili-powder) 1T, [간장](/ko/ingredients/seasoning/ganjang) 1T, [식초](/ko/ingredients/seasoning/vinegar) 1T, [설탕](/ko/ingredients/seasoning/sugar)"
+          "오이 1개, 양파 1/2개",
+          "고춧가루 1T, 간장 1T, 식초 1T, 설탕"
         ],
         "instructions": [
           {
@@ -764,8 +764,8 @@
         "name": "애호박볶음",
         "description": "새우젓과의 영양 궁합이 우수하다는 건강 기사가 많음.",
         "ingredients": [
-          "[애호박](/ko/ingredients/main/squash) 1개, [대파](/ko/ingredients/seasoning/green-onion) 약간",
-          "새우젓 1T, [다진 마늘](/ko/ingredients/seasoning/garlic)"
+          "애호박 1개, 대파 약간",
+          "새우젓 1T, 다진 마늘"
         ],
         "instructions": [
           {
@@ -836,8 +836,8 @@
         "name": "가지나물",
         "description": "안토시아닌이 풍부해 항암 효과. 찌는 시간 조절이 핵심.",
         "ingredients": [
-          "가지 2개, [대파](/ko/ingredients/seasoning/green-onion)",
-          "[국간장](/ko/ingredients/seasoning/ganjang), [다진 마늘](/ko/ingredients/seasoning/garlic), [참기름](/ko/ingredients/seasoning/sesame-oil)"
+          "가지 2개, 대파",
+          "국간장, 다진 마늘, 참기름"
         ],
         "instructions": [
           {
@@ -909,7 +909,7 @@
         "description": "남은 김치 활용법 1순위. 설탕과 들기름의 황금 비율이 맛의 핵심.",
         "ingredients": [
           "신김치 1/4포기, 양파 약간",
-          "[설탕](/ko/ingredients/seasoning/sugar) 1T, [들기름](/ko/ingredients/seasoning/perilla-oil) 2T"
+          "설탕 1T, 들기름 2T"
         ],
         "instructions": [
           {
@@ -980,8 +980,8 @@
         "name": "메추리알조림",
         "description": "콜라를 넣어 색을 진하게 내는 간편 요리법이 온라인에서 화제.",
         "ingredients": [
-          "[메추리알](/ko/ingredients/main/quail-egg) 1판",
-          "[간장](/ko/ingredients/seasoning/ganjang) 1/2컵, 물 1컵"
+          "메추리알 1판",
+          "간장 1/2컵, 물 1컵"
         ],
         "instructions": [
           {
@@ -1053,7 +1053,7 @@
         "description": "캠핑 및 도시락 메뉴 인기 1위. 케첩과 고추장을 섞는 법이 꿀팁.",
         "ingredients": [
           "비엔나소시지 1봉, 야채(파프리카, 양파 등)",
-          "케첩 3T, [고추장](/ko/ingredients/seasoning/gochujang) 0.5T"
+          "케첩 3T, 고추장 0.5T"
         ],
         "instructions": [
           {
@@ -1124,8 +1124,8 @@
         "name": "무생채",
         "description": "소화 촉진 효과. 설탕 대신 매실청을 사용하는 건강 레시피 인기.",
         "ingredients": [
-          "[무](/ko/ingredients/main/radish) 1/3개",
-          "[고춧가루](/ko/ingredients/seasoning/chili-powder) 2T, [식초](/ko/ingredients/seasoning/vinegar) 2T"
+          "무 1/3개",
+          "고춧가루 2T, 식초 2T"
         ],
         "instructions": [
           {
@@ -1196,8 +1196,8 @@
         "name": "깻잎장아찌",
         "description": "깻잎 향 성분이 심신 안정에 도움. 정성이 강조되는 블로그 단골 소재.",
         "ingredients": [
-          "[깻잎](/ko/ingredients/main/perilla-leaf) 30장",
-          "[간장](/ko/ingredients/seasoning/ganjang) 5T, [고춧가루](/ko/ingredients/seasoning/chili-powder) 1T"
+          "깻잎 30장",
+          "간장 5T, 고춧가루 1T"
         ],
         "instructions": [
           {
@@ -1269,7 +1269,7 @@
         "description": "식이섬유 풍부. 비린내 제거를 위해 소금기를 충분히 빼는 것이 중요.",
         "ingredients": [
           "미역줄기 200g",
-          "[다진 마늘](/ko/ingredients/seasoning/garlic) 1T"
+          "다진 마늘 1T"
         ],
         "instructions": [
           {
@@ -1340,8 +1340,8 @@
         "name": "고사리나물",
         "description": "들깨가루를 넣어 고소함을 극대화하는 레시피가 블로그 인기.",
         "ingredients": [
-          "불린 [고사리](/ko/ingredients/main/gosari) 200g",
-          "[들기름](/ko/ingredients/seasoning/perilla-oil) 2T"
+          "불린 고사리 200g",
+          "들기름 2T"
         ],
         "instructions": [
           {
@@ -1412,8 +1412,8 @@
         "name": "도라지무침",
         "description": "기관지 건강에 좋아 미세먼지 시즌 인기. 쓴맛 제거법이 핵심 팁.",
         "ingredients": [
-          "[도라지](/ko/ingredients/main/doraji) 150g",
-          "[고추장](/ko/ingredients/seasoning/gochujang) 1T, [식초](/ko/ingredients/seasoning/vinegar) 1T"
+          "도라지 150g",
+          "고추장 1T, 식초 1T"
         ],
         "instructions": [
           {
@@ -1484,8 +1484,8 @@
         "name": "감자조림",
         "description": "포슬포슬한 식감이 관건. 물엿이나 올리고당으로 윤기를 내는 것이 포인트.",
         "ingredients": [
-          "깍둑썬 감자 2개, [대파](/ko/ingredients/seasoning/green-onion) 약간",
-          "[간장](/ko/ingredients/seasoning/ganjang) 3T, 물 1/2컵, [설탕](/ko/ingredients/seasoning/sugar) 1T"
+          "깍둑썬 감자 2개, 대파 약간",
+          "간장 3T, 물 1/2컵, 설탕 1T"
         ],
         "instructions": [
           {
@@ -1556,8 +1556,8 @@
         "name": "꽈리고추멸치볶음",
         "description": "꽈리고추 캡사이신 성분이 대사 증진에 도움을 준다는 기사가 있음.",
         "ingredients": [
-          "[멸치](/ko/ingredients/main/anchovy) 50g, 꽈리고추 1줌",
-          "[간장](/ko/ingredients/seasoning/ganjang) 1T, 올리고당 1T"
+          "멸치 50g, 꽈리고추 1줌",
+          "간장 1T, 올리고당 1T"
         ],
         "instructions": [
           {
@@ -1628,8 +1628,8 @@
         "name": "마늘종볶음",
         "description": "마늘종 알리신 성분이 면역력 강화에 좋음. 새우와의 궁합 강조.",
         "ingredients": [
-          "마늘종 100g, 건[새우](/ko/ingredients/main/shrimp) 1줌",
-          "[간장](/ko/ingredients/seasoning/ganjang) 2T, [설탕](/ko/ingredients/seasoning/sugar) 1T"
+          "마늘종 100g, 건새우 1줌",
+          "간장 2T, 설탕 1T"
         ],
         "instructions": [
           {
@@ -1700,8 +1700,8 @@
         "name": "무말랭이무침",
         "description": "꼬들꼬들한 식감 덕분에 해장 반찬으로 인기. 숙성 과정이 중요.",
         "ingredients": [
-          "불린 [무말랭이](/ko/ingredients/main/radish) 1줌",
-          "액젓 1T, [고춧가루](/ko/ingredients/seasoning/chili-powder) 2T"
+          "불린 무말랭이 1줌",
+          "액젓 1T, 고춧가루 2T"
         ],
         "instructions": [
           {
@@ -1844,8 +1844,8 @@
         "name": "배추겉절이",
         "description": "즉석 요리의 대명사. 칼칼한 맛을 살려 캠핑 요리로 추천됨.",
         "ingredients": [
-          "[배추](/ko/ingredients/main/napa-cabbage) 1/2포기",
-          "[고춧가루](/ko/ingredients/seasoning/chili-powder) 3T, 액젓 1T"
+          "배추 1/2포기",
+          "고춧가루 3T, 액젓 1T"
         ],
         "instructions": [
           {
@@ -1916,8 +1916,8 @@
         "name": "양파장아찌",
         "description": "고기 요리 파트너. 간장/식초/설탕 1:1:1 공식이 널리 공유됨.",
         "ingredients": [
-          "양파 2개, [고추](/ko/ingredients/seasoning/red-chili-pepper)/[마늘](/ko/ingredients/seasoning/garlic)",
-          "[간장](/ko/ingredients/seasoning/ganjang), [식초](/ko/ingredients/seasoning/vinegar), [설탕](/ko/ingredients/seasoning/sugar) (1:1:1 비율)"
+          "양파 2개, 고추/마늘",
+          "간장, 식초, 설탕 (1:1:1 비율)"
         ],
         "instructions": [
           {
@@ -1988,8 +1988,8 @@
         "name": "꼬막무침",
         "description": "원기 회복에 좋은 아미노산 풍부. 해감법과 양념 비율이 핵심.",
         "ingredients": [
-          "삶은 꼬막 300g, [부추](/ko/ingredients/main/garlic-chives)",
-          "[간장](/ko/ingredients/seasoning/ganjang) 2T, [고춧가루](/ko/ingredients/seasoning/chili-powder) 1T"
+          "삶은 꼬막 300g, 부추",
+          "간장 2T, 고춧가루 1T"
         ],
         "instructions": [
           {
@@ -2061,7 +2061,7 @@
         "description": "다이어터 추천 1순위. 수분이 안 나오게 센 불에서 볶는 법이 중요.",
         "ingredients": [
           "버섯(느타리/새송이) 200g",
-          "[소금](/ko/ingredients/seasoning/salt) 1/2t, [후추](/ko/ingredients/seasoning/black-pepper)"
+          "소금 1/2t, 후추"
         ],
         "instructions": [
           {
@@ -2132,8 +2132,8 @@
         "name": "제육볶음",
         "description": "한국인이 가장 좋아하는 고기 반찬 1위. 불향 입히는 법이 인기.",
         "ingredients": [
-          "[돼지고기](/ko/ingredients/main/pork) 300g, 양파",
-          "[고추장](/ko/ingredients/seasoning/gochujang) 2T, [고춧가루](/ko/ingredients/seasoning/chili-powder) 1T"
+          "돼지고기 300g, 양파",
+          "고추장 2T, 고춧가루 1T"
         ],
         "instructions": [
           {
@@ -2204,8 +2204,8 @@
         "name": "오징어볶음",
         "description": "타우린 풍부. 채소 수분 조절로 질척이지 않게 볶는 것이 꿀팁.",
         "ingredients": [
-          "[오징어](/ko/ingredients/main/squid) 2마리, 양파 1/2개, [대파](/ko/ingredients/seasoning/green-onion) 1/2대",
-          "[고추장](/ko/ingredients/seasoning/gochujang) 2T, [고춧가루](/ko/ingredients/seasoning/chili-powder) 2T, [간장](/ko/ingredients/seasoning/ganjang) 2T, [설탕](/ko/ingredients/seasoning/sugar) 1T"
+          "오징어 2마리, 양파 1/2개, 대파 1/2대",
+          "고추장 2T, 고춧가루 2T, 간장 2T, 설탕 1T"
         ],
         "instructions": [
           {
@@ -2276,8 +2276,8 @@
         "name": "잡채",
         "description": "잔칫날 필수 메뉴. 초간단 레시피가 SNS에서 크게 유행 중.",
         "ingredients": [
-          "당면 150g, [돼지고기](/ko/ingredients/main/pork) 100g, 야채",
-          "[간장](/ko/ingredients/seasoning/ganjang) 3T, [설탕](/ko/ingredients/seasoning/sugar) 1.5T, [참기름](/ko/ingredients/seasoning/sesame-oil) 1T"
+          "당면 150g, 돼지고기 100g, 야채",
+          "간장 3T, 설탕 1.5T, 참기름 1T"
         ],
         "instructions": [
           {
@@ -2348,8 +2348,8 @@
         "name": "김치전",
         "description": "비 오는 날 최다 검색 메뉴. 김치 국물로 색과 간을 잡는 것이 비법.",
         "ingredients": [
-          "신김치 1/4포기, [부침가루](/ko/ingredients/seasoning/wheat-flour)",
-          "김치 국물 3T, [설탕](/ko/ingredients/seasoning/sugar) 1/2T"
+          "신김치 1/4포기, 부침가루",
+          "김치 국물 3T, 설탕 1/2T"
         ],
         "instructions": [
           {
@@ -2420,7 +2420,7 @@
         "name": "계란찜",
         "description": "아침 식사 대용 추천. 다시마 육수를 사용해 깊은 맛 내는 법 인기.",
         "ingredients": [
-          "[계란](/ko/ingredients/main/egg) 3알, 물 1컵",
+          "계란 3알, 물 1컵",
           "새우젓 1t, 맛술 1T"
         ],
         "instructions": [
@@ -2492,8 +2492,8 @@
         "name": "단무지무침",
         "description": "라면/김밥과 최고의 궁합. 물기를 확실히 짜는 것이 식감의 포인트.",
         "ingredients": [
-          "단무지 150g, [대파](/ko/ingredients/seasoning/green-onion) 약간",
-          "[고춧가루](/ko/ingredients/seasoning/chili-powder) 1t, [마늘](/ko/ingredients/seasoning/garlic), [설탕](/ko/ingredients/seasoning/sugar), [참기름](/ko/ingredients/seasoning/sesame-oil)"
+          "단무지 150g, 대파 약간",
+          "고춧가루 1t, 마늘, 설탕, 참기름"
         ],
         "instructions": [
           {
@@ -2565,7 +2565,7 @@
         "description": "당뇨 예방에 좋은 식이섬유 풍부. 아린 맛 제거 식초 활용법이 팁.",
         "ingredients": [
           "우엉 200g",
-          "[간장](/ko/ingredients/seasoning/ganjang) 3T, [설탕](/ko/ingredients/seasoning/sugar) 1T, [물엿](/ko/ingredients/seasoning/jocheong) 2T"
+          "간장 3T, 설탕 1T, 물엿 2T"
         ],
         "instructions": [
           {
@@ -2637,7 +2637,7 @@
         "description": "노화 방지에 좋은 항산화 성분 풍부. 마지막 올리고당이 비결.",
         "ingredients": [
           "연근 250g",
-          "[간장](/ko/ingredients/seasoning/ganjang) 4T, [설탕](/ko/ingredients/seasoning/sugar), 올리고당, [식초](/ko/ingredients/seasoning/vinegar)"
+          "간장 4T, 설탕, 올리고당, 식초"
         ],
         "instructions": [
           {
@@ -2708,8 +2708,8 @@
         "name": "북어포무침",
         "description": "고단백 저지방 다이어트 반찬. 마요네즈 선버무림이 최고 비법.",
         "ingredients": [
-          "[북어채](/ko/ingredients/main/pollack) 50g",
-          "[고추장](/ko/ingredients/seasoning/gochujang) 2T, [간장](/ko/ingredients/seasoning/ganjang), [설탕](/ko/ingredients/seasoning/sugar), 마요네즈"
+          "북어채 50g",
+          "고추장 2T, 간장, 설탕, 마요네즈"
         ],
         "instructions": [
           {
@@ -2780,8 +2780,8 @@
         "name": "톳나물무침",
         "description": "바다의 불로초. 칼슘과 철분 풍부. 담백함을 살리는 건강 레시피.",
         "ingredients": [
-          "생톳 150g, [두부](/ko/ingredients/seasoning/tofu) 1/2모",
-          "[된장](/ko/ingredients/seasoning/doenjang) 1T, [마늘](/ko/ingredients/seasoning/garlic), [참기름](/ko/ingredients/seasoning/sesame-oil)"
+          "생톳 150g, 두부 1/2모",
+          "된장 1T, 마늘, 참기름"
         ],
         "instructions": [
           {
@@ -2853,7 +2853,7 @@
         "description": "이소플라본 풍부해 여성 건강에 좋음. 딱딱하지 않게 조리는 불조절.",
         "ingredients": [
           "검은콩 1컵, 물 2컵",
-          "[간장](/ko/ingredients/seasoning/ganjang) 5T, [설탕](/ko/ingredients/seasoning/sugar) 2T, 올리고당 1T"
+          "간장 5T, 설탕 2T, 올리고당 1T"
         ],
         "instructions": [
           {
@@ -2925,7 +2925,7 @@
         "description": "뇌 건강에 좋은 오메가3 풍부. 껍질 제거 고급 레시피가 인기.",
         "ingredients": [
           "명란젓 3~4덩이, 청양고추",
-          "[참기름](/ko/ingredients/seasoning/sesame-oil) 1T, [마늘](/ko/ingredients/seasoning/garlic), [통깨](/ko/ingredients/garnish/whole-sesame)"
+          "참기름 1T, 마늘, 통깨"
         ],
         "instructions": [
           {
@@ -2996,8 +2996,8 @@
         "name": "청경채볶음",
         "description": "중국식 굴소스 활용법 인기. 비타민 C 많아 감기 예방에 좋음.",
         "ingredients": [
-          "청경채 4포기, [마늘](/ko/ingredients/seasoning/garlic) 3알",
-          "굴소스 1T, [간장](/ko/ingredients/seasoning/ganjang) 1/2T"
+          "청경채 4포기, 마늘 3알",
+          "굴소스 1T, 간장 1/2T"
         ],
         "instructions": [
           {
@@ -3068,8 +3068,8 @@
         "name": "탕평채",
         "description": "영조 임금이 즐기던 역사적 상징 음식. 어르신 반찬으로 자주 추천.",
         "ingredients": [
-          "[청포묵](/ko/ingredients/seasoning/cheongpomuk) 1모, [소고기](/ko/ingredients/main/beef) 50g, 야채",
-          "[간장](/ko/ingredients/seasoning/ganjang) 1T, [설탕](/ko/ingredients/seasoning/sugar), [참기름](/ko/ingredients/seasoning/sesame-oil)"
+          "청포묵 1모, 소고기 50g, 야채",
+          "간장 1T, 설탕, 참기름"
         ],
         "instructions": [
           {
@@ -3141,7 +3141,7 @@
         "description": "산에서 나는 고기. 면역력에 좋은 사포닌 성분이 풍부함.",
         "ingredients": [
           "더덕 200g",
-          "[참기름](/ko/ingredients/seasoning/sesame-oil), [간장](/ko/ingredients/seasoning/ganjang), [고추장](/ko/ingredients/seasoning/gochujang) 양념"
+          "참기름, 간장, 고추장 양념"
         ],
         "instructions": [
           {
@@ -3212,8 +3212,8 @@
         "name": "고추장아찌",
         "description": "입맛 없을 때 먹는 보약. 고추 끝 절단법 등이 생활 꿀팁으로 소개.",
         "ingredients": [
-          "[풋고추](/ko/ingredients/seasoning/green-chili-pepper) 20개",
-          "[간장](/ko/ingredients/seasoning/ganjang), [식초](/ko/ingredients/seasoning/vinegar), [설탕](/ko/ingredients/seasoning/sugar), 물 (1:1:1:1)"
+          "풋고추 20개",
+          "간장, 식초, 설탕, 물 (1:1:1:1)"
         ],
         "instructions": [
           {
@@ -3285,7 +3285,7 @@
         "description": "춘곤증 예방 뉴스 단골 소재. 된장과 무쳐 구수한 맛을 살림.",
         "ingredients": [
           "취나물 200g",
-          "[된장](/ko/ingredients/seasoning/doenjang) 1T, [마늘](/ko/ingredients/seasoning/garlic), [들기름](/ko/ingredients/seasoning/perilla-oil)"
+          "된장 1T, 마늘, 들기름"
         ],
         "instructions": [
           {
@@ -3356,8 +3356,8 @@
         "name": "마늘장아찌",
         "description": "살균 효과와 혈압 조절 기사가 많음. 녹변 현상 방지법이 핵심 질문.",
         "ingredients": [
-          "통[마늘](/ko/ingredients/seasoning/garlic) 20알",
-          "[간장](/ko/ingredients/seasoning/ganjang) 1/2컵, [식초](/ko/ingredients/seasoning/vinegar), [설탕](/ko/ingredients/seasoning/sugar)"
+          "통마늘 20알",
+          "간장 1/2컵, 식초, 설탕"
         ],
         "instructions": [
           {
@@ -3428,8 +3428,8 @@
         "name": "상추겉절이",
         "description": "비타민 보충 최고. 샐러드 형태의 현대적 레시피가 블로그 트렌드.",
         "ingredients": [
-          "[상추](/ko/ingredients/main/lettuce) 100g, 양파 1/4개",
-          "[간장](/ko/ingredients/seasoning/ganjang) 2T, [고춧가루](/ko/ingredients/seasoning/chili-powder), [설탕](/ko/ingredients/seasoning/sugar), [식초](/ko/ingredients/seasoning/vinegar)"
+          "상추 100g, 양파 1/4개",
+          "간장 2T, 고춧가루, 설탕, 식초"
         ],
         "instructions": [
           {
@@ -3500,8 +3500,8 @@
         "name": "도토리묵무침",
         "description": "낮은 칼로리 다이어트 필수템. 묵 데치기 팁이 온라인에서 화제.",
         "ingredients": [
-          "[도토리묵](/ko/ingredients/seasoning/dotorimuk) 1모, [상추](/ko/ingredients/main/lettuce), [오이](/ko/ingredients/main/cucumber)",
-          "[간장](/ko/ingredients/seasoning/ganjang) 3T, [고춧가루](/ko/ingredients/seasoning/chili-powder), [설탕](/ko/ingredients/seasoning/sugar), [참기름](/ko/ingredients/seasoning/sesame-oil)"
+          "도토리묵 1모, 상추, 오이",
+          "간장 3T, 고춧가루, 설탕, 참기름"
         ],
         "instructions": [
           {
@@ -3572,8 +3572,8 @@
         "name": "미나리나물",
         "description": "해독 작용과 간 건강 기사가 많음. 짧은 데침 타이밍이 승부처.",
         "ingredients": [
-          "[미나리](/ko/ingredients/main/water-dropwort) 150g",
-          "[소금](/ko/ingredients/seasoning/salt) 1/2t, [마늘](/ko/ingredients/seasoning/garlic), [참기름](/ko/ingredients/seasoning/sesame-oil)"
+          "미나리 150g",
+          "소금 1/2t, 마늘, 참기름"
         ],
         "instructions": [
           {
@@ -3665,7 +3665,7 @@
           "돔베고기(제주)"
         ],
         "description": "돼지고기 수육은 삼겹살이나 앞다리살 덩어리를 된장과 향신 채소를 넣은 물에 통째로 삶아 썰어 먹는 음식으로, 절인 배추나 김장김치에 싸 먹으면 보쌈(bossam)이 됩니다.",
-        "summary": "[돼지고기](/ko/ingredients/main/pork) 수육은 돼지고기 덩어리를 향신 채소와 함께 통째로 삶아 썰어 먹는 음식입니다. 고기를 삶아 물기를 뺀 것을 숙육 또는 수육이라 하고, 이것을 눌러 굳혀 얇게 저민 것을 편육이라 부릅니다. 삶은 고기를 절인 배춧잎이나 김치에 싸서 먹는 방식이 바로 보쌈입니다.\n\n편육은 1865년 고종의 의정부 행차를 기록한 의궤에서 독립된 음식 이름으로 처음 보이는 것으로 알려져 있으며, 수라상과 잔칫상, [국수](/ko/ingredients/seasoning/noodles)를 차리는 면상에 오르던 귀한 고기 음식이었습니다. 1924년 이용기는 좋은 맛이 국물로 다 빠진다며 편육을 낮게 평가하기도 했지만, 서울과 남부에서는 새우젓에, 이북에서는 [소금](/ko/ingredients/seasoning/salt)에 찍어 먹으며 즐겼습니다. 보쌈 전문점은 1980년대 후반부터 크게 늘었고, 제주에서는 도마에 올려 썰어 내는 돔베고기로 사랑받습니다.\n\n수육 맛의 비밀은 익히는 방식에 있습니다. 끓는 물에 고기를 넣으면 겉면 단백질이 빨리 굳어 맛 성분이 덜 빠지고, 오래 삶는 동안 질긴 결체조직이 젤라틴으로 바뀌어 부드러워집니다. 지방이 국물로 빠져나가 맛이 담백해지는 것도 삶는 조리법의 장점입니다. 새우젓을 곁들이는 데에도 까닭이 있습니다. 발효 중에 생긴 단백질·지방 분해 효소가 기름진 고기의 소화를 도와, 맛과 소화를 함께 헤아린 음식 궁합으로 꼽힙니다.\n\n김장날 갓 버무린 김치 속에 따끈한 수육 한 점을 싸서 일손을 보탠 이웃과 나누는 풍경은 지금도 한국의 겨울을 대표합니다. 돼지고기에는 비타민 B1이 [쇠고기](/ko/ingredients/main/beef)의 약 10배 들어 있어 고된 김장 뒤의 한 끼로도 제격입니다. 안전하게 즐기려면 고기 중심부가 75℃ 이상에서 1분 이상 익었는지 확인하는 것이 좋습니다.",
+        "summary": "돼지고기 수육은 돼지고기 덩어리를 향신 채소와 함께 통째로 삶아 썰어 먹는 음식입니다. 고기를 삶아 물기를 뺀 것을 숙육 또는 수육이라 하고, 이것을 눌러 굳혀 얇게 저민 것을 편육이라 부릅니다. 삶은 고기를 절인 배춧잎이나 김치에 싸서 먹는 방식이 바로 보쌈입니다.\n\n편육은 1865년 고종의 의정부 행차를 기록한 의궤에서 독립된 음식 이름으로 처음 보이는 것으로 알려져 있으며, 수라상과 잔칫상, 국수를 차리는 면상에 오르던 귀한 고기 음식이었습니다. 1924년 이용기는 좋은 맛이 국물로 다 빠진다며 편육을 낮게 평가하기도 했지만, 서울과 남부에서는 새우젓에, 이북에서는 소금에 찍어 먹으며 즐겼습니다. 보쌈 전문점은 1980년대 후반부터 크게 늘었고, 제주에서는 도마에 올려 썰어 내는 돔베고기로 사랑받습니다.\n\n수육 맛의 비밀은 익히는 방식에 있습니다. 끓는 물에 고기를 넣으면 겉면 단백질이 빨리 굳어 맛 성분이 덜 빠지고, 오래 삶는 동안 질긴 결체조직이 젤라틴으로 바뀌어 부드러워집니다. 지방이 국물로 빠져나가 맛이 담백해지는 것도 삶는 조리법의 장점입니다. 새우젓을 곁들이는 데에도 까닭이 있습니다. 발효 중에 생긴 단백질·지방 분해 효소가 기름진 고기의 소화를 도와, 맛과 소화를 함께 헤아린 음식 궁합으로 꼽힙니다.\n\n김장날 갓 버무린 김치 속에 따끈한 수육 한 점을 싸서 일손을 보탠 이웃과 나누는 풍경은 지금도 한국의 겨울을 대표합니다. 돼지고기에는 비타민 B1이 쇠고기의 약 10배 들어 있어 고된 김장 뒤의 한 끼로도 제격입니다. 안전하게 즐기려면 고기 중심부가 75℃ 이상에서 1분 이상 익었는지 확인하는 것이 좋습니다.",
         "modified_recipe": [
           "무수분 수육: 냄비 바닥에 양파와 채 썬 무를 두툼하게 깔고 고기를 올린 뒤 뚜껑을 덮어 약불에서 익힙니다. 채소에서 나온 수분으로 익어 육즙이 진합니다.",
           "굴무생채 보쌈: 김장철에는 생굴, 무채, 미나리, 배를 고춧가루와 액젓으로 버무린 매콤한 생채를 곁들여 절인 배추에 싸 먹습니다.",
@@ -3675,19 +3675,19 @@
         ],
         "yield_description": "4인분",
         "ingredients": [
-          "[돼지고기](/ko/ingredients/main/pork) 삼겹살 또는 앞다리살(덩어리) 1kg",
+          "돼지고기 삼겹살 또는 앞다리살(덩어리) 1kg",
           "물 12컵",
-          "[된장](/ko/ingredients/seasoning/doenjang) 2큰술",
-          "[대파](/ko/ingredients/seasoning/green-onion) 1대",
+          "된장 2큰술",
+          "대파 1대",
           "양파 1/2개",
-          "[마늘](/ko/ingredients/seasoning/garlic) 6쪽",
-          "[생강](/ko/ingredients/seasoning/ginger) 1톨(엄지손가락 크기)",
-          "통[후추](/ko/ingredients/seasoning/black-pepper) 1작은술",
+          "마늘 6쪽",
+          "생강 1톨(엄지손가락 크기)",
+          "통후추 1작은술",
           "청주 3큰술",
           "새우젓 3큰술",
-          "[식초](/ko/ingredients/seasoning/vinegar) 1큰술",
-          "[고춧가루](/ko/ingredients/seasoning/chili-powder) 1작은술",
-          "[깨소금](/ko/ingredients/seasoning/sesame-seed) 1/2작은술",
+          "식초 1큰술",
+          "고춧가루 1작은술",
+          "깨소금 1/2작은술",
           "절인 배춧잎 또는 배추김치 12장"
         ],
         "instructions": [
@@ -3830,7 +3830,7 @@
           "설날 떡국"
         ],
         "description": "떡국은 흰 가래떡을 얇게 썰어 양지머리로 끓인 맑은 장국에 넣고 끓인 음식으로, 설날 아침에 먹으며 한 살을 더 먹는다는 뜻을 담은 한국의 대표 새해 음식입니다.",
-        "summary": "떡국은 흰 가래떡을 얇게 썰어 맑은 장국에 끓인 음식으로, 설날 아침 차례상에 올리고 온 가족이 새해 첫 끼로 먹는 대표 절식입니다. 떡으로 끓인 국이라 하여 병탕이라고도 부르며, 조선 후기의 세시기들은 설날 세찬에서 빠져서는 안 될 음식으로 꼽았습니다.\n\n한 그릇에는 새해의 바람이 담겨 있습니다. 흰색은 천지만물이 새로 시작되는 날의 깨끗함을, 길게 뽑은 가래떡은 장수를, 동전처럼 둥글게 썬 모양은 재물을 뜻한다고 전해집니다. 떡국을 먹어야 한 살을 더 먹는다고 해서 아이에게 나이를 \"떡국 몇 그릇 먹었느냐\"고 묻기도 했습니다. 실학자 이덕무는 떡국에 '나이를 더하는 떡'이라는 뜻의 첨세병이라는 이름을 붙여 놓고, 해마다 늘어나는 나이가 서글퍼 먹고 싶지 않다는 시를 남기기도 했습니다.\n\n옛날에는 맑고 담백한 꿩고기 국물로 떡국을 끓였습니다. 꿩을 구하기 어려우면 닭으로 대신해 '꿩 대신 닭'이라는 속담이 생겼다고 하며, 20세기에 들어 [쇠고기](/ko/ingredients/main/beef) 국물이 널리 쓰이게 되었습니다. 지역마다 모습도 다릅니다. 개성에서는 누에고치 모양의 조랭이떡국을, 충청도에서는 [쌀가루](/ko/ingredients/seasoning/non-glutinous-rice-flour) 반죽을 바로 끓이는 생떡국을 먹었고, 쌀이 귀한 북쪽 지방에서는 만둣국으로 대신하기도 했습니다.\n\n떡국은 국물이 맑고 떡이 쫄깃할 때 가장 맛있습니다. 양지머리를 볶아 끓인 장국을 [국간장](/ko/ingredients/seasoning/ganjang)으로 맑게 간하고, 먹기 직전에 떡을 넣어 불지 않게 끓입니다. 담백한 국물에는 고춧가루보다 [후춧가루](/ko/ingredients/seasoning/black-pepper)나 [산초](/ko/ingredients/seasoning/sancho)가루를 조금 뿌려 느끼함을 덜어 내는 것이 잘 어울립니다. 쌀떡의 탄수화물에 고기와 [달걀](/ko/ingredients/main/egg)의 단백질이 더해져 한 그릇만으로도 든든한 한 끼가 됩니다.",
+        "summary": "떡국은 흰 가래떡을 얇게 썰어 맑은 장국에 끓인 음식으로, 설날 아침 차례상에 올리고 온 가족이 새해 첫 끼로 먹는 대표 절식입니다. 떡으로 끓인 국이라 하여 병탕이라고도 부르며, 조선 후기의 세시기들은 설날 세찬에서 빠져서는 안 될 음식으로 꼽았습니다.\n\n한 그릇에는 새해의 바람이 담겨 있습니다. 흰색은 천지만물이 새로 시작되는 날의 깨끗함을, 길게 뽑은 가래떡은 장수를, 동전처럼 둥글게 썬 모양은 재물을 뜻한다고 전해집니다. 떡국을 먹어야 한 살을 더 먹는다고 해서 아이에게 나이를 \"떡국 몇 그릇 먹었느냐\"고 묻기도 했습니다. 실학자 이덕무는 떡국에 '나이를 더하는 떡'이라는 뜻의 첨세병이라는 이름을 붙여 놓고, 해마다 늘어나는 나이가 서글퍼 먹고 싶지 않다는 시를 남기기도 했습니다.\n\n옛날에는 맑고 담백한 꿩고기 국물로 떡국을 끓였습니다. 꿩을 구하기 어려우면 닭으로 대신해 '꿩 대신 닭'이라는 속담이 생겼다고 하며, 20세기에 들어 쇠고기 국물이 널리 쓰이게 되었습니다. 지역마다 모습도 다릅니다. 개성에서는 누에고치 모양의 조랭이떡국을, 충청도에서는 쌀가루 반죽을 바로 끓이는 생떡국을 먹었고, 쌀이 귀한 북쪽 지방에서는 만둣국으로 대신하기도 했습니다.\n\n떡국은 국물이 맑고 떡이 쫄깃할 때 가장 맛있습니다. 양지머리를 볶아 끓인 장국을 국간장으로 맑게 간하고, 먹기 직전에 떡을 넣어 불지 않게 끓입니다. 담백한 국물에는 고춧가루보다 후춧가루나 산초가루를 조금 뿌려 느끼함을 덜어 내는 것이 잘 어울립니다. 쌀떡의 탄수화물에 고기와 달걀의 단백질이 더해져 한 그릇만으로도 든든한 한 끼가 됩니다.",
         "modified_recipe": [
           "떡만둣국: 떡을 넣을 때 만두를 함께 넣어 끓입니다. 북쪽 지방에서 즐기던 방식으로, 지금은 전국에서 흔히 먹습니다.",
           "매생이 굴떡국: 멸치·다시마 육수에 떡을 끓이다가 굴을 넣고, 마지막에 매생이를 넣어 한소끔 끓입니다. 굴은 오래 끓이면 질겨지니 맨 나중에 넣으세요.",
@@ -3841,17 +3841,17 @@
         "yield_description": "4인분",
         "ingredients": [
           "떡국 떡 600g",
-          "[쇠고기](/ko/ingredients/main/beef) 양지머리 200g",
+          "쇠고기 양지머리 200g",
           "물 10컵",
-          "[국간장](/ko/ingredients/seasoning/ganjang) 2큰술",
-          "[참기름](/ko/ingredients/seasoning/sesame-oil) 1큰술",
-          "[다진 마늘](/ko/ingredients/seasoning/garlic) 1큰술",
-          "[소금](/ko/ingredients/seasoning/salt) 1/2작은술",
-          "[대파](/ko/ingredients/seasoning/green-onion) 1대",
-          "[달걀](/ko/ingredients/main/egg) 2개",
+          "국간장 2큰술",
+          "참기름 1큰술",
+          "다진 마늘 1큰술",
+          "소금 1/2작은술",
+          "대파 1대",
+          "달걀 2개",
           "식용유 1작은술",
-          "구운 [김](/ko/ingredients/main/gim) 1장",
-          "[후춧가루](/ko/ingredients/seasoning/black-pepper) 또는 [산초](/ko/ingredients/seasoning/sancho)가루 1/4작은술"
+          "구운 김 1장",
+          "후춧가루 또는 산초가루 1/4작은술"
         ],
         "instructions": [
           {
@@ -3989,7 +3989,7 @@
           "움파산적(겨울)"
         ],
         "description": "소고기 산적은 양념한 쇠고기와 쪽파를 꼬치에 번갈아 꿰어 옷을 입히지 않고 구운 적(炙)으로, 설·추석 차례상과 잔칫상에 오르는 대표 명절 음식입니다.",
-        "summary": "[소고기](/ko/ingredients/main/beef) 산적은 양념한 [쇠고기](/ko/ingredients/main/beef)를 쪽파와 번갈아 꼬치에 꿰어 구운 음식입니다. 쇠고기와 파로 만든다 하여 파산적이라고도 부르며, 고기와 채소를 한 꼬치에 꿰어 맛과 영양을 함께 맞추는 한식의 특징이 잘 드러납니다.\n\n꼬치에 꿰어 굽거나 지지는 음식을 통틀어 적(炙)이라 하는데, 그 가운데 날재료를 양념해 꿰고 옷을 입히지 않고 굽는 것이 산적입니다. 꿴 재료에 [밀가루](/ko/ingredients/seasoning/wheat-flour)와 달걀옷을 입혀 지지면 누름적, 미리 익힌 재료를 색 맞춰 꿰면 궁중의 화양적이 됩니다. 명절에 흔히 만드는 햄·맛살 꼬치전은 누름적에 가까운 요즘 음식입니다. '산적(算炙)'이라는 이름은 꼬치에 꿴 모양이 셈할 때 쓰던 산가지를 이어 놓은 것 같다는 데서 왔다고 합니다.\n\n양념한 고기를 꼬챙이에 꿰어 굽는 방식은 조선시대의 설야멱으로 이어졌습니다. 눈 오는 밤에 찾는 고기구이라는 뜻의 설야멱은 고기를 굽다가 찬물에 잠깐 담갔다 다시 굽기를 되풀이해 겉은 타지 않고 속까지 연하게 익혔다고 합니다. 제사상에 적을 고일 때는 맨 아래에 생선적, 그 위에 고기적, 맨 위에 닭적을 올렸고, 2022년 성균관이 발표한 차례상 간소화 표준안에도 구이(적)는 기본 음식으로 들어 있습니다.\n\n산적은 철마다 재료가 바뀝니다. 봄에는 두릅, 가을에는 [송이](/ko/ingredients/main/matsutake-mushroom)를 끼우고, 겨울에는 달고 연한 움파로, 정월에는 흰떡을 끼운 떡산적으로 즐겼습니다. 겨울의 움파산적은 [떡국](/ko/banchan/tteokguk) 위에 얹는 고명으로도 쓰였습니다. 파는 굽는 동안 단맛이 올라와 [간장](/ko/ingredients/seasoning/ganjang) 양념한 고기와 잘 어울리며, 우둔처럼 기름기 적은 부위에 잔칼집을 넣으면 씹는 맛이 한결 부드러워집니다.",
+        "summary": "소고기 산적은 양념한 쇠고기를 쪽파와 번갈아 꼬치에 꿰어 구운 음식입니다. 쇠고기와 파로 만든다 하여 파산적이라고도 부르며, 고기와 채소를 한 꼬치에 꿰어 맛과 영양을 함께 맞추는 한식의 특징이 잘 드러납니다.\n\n꼬치에 꿰어 굽거나 지지는 음식을 통틀어 적(炙)이라 하는데, 그 가운데 날재료를 양념해 꿰고 옷을 입히지 않고 굽는 것이 산적입니다. 꿴 재료에 밀가루와 달걀옷을 입혀 지지면 누름적, 미리 익힌 재료를 색 맞춰 꿰면 궁중의 화양적이 됩니다. 명절에 흔히 만드는 햄·맛살 꼬치전은 누름적에 가까운 요즘 음식입니다. '산적(算炙)'이라는 이름은 꼬치에 꿴 모양이 셈할 때 쓰던 산가지를 이어 놓은 것 같다는 데서 왔다고 합니다.\n\n양념한 고기를 꼬챙이에 꿰어 굽는 방식은 조선시대의 설야멱으로 이어졌습니다. 눈 오는 밤에 찾는 고기구이라는 뜻의 설야멱은 고기를 굽다가 찬물에 잠깐 담갔다 다시 굽기를 되풀이해 겉은 타지 않고 속까지 연하게 익혔다고 합니다. 제사상에 적을 고일 때는 맨 아래에 생선적, 그 위에 고기적, 맨 위에 닭적을 올렸고, 2022년 성균관이 발표한 차례상 간소화 표준안에도 구이(적)는 기본 음식으로 들어 있습니다.\n\n산적은 철마다 재료가 바뀝니다. 봄에는 두릅, 가을에는 송이를 끼우고, 겨울에는 달고 연한 움파로, 정월에는 흰떡을 끼운 떡산적으로 즐겼습니다. 겨울의 움파산적은 [떡국](/ko/banchan/tteokguk) 위에 얹는 고명으로도 쓰였습니다. 파는 굽는 동안 단맛이 올라와 간장 양념한 고기와 잘 어울리며, 우둔처럼 기름기 적은 부위에 잔칼집을 넣으면 씹는 맛이 한결 부드러워집니다.",
         "modified_recipe": [
           "육적: 쪽파 없이 고기만 넓적하게 저며 양념해 굽습니다. 차례상의 고기적으로 많이 올립니다.",
           "떡산적: 흰 가래떡을 고기와 같은 크기로 썰어 번갈아 꿰어 굽습니다. 굳은 떡은 살짝 데쳐 쓰며, 정월에 특히 즐겼습니다.",
@@ -3999,19 +3999,19 @@
         ],
         "yield_description": "4인분(꼬치 8개)",
         "ingredients": [
-          "[쇠고기](/ko/ingredients/main/beef) 우둔 300g",
+          "쇠고기 우둔 300g",
           "쪽파 150g",
-          "[간장](/ko/ingredients/seasoning/ganjang) 2큰술",
-          "[설탕](/ko/ingredients/seasoning/sugar) 1큰술",
+          "간장 2큰술",
+          "설탕 1큰술",
           "배즙 2큰술",
-          "다진 [파](/ko/ingredients/seasoning/green-onion) 1큰술",
-          "[다진 마늘](/ko/ingredients/seasoning/garlic) 2작은술",
-          "[참기름](/ko/ingredients/seasoning/sesame-oil) 4작은술",
-          "[깨소금](/ko/ingredients/seasoning/sesame-seed) 1작은술",
-          "[후춧가루](/ko/ingredients/seasoning/black-pepper) 1/4작은술",
-          "[소금](/ko/ingredients/seasoning/salt) 1/4작은술",
+          "다진 파 1큰술",
+          "다진 마늘 2작은술",
+          "참기름 4작은술",
+          "깨소금 1작은술",
+          "후춧가루 1/4작은술",
+          "소금 1/4작은술",
           "식용유 1큰술",
-          "[잣](/ko/ingredients/garnish/pine-nut)가루 1큰술",
+          "잣가루 1큰술",
           "대나무 꼬치(10cm) 8개"
         ],
         "instructions": [
@@ -4135,7 +4135,7 @@
           "해파리무침"
         ],
         "description": "해파리냉채는 소금기를 뺀 해파리를 오이·배·당근·달걀지단과 함께 담고 톡 쏘는 마늘 겨자소스로 무친 차가운 냉채로, 잔칫상과 명절 손님상에 오르는 별미입니다.",
-        "summary": "해파리냉채는 [소금](/ko/ingredients/seasoning/salt)에 절인 해파리를 손질해 여러 채소와 함께 담고 겨자소스로 무쳐 먹는 차가운 음식입니다. 꼬들꼬들 씹히는 해파리와 아삭한 [오이](/ko/ingredients/main/cucumber), 달콤한 배, 코끝을 톡 쏘는 [겨자](/ko/ingredients/seasoning/mustard)가 어우러져 기름진 명절 음식 사이에서 입맛을 산뜻하게 돌려 줍니다. 손이 많이 가는 만큼 예부터 귀한 손님을 맞을 때 안주인의 솜씨를 보여 주는 음식으로 여겨졌습니다.\n\n냉채에 쓰는 해파리는 우리나라와 중국, 일본 연안에서 잡히며, 여름철 목포 앞바다에서 많이 났습니다. 중국 요리에서는 전채로 [간장](/ko/ingredients/seasoning/ganjang)에 간단히 무치는 경우가 많지만, 한국에서는 채소와 과일, 지단을 곁들여 색을 맞춰 담는 쪽으로 발달했습니다. 겨자소스로 무친 냉채의 뿌리는 겨자채에서 찾을 수 있습니다. 흔히 궁중음식으로 소개되는 겨자채가 조선 왕실의 잔치 기록에는 보이지 않으며, [도라지](/ko/ingredients/main/doraji)를 볶아 겨자에 무친 길경채가 민간으로 퍼져 겨자채가 되었고 1957년 궁중음식 정리 과정에서 지금의 모습을 갖추었다는 연구가 있습니다. 겨자채는 정월의 시식으로 술상과 교자상에 잘 어울렸습니다.\n\n맛의 열쇠는 겨자에 있습니다. 겨자가루는 물과 만나야 매운맛이 나는데, 이 맛을 내는 효소는 40℃ 안팎의 미지근한 물에서 가장 잘 움직이고 물이 너무 뜨거우면 매운맛 대신 쓴맛이 남습니다. 그래서 미지근한 물에 개어 따뜻한 곳에 엎어 두었다가 씁니다. 해파리는 수분이 97% 정도라 열량이 낮은 재료이며, 끓는 물에 오래 두면 오그라들어 질겨지므로 손질할 때 가장 조심해야 합니다.",
+        "summary": "해파리냉채는 소금에 절인 해파리를 손질해 여러 채소와 함께 담고 겨자소스로 무쳐 먹는 차가운 음식입니다. 꼬들꼬들 씹히는 해파리와 아삭한 오이, 달콤한 배, 코끝을 톡 쏘는 겨자가 어우러져 기름진 명절 음식 사이에서 입맛을 산뜻하게 돌려 줍니다. 손이 많이 가는 만큼 예부터 귀한 손님을 맞을 때 안주인의 솜씨를 보여 주는 음식으로 여겨졌습니다.\n\n냉채에 쓰는 해파리는 우리나라와 중국, 일본 연안에서 잡히며, 여름철 목포 앞바다에서 많이 났습니다. 중국 요리에서는 전채로 간장에 간단히 무치는 경우가 많지만, 한국에서는 채소와 과일, 지단을 곁들여 색을 맞춰 담는 쪽으로 발달했습니다. 겨자소스로 무친 냉채의 뿌리는 겨자채에서 찾을 수 있습니다. 흔히 궁중음식으로 소개되는 겨자채가 조선 왕실의 잔치 기록에는 보이지 않으며, 도라지를 볶아 겨자에 무친 길경채가 민간으로 퍼져 겨자채가 되었고 1957년 궁중음식 정리 과정에서 지금의 모습을 갖추었다는 연구가 있습니다. 겨자채는 정월의 시식으로 술상과 교자상에 잘 어울렸습니다.\n\n맛의 열쇠는 겨자에 있습니다. 겨자가루는 물과 만나야 매운맛이 나는데, 이 맛을 내는 효소는 40℃ 안팎의 미지근한 물에서 가장 잘 움직이고 물이 너무 뜨거우면 매운맛 대신 쓴맛이 남습니다. 그래서 미지근한 물에 개어 따뜻한 곳에 엎어 두었다가 씁니다. 해파리는 수분이 97% 정도라 열량이 낮은 재료이며, 끓는 물에 오래 두면 오그라들어 질겨지므로 손질할 때 가장 조심해야 합니다.",
         "modified_recipe": [
           "겨자채: 해파리와 함께 양지머리 편육, 데친 전복, 밤, 양배추를 골패 모양으로 썰어 넣고, 연유를 조금 섞은 겨자장으로 무칩니다.",
           "새우·해물 냉채: 데친 새우나 주꾸미를 더하면 손님상에 어울리는 푸짐한 해물 냉채가 됩니다.",
@@ -4146,17 +4146,17 @@
         "yield_description": "4인분",
         "ingredients": [
           "염장 해파리 250g",
-          "[오이](/ko/ingredients/main/cucumber) 1/2개",
-          "[배](/ko/ingredients/main/korean-pear) 1/4개",
-          "[당근](/ko/ingredients/main/carrot) 1/4개",
-          "[달걀](/ko/ingredients/main/egg) 2개",
+          "오이 1/2개",
+          "배 1/4개",
+          "당근 1/4개",
+          "달걀 2개",
           "식용유 1작은술",
-          "[소금](/ko/ingredients/seasoning/salt) 1작은술",
-          "[식초](/ko/ingredients/seasoning/vinegar) 4큰술",
-          "[설탕](/ko/ingredients/seasoning/sugar) 2큰술",
-          "[겨자](/ko/ingredients/seasoning/mustard)가루 1큰술",
+          "소금 1작은술",
+          "식초 4큰술",
+          "설탕 2큰술",
+          "겨자가루 1큰술",
           "물 2큰술",
-          "[다진 마늘](/ko/ingredients/seasoning/garlic) 1큰술"
+          "다진 마늘 1큰술"
         ],
         "instructions": [
           {
@@ -4288,7 +4288,7 @@
           "두부된장찌개"
         ],
         "description": "된장찌개는 콩으로 빚은 된장을 멸치 국물이나 쌀뜨물에 풀고 두부와 제철 채소를 넣어 뚝배기에 끓인 찌개로, 한국 밥상의 기본이자 장 발효 문화를 담은 대표 음식입니다.",
-        "summary": "된장찌개는 콩으로 빚은 [된장](/ko/ingredients/seasoning/doenjang)을 [멸치](/ko/ingredients/main/anchovy) 국물이나 쌀뜨물에 풀고 [두부](/ko/ingredients/seasoning/tofu)와 제철 채소를 넣어 뚝배기에 바글바글 끓인 찌개입니다. 국보다 국물이 적고 건더기가 많으며 간이 조금 센 것이 찌개의 특징으로, 밥 한 공기와 함께하면 다른 반찬이 없어도 한 끼가 되는 한국 밥상의 기본입니다.\n\n찌개를 궁중에서는 조치라고 불렀습니다. 그러나 조선 말기 조리서에도 '된장조치'라는 이름은 보이지 않으며, 콩 단백질이 풍부한 된장을 쌀뜨물에 풀어 끓이던 토장국이 국물을 줄여 가며 된장찌개로 발달했다고 봅니다. 모습도 시대마다 달랐습니다. 1920~30년대 요리책은 기름과 고기를 넉넉히 넣고 잣과 [북어](/ko/ingredients/main/pollack)까지 더하라고 했고, 1980년대까지 식당 된장찌개는 쌀뜨물과 멸치 국물에 채소와 두부를 넣은 소박한 것이었으며, 1980년대 후반부터 조개와 [새우](/ko/ingredients/main/shrimp)를 넣은 해물 된장찌개가 널리 퍼졌습니다. 궁중에서는 된장을 쓰는 음식이 드물었지만, 고종은 [표고](/ko/ingredients/main/shiitake-mushroom)와 [쇠고기](/ko/ingredients/main/beef)를 넣어 쪄낸 절미된장조치를 즐겼다고 합니다.\n\n맛의 중심은 된장입니다. 전통 된장은 콩과 [소금](/ko/ingredients/seasoning/salt)만으로 메주를 띄워 오래 숙성하므로 약한 불에서 오래 끓여야 구수한 맛이 우러나고, 숙성 기간이 짧은 시판 된장은 오래 끓이면 시큼해지므로 짧게 끓이는 것이 좋습니다. 된장은 일본의 미소와 자주 비교되는데, 곡물 누룩을 함께 쓰는 미소보다 맛이 진하고 구수한 향이 강합니다. 옛 중국인들이 고구려 사람의 장 냄새를 '고려취'라 불렀다는 이야기도 전합니다. 2024년 '한국의 장 담그기 문화'가 유네스코 인류무형문화유산에 오르면서, 된장찌개는 해외에서도 한국의 발효 문화를 맛보는 대표 음식으로 주목받고 있습니다.\n\n뚝배기는 약한 불에서 뭉근히 끓이기 좋고 불에서 내려도 쉽게 식지 않아 된장찌개와 짝을 이룹니다. 두부의 콩 단백질에 여러 채소가 어우러져, 소박하지만 영양의 짜임새가 좋은 일상식입니다.",
+        "summary": "된장찌개는 콩으로 빚은 된장을 멸치 국물이나 쌀뜨물에 풀고 두부와 제철 채소를 넣어 뚝배기에 바글바글 끓인 찌개입니다. 국보다 국물이 적고 건더기가 많으며 간이 조금 센 것이 찌개의 특징으로, 밥 한 공기와 함께하면 다른 반찬이 없어도 한 끼가 되는 한국 밥상의 기본입니다.\n\n찌개를 궁중에서는 조치라고 불렀습니다. 그러나 조선 말기 조리서에도 '된장조치'라는 이름은 보이지 않으며, 콩 단백질이 풍부한 된장을 쌀뜨물에 풀어 끓이던 토장국이 국물을 줄여 가며 된장찌개로 발달했다고 봅니다. 모습도 시대마다 달랐습니다. 1920~30년대 요리책은 기름과 고기를 넉넉히 넣고 잣과 북어까지 더하라고 했고, 1980년대까지 식당 된장찌개는 쌀뜨물과 멸치 국물에 채소와 두부를 넣은 소박한 것이었으며, 1980년대 후반부터 조개와 새우를 넣은 해물 된장찌개가 널리 퍼졌습니다. 궁중에서는 된장을 쓰는 음식이 드물었지만, 고종은 표고와 쇠고기를 넣어 쪄낸 절미된장조치를 즐겼다고 합니다.\n\n맛의 중심은 된장입니다. 전통 된장은 콩과 소금만으로 메주를 띄워 오래 숙성하므로 약한 불에서 오래 끓여야 구수한 맛이 우러나고, 숙성 기간이 짧은 시판 된장은 오래 끓이면 시큼해지므로 짧게 끓이는 것이 좋습니다. 된장은 일본의 미소와 자주 비교되는데, 곡물 누룩을 함께 쓰는 미소보다 맛이 진하고 구수한 향이 강합니다. 옛 중국인들이 고구려 사람의 장 냄새를 '고려취'라 불렀다는 이야기도 전합니다. 2024년 '한국의 장 담그기 문화'가 유네스코 인류무형문화유산에 오르면서, 된장찌개는 해외에서도 한국의 발효 문화를 맛보는 대표 음식으로 주목받고 있습니다.\n\n뚝배기는 약한 불에서 뭉근히 끓이기 좋고 불에서 내려도 쉽게 식지 않아 된장찌개와 짝을 이룹니다. 두부의 콩 단백질에 여러 채소가 어우러져, 소박하지만 영양의 짜임새가 좋은 일상식입니다.",
         "modified_recipe": [
           "해물 된장찌개: 해감한 바지락이나 새우를 넣으면 국물이 시원해집니다. 바지락은 입이 벌어질 만큼만 따로 익혀 두었다가 마지막에 넣으면 질겨지지 않습니다.",
           "차돌박이 된장찌개: 차돌박이를 뚝배기에 먼저 볶아 기름을 낸 뒤 국물을 붓고 끓이면 고소하고 진한 맛이 납니다. 기름과 고기를 넉넉히 넣던 옛 된장찌개와도 닮았습니다.",
@@ -4298,19 +4298,19 @@
         ],
         "yield_description": "4인분",
         "ingredients": [
-          "[된장](/ko/ingredients/seasoning/doenjang) 3큰술",
-          "[고춧가루](/ko/ingredients/seasoning/chili-powder) 1작은술",
-          "[다진 마늘](/ko/ingredients/seasoning/garlic) 1작은술",
-          "[국간장](/ko/ingredients/seasoning/ganjang) 1작은술",
-          "[두부](/ko/ingredients/seasoning/tofu) 300g",
+          "된장 3큰술",
+          "고춧가루 1작은술",
+          "다진 마늘 1작은술",
+          "국간장 1작은술",
+          "두부 300g",
           "감자 1개",
-          "[애호박](/ko/ingredients/main/squash) 1/2개",
+          "애호박 1/2개",
           "양파 1/2개",
-          "[표고버섯](/ko/ingredients/main/shiitake-mushroom) 2개",
+          "표고버섯 2개",
           "청양고추 1개",
-          "[대파](/ko/ingredients/seasoning/green-onion) 1/2대",
-          "국물용 [멸치](/ko/ingredients/main/anchovy) 15마리",
-          "[다시마](/ko/ingredients/main/dashima)(10cm) 1장",
+          "대파 1/2대",
+          "국물용 멸치 15마리",
+          "다시마(10cm) 1장",
           "물 4컵"
         ],
         "instructions": [
@@ -4433,7 +4433,7 @@
           "Korean beef tartare"
         ],
         "description": "육회는 기름기 없는 쇠고기 우둔을 가늘게 채 썰어 간장·참기름 양념에 날로 무치고 배채와 달걀노른자를 곁들인 음식으로, 한국식 비프 타르타르로 불리는 대표 생회입니다.",
-        "summary": "육회는 기름기 없는 [쇠고기](/ko/ingredients/main/beef) 살코기를 가늘게 채 썰어 날것 그대로 양념에 무친 음식입니다. 배채를 깐 접시에 소복이 담고 달걀노른자와 잣가루를 올려 내며, 차고 부드러운 고기에 [참기름](/ko/ingredients/seasoning/sesame-oil)의 고소함과 배의 단맛이 어우러집니다. 육회는 날것으로 먹는 생회의 대표 음식으로, 잔칫상과 술상에서 귀하게 대접받았습니다.\n\n육회 한 접시에는 한식의 색이 담겨 있습니다. 고기의 붉은색, 노른자의 노란색, 배와 잣의 흰색에 [미나리](/ko/ingredients/main/water-dropwort)의 푸른색을 곁들이고 [후춧가루](/ko/ingredients/seasoning/black-pepper)의 검은색까지 더하면 [오방색](/ko/articles/obangsaek)이 고루 갖춰집니다. 보기 좋은 음식이 몸에도 좋다는 한식의 생각을 잘 보여 주는 요리입니다.\n\n고기를 날로 회 쳐 먹는 음식은 특히 한국에서 발달했고, 고려 때 몽골에서 육회 먹는 법이 전해졌다는 설도 있습니다. 1766년 『증보산림경제』에는 언 꿩을 얇게 저민 동치회가 실렸고, 19세기 말 『시의전서』의 육회는 [간장](/ko/ingredients/seasoning/ganjang) 없이 파·[마늘](/ko/ingredients/seasoning/garlic)·[후추](/ko/ingredients/seasoning/black-pepper)·참기름·꿀로 무쳐 초고추장을 곁들였습니다. 1920년대에는 서울·전주·진주의 식당에서 육회를 얹어 [고추장](/ko/ingredients/seasoning/gochujang)으로 비비는 육회비빔밥이 이름을 얻었습니다.\n\n옛 조리서는 육회감으로 우둔을 으뜸으로 꼽았습니다. 배에는 소화를 돕는 효소가 있어 쇠고기의 소화를 돕고, 고기를 연하게 하며 단맛도 더해 줍니다. 해외에서는 스테이크 타르타르와 자주 비교되는데, 고기를 다지지 않고 채 썰며 배를 곁들인다는 점이 다릅니다. 갓 잡은 고기로 만들어야 해서 예전에는 소를 다루던 백정들이 가장 쉽게 맛볼 수 있었다는 이야기도 전합니다. 날 쇠고기를 양념 없이 도톰하게 썰어 기름장에 찍어 먹는 [대구](/ko/ingredients/main/cod)의 뭉티기도 같은 계열의 별미입니다. 날고기 음식인 만큼 생식용 고기를 먹을 만큼만 사서 바로 먹어야 합니다.",
+        "summary": "육회는 기름기 없는 쇠고기 살코기를 가늘게 채 썰어 날것 그대로 양념에 무친 음식입니다. 배채를 깐 접시에 소복이 담고 달걀노른자와 잣가루를 올려 내며, 차고 부드러운 고기에 참기름의 고소함과 배의 단맛이 어우러집니다. 육회는 날것으로 먹는 생회의 대표 음식으로, 잔칫상과 술상에서 귀하게 대접받았습니다.\n\n육회 한 접시에는 한식의 색이 담겨 있습니다. 고기의 붉은색, 노른자의 노란색, 배와 잣의 흰색에 미나리의 푸른색을 곁들이고 후춧가루의 검은색까지 더하면 [오방색](/ko/articles/obangsaek)이 고루 갖춰집니다. 보기 좋은 음식이 몸에도 좋다는 한식의 생각을 잘 보여 주는 요리입니다.\n\n고기를 날로 회 쳐 먹는 음식은 특히 한국에서 발달했고, 고려 때 몽골에서 육회 먹는 법이 전해졌다는 설도 있습니다. 1766년 『증보산림경제』에는 언 꿩을 얇게 저민 동치회가 실렸고, 19세기 말 『시의전서』의 육회는 간장 없이 파·마늘·후추·참기름·꿀로 무쳐 초고추장을 곁들였습니다. 1920년대에는 서울·전주·진주의 식당에서 육회를 얹어 고추장으로 비비는 육회비빔밥이 이름을 얻었습니다.\n\n옛 조리서는 육회감으로 우둔을 으뜸으로 꼽았습니다. 배에는 소화를 돕는 효소가 있어 쇠고기의 소화를 돕고, 고기를 연하게 하며 단맛도 더해 줍니다. 해외에서는 스테이크 타르타르와 자주 비교되는데, 고기를 다지지 않고 채 썰며 배를 곁들인다는 점이 다릅니다. 갓 잡은 고기로 만들어야 해서 예전에는 소를 다루던 백정들이 가장 쉽게 맛볼 수 있었다는 이야기도 전합니다. 날 쇠고기를 양념 없이 도톰하게 썰어 기름장에 찍어 먹는 대구의 뭉티기도 같은 계열의 별미입니다. 날고기 음식인 만큼 생식용 고기를 먹을 만큼만 사서 바로 먹어야 합니다.",
         "modified_recipe": [
           "고추장 육회: 간장 대신 고추장과 꿀, 참기름으로 무칩니다. 옛 조리서에도 고기를 좋은 술에 헹궈 고추장과 꿀로 무치는 법이 실려 있습니다.",
           "육회비빔밥: 따뜻한 밥에 나물을 둘러 담고 가운데 육회를 올린 뒤, 고추장과 참기름을 곁들여 비벼 먹습니다.",
@@ -4444,20 +4444,20 @@
         ],
         "yield_description": "4인분",
         "ingredients": [
-          "[쇠고기](/ko/ingredients/main/beef) 우둔(생식용) 200g",
-          "[간장](/ko/ingredients/seasoning/ganjang) 1작은술",
-          "[소금](/ko/ingredients/seasoning/salt) 1/4작은술",
-          "[설탕](/ko/ingredients/seasoning/sugar) 2작은술",
-          "다진 [파](/ko/ingredients/seasoning/green-onion) 1작은술",
-          "[다진 마늘](/ko/ingredients/seasoning/garlic) 1작은술",
-          "[참기름](/ko/ingredients/seasoning/sesame-oil) 1큰술",
-          "[깨소금](/ko/ingredients/seasoning/sesame-seed) 1/2작은술",
-          "[후춧가루](/ko/ingredients/seasoning/black-pepper) 1/8작은술",
-          "[배](/ko/ingredients/main/korean-pear) 1/4개",
-          "[마늘](/ko/ingredients/seasoning/garlic) 2쪽",
+          "쇠고기 우둔(생식용) 200g",
+          "간장 1작은술",
+          "소금 1/4작은술",
+          "설탕 2작은술",
+          "다진 파 1작은술",
+          "다진 마늘 1작은술",
+          "참기름 1큰술",
+          "깨소금 1/2작은술",
+          "후춧가루 1/8작은술",
+          "배 1/4개",
+          "마늘 2쪽",
           "달걀노른자 1개",
-          "[잣](/ko/ingredients/garnish/pine-nut)가루 1작은술",
-          "[미나리](/ko/ingredients/main/water-dropwort) 줄기 한 줌(30g)"
+          "잣가루 1작은술",
+          "미나리 줄기 한 줌(30g)"
         ],
         "instructions": [
           {
@@ -4588,7 +4588,7 @@
           "Korean seaweed chips"
         ],
         "description": "김부각은 김에 찹쌀풀을 발라 바싹 말렸다가 기름에 잠깐 튀겨 낸 마른반찬으로, 바삭하고 고소해 밥반찬과 술안주, 간식으로 두루 먹으며 지금은 해외에서 K-스낵으로도 사랑받습니다.",
-        "summary": "김부각은 김에 찹쌀풀을 바르고 두 장을 겹쳐 바싹 말려 두었다가, 먹을 때 기름에 잠깐 튀겨 낸 마른반찬입니다. 찹쌀풀이 기름 속에서 하얗게 부풀어 오르며 김을 감싸, 씹으면 바삭 부서지는 소리와 함께 김의 감칠맛과 깨의 고소함이 퍼집니다. 재료에 찹쌀풀이나 [밀가루](/ko/ingredients/seasoning/wheat-flour)를 묻혀 말린 뒤 튀기면 부각, 아무것도 묻히지 않고 그대로 튀기면 튀각이라고 부릅니다.\n\n기름에 튀기는 음식이 드문 한식에서 부각은 손꼽히는 튀김 반찬입니다. 옛 조리서들은 '튀긴다'는 말 대신 기름에 '지진다'고 썼습니다. 1766년 『증보산림경제』에는 [찹쌀](/ko/ingredients/main/glutinous-rice) 반죽을 말렸다가 기름에 넣으면 부풀어 아삭해진다는 기록이 있고, 1940년대 조리서에는 양념한 찹쌀풀을 김에 발라 말려 튀기는 지금의 김부각이 보입니다. 부각은 고기와 생선을 먹지 않는 절에서 특히 발달했습니다. 식물성 기름으로 지방과 열량을 보충할 수 있었기 때문입니다. 김이 많이 나는 남해안을 끼고 [깻잎](/ko/ingredients/main/perilla-leaf)·콩잎·참죽잎을 구하기 쉬웠던 호남에서도 부각이 발달했고, 그중 전북 남원은 지금도 부각의 대표 산지입니다. 남원에는 소금배에 실려 온 김을 권번에서 김부각이라는 고급 요리로 만들었고, 그 맛이 전국으로 퍼졌다는 이야기가 전합니다. 권번은 기생들이 소리와 춤을 익히던 곳으로, 손님을 맞는 잔칫상과 주안상 문화가 함께 이어졌습니다. 남원은 2020년 남원부각의 지리적 표시 증명표장도 등록했습니다.\n\n부각은 볕 좋은 가을에 한 가지씩 풀을 발라 정성껏 말려 두었다가, 찬거리가 귀한 겨울에 꺼내 튀겨 먹던 저장 반찬이었습니다. 손이 많이 가는 만큼 점잖은 손님상에 오르고 선물로도 오갔습니다. 요즘 김부각은 밥반찬을 넘어 세계로 나가는 K-스낵이 되었습니다. 김을 넣은 수출 식품이 늘면서 2025년 한국 김 수출액은 처음으로 10억 달러를 넘었고, 해외에서는 밀가루를 쓰지 않는 바삭한 간식으로 주목받고 있습니다.",
+        "summary": "김부각은 김에 찹쌀풀을 바르고 두 장을 겹쳐 바싹 말려 두었다가, 먹을 때 기름에 잠깐 튀겨 낸 마른반찬입니다. 찹쌀풀이 기름 속에서 하얗게 부풀어 오르며 김을 감싸, 씹으면 바삭 부서지는 소리와 함께 김의 감칠맛과 깨의 고소함이 퍼집니다. 재료에 찹쌀풀이나 밀가루를 묻혀 말린 뒤 튀기면 부각, 아무것도 묻히지 않고 그대로 튀기면 튀각이라고 부릅니다.\n\n기름에 튀기는 음식이 드문 한식에서 부각은 손꼽히는 튀김 반찬입니다. 옛 조리서들은 '튀긴다'는 말 대신 기름에 '지진다'고 썼습니다. 1766년 『증보산림경제』에는 찹쌀 반죽을 말렸다가 기름에 넣으면 부풀어 아삭해진다는 기록이 있고, 1940년대 조리서에는 양념한 찹쌀풀을 김에 발라 말려 튀기는 지금의 김부각이 보입니다. 부각은 고기와 생선을 먹지 않는 절에서 특히 발달했습니다. 식물성 기름으로 지방과 열량을 보충할 수 있었기 때문입니다. 김이 많이 나는 남해안을 끼고 깻잎·콩잎·참죽잎을 구하기 쉬웠던 호남에서도 부각이 발달했고, 그중 전북 남원은 지금도 부각의 대표 산지입니다. 남원에는 소금배에 실려 온 김을 권번에서 김부각이라는 고급 요리로 만들었고, 그 맛이 전국으로 퍼졌다는 이야기가 전합니다. 권번은 기생들이 소리와 춤을 익히던 곳으로, 손님을 맞는 잔칫상과 주안상 문화가 함께 이어졌습니다. 남원은 2020년 남원부각의 지리적 표시 증명표장도 등록했습니다.\n\n부각은 볕 좋은 가을에 한 가지씩 풀을 발라 정성껏 말려 두었다가, 찬거리가 귀한 겨울에 꺼내 튀겨 먹던 저장 반찬이었습니다. 손이 많이 가는 만큼 점잖은 손님상에 오르고 선물로도 오갔습니다. 요즘 김부각은 밥반찬을 넘어 세계로 나가는 K-스낵이 되었습니다. 김을 넣은 수출 식품이 늘면서 2025년 한국 김 수출액은 처음으로 10억 달러를 넘었고, 해외에서는 밀가루를 쓰지 않는 바삭한 간식으로 주목받고 있습니다.",
         "modified_recipe": [
           "매콤 김부각: 풀을 바른 뒤 통깨와 함께 고운 고춧가루를 조금씩 뿌리거나, 찹쌀풀에 고추장을 풀어 바릅니다.",
           "간장 찹쌀풀 김부각: 찹쌀풀에 간장과 곱게 다진 마늘을 넣어 바르면 감칠맛이 깊어집니다.",
@@ -4598,12 +4598,12 @@
         ],
         "yield_description": "김 10장 분량(약 30~40조각)",
         "ingredients": [
-          "[김](/ko/ingredients/main/gim)(마른김) 10장",
-          "[찹쌀가루](/ko/ingredients/seasoning/glutinous-rice-flour) 1/2컵",
-          "[다시마](/ko/ingredients/main/dashima) 우린 물 1컵",
-          "[소금](/ko/ingredients/seasoning/salt) 1/2작은술",
-          "[설탕](/ko/ingredients/seasoning/sugar) 1작은술",
-          "[통깨](/ko/ingredients/garnish/whole-sesame) 1큰술",
+          "김(마른김) 10장",
+          "찹쌀가루 1/2컵",
+          "다시마 우린 물 1컵",
+          "소금 1/2작은술",
+          "설탕 1작은술",
+          "통깨 1큰술",
           "식용유 3컵"
         ],
         "instructions": [
@@ -4720,7 +4720,7 @@
       "KBC-0120"
     ],
     "is_published": true,
-    "published_date": "",
+    "published_date": "2026-12-05",
     "modified_date": "2026-12-05",
     "total_time": "PT180M",
     "is_vegetarian": true,
@@ -4739,7 +4739,7 @@
           "Korean red bean porridge"
         ],
         "description": "팥죽은 붉은팥을 푹 삶아 거른 팥물에 멥쌀을 넣어 쑤고 찹쌀 새알심을 띄운 죽으로, 동지에 액운을 쫓고 새해를 맞는 뜻으로 먹어 온 대표 절식입니다.",
-        "summary": "팥죽은 붉은팥을 무르게 삶아 체에 거른 팥물에 [멥쌀](/ko/ingredients/main/rice)을 넣어 쑤고, [찹쌀가루](/ko/ingredients/seasoning/glutinous-rice-flour)로 빚은 새알심을 띄운 죽입니다. 은근한 불에서 오래 끓여야 붉은빛이 곱고, 구수하고 부드러운 팥 맛에 쫄깃한 새알심이 어우러집니다.\n\n팥죽은 동지의 대표 절식입니다. 동지는 일 년 중 밤이 가장 긴 날로, 이날부터 해가 다시 길어지기에 옛사람들은 태양이 되살아나는 날로 여겨 '작은설'이라 불렀습니다. 그래서 동지팥죽을 먹어야 진짜 한 살을 더 먹는다고 했고, 새알심을 나이 수만큼 넣어 먹었습니다. 붉은색은 양(陽)의 기운으로 음귀를 쫓는다고 믿어, 팥죽을 쑤면 먼저 사당에 올리고 대문과 장독대에 뿌린 뒤 식구들이 둘러앉아 먹었습니다. 중국 『형초세시기』의 역귀 이야기가 유래로 흔히 전하지만, 동지와 붉은 팥을 귀하게 여긴 동아시아의 공통된 생각에서 비롯된 풍습으로 보기도 합니다.\n\n기록으로는 고려 말 이색과 이제현의 문집에 동지팥죽이 처음 보입니다. 이색은 비취색 사발에 담은 붉은 팥죽에 꿀을 타 먹으면 나쁜 기운이 씻긴다고 노래했습니다. 동지가 음력 초순에 드는 애동지에는 아이들에게 좋지 않다 하여 팥죽 대신 팥시루떡을 쪘는데, 2026년 동지(12월 22일)는 음력 11월 14일인 중동지라 팥죽을 쑤는 해입니다.\n\n팥죽은 이웃과 나누고 상갓집에도 쑤어 보내던 음식이었습니다. 지역에 따라 새알심 대신 칼국수를 넣은 팥칼국수, [설탕](/ko/ingredients/seasoning/sugar)으로 단맛을 낸 단팥죽으로도 즐깁니다. 팥은 곡류 가운데 비타민 B1이 가장 많고 식이섬유와 칼륨이 풍부합니다(농촌진흥청). 살얼음 낀 [동치미](/ko/banchan/dongchimi)를 곁들이면 더욱 개운합니다.",
+        "summary": "팥죽은 붉은팥을 무르게 삶아 체에 거른 팥물에 멥쌀을 넣어 쑤고, 찹쌀가루로 빚은 새알심을 띄운 죽입니다. 은근한 불에서 오래 끓여야 붉은빛이 곱고, 구수하고 부드러운 팥 맛에 쫄깃한 새알심이 어우러집니다.\n\n팥죽은 동지의 대표 절식입니다. 동지는 일 년 중 밤이 가장 긴 날로, 이날부터 해가 다시 길어지기에 옛사람들은 태양이 되살아나는 날로 여겨 '작은설'이라 불렀습니다. 그래서 동지팥죽을 먹어야 진짜 한 살을 더 먹는다고 했고, 새알심을 나이 수만큼 넣어 먹었습니다. 붉은색은 양(陽)의 기운으로 음귀를 쫓는다고 믿어, 팥죽을 쑤면 먼저 사당에 올리고 대문과 장독대에 뿌린 뒤 식구들이 둘러앉아 먹었습니다. 중국 『형초세시기』의 역귀 이야기가 유래로 흔히 전하지만, 동지와 붉은 팥을 귀하게 여긴 동아시아의 공통된 생각에서 비롯된 풍습으로 보기도 합니다.\n\n기록으로는 고려 말 이색과 이제현의 문집에 동지팥죽이 처음 보입니다. 이색은 비취색 사발에 담은 붉은 팥죽에 꿀을 타 먹으면 나쁜 기운이 씻긴다고 노래했습니다. 동지가 음력 초순에 드는 애동지에는 아이들에게 좋지 않다 하여 팥죽 대신 팥시루떡을 쪘는데, 2026년 동지(12월 22일)는 음력 11월 14일인 중동지라 팥죽을 쑤는 해입니다.\n\n팥죽은 이웃과 나누고 상갓집에도 쑤어 보내던 음식이었습니다. 지역에 따라 새알심 대신 칼국수를 넣은 팥칼국수, 설탕으로 단맛을 낸 단팥죽으로도 즐깁니다. 팥은 곡류 가운데 비타민 B1이 가장 많고 식이섬유와 칼륨이 풍부합니다(농촌진흥청). 살얼음 낀 [동치미](/ko/banchan/dongchimi)를 곁들이면 더욱 개운합니다.",
         "modified_recipe": [
           "단팥죽: 소금 간을 한 팥죽에 설탕이나 꿀을 넣어 달게 끓이고, 새알심 대신 구운 인절미나 밤을 넣습니다.",
           "팥칼국수: 새알심 대신 밀가루 반죽을 얇게 밀어 썬 칼국수를 넣고 끓입니다. 전라도에서는 여름 복날에도 즐겨 먹었습니다.",
@@ -4750,11 +4750,11 @@
         "yield_description": "4인분",
         "ingredients": [
           "붉은팥 1½컵(220g)",
-          "[멥쌀](/ko/ingredients/main/rice) ½컵(90g)",
-          "물 16컵([팥](/ko/ingredients/main/red-bean) 데치는 물 4컵, 삶는 물 12컵)",
-          "[찹쌀가루](/ko/ingredients/seasoning/glutinous-rice-flour) 1컵(100g)",
+          "멥쌀 ½컵(90g)",
+          "물 16컵(팥 데치는 물 4컵, 삶는 물 12컵)",
+          "찹쌀가루 1컵(100g)",
           "끓는 물 1½큰술",
-          "[소금](/ko/ingredients/seasoning/salt) 1¼작은술(새알심 ¼작은술, 간 1작은술)"
+          "소금 1¼작은술(새알심 ¼작은술, 간 1작은술)"
         ],
         "instructions": [
           {
@@ -4896,7 +4896,7 @@
           "Korean radish water kimchi"
         ],
         "description": "동치미는 작고 단단한 무를 통째로 소금에 절여 파·마늘·생강·삭힌 고추 등과 함께 소금물에 익힌 국물김치로, 톡 쏘고 시원한 국물이 겨울 별미입니다.",
-        "summary": "동치미는 작고 단단한 무를 통째로 [소금](/ko/ingredients/seasoning/salt)에 굴려 절인 뒤, 파·[마늘](/ko/ingredients/seasoning/garlic)·[생강](/ko/ingredients/seasoning/ginger)·삭힌 [고추](/ko/ingredients/seasoning/red-chili-pepper) 등을 넣고(배는 기호에 따라) 소금물을 부어 익힌 국물김치입니다. [고춧가루](/ko/ingredients/seasoning/chili-powder)를 쓰지 않아 국물이 맑고, 잘 익으면 유산균이 만든 새콤한 맛과 발효 중 생긴 탄산가스가 어우러져 사이다처럼 톡 쏘고 시원합니다. 우리말로는 맵지 않고 심심한 김치라는 뜻의 '싱건지'라 하며, 한자로 동침(冬沈)이라 적다가 동치미로 굳었다고 봅니다.\n\n동치미는 가장 오래된 김치 형태로 꼽힙니다. 고려 이규보는 순무를 소금에 절여 겨울을 난다고 읊었고, 1450년 무렵 『산가요록』에는 순무를 물에 담가 익히는 동치미가 실렸습니다. 『동국세시기』는 작은 무로 담근 동치미를 수정과와 함께 겨울 시절음식으로 꼽았고, 1809년 『규합총서』에는 배와 [유자](/ko/ingredients/main/yuja)를 통째로 넣었다가 먹을 때 꿀을 타고 [석류](/ko/ingredients/main/pomegranate)와 잣을 띄우는 고급 동치미가 나옵니다. 병자호란 때 포로로 끌려간 조선 사람들이 청나라 연경에 동치미 담그는 법을 남겼다는 기록도 전합니다.\n\n선비들에게 동치미는 청빈한 삶의 상징이기도 했습니다. 이행은 달고 신 동치미로 배불리 먹으니 부잣집 고기가 부럽지 않다 했고, 이진백은 아침 흰죽 한 사발에 곁들인 동치미 맛을 노래했습니다. 흰 무와 배, 푸른 [실파](/ko/ingredients/seasoning/scallion), 붉은 고추, 검은 청각, 누르스름한 삭힌 고추와 생강이 들어가 [오방색](/ko/articles/obangsaek)과 오미를 고루 갖춘 김치이기도 합니다.\n\n동치미 국물은 냉면과 막국수의 국물로 빠질 수 없습니다. 고종이 겨울밤 야참으로 동치미 국물에 메밀국수를 만 냉면을 즐겼다고 전하며, [팥죽](/ko/staple/patjuk)·떡·고구마에 곁들이면 목이 메지 않고 개운합니다. 1~5℃에서 2주에서 한 달쯤 천천히 익혀야 맛이 깊고, 따뜻하면 탄산이 빠져 시원한 맛이 줄어듭니다.",
+        "summary": "동치미는 작고 단단한 무를 통째로 소금에 굴려 절인 뒤, 파·마늘·생강·삭힌 고추 등을 넣고(배는 기호에 따라) 소금물을 부어 익힌 국물김치입니다. 고춧가루를 쓰지 않아 국물이 맑고, 잘 익으면 유산균이 만든 새콤한 맛과 발효 중 생긴 탄산가스가 어우러져 사이다처럼 톡 쏘고 시원합니다. 우리말로는 맵지 않고 심심한 김치라는 뜻의 '싱건지'라 하며, 한자로 동침(冬沈)이라 적다가 동치미로 굳었다고 봅니다.\n\n동치미는 가장 오래된 김치 형태로 꼽힙니다. 고려 이규보는 순무를 소금에 절여 겨울을 난다고 읊었고, 1450년 무렵 『산가요록』에는 순무를 물에 담가 익히는 동치미가 실렸습니다. 『동국세시기』는 작은 무로 담근 동치미를 수정과와 함께 겨울 시절음식으로 꼽았고, 1809년 『규합총서』에는 배와 유자를 통째로 넣었다가 먹을 때 꿀을 타고 석류와 잣을 띄우는 고급 동치미가 나옵니다. 병자호란 때 포로로 끌려간 조선 사람들이 청나라 연경에 동치미 담그는 법을 남겼다는 기록도 전합니다.\n\n선비들에게 동치미는 청빈한 삶의 상징이기도 했습니다. 이행은 달고 신 동치미로 배불리 먹으니 부잣집 고기가 부럽지 않다 했고, 이진백은 아침 흰죽 한 사발에 곁들인 동치미 맛을 노래했습니다. 흰 무와 배, 푸른 실파, 붉은 고추, 검은 청각, 누르스름한 삭힌 고추와 생강이 들어가 [오방색](/ko/articles/obangsaek)과 오미를 고루 갖춘 김치이기도 합니다.\n\n동치미 국물은 냉면과 막국수의 국물로 빠질 수 없습니다. 고종이 겨울밤 야참으로 동치미 국물에 메밀국수를 만 냉면을 즐겼다고 전하며, [팥죽](/ko/staple/patjuk)·떡·고구마에 곁들이면 목이 메지 않고 개운합니다. 1~5℃에서 2주에서 한 달쯤 천천히 익혀야 맛이 깊고, 따뜻하면 탄산이 빠져 시원한 맛이 줄어듭니다.",
         "modified_recipe": [
           "토막 동치미(빨리 익는 동치미): 무를 큼직하게 8등분해 절여 담그면 일주일 안팎이면 먹을 수 있습니다.",
           "총각무 동치미: 잎이 달린 총각무를 통째로 써서 담그면 아삭하고 무청까지 맛있게 먹습니다.",
@@ -4906,15 +4906,15 @@
         ],
         "yield_description": "약 6~7L 항아리 1개 분량",
         "ingredients": [
-          "동치미무(작은 [무](/ko/ingredients/main/radish)) 3kg(6~7개)",
+          "동치미무(작은 무) 3kg(6~7개)",
           "굵은소금 ½컵(절임용)",
           "물 4L",
-          "[천일염](/ko/ingredients/seasoning/salt) ⅔컵(소금물용, 약 120g)",
+          "천일염 ⅔컵(소금물용, 약 120g)",
           "쪽파 10뿌리",
-          "삭힌 [고추](/ko/ingredients/seasoning/red-chili-pepper) 10개",
-          "[마늘](/ko/ingredients/seasoning/garlic) 1통",
-          "[생강](/ko/ingredients/seasoning/ginger) 1톨(30g)",
-          "[배](/ko/ingredients/main/korean-pear) 1개(넣지 않아도 됩니다)",
+          "삭힌 고추 10개",
+          "마늘 1통",
+          "생강 1톨(30g)",
+          "배 1개(넣지 않아도 됩니다)",
           "불린 청각 20g"
         ],
         "instructions": [

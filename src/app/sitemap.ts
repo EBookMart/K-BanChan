@@ -33,6 +33,9 @@ import { BASIC_COOKING_PUBLISHED_DATE } from '@/lib/schema/basic-cooking';
 import { getPublishedStories } from '@/lib/stories';
 import { getAllCurations, getBanchansForCuration } from '@/data/hot-curations';
 import { getAllCollections } from '@/lib/collections';
+import { getAllArticles } from '@/data/articles';
+import { BANCHAN_GUIDE_ARTICLES } from '@/data/banchan-guide';
+import { festivalsData, academicEventsData, culinaryToursData } from '@/data/experience';
 import type { Locale } from '@/types/banchan-v2';
 
 function latestDate(dates: (string | undefined)[], fallback?: string): string | undefined {
@@ -479,6 +482,102 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       });
     });
   }
+
+  // /articles (한식의 철학): 본문 번역이 완료된 ko, en, ja, zh만 포함
+  const articleLocales = ['ko', 'en', 'ja', 'zh'];
+  const articlesList = getAllArticles();
+  const articleHubAlts: { languages: Record<string, string> } = { languages: {} };
+  articleLocales.forEach((l) => {
+    articleHubAlts.languages[l] = `${baseUrl}/${l}/articles`;
+  });
+  articleHubAlts.languages['x-default'] = `${baseUrl}/ko/articles`;
+
+  articleLocales.forEach((loc) => {
+    sitemapEntries.push({
+      url: `${baseUrl}/${loc}/articles`,
+      changeFrequency: 'monthly',
+      priority: 0.8,
+      alternates: articleHubAlts,
+    });
+    articlesList.forEach((art) => {
+      const alts: { languages: Record<string, string> } = { languages: {} };
+      articleLocales.forEach((l) => {
+        alts.languages[l] = `${baseUrl}/${l}/articles/${art.slug}`;
+      });
+      alts.languages['x-default'] = `${baseUrl}/ko/articles/${art.slug}`;
+      sitemapEntries.push({
+        url: `${baseUrl}/${loc}/articles/${art.slug}`,
+        changeFrequency: 'monthly',
+        priority: 0.8,
+        alternates: alts,
+      });
+    });
+  });
+
+  // /banchan-guide (반찬의 이해): 8개 언어 모두 메타·본문 번역 완료
+  const guideHubAlts: { languages: Record<string, string> } = { languages: {} };
+  locales.forEach((l) => {
+    guideHubAlts.languages[l] = `${baseUrl}/${l}/banchan-guide`;
+  });
+  guideHubAlts.languages['x-default'] = `${baseUrl}/ko/banchan-guide`;
+
+  locales.forEach((loc) => {
+    sitemapEntries.push({
+      url: `${baseUrl}/${loc}/banchan-guide`,
+      changeFrequency: 'monthly',
+      priority: 0.8,
+      alternates: guideHubAlts,
+    });
+    BANCHAN_GUIDE_ARTICLES.forEach((art) => {
+      const alts: { languages: Record<string, string> } = { languages: {} };
+      locales.forEach((l) => {
+        alts.languages[l] = `${baseUrl}/${l}/banchan-guide/${art.slug}`;
+      });
+      alts.languages['x-default'] = `${baseUrl}/ko/banchan-guide/${art.slug}`;
+      sitemapEntries.push({
+        url: `${baseUrl}/${loc}/banchan-guide/${art.slug}`,
+        changeFrequency: 'monthly',
+        priority: 0.8,
+        alternates: alts,
+      });
+    });
+  });
+
+  // /experience (한식 체험): 번역이 완성된 ko, en만 포함
+  const expLocales = ['ko', 'en'];
+  const expHubAlts: { languages: Record<string, string> } = { languages: {} };
+  expLocales.forEach((l) => {
+    expHubAlts.languages[l] = `${baseUrl}/${l}/experience`;
+  });
+  expHubAlts.languages['x-default'] = `${baseUrl}/ko/experience`;
+
+  const expSubPaths = [
+    ...festivalsData.map((f) => `/experience/festivals/${f.slug}`),
+    ...culinaryToursData.map((t) => `/experience/tours/${t.slug}`),
+    ...academicEventsData.map((e) => `/experience/events/${e.slug}`),
+  ];
+
+  expLocales.forEach((loc) => {
+    sitemapEntries.push({
+      url: `${baseUrl}/${loc}/experience`,
+      changeFrequency: 'weekly',
+      priority: 0.7,
+      alternates: expHubAlts,
+    });
+    expSubPaths.forEach((sub) => {
+      const alts: { languages: Record<string, string> } = { languages: {} };
+      expLocales.forEach((l) => {
+        alts.languages[l] = `${baseUrl}/${l}${sub}`;
+      });
+      alts.languages['x-default'] = `${baseUrl}/ko${sub}`;
+      sitemapEntries.push({
+        url: `${baseUrl}/${loc}${sub}`,
+        changeFrequency: 'monthly',
+        priority: 0.6,
+        alternates: alts,
+      });
+    });
+  });
 
   return sitemapEntries;
 }
