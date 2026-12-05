@@ -12,6 +12,7 @@ export interface FoodType {
   id: string;
   group_name: string;
   type_name: string;
+  name_roman?: string;
   translations: Record<string, { label?: string; criteria: string; examples: string; }>;
 }
 
