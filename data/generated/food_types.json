@@ -771,7 +771,7 @@
     "id": "D3",
     "group_name": "D 나물·무침찬",
     "type_name": "나물볶음",
-    "name_roman": "Namul-bokkeum",
+    "name_roman": "Namulbokkeum",
     "translations": {
       "ko": {
         "label": "나물볶음",
@@ -1491,7 +1491,7 @@
     "id": "H3",
     "group_name": "H 건조·상비찬",
     "type_name": "마른반찬",
-    "name_roman": "Mareun-banchan",
+    "name_roman": "Mareunbanchan",
     "translations": {
       "ko": {
         "label": "마른반찬",
@@ -1539,7 +1539,7 @@
     "id": "R1",
     "group_name": "밥",
     "type_name": "곡물밥",
-    "name_roman": "Gongmul-bap",
+    "name_roman": "Gongmulbap",
     "translations": {
       "ko": {
         "label": "곡물밥",
@@ -1635,7 +1635,7 @@
     "id": "R3",
     "group_name": "밥",
     "type_name": "해산물밥",
-    "name_roman": "Haesanmul-bap",
+    "name_roman": "Haesanmulbap",
     "translations": {
       "ko": {
         "label": "해산물밥",
@@ -1683,7 +1683,7 @@
     "id": "R4",
     "group_name": "밥",
     "type_name": "견과·영양밥",
-    "name_roman": "Gyeongwa·Yeongyang-bap",
+    "name_roman": "Gyeongwa·Yeongyangbap",
     "translations": {
       "ko": {
         "label": "견과·영양밥",
@@ -2115,7 +2115,7 @@
     "id": "M3",
     "group_name": "면",
     "type_name": "비빔면",
-    "name_roman": "Bibim-myeon",
+    "name_roman": "Bibimmyeon",
     "translations": {
       "ko": {
         "label": "비빔면",
