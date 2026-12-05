@@ -65,37 +65,39 @@ export default async function FestivalDetailPage({ params: { locale, slug } }: P
       ? (locale === "ko" ? `지난 행사(${eventYear})` : `Past Event (${eventYear})`)
       : t(`status.${currentStatus}`);
 
-  const eventSchema = {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    name: title,
-    description: summary,
-    ...(festival.startDate ? { startDate: festival.startDate } : {}),
-    ...(festival.endDate ? { endDate: festival.endDate } : {}),
-    eventStatus:
-      currentStatus === "archived"
-        ? "https://schema.org/EventRescheduled"
-        : "https://schema.org/EventScheduled",
-    eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
-    location: {
-      "@type": "Place",
-      name: region,
-      address: region,
-    },
-    organizer: {
-      "@type": "Organization",
-      name: organizer,
-      ...(festival.officialUrl ? { url: festival.officialUrl } : {}),
-    },
-    url: `${SITE_URL}/${locale}/experience/festivals/${slug}`,
-  };
+  const eventSchema =
+    currentStatus !== "archived"
+      ? {
+          "@context": "https://schema.org",
+          "@type": "Event",
+          name: title,
+          description: summary,
+          ...(festival.startDate ? { startDate: festival.startDate } : {}),
+          ...(festival.endDate ? { endDate: festival.endDate } : {}),
+          eventStatus: "https://schema.org/EventScheduled",
+          eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+          location: {
+            "@type": "Place",
+            name: region,
+            address: region,
+          },
+          organizer: {
+            "@type": "Organization",
+            name: organizer,
+            ...(festival.officialUrl ? { url: festival.officialUrl } : {}),
+          },
+          url: `${SITE_URL}/${locale}/experience/festivals/${slug}`,
+        }
+      : null;
 
   return (
     <div className="min-h-screen flex flex-col bg-slate-950 text-slate-100 transition-colors duration-300">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(eventSchema) }}
-      />
+      {eventSchema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(eventSchema) }}
+        />
+      )}
       <Header />
       
       <main className="flex-grow pt-8 pb-24 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto w-full" dir={isRtl ? "rtl" : "ltr"}>
