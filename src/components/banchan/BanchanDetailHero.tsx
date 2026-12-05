@@ -1,6 +1,6 @@
 import React from "react";
 import BanchanDetailImage from "@/components/BanchanDetailImage";
-import { Flame, Leaf } from "lucide-react";
+import { Clock, Flame, Leaf } from "lucide-react";
 
 interface Props {
   imageUrl?: string | null;
@@ -21,6 +21,8 @@ interface Props {
   imageCredit?: string;
   imageLicense?: string;
   imageSourceUrl?: string;
+  totalTimeLabel?: string;
+  totalTimeText?: string;
 }
 
 export default function BanchanDetailHero({
@@ -39,7 +41,9 @@ export default function BanchanDetailHero({
   objectPositionDesktop,
   imageCredit,
   imageLicense,
-  imageSourceUrl
+  imageSourceUrl,
+  totalTimeLabel,
+  totalTimeText,
 }: Props) {
   const hasImage = Boolean(imageUrl && imageUrl.trim() !== "");
   const creditLabel = imageCredit?.trim() || imageLicense?.trim() || "";
@@ -135,6 +139,18 @@ export default function BanchanDetailHero({
               </span>
             )}
           </div>
+
+          {totalTimeText && (
+            <div className="col-span-2 border-t border-slate-800/80 pt-3 mt-1 flex items-center justify-between">
+              <span className="text-[10px] text-slate-500 uppercase tracking-wider font-bold">
+                {totalTimeLabel || "총 조리시간"}
+              </span>
+              <span className="text-sm font-semibold text-slate-200 inline-flex items-center gap-1.5">
+                <Clock className="w-4 h-4 text-amber-400" />
+                {totalTimeText}
+              </span>
+            </div>
+          )}
 
           {veganNote && (
             <div className="col-span-2 border-t border-slate-800/80 pt-3 mt-1">

@@ -108,7 +108,15 @@
       "rank_suffix": "",
       "back_to_list": "Retour à la liste",
       "tips": "Astuces de cuisine",
-      "_reviewed": false
+      "_reviewed": false,
+      "total_time_label": "Temps total",
+      "time_hour": "h",
+      "time_minute": "min",
+      "time_second": "s",
+      "vegetarian": "Végétarien",
+      "gluten_free": "Sans gluten",
+      "halal_possible": "Compatible Halal (ingrédients)",
+      "halal_tooltip": "Basé sur des ingrédients sans porc ni alcool ; non certifié Halal"
     },
     "coming_soon": "Le contenu des accompagnements dans cette langue est en préparation.",
     "editor_pick": "Sélection"

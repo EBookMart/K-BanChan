@@ -104,12 +104,20 @@
       "cultural_note": "ملاحظة ثقافية ومميزات",
       "related_banchan": "قد يعجبك أيضاً",
       "spicy": "درجة الحرارة",
-      "vegan": "نباتي",
+      "vegan": "نباتي صرف",
       "vegan_note": "ملاحظة نباتية",
       "rank_suffix": "مركز",
       "back_to_list": "العودة للقائمة",
       "tips": "نصائح الطبخ",
-      "_reviewed": false
+      "_reviewed": false,
+      "total_time_label": "الوقت الإجمالي",
+      "time_hour": "س",
+      "time_minute": "د",
+      "time_second": "ث",
+      "vegetarian": "نباتي",
+      "gluten_free": "خالٍ من الغلوتين",
+      "halal_possible": "مناسب للحلال (حسب المكونات)",
+      "halal_tooltip": "بناءً على مكونات خالية من لحم الخنزير والكحول، وليس شهادة حلال"
     },
     "coming_soon": "نعمل على إعداد محتوى الأطباق الجانبية بهذه اللغة.",
     "editor_pick": "اختيار المحرر"

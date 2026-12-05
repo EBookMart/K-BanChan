@@ -110,7 +110,15 @@
       "rank_suffix": "º",
       "back_to_list": "Volver a la lista",
       "tips": "Consejos de cocina",
-      "_reviewed": false
+      "_reviewed": false,
+      "total_time_label": "Tiempo total",
+      "time_hour": "h",
+      "time_minute": "min",
+      "time_second": "s",
+      "vegetarian": "Vegetariano",
+      "gluten_free": "Sin gluten",
+      "halal_possible": "Apto Halal (ingredientes)",
+      "halal_tooltip": "Basado en ingredientes sin cerdo ni alcohol; sin certificación Halal"
     },
     "coming_soon": "Estamos preparando el contenido de guarniciones en este idioma.",
     "editor_pick": "Selección"

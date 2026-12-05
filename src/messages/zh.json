@@ -109,7 +109,15 @@
       "rank_suffix": "名",
       "back_to_list": "返回列表",
       "tips": "烹饪小贴士",
-      "_reviewed": false
+      "_reviewed": false,
+      "total_time_label": "总烹饪时间",
+      "time_hour": "小时",
+      "time_minute": "分钟",
+      "time_second": "秒",
+      "vegetarian": "素食",
+      "gluten_free": "无麸质",
+      "halal_possible": "清真友好（按食材）",
+      "halal_tooltip": "仅按不含猪肉和酒精的食材标准，并非清真认证"
     },
     "coming_soon": "正在准备该语言的小菜内容。",
     "editor_pick": "编辑推荐"
