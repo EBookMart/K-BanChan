@@ -41,6 +41,7 @@ const META_FIELDS = new Set([
   'rank',
   'featured',
   'refs',
+  'related_story',
 ]);
 
 const LANG_FIELDS = new Set([
@@ -124,9 +125,14 @@ async function readPacket(packetPath: string): Promise<{
     const hMap = getHeaderMap(metaWs);
     const row = metaWs.getRow(2);
     hMap.forEach((colNum, key) => {
-      if (!META_FIELDS.has(key)) return;
       const val = cellToString(row.getCell(colNum).value);
-      if (val) meta[key] = val;
+      if (!val) return;
+      if (key === 'yield_description') {
+        if (!lang.yield_description) lang.yield_description = val;
+        return;
+      }
+      if (!META_FIELDS.has(key)) return;
+      meta[key] = val;
     });
   }
 
@@ -157,6 +163,29 @@ function getNextBanchanId(metaWs: any, idCol: number): string {
   }
   const next = maxNum + 1;
   return `banchan-${String(next).padStart(2, '0')}`;
+}
+
+function resolveUkscCode(
+  metaWs: any,
+  ukscCol: number | undefined,
+  rawCode: string,
+  excludeRowNum = -1
+): string {
+  const trimmed = rawCode.trim();
+  if (!trimmed || !ukscCol) return trimmed;
+  if (!/^[A-Z]\d+$/i.test(trimmed)) return trimmed;
+
+  const prefix = `UKSC-${trimmed.toUpperCase()}-`;
+  let maxSeq = 0;
+  for (let r = 2; r <= metaWs.rowCount; r++) {
+    if (r === excludeRowNum) continue;
+    const v = cellToString(metaWs.getRow(r).getCell(ukscCol).value).toUpperCase();
+    if (v.startsWith(prefix)) {
+      const seq = Number(v.slice(prefix.length));
+      if (Number.isFinite(seq)) maxSeq = Math.max(maxSeq, seq);
+    }
+  }
+  return `${prefix}${String(maxSeq + 1).padStart(3, '0')}`;
 }
 
 function shorten(val: string): string {
@@ -204,6 +233,14 @@ async function main() {
   const idCol = metaHeaders.get('id')!;
   const slugCol = metaHeaders.get('slug')!;
   const isPubCol = metaHeaders.get('is_published')!;
+  const ukscCol = metaHeaders.get('uksc_code');
+
+  // related_story 등 신규 메타 열이 _meta에 없으면 끝에 추가
+  if (meta.related_story && !metaHeaders.has('related_story')) {
+    const newColNum = metaHeaders.size + 1;
+    metaWs.getRow(1).getCell(newColNum).value = 'related_story';
+    metaHeaders.set('related_story', newColNum);
+  }
 
   // 기존 slug 검색
   let existingMetaRowNum = -1;
@@ -215,6 +252,14 @@ async function main() {
       targetId = cellToString(metaWs.getRow(r).getCell(idCol).value);
       break;
     }
+  }
+
+  if (meta.uksc_code) {
+    meta.uksc_code = resolveUkscCode(metaWs, ukscCol, meta.uksc_code, existingMetaRowNum);
+  }
+  if (!meta.course && existingMetaRowNum === -1) {
+    const ft = (meta.food_type || '').toUpperCase();
+    meta.course = /^[RJM]\d/.test(ft) ? 'staple' : 'banchan';
   }
 
   const changes: string[] = [];

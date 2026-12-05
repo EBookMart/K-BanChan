@@ -22,6 +22,13 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "haepari-naengchae",
+      "title": "해파리냉채",
+      "url": "/ko/banchan/haepari-naengchae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "dalgyal-jidan",
       "title": "달걀지단(황백지단)",
       "url": "/ko/cooking-methods/garnish-prep/dalgyal-jidan",
@@ -167,6 +174,13 @@
       "id": "sanjeok",
       "title": "소고기 산적",
       "url": "/ko/banchan/sanjeok",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "doenjang-jjigae",
+      "title": "된장찌개",
+      "url": "/ko/banchan/doenjang-jjigae",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -395,6 +409,20 @@
       "url": "/ko/banchan/sanjeok",
       "type": "dish",
       "dishCategory": "banchan"
+    },
+    {
+      "id": "haepari-naengchae",
+      "title": "해파리냉채",
+      "url": "/ko/banchan/haepari-naengchae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "doenjang-jjigae",
+      "title": "된장찌개",
+      "url": "/ko/banchan/doenjang-jjigae",
+      "type": "dish",
+      "dishCategory": "banchan"
     }
   ],
   "anchovy": [
@@ -409,6 +437,13 @@
       "id": "kkwarigochu-myeolchi-bokkeum",
       "title": "꽈리고추멸치볶음",
       "url": "/ko/banchan/kkwarigochu-myeolchi-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "doenjang-jjigae",
+      "title": "된장찌개",
+      "url": "/ko/banchan/doenjang-jjigae",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -735,6 +770,20 @@
       "id": "sanjeok",
       "title": "소고기 산적",
       "url": "/ko/banchan/sanjeok",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "haepari-naengchae",
+      "title": "해파리냉채",
+      "url": "/ko/banchan/haepari-naengchae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "doenjang-jjigae",
+      "title": "된장찌개",
+      "url": "/ko/banchan/doenjang-jjigae",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -1467,6 +1516,13 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "doenjang-jjigae",
+      "title": "된장찌개",
+      "url": "/ko/banchan/doenjang-jjigae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "kkakduk-sseolgi",
       "title": "깍둑썰기",
       "url": "/ko/cooking-methods/cutting/kkakduk-sseolgi",
@@ -1612,6 +1668,13 @@
       "id": "suyuk-bossam",
       "title": "돼지고기 수육",
       "url": "/ko/banchan/suyuk-bossam",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "doenjang-jjigae",
+      "title": "된장찌개",
+      "url": "/ko/banchan/doenjang-jjigae",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -2144,6 +2207,20 @@
       "id": "sanjeok",
       "title": "소고기 산적",
       "url": "/ko/banchan/sanjeok",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "haepari-naengchae",
+      "title": "해파리냉채",
+      "url": "/ko/banchan/haepari-naengchae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "doenjang-jjigae",
+      "title": "된장찌개",
+      "url": "/ko/banchan/doenjang-jjigae",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -2742,6 +2819,13 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "doenjang-jjigae",
+      "title": "된장찌개",
+      "url": "/ko/banchan/doenjang-jjigae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "sogogi-yuksu",
       "title": "소고기 육수(양지·사태)",
       "url": "/ko/cooking-methods/stocks/sogogi-yuksu",
@@ -3048,6 +3132,13 @@
       "id": "sanjeok",
       "title": "소고기 산적",
       "url": "/ko/banchan/sanjeok",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "haepari-naengchae",
+      "title": "해파리냉채",
+      "url": "/ko/banchan/haepari-naengchae",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -3788,6 +3879,13 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "haepari-naengchae",
+      "title": "해파리냉채",
+      "url": "/ko/banchan/haepari-naengchae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "obangsaek",
       "title": "五方色 (五方色): 视觉和谐 - 五行",
       "url": "/zh/articles/obangsaek",
@@ -4351,6 +4449,13 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "haepari-naengchae",
+      "title": "해파리냉채",
+      "url": "/ko/banchan/haepari-naengchae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "tong-sseolgi",
       "title": "통(둥글)썰기",
       "url": "/ko/cooking-methods/cutting/tong-sseolgi",
@@ -4864,6 +4969,13 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "haepari-naengchae",
+      "title": "해파리냉채",
+      "url": "/ko/banchan/haepari-naengchae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "yukmi",
       "title": "육미 (六味)와 손맛",
       "url": "/ko/articles/yukmi",
@@ -5161,6 +5273,13 @@
       "id": "aehobak-bokkeum",
       "title": "애호박볶음",
       "url": "/ko/banchan/aehobak-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "doenjang-jjigae",
+      "title": "된장찌개",
+      "url": "/ko/banchan/doenjang-jjigae",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -6139,6 +6258,13 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "haepari-naengchae",
+      "title": "해파리냉채",
+      "url": "/ko/banchan/haepari-naengchae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "yaksik-dongwon",
       "title": "药食同源: 食即是药",
       "url": "/zh/articles/yaksik-dongwon",
@@ -6206,6 +6332,13 @@
       "id": "maneuljong-bokkeum",
       "title": "마늘종볶음",
       "url": "/ko/banchan/maneuljong-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "doenjang-jjigae",
+      "title": "된장찌개",
+      "url": "/ko/banchan/doenjang-jjigae",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -6899,6 +7032,13 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "doenjang-jjigae",
+      "title": "된장찌개",
+      "url": "/ko/banchan/doenjang-jjigae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "hwangtae-yuksu",
       "title": "황태(북어) 육수",
       "url": "/ko/cooking-methods/stocks/hwangtae-yuksu",
@@ -7030,6 +7170,13 @@
       "id": "suyuk-bossam",
       "title": "돼지고기 수육",
       "url": "/ko/banchan/suyuk-bossam",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "doenjang-jjigae",
+      "title": "된장찌개",
+      "url": "/ko/banchan/doenjang-jjigae",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -7576,6 +7723,27 @@
       "url": "/ko/banchan/sanjeok",
       "type": "dish",
       "dishCategory": "banchan"
+    },
+    {
+      "id": "sogogi-yuksu",
+      "title": "소고기 육수(양지·사태)",
+      "url": "/ko/cooking-methods/stocks/sogogi-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "eoseut-sseolgi",
+      "title": "어슷썰기",
+      "url": "/ko/cooking-methods/cutting/eoseut-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "hwangtae-yuksu",
+      "title": "황태(북어) 육수",
+      "url": "/ko/cooking-methods/stocks/hwangtae-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
     }
   ],
   "matsutake-mushroom": [
@@ -7652,81 +7820,321 @@
       "section": "sauces"
     }
   ],
-  "doraji-muchim": [
+  "mustard": [
     {
-      "id": "yaksik-dongwon",
-      "title": "약식동원 (藥食同源)",
-      "url": "/ko/articles/yaksik-dongwon",
-      "type": "article"
-    }
-  ],
-  "yeongeun-jorim": [
-    {
-      "id": "yaksik-dongwon",
-      "title": "약식동원 (藥食同源)",
-      "url": "/ko/articles/yaksik-dongwon",
-      "type": "article"
+      "id": "haepari-naengchae",
+      "title": "해파리냉채",
+      "url": "/ko/banchan/haepari-naengchae",
+      "type": "dish",
+      "dishCategory": "banchan"
     },
     {
-      "id": "danmat-jorimjang",
-      "title": "단맛 조림장",
-      "url": "/ko/cooking-methods/sauces/danmat-jorimjang",
-      "type": "cooking_method",
-      "section": "sauces"
-    }
-  ],
-  "jeyuk-bokkeum": [
-    {
-      "id": "yukmi",
-      "title": "육미 (六味)와 손맛",
-      "url": "/ko/articles/yukmi",
-      "type": "article"
-    },
-    {
-      "id": "maeun-yangnyeomjang",
-      "title": "매운 양념장(제육·닭볶음탕)",
-      "url": "/ko/cooking-methods/sauces/maeun-yangnyeomjang",
-      "type": "cooking_method",
-      "section": "sauces"
-    }
-  ],
-  "hairtail": [
-    {
-      "id": "yukmi",
-      "title": "六味 (六味): 六味と手の味 (Sonmat)",
-      "url": "/ja/articles/yukmi",
-      "type": "article"
-    },
-    {
-      "id": "yukmi",
-      "title": "六味 (六味): 六味与手味 (Sonmat)",
-      "url": "/zh/articles/yukmi",
-      "type": "article"
-    }
-  ],
-  "japchae": [
-    {
-      "id": "obangsaek",
-      "title": "시각적 조화: 오방색 (五方色)과 오행",
-      "url": "/ko/articles/obangsaek",
-      "type": "article"
-    },
-    {
-      "id": "gogi-mitgan",
-      "title": "고기 밑간",
-      "url": "/ko/cooking-methods/sauces/gogi-mitgan",
+      "id": "gyeojajang",
+      "title": "겨자장",
+      "url": "/ko/cooking-methods/sauces/gyeojajang",
       "type": "cooking_method",
       "section": "sauces"
     },
     {
-      "id": "chae-sseolgi",
-      "title": "채썰기",
-      "url": "/ko/cooking-methods/cutting/chae-sseolgi",
+      "id": "gyeojajang",
+      "title": "Gyeojajang",
+      "url": "/en/cooking-methods/sauces/gyeojajang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "gyeojajang",
+      "title": "Gyeojajang",
+      "url": "/ja/cooking-methods/sauces/gyeojajang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "gyeojajang",
+      "title": "Gyeojajang",
+      "url": "/zh/cooking-methods/sauces/gyeojajang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "gyeojajang",
+      "title": "Gyeojajang",
+      "url": "/es/cooking-methods/sauces/gyeojajang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "gyeojajang",
+      "title": "Gyeojajang",
+      "url": "/ar/cooking-methods/sauces/gyeojajang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "gyeojajang",
+      "title": "Gyeojajang",
+      "url": "/ru/cooking-methods/sauces/gyeojajang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "gyeojajang",
+      "title": "Gyeojajang",
+      "url": "/fr/cooking-methods/sauces/gyeojajang",
+      "type": "cooking_method",
+      "section": "sauces"
+    }
+  ],
+  "korean-pear": [
+    {
+      "id": "haepari-naengchae",
+      "title": "해파리냉채",
+      "url": "/ko/banchan/haepari-naengchae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "ganjang-yangnyeomjang",
+      "title": "간장 양념장(불고기·갈비)",
+      "url": "/ko/cooking-methods/sauces/ganjang-yangnyeomjang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "ganjang-yangnyeomjang",
+      "title": "Ganjang yangnyeomjang",
+      "url": "/en/cooking-methods/sauces/ganjang-yangnyeomjang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "ganjang-yangnyeomjang",
+      "title": "Ganjang yangnyeomjang",
+      "url": "/ja/cooking-methods/sauces/ganjang-yangnyeomjang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "ganjang-yangnyeomjang",
+      "title": "Ganjang yangnyeomjang",
+      "url": "/zh/cooking-methods/sauces/ganjang-yangnyeomjang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "ganjang-yangnyeomjang",
+      "title": "Ganjang yangnyeomjang",
+      "url": "/es/cooking-methods/sauces/ganjang-yangnyeomjang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "ganjang-yangnyeomjang",
+      "title": "Ganjang yangnyeomjang",
+      "url": "/ar/cooking-methods/sauces/ganjang-yangnyeomjang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "ganjang-yangnyeomjang",
+      "title": "Ganjang yangnyeomjang",
+      "url": "/ru/cooking-methods/sauces/ganjang-yangnyeomjang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "ganjang-yangnyeomjang",
+      "title": "Ganjang yangnyeomjang",
+      "url": "/fr/cooking-methods/sauces/ganjang-yangnyeomjang",
+      "type": "cooking_method",
+      "section": "sauces"
+    }
+  ],
+  "shiitake-mushroom": [
+    {
+      "id": "doenjang-jjigae",
+      "title": "된장찌개",
+      "url": "/ko/banchan/doenjang-jjigae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "chaesu",
+      "title": "채소 육수(채수)",
+      "url": "/ko/cooking-methods/stocks/chaesu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "chaesu",
+      "title": "Chaesu",
+      "url": "/en/cooking-methods/stocks/chaesu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "chaesu",
+      "title": "Chaesu",
+      "url": "/ja/cooking-methods/stocks/chaesu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "chaesu",
+      "title": "Chaesu",
+      "url": "/zh/cooking-methods/stocks/chaesu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "chaesu",
+      "title": "Chaesu",
+      "url": "/es/cooking-methods/stocks/chaesu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "chaesu",
+      "title": "Chaesu",
+      "url": "/ar/cooking-methods/stocks/chaesu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "chaesu",
+      "title": "Chaesu",
+      "url": "/ru/cooking-methods/stocks/chaesu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "chaesu",
+      "title": "Chaesu",
+      "url": "/fr/cooking-methods/stocks/chaesu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "manneung-yuksu",
+      "title": "만능(김장) 육수",
+      "url": "/ko/cooking-methods/stocks/manneung-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "manneung-yuksu",
+      "title": "Manneung yuksu",
+      "url": "/en/cooking-methods/stocks/manneung-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "manneung-yuksu",
+      "title": "Manneung yuksu",
+      "url": "/ja/cooking-methods/stocks/manneung-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "manneung-yuksu",
+      "title": "Manneung yuksu",
+      "url": "/zh/cooking-methods/stocks/manneung-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "manneung-yuksu",
+      "title": "Manneung yuksu",
+      "url": "/es/cooking-methods/stocks/manneung-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "manneung-yuksu",
+      "title": "Manneung yuksu",
+      "url": "/ar/cooking-methods/stocks/manneung-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "manneung-yuksu",
+      "title": "Manneung yuksu",
+      "url": "/ru/cooking-methods/stocks/manneung-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "manneung-yuksu",
+      "title": "Manneung yuksu",
+      "url": "/fr/cooking-methods/stocks/manneung-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "jeomyeo-sseolgi",
+      "title": "저며썰기",
+      "url": "/ko/cooking-methods/cutting/jeomyeo-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "jeomyeo-sseolgi",
+      "title": "Jeomyeo-sseolgi",
+      "url": "/en/cooking-methods/cutting/jeomyeo-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "jeomyeo-sseolgi",
+      "title": "Jeomyeo-sseolgi",
+      "url": "/ja/cooking-methods/cutting/jeomyeo-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "jeomyeo-sseolgi",
+      "title": "Jeomyeo-sseolgi",
+      "url": "/zh/cooking-methods/cutting/jeomyeo-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "jeomyeo-sseolgi",
+      "title": "Jeomyeo-sseolgi",
+      "url": "/es/cooking-methods/cutting/jeomyeo-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "jeomyeo-sseolgi",
+      "title": "Jeomyeo-sseolgi",
+      "url": "/ar/cooking-methods/cutting/jeomyeo-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "jeomyeo-sseolgi",
+      "title": "Jeomyeo-sseolgi",
+      "url": "/ru/cooking-methods/cutting/jeomyeo-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "jeomyeo-sseolgi",
+      "title": "Jeomyeo-sseolgi",
+      "url": "/fr/cooking-methods/cutting/jeomyeo-sseolgi",
       "type": "cooking_method",
       "section": "cutting"
     }
   ],
   "dashima": [
+    {
+      "id": "doenjang-jjigae",
+      "title": "된장찌개",
+      "url": "/ko/banchan/doenjang-jjigae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
     {
       "id": "myeolchi-dasima-yuksu",
       "title": "멸치다시마 육수",
@@ -7952,62 +8360,101 @@
       "section": "stocks"
     }
   ],
-  "korean-pear": [
+  "doraji-muchim": [
     {
-      "id": "ganjang-yangnyeomjang",
-      "title": "간장 양념장(불고기·갈비)",
-      "url": "/ko/cooking-methods/sauces/ganjang-yangnyeomjang",
+      "id": "yaksik-dongwon",
+      "title": "약식동원 (藥食同源)",
+      "url": "/ko/articles/yaksik-dongwon",
+      "type": "article"
+    }
+  ],
+  "yeongeun-jorim": [
+    {
+      "id": "yaksik-dongwon",
+      "title": "약식동원 (藥食同源)",
+      "url": "/ko/articles/yaksik-dongwon",
+      "type": "article"
+    },
+    {
+      "id": "danmat-jorimjang",
+      "title": "단맛 조림장",
+      "url": "/ko/cooking-methods/sauces/danmat-jorimjang",
+      "type": "cooking_method",
+      "section": "sauces"
+    }
+  ],
+  "jeyuk-bokkeum": [
+    {
+      "id": "yukmi",
+      "title": "육미 (六味)와 손맛",
+      "url": "/ko/articles/yukmi",
+      "type": "article"
+    },
+    {
+      "id": "maeun-yangnyeomjang",
+      "title": "매운 양념장(제육·닭볶음탕)",
+      "url": "/ko/cooking-methods/sauces/maeun-yangnyeomjang",
+      "type": "cooking_method",
+      "section": "sauces"
+    }
+  ],
+  "hairtail": [
+    {
+      "id": "yukmi",
+      "title": "六味 (六味): 六味と手の味 (Sonmat)",
+      "url": "/ja/articles/yukmi",
+      "type": "article"
+    },
+    {
+      "id": "yukmi",
+      "title": "六味 (六味): 六味与手味 (Sonmat)",
+      "url": "/zh/articles/yukmi",
+      "type": "article"
+    }
+  ],
+  "japchae": [
+    {
+      "id": "obangsaek",
+      "title": "시각적 조화: 오방색 (五方色)과 오행",
+      "url": "/ko/articles/obangsaek",
+      "type": "article"
+    },
+    {
+      "id": "gogi-mitgan",
+      "title": "고기 밑간",
+      "url": "/ko/cooking-methods/sauces/gogi-mitgan",
       "type": "cooking_method",
       "section": "sauces"
     },
     {
-      "id": "ganjang-yangnyeomjang",
-      "title": "Ganjang yangnyeomjang",
-      "url": "/en/cooking-methods/sauces/ganjang-yangnyeomjang",
+      "id": "chae-sseolgi",
+      "title": "채썰기",
+      "url": "/ko/cooking-methods/cutting/chae-sseolgi",
       "type": "cooking_method",
-      "section": "sauces"
+      "section": "cutting"
+    }
+  ],
+  "doenjang-jjigae": [
+    {
+      "id": "myeolchi-dasima-yuksu",
+      "title": "멸치다시마 육수",
+      "url": "/ko/cooking-methods/stocks/myeolchi-dasima-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
     },
     {
-      "id": "ganjang-yangnyeomjang",
-      "title": "Ganjang yangnyeomjang",
-      "url": "/ja/cooking-methods/sauces/ganjang-yangnyeomjang",
+      "id": "bandal-sseolgi",
+      "title": "반달썰기",
+      "url": "/ko/cooking-methods/cutting/bandal-sseolgi",
       "type": "cooking_method",
-      "section": "sauces"
+      "section": "cutting"
     },
     {
-      "id": "ganjang-yangnyeomjang",
-      "title": "Ganjang yangnyeomjang",
-      "url": "/zh/cooking-methods/sauces/ganjang-yangnyeomjang",
+      "id": "jogae-yuksu",
+      "title": "조개 육수",
+      "url": "/ko/cooking-methods/stocks/jogae-yuksu",
       "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "ganjang-yangnyeomjang",
-      "title": "Ganjang yangnyeomjang",
-      "url": "/es/cooking-methods/sauces/ganjang-yangnyeomjang",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "ganjang-yangnyeomjang",
-      "title": "Ganjang yangnyeomjang",
-      "url": "/ar/cooking-methods/sauces/ganjang-yangnyeomjang",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "ganjang-yangnyeomjang",
-      "title": "Ganjang yangnyeomjang",
-      "url": "/ru/cooking-methods/sauces/ganjang-yangnyeomjang",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "ganjang-yangnyeomjang",
-      "title": "Ganjang yangnyeomjang",
-      "url": "/fr/cooking-methods/sauces/ganjang-yangnyeomjang",
-      "type": "cooking_method",
-      "section": "sauces"
+      "section": "stocks"
     }
   ],
   "egg-yolk-jidan": [
@@ -8209,176 +8656,6 @@
       "url": "/ko/cooking-methods/sauces/danmat-jorimjang",
       "type": "cooking_method",
       "section": "sauces"
-    }
-  ],
-  "shiitake-mushroom": [
-    {
-      "id": "chaesu",
-      "title": "채소 육수(채수)",
-      "url": "/ko/cooking-methods/stocks/chaesu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "chaesu",
-      "title": "Chaesu",
-      "url": "/en/cooking-methods/stocks/chaesu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "chaesu",
-      "title": "Chaesu",
-      "url": "/ja/cooking-methods/stocks/chaesu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "chaesu",
-      "title": "Chaesu",
-      "url": "/zh/cooking-methods/stocks/chaesu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "chaesu",
-      "title": "Chaesu",
-      "url": "/es/cooking-methods/stocks/chaesu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "chaesu",
-      "title": "Chaesu",
-      "url": "/ar/cooking-methods/stocks/chaesu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "chaesu",
-      "title": "Chaesu",
-      "url": "/ru/cooking-methods/stocks/chaesu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "chaesu",
-      "title": "Chaesu",
-      "url": "/fr/cooking-methods/stocks/chaesu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "manneung-yuksu",
-      "title": "만능(김장) 육수",
-      "url": "/ko/cooking-methods/stocks/manneung-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "manneung-yuksu",
-      "title": "Manneung yuksu",
-      "url": "/en/cooking-methods/stocks/manneung-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "manneung-yuksu",
-      "title": "Manneung yuksu",
-      "url": "/ja/cooking-methods/stocks/manneung-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "manneung-yuksu",
-      "title": "Manneung yuksu",
-      "url": "/zh/cooking-methods/stocks/manneung-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "manneung-yuksu",
-      "title": "Manneung yuksu",
-      "url": "/es/cooking-methods/stocks/manneung-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "manneung-yuksu",
-      "title": "Manneung yuksu",
-      "url": "/ar/cooking-methods/stocks/manneung-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "manneung-yuksu",
-      "title": "Manneung yuksu",
-      "url": "/ru/cooking-methods/stocks/manneung-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "manneung-yuksu",
-      "title": "Manneung yuksu",
-      "url": "/fr/cooking-methods/stocks/manneung-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "jeomyeo-sseolgi",
-      "title": "저며썰기",
-      "url": "/ko/cooking-methods/cutting/jeomyeo-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "jeomyeo-sseolgi",
-      "title": "Jeomyeo-sseolgi",
-      "url": "/en/cooking-methods/cutting/jeomyeo-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "jeomyeo-sseolgi",
-      "title": "Jeomyeo-sseolgi",
-      "url": "/ja/cooking-methods/cutting/jeomyeo-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "jeomyeo-sseolgi",
-      "title": "Jeomyeo-sseolgi",
-      "url": "/zh/cooking-methods/cutting/jeomyeo-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "jeomyeo-sseolgi",
-      "title": "Jeomyeo-sseolgi",
-      "url": "/es/cooking-methods/cutting/jeomyeo-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "jeomyeo-sseolgi",
-      "title": "Jeomyeo-sseolgi",
-      "url": "/ar/cooking-methods/cutting/jeomyeo-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "jeomyeo-sseolgi",
-      "title": "Jeomyeo-sseolgi",
-      "url": "/ru/cooking-methods/cutting/jeomyeo-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "jeomyeo-sseolgi",
-      "title": "Jeomyeo-sseolgi",
-      "url": "/fr/cooking-methods/cutting/jeomyeo-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
     }
   ],
   "dubu-jorim": [
@@ -8701,60 +8978,18 @@
       "section": "cutting"
     }
   ],
-  "mustard": [
+  "haepari-naengchae": [
+    {
+      "id": "choganjang",
+      "title": "초간장",
+      "url": "/ko/cooking-methods/sauces/choganjang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
     {
       "id": "gyeojajang",
       "title": "겨자장",
       "url": "/ko/cooking-methods/sauces/gyeojajang",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "gyeojajang",
-      "title": "Gyeojajang",
-      "url": "/en/cooking-methods/sauces/gyeojajang",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "gyeojajang",
-      "title": "Gyeojajang",
-      "url": "/ja/cooking-methods/sauces/gyeojajang",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "gyeojajang",
-      "title": "Gyeojajang",
-      "url": "/zh/cooking-methods/sauces/gyeojajang",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "gyeojajang",
-      "title": "Gyeojajang",
-      "url": "/es/cooking-methods/sauces/gyeojajang",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "gyeojajang",
-      "title": "Gyeojajang",
-      "url": "/ar/cooking-methods/sauces/gyeojajang",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "gyeojajang",
-      "title": "Gyeojajang",
-      "url": "/ru/cooking-methods/sauces/gyeojajang",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "gyeojajang",
-      "title": "Gyeojajang",
-      "url": "/fr/cooking-methods/sauces/gyeojajang",
       "type": "cooking_method",
       "section": "sauces"
     }
