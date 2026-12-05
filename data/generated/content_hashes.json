@@ -249,6 +249,21 @@
     "excelModifiedDate": "2026-12-05",
     "modifiedDate": "2026-12-05"
   },
+  "banchan:banchan-51": {
+    "contentHash": "0df633bac8a58fba1dbcb7643e0ff47b174ff7d64e46c3d803a35f9b5e4ebaea",
+    "excelModifiedDate": "",
+    "modifiedDate": "2026-12-05"
+  },
+  "banchan:banchan-52": {
+    "contentHash": "f18f3e13b958a9804a595cd85f43e2b4be95c666e9ec297d734f578698ab6401",
+    "excelModifiedDate": "",
+    "modifiedDate": "2026-12-05"
+  },
+  "banchan:banchan-53": {
+    "contentHash": "92a7faa348bc9c6c4e1f4acf1d26e2579cca0afb7d224a9a2f720e7c8f09f4cf",
+    "excelModifiedDate": "",
+    "modifiedDate": "2026-12-05"
+  },
   "basic-cooking:item:KCM-CUT-001": {
     "contentHash": "51552c3d2f8a1a42d8197e3d672dd8d31a2f55180038fc75d7dc7960475f246c",
     "excelModifiedDate": "",
