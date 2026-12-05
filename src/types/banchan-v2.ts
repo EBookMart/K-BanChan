@@ -5,7 +5,7 @@ export type CourseType = 'banchan' | 'staple' | 'dessert';
 
 export interface SectionInfo {
   id: string;
-  translations: Record<string, { name: string; description: string; }>;
+  translations: Record<string, { name: string; description: string; meta_description?: string; }>;
 }
 
 export interface FoodType {

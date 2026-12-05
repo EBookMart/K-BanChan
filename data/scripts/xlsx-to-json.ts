@@ -130,9 +130,11 @@ const outFoodGroups = foodGroupsSheet.map(row => {
 const outSections = sectionsSheet.map(row => {
   const translations: any = {};
   langs.forEach(lang => {
+    const metaDesc = row['meta_description_' + lang] || '';
     translations[lang] = {
       name: row['name_' + lang] || '',
-      description: row['description_' + lang] || ''
+      description: row['description_' + lang] || '',
+      ...(metaDesc ? { meta_description: metaDesc } : {})
     };
   });
   return {
@@ -366,7 +368,7 @@ export type CourseType = 'banchan' | 'staple' | 'dessert';
 
 export interface SectionInfo {
   id: string;
-  translations: Record<string, { name: string; description: string; }>;
+  translations: Record<string, { name: string; description: string; meta_description?: string; }>;
 }
 
 export interface FoodType {

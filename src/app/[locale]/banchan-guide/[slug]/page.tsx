@@ -98,7 +98,8 @@ export async function generateMetadata({ params: { locale, slug } }: Props) {
       url: `${SITE_URL}/${locale}/banchan-guide/${slug}`,
       locale,
       siteName: "K-BanChan",
-      type: "article"
+      type: "article",
+      images: [{ url: `${SITE_URL}/logos/kbanchan-logo.png`, width: 1200, height: 630 }],
     }
   };
 }

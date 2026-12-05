@@ -47,6 +47,9 @@ export async function generateMetadata({ params: { locale, slug } }: Props) {
     `Learn how to make ${name}, featuring ${mainIng}. Authentic Korean side dish recipe.`;
 
   const verifiedImage = getVerifiedImageUrl(banchan);
+  const ogImageUrl = verifiedImage
+    ? `${SITE_URL}${verifiedImage}`
+    : `${SITE_URL}/logos/kbanchan-logo.png`;
 
   return {
     title,
@@ -57,7 +60,13 @@ export async function generateMetadata({ params: { locale, slug } }: Props) {
     openGraph: {
       title,
       description,
-      ...(verifiedImage ? { images: [`${SITE_URL}${verifiedImage}`] } : {}),
+      images: [{ url: ogImageUrl, width: 1200, height: 630 }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: [ogImageUrl],
     },
   };
 }

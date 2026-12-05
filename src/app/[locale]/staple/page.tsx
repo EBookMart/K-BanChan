@@ -29,7 +29,8 @@ export async function generateMetadata({ params: { locale } }: Props): Promise<M
   const allStaples = getAllStaples(typedLocale);
   const section = getSectionInfo("staple", typedLocale);
   const title = `${section.name} | K-BanChan`;
-  const description = section.description || section.name;
+  const description = section.metaDescription || section.description || section.name;
+  const ogImage = `${SITE_URL}/logos/kbanchan-logo.png`;
 
   if (allStaples.length === 0) {
     return {
@@ -48,6 +49,13 @@ export async function generateMetadata({ params: { locale } }: Props): Promise<M
     openGraph: {
       title,
       description,
+      images: [{ url: ogImage, width: 1200, height: 630 }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: [ogImage],
     },
   };
 }
