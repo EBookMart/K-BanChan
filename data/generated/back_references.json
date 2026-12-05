@@ -185,6 +185,13 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "yukhoe",
+      "title": "육회",
+      "url": "/ko/banchan/yukhoe",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "eoseut-sseolgi",
       "title": "어슷썰기",
       "url": "/ko/cooking-methods/cutting/eoseut-sseolgi",
@@ -421,6 +428,20 @@
       "id": "doenjang-jjigae",
       "title": "된장찌개",
       "url": "/ko/banchan/doenjang-jjigae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "yukhoe",
+      "title": "육회",
+      "url": "/ko/banchan/yukhoe",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "gim-bugak",
+      "title": "김부각",
+      "url": "/ko/banchan/gim-bugak",
       "type": "dish",
       "dishCategory": "banchan"
     }
@@ -790,6 +811,13 @@
       "id": "doenjang-jjigae",
       "title": "된장찌개",
       "url": "/ko/banchan/doenjang-jjigae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "yukhoe",
+      "title": "육회",
+      "url": "/ko/banchan/yukhoe",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -1446,6 +1474,13 @@
       "id": "myeongranjeot-muchim",
       "title": "명란젓무침",
       "url": "/ko/banchan/myeongranjeot-muchim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "gim-bugak",
+      "title": "김부각",
+      "url": "/ko/banchan/gim-bugak",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -2231,6 +2266,13 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "yukhoe",
+      "title": "육회",
+      "url": "/ko/banchan/yukhoe",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "obangsaek",
       "title": "五方色 (五方色): 视觉和谐 - 五行",
       "url": "/zh/articles/obangsaek",
@@ -2396,6 +2438,13 @@
       "id": "deodeok-gui",
       "title": "더덕구이",
       "url": "/ko/banchan/deodeok-gui",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "yukhoe",
+      "title": "육회",
+      "url": "/ko/banchan/yukhoe",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -2838,6 +2887,13 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "yukhoe",
+      "title": "육회",
+      "url": "/ko/banchan/yukhoe",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "sogogi-yuksu",
       "title": "소고기 육수(양지·사태)",
       "url": "/ko/cooking-methods/stocks/sogogi-yuksu",
@@ -3157,6 +3213,20 @@
       "id": "haepari-naengchae",
       "title": "해파리냉채",
       "url": "/ko/banchan/haepari-naengchae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "yukhoe",
+      "title": "육회",
+      "url": "/ko/banchan/yukhoe",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "gim-bugak",
+      "title": "김부각",
+      "url": "/ko/banchan/gim-bugak",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -3763,6 +3833,13 @@
       "id": "sanjeok",
       "title": "소고기 산적",
       "url": "/ko/banchan/sanjeok",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "yukhoe",
+      "title": "육회",
+      "url": "/ko/banchan/yukhoe",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -4453,6 +4530,13 @@
       "id": "sanjeok",
       "title": "소고기 산적",
       "url": "/ko/banchan/sanjeok",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "yukhoe",
+      "title": "육회",
+      "url": "/ko/banchan/yukhoe",
       "type": "dish",
       "dishCategory": "banchan"
     }
@@ -6262,6 +6346,13 @@
       "url": "/ko/banchan/kkaennip-jangajji",
       "type": "dish",
       "dishCategory": "banchan"
+    },
+    {
+      "id": "gim-bugak",
+      "title": "김부각",
+      "url": "/ko/banchan/gim-bugak",
+      "type": "dish",
+      "dishCategory": "banchan"
     }
   ],
   "gosari": [
@@ -6930,6 +7021,13 @@
       "url": "/ko/banchan/sanjeok",
       "type": "dish",
       "dishCategory": "banchan"
+    },
+    {
+      "id": "gim-bugak",
+      "title": "김부각",
+      "url": "/ko/banchan/gim-bugak",
+      "type": "dish",
+      "dishCategory": "banchan"
     }
   ],
   "jocheong": [
@@ -7521,6 +7619,13 @@
       "url": "/ko/banchan/minari-namul",
       "type": "dish",
       "dishCategory": "banchan"
+    },
+    {
+      "id": "yukhoe",
+      "title": "육회",
+      "url": "/ko/banchan/yukhoe",
+      "type": "dish",
+      "dishCategory": "banchan"
     }
   ],
   "noodles": [
@@ -7669,6 +7774,13 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "yukhoe",
+      "title": "육회",
+      "url": "/ko/banchan/yukhoe",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "silkkae",
       "title": "실깨",
       "url": "/ko/cooking-methods/garnish-prep/silkkae",
@@ -7752,6 +7864,13 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "gim-bugak",
+      "title": "김부각",
+      "url": "/ko/banchan/gim-bugak",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "obangsaek",
       "title": "五方色 (五方色): 視覚的調和 - 五行",
       "url": "/ja/articles/obangsaek",
@@ -7814,6 +7933,13 @@
       "id": "sanjeok",
       "title": "소고기 산적",
       "url": "/ko/banchan/sanjeok",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "yukhoe",
+      "title": "육회",
+      "url": "/ko/banchan/yukhoe",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -7944,6 +8070,13 @@
       "id": "haepari-naengchae",
       "title": "해파리냉채",
       "url": "/ko/banchan/haepari-naengchae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "yukhoe",
+      "title": "육회",
+      "url": "/ko/banchan/yukhoe",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -8196,6 +8329,13 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "gim-bugak",
+      "title": "김부각",
+      "url": "/ko/banchan/gim-bugak",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "myeolchi-dasima-yuksu",
       "title": "멸치다시마 육수",
       "url": "/ko/cooking-methods/stocks/myeolchi-dasima-yuksu",
@@ -8418,6 +8558,98 @@
       "url": "/fr/cooking-methods/stocks/manneung-yuksu",
       "type": "cooking_method",
       "section": "stocks"
+    }
+  ],
+  "obangsaek": [
+    {
+      "id": "yukhoe",
+      "title": "육회",
+      "url": "/ko/banchan/yukhoe",
+      "type": "dish",
+      "dishCategory": "banchan"
+    }
+  ],
+  "cod": [
+    {
+      "id": "yukhoe",
+      "title": "육회",
+      "url": "/ko/banchan/yukhoe",
+      "type": "dish",
+      "dishCategory": "banchan"
+    }
+  ],
+  "glutinous-rice": [
+    {
+      "id": "gim-bugak",
+      "title": "김부각",
+      "url": "/ko/banchan/gim-bugak",
+      "type": "dish",
+      "dishCategory": "banchan"
+    }
+  ],
+  "glutinous-rice-flour": [
+    {
+      "id": "gim-bugak",
+      "title": "김부각",
+      "url": "/ko/banchan/gim-bugak",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "kimchi-yangnyeom",
+      "title": "배추김치 양념(소)",
+      "url": "/ko/cooking-methods/sauces/kimchi-yangnyeom",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "kimchi-yangnyeom",
+      "title": "Baechu-kimchi yangnyeom",
+      "url": "/en/cooking-methods/sauces/kimchi-yangnyeom",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "kimchi-yangnyeom",
+      "title": "Baechu-kimchi yangnyeom",
+      "url": "/ja/cooking-methods/sauces/kimchi-yangnyeom",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "kimchi-yangnyeom",
+      "title": "Baechu-kimchi yangnyeom",
+      "url": "/zh/cooking-methods/sauces/kimchi-yangnyeom",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "kimchi-yangnyeom",
+      "title": "Baechu-kimchi yangnyeom",
+      "url": "/es/cooking-methods/sauces/kimchi-yangnyeom",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "kimchi-yangnyeom",
+      "title": "Baechu-kimchi yangnyeom",
+      "url": "/ar/cooking-methods/sauces/kimchi-yangnyeom",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "kimchi-yangnyeom",
+      "title": "Baechu-kimchi yangnyeom",
+      "url": "/ru/cooking-methods/sauces/kimchi-yangnyeom",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "kimchi-yangnyeom",
+      "title": "Baechu-kimchi yangnyeom",
+      "url": "/fr/cooking-methods/sauces/kimchi-yangnyeom",
+      "type": "cooking_method",
+      "section": "sauces"
     }
   ],
   "doraji-muchim": [
@@ -8973,64 +9205,6 @@
       "id": "saengchae-yangnyeom",
       "title": "생채양념",
       "url": "/ko/cooking-methods/sauces/saengchae-yangnyeom",
-      "type": "cooking_method",
-      "section": "sauces"
-    }
-  ],
-  "glutinous-rice-flour": [
-    {
-      "id": "kimchi-yangnyeom",
-      "title": "배추김치 양념(소)",
-      "url": "/ko/cooking-methods/sauces/kimchi-yangnyeom",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "kimchi-yangnyeom",
-      "title": "Baechu-kimchi yangnyeom",
-      "url": "/en/cooking-methods/sauces/kimchi-yangnyeom",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "kimchi-yangnyeom",
-      "title": "Baechu-kimchi yangnyeom",
-      "url": "/ja/cooking-methods/sauces/kimchi-yangnyeom",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "kimchi-yangnyeom",
-      "title": "Baechu-kimchi yangnyeom",
-      "url": "/zh/cooking-methods/sauces/kimchi-yangnyeom",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "kimchi-yangnyeom",
-      "title": "Baechu-kimchi yangnyeom",
-      "url": "/es/cooking-methods/sauces/kimchi-yangnyeom",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "kimchi-yangnyeom",
-      "title": "Baechu-kimchi yangnyeom",
-      "url": "/ar/cooking-methods/sauces/kimchi-yangnyeom",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "kimchi-yangnyeom",
-      "title": "Baechu-kimchi yangnyeom",
-      "url": "/ru/cooking-methods/sauces/kimchi-yangnyeom",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "kimchi-yangnyeom",
-      "title": "Baechu-kimchi yangnyeom",
-      "url": "/fr/cooking-methods/sauces/kimchi-yangnyeom",
       "type": "cooking_method",
       "section": "sauces"
     }
