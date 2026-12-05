@@ -1,5 +1,5 @@
 import { DefinedTerm, DefinedTermSet } from "schema-dts";
-import { getFoodGroupInfo, getFoodTypeInfo, getAllFoodGroups, getAllFoodTypes } from "../banchan-v2";
+import { getFoodGroupInfo, getFoodTypeInfo, getAllUkscFoodGroups, getAllUkscFoodTypes } from "../banchan-v2";
 import { SITE_URL } from "@/lib/site";
 import type { Locale } from "@/types/banchan-v2";
 
@@ -40,15 +40,15 @@ export function getUkscTypeTerm(typeCode: string, locale: Locale): DefinedTerm {
 }
 
 export function getUkscDefinedTermSet(locale: Locale): DefinedTermSet {
-  const allGroups = getAllFoodGroups();
-  const allTypes = getAllFoodTypes();
+  const allGroups = getAllUkscFoodGroups();
+  const allTypes = getAllUkscFoodTypes();
 
   return {
     "@type": "DefinedTermSet",
     "@id": UKSC_ID,
     "name": "Universal Korean Side-dish Classification",
     "alternateName": "U-KSC",
-    "description": "완성 음식형을 주분류로 하고 조리법·재료를 속성으로 기록하는 한식 반찬 3계층 분류 체계",
+    "description": "완성 음식형을 주분류로 하고 조리법·재료를 속성으로 기록하는 한식(주식·반찬) 3계층 분류 체계",
     "inLanguage": locale,
     "url": `${SITE_URL}/${locale}/u-ksc`,
     "hasDefinedTerm": [

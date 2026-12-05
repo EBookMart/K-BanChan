@@ -9,6 +9,7 @@ const ALL_LANGS = ['ko', 'en', 'ja', 'zh', 'es', 'ar', 'ru', 'fr'];
 
 const META_FIELDS = new Set([
   'id',
+  'course',
   'slug',
   'uksc_code',
   'food_type',

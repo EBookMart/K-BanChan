@@ -78,6 +78,22 @@ function reportBanchan() {
   console.log('[전체 현황]');
   console.log(`총 ${total}개 / 발행 중 ${published} / 발행 가능 ${readyCount} / 준비 중 ${draft}`);
 
+  const banchanRows = metaSheet.filter(r => (String(r.course || '').trim() || 'banchan') === 'banchan');
+  const stapleRows = metaSheet.filter(r => String(r.course || '').trim() === 'staple');
+  const banchanPub = banchanRows.filter(r => String(r.is_published).toUpperCase() === 'TRUE').length;
+  const staplePub = stapleRows.filter(r => String(r.is_published).toUpperCase() === 'TRUE').length;
+  console.log(`- 반찬(A~H): 전체 ${banchanRows.length}개 / 공개 ${banchanPub}개`);
+  console.log(`- 주식(R·J·M): 전체 ${stapleRows.length}개 / 공개 ${staplePub}개`);
+  const stapleTypes = foodTypesSheet.filter((ft: any) => /^[RJM]/.test(String(ft.id || '')));
+  if (stapleTypes.length > 0) {
+    console.log('\n[주식 세부유형별 현황 (R1~M4)]');
+    stapleTypes.forEach((ft: any) => {
+      const inType = stapleRows.filter(r => String(r.food_type || '').trim() === ft.id);
+      const inTypePub = inType.filter(r => String(r.is_published).toUpperCase() === 'TRUE').length;
+      console.log(`  ${ft.id} ${ft.type_name}: 전체 ${inType.length} / 공개 ${inTypePub}`);
+    });
+  }
+
   console.log(`\n[발행 가능] (${readyCount})`);
   readyToPublish.forEach(item => {
     console.log(`${item.id} ${item.name} (발행 가능)`);

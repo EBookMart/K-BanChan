@@ -1,0 +1,76 @@
+[
+  {
+    "id": "staple",
+    "translations": {
+      "ko": {
+        "name": "주식 (밥·죽·면)",
+        "description": ""
+      },
+      "en": {
+        "name": "Korean Staples (Rice, Porridge & Noodles)",
+        "description": ""
+      },
+      "ja": {
+        "name": "主食（ご飯・お粥・麺）",
+        "description": ""
+      },
+      "zh": {
+        "name": "主食（米饭·粥·面食）",
+        "description": ""
+      },
+      "es": {
+        "name": "Platos básicos coreanos (arroz, gachas y fideos)",
+        "description": ""
+      },
+      "ar": {
+        "name": "الأطباق الأساسية (الأرز والعصيدة والمعكرونة)",
+        "description": ""
+      },
+      "ru": {
+        "name": "Основная еда (рис, каши и лапша)",
+        "description": ""
+      },
+      "fr": {
+        "name": "Plats de base (Riz, bouillies et nouilles)",
+        "description": ""
+      }
+    }
+  },
+  {
+    "id": "banchan",
+    "translations": {
+      "ko": {
+        "name": "반찬",
+        "description": ""
+      },
+      "en": {
+        "name": "Banchan (Side Dishes)",
+        "description": ""
+      },
+      "ja": {
+        "name": "パンチャン（おかず）",
+        "description": ""
+      },
+      "zh": {
+        "name": "韩式小菜（Banchan）",
+        "description": ""
+      },
+      "es": {
+        "name": "Banchan (Guarniciones)",
+        "description": ""
+      },
+      "ar": {
+        "name": "بانتشان (الأطباق الجانبية)",
+        "description": ""
+      },
+      "ru": {
+        "name": "Панчхан (закуски и гарниры)",
+        "description": ""
+      },
+      "fr": {
+        "name": "Banchan (Accompagnements)",
+        "description": ""
+      }
+    }
+  }
+]

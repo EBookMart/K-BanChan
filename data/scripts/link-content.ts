@@ -50,14 +50,18 @@ function buildLocaleUrl(locale: string, internalPath: string): string {
   return `/${locale}${clean}`;
 }
 
-// 1. Build Dictionary from Banchan (only for locales where the banchan page exists)
+function getDishInternalPath(b: any): string {
+  return b?.course === 'staple' ? `/staple/${b.slug}` : `/banchan/${b.slug}`;
+}
+
+// 1. Build Dictionary from Banchan & Staple (only for locales where the dish page exists)
 banchanData.forEach((b: any) => {
   const avail = Array.isArray(b.availableLocales) ? b.availableLocales : [];
   locales.forEach((lang) => {
     if (!avail.includes(lang)) return;
     if (b.translations[lang]?.name) {
       const mainTerm = b.translations[lang].name;
-      const targetUrl = buildLocaleUrl(lang, `/banchan/${b.slug}`);
+      const targetUrl = buildLocaleUrl(lang, getDishInternalPath(b));
       if (mainTerm.length >= 2) {
         dict[lang].push({
           term: mainTerm,
@@ -249,9 +253,9 @@ linkedBanchanData.forEach((b: any) => {
     const dishSource: LinkSourceInfo = {
       id: b.slug,
       title: trans.name,
-      url: buildLocaleUrl(lang, `/banchan/${b.slug}`),
+      url: buildLocaleUrl(lang, getDishInternalPath(b)),
       type: 'dish',
-      dishCategory: 'banchan'
+      dishCategory: b.course === 'staple' ? 'main_dish' : 'banchan'
     };
 
     if (trans.summary) {
@@ -313,13 +317,13 @@ if (basicCookingData) {
       if (!avail.includes(lang)) return;
       const tr = b.translations?.[lang];
       if (!tr?.name) return;
-      const targetUrl = buildLocaleUrl(lang, `/banchan/${b.slug}`);
+      const targetUrl = buildLocaleUrl(lang, getDishInternalPath(b));
       publishedDishDict[lang].push({
         term: tr.name,
         url: targetUrl,
         targetId: b.slug,
         kind: 'dish',
-        dishCategory: 'banchan',
+        dishCategory: b.course === 'staple' ? 'main_dish' : 'banchan',
       });
       if (Array.isArray(tr.alt_names)) {
         tr.alt_names.forEach((alt: string) => {
@@ -329,7 +333,7 @@ if (basicCookingData) {
               url: targetUrl,
               targetId: b.slug,
               kind: 'dish',
-              dishCategory: 'banchan',
+              dishCategory: b.course === 'staple' ? 'main_dish' : 'banchan',
             });
           }
         });

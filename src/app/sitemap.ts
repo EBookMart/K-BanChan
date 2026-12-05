@@ -5,13 +5,21 @@ const locales = ['ko', 'en', 'ja', 'zh', 'es', 'fr', 'ar', 'ru'];
 const baseUrl = SITE_URL;
 
 import {
+  STAPLE_CODE_TO_SLUG,
   getAllBanchan,
   getAllFoodGroups,
   getAllFoodTypes,
+  getAllStaples,
   getBanchanByFoodGroup,
   getBanchanByFoodType,
   getCountByFoodGroup,
   getCountByFoodType,
+  getCountByStapleGroup,
+  getCountByStapleType,
+  getStapleFoodGroups,
+  getStapleFoodTypes,
+  getStaplesByFoodGroup,
+  getStaplesByFoodType,
 } from '@/lib/banchan-v2';
 import { getAllIngredients } from '@/lib/ingredients-v2';
 import {
@@ -288,6 +296,95 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       });
     }
   });
+
+  // 공개된 주식(밥·죽·면) 허브 · 대분류 · 세부유형 · 개별 페이지 (공개 항목이 있는 경우만 포함)
+  const stapleAvailableLocales = locales.filter(
+    (locale) => getAllStaples(locale as Locale).length > 0
+  );
+  if (stapleAvailableLocales.length > 0) {
+    const stapleHubAlternates: { languages: Record<string, string> } = { languages: {} };
+    stapleAvailableLocales.forEach((loc) => {
+      stapleHubAlternates.languages[loc] = `${baseUrl}/${loc}/staple`;
+    });
+    stapleHubAlternates.languages['x-default'] = `${baseUrl}/${stapleAvailableLocales.includes('ko') ? 'ko' : stapleAvailableLocales[0]}/staple`;
+
+    stapleAvailableLocales.forEach((loc) => {
+      const items = getAllStaples(loc as Locale);
+      const lastMod = latestDate(items.map((b) => b.modified_date));
+      sitemapEntries.push({
+        url: `${baseUrl}/${loc}/staple`,
+        ...(lastMod ? { lastModified: lastMod } : {}),
+        changeFrequency: 'weekly',
+        priority: 0.8,
+        alternates: stapleHubAlternates,
+      });
+    });
+
+    getStapleFoodGroups().forEach((group) => {
+      const groupSlug = STAPLE_CODE_TO_SLUG[group.id] || 'rice';
+      const avail = locales.filter((loc) => getCountByStapleGroup(group.id, loc as Locale) > 0);
+      if (avail.length === 0) return;
+      const alts: { languages: Record<string, string> } = { languages: {} };
+      avail.forEach((loc) => {
+        alts.languages[loc] = `${baseUrl}/${loc}/staple/${groupSlug}`;
+      });
+      alts.languages['x-default'] = `${baseUrl}/${avail.includes('ko') ? 'ko' : avail[0]}/staple/${groupSlug}`;
+      avail.forEach((loc) => {
+        const items = getStaplesByFoodGroup(group.id, loc as Locale);
+        const lastMod = latestDate(items.map((b) => b.modified_date));
+        sitemapEntries.push({
+          url: `${baseUrl}/${loc}/staple/${groupSlug}`,
+          ...(lastMod ? { lastModified: lastMod } : {}),
+          changeFrequency: 'weekly',
+          priority: 0.7,
+          alternates: alts,
+        });
+      });
+    });
+
+    getStapleFoodTypes().forEach((type) => {
+      const avail = locales.filter((loc) => getCountByStapleType(type.id, loc as Locale) > 0);
+      if (avail.length === 0) return;
+      const alts: { languages: Record<string, string> } = { languages: {} };
+      avail.forEach((loc) => {
+        alts.languages[loc] = `${baseUrl}/${loc}/staple/type/${type.id}`;
+      });
+      alts.languages['x-default'] = `${baseUrl}/${avail.includes('ko') ? 'ko' : avail[0]}/staple/type/${type.id}`;
+      avail.forEach((loc) => {
+        const items = getStaplesByFoodType(type.id, loc as Locale);
+        const lastMod = latestDate(items.map((b) => b.modified_date));
+        sitemapEntries.push({
+          url: `${baseUrl}/${loc}/staple/type/${type.id}`,
+          ...(lastMod ? { lastModified: lastMod } : {}),
+          changeFrequency: 'weekly',
+          priority: 0.6,
+          alternates: alts,
+        });
+      });
+    });
+
+    const publishedStaplesKo = getAllStaples('ko');
+    publishedStaplesKo.forEach((item) => {
+      const avail = locales.filter((loc) =>
+        getAllStaples(loc as Locale).some((x) => x.slug === item.slug)
+      );
+      if (avail.length === 0) return;
+      const alts: { languages: Record<string, string> } = { languages: {} };
+      avail.forEach((loc) => {
+        alts.languages[loc] = `${baseUrl}/${loc}/staple/${item.slug}`;
+      });
+      const lastMod = latestDate([item.modified_date]);
+      avail.forEach((loc) => {
+        sitemapEntries.push({
+          url: `${baseUrl}/${loc}/staple/${item.slug}`,
+          ...(lastMod ? { lastModified: lastMod } : {}),
+          changeFrequency: 'monthly',
+          priority: 0.7,
+          alternates: alts,
+        });
+      });
+    });
+  }
 
   return sitemapEntries;
 }

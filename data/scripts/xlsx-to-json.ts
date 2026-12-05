@@ -58,6 +58,7 @@ if (metaSheet.length > 0) {
 
 const foodTypesSheet = xlsx.utils.sheet_to_json(wb.Sheets['_food_types'] || [], { defval: '' }) as any[];
 const foodGroupsSheet = xlsx.utils.sheet_to_json(wb.Sheets['_food_groups'] || [], { defval: '' }) as any[];
+const sectionsSheet = xlsx.utils.sheet_to_json(wb.Sheets['_sections'] || [], { defval: '' }) as any[];
 const cookingMethodsSheet = xlsx.utils.sheet_to_json(wb.Sheets['_cooking_methods'] || [], { defval: '' }) as any[];
 const attributesSheet = xlsx.utils.sheet_to_json(wb.Sheets['_attributes'] || [], { defval: '' }) as any[];
 
@@ -95,6 +96,7 @@ const outFoodTypes = foodTypesSheet.map(row => {
   const translations: any = {};
   langs.forEach(lang => {
     translations[lang] = {
+      label: row['name_' + lang] || (lang === 'ko' ? row.type_name : '') || '',
       criteria: row['criteria_' + lang] || '',
       examples: row['examples_' + lang] || ''
     };
@@ -112,12 +114,28 @@ const outFoodGroups = foodGroupsSheet.map(row => {
   const translations: any = {};
   langs.forEach(lang => {
     translations[lang] = {
+      label: row['name_' + lang] || (lang === 'ko' ? row.group_name : '') || '',
       description: row['description_' + lang] || ''
     };
   });
   return {
     id: row.id,
     group_name: row.group_name,
+    translations
+  };
+});
+
+// Transform sections
+const outSections = sectionsSheet.map(row => {
+  const translations: any = {};
+  langs.forEach(lang => {
+    translations[lang] = {
+      name: row['name_' + lang] || '',
+      description: row['description_' + lang] || ''
+    };
+  });
+  return {
+    id: row.id,
     translations
   };
 });
@@ -191,8 +209,11 @@ const outBanchan = metaSheet.map((row: any) => {
   const imageFile = row.image_file ? String(row.image_file).trim() : '';
   const hasImage = Boolean(imageFile && fs.existsSync(path.join(BANCHAN_IMG_DIR, imageFile)));
 
+  const course = row.course ? String(row.course).trim() : 'banchan';
+
   const item: any = {
     id,
+    course,
     slug: row.slug ? String(row.slug).trim() : '',
     uksc_code: row.uksc_code,
     food_type: row.food_type,
@@ -275,6 +296,7 @@ const outBanchan = metaSheet.map((row: any) => {
   item.availableLocales = availableLocales;
 
   const hashPayload = {
+    ...(item.course && item.course !== 'banchan' ? { course: item.course } : {}),
     slug: item.slug,
     uksc_code: item.uksc_code,
     food_type: item.food_type,
@@ -316,6 +338,15 @@ saveContentHashStore(hashStore);
 // Output JSON
 fs.writeFileSync(path.join(GENERATED_DIR, 'food_types.json'), JSON.stringify(outFoodTypes, null, 2));
 fs.writeFileSync(path.join(GENERATED_DIR, 'food_groups.json'), JSON.stringify(outFoodGroups, null, 2));
+fs.writeFileSync(path.join(GENERATED_DIR, 'sections.json'), JSON.stringify(outSections, null, 2));
+
+const stapleLocalesCount: Record<string, number> = {};
+langs.forEach(l => {
+  stapleLocalesCount[l] = outBanchan.filter(
+    (b: any) => b.course === 'staple' && b.is_published === true && Array.isArray(b.availableLocales) && b.availableLocales.includes(l)
+  ).length;
+});
+fs.writeFileSync(path.join(GENERATED_DIR, 'staple_locales.json'), JSON.stringify(stapleLocalesCount, null, 2));
 fs.writeFileSync(path.join(GENERATED_DIR, 'cooking_methods.json'), JSON.stringify(outCookingMethods, null, 2));
 fs.writeFileSync(path.join(GENERATED_DIR, 'attributes.json'), JSON.stringify(outAttributes, null, 2));
 fs.writeFileSync(path.join(GENERATED_DIR, 'banchan.json'), JSON.stringify(outBanchan, null, 2));
@@ -324,18 +355,24 @@ fs.writeFileSync(path.join(GENERATED_DIR, 'banchan.json'), JSON.stringify(outBan
 const tsCode = `// 자동 생성 파일. 직접 수정하지 마라.
 
 export type Locale = 'ko' | 'en' | 'ja' | 'zh' | 'es' | 'ar' | 'ru' | 'fr';
+export type CourseType = 'banchan' | 'staple' | 'dessert';
+
+export interface SectionInfo {
+  id: string;
+  translations: Record<string, { name: string; description: string; }>;
+}
 
 export interface FoodType {
   id: string;
   group_name: string;
   type_name: string;
-  translations: Record<string, { criteria: string; examples: string; }>;
+  translations: Record<string, { label?: string; criteria: string; examples: string; }>;
 }
 
 export interface FoodGroup {
   id: string;
   group_name: string;
-  translations: Record<string, { description: string; }>;
+  translations: Record<string, { label?: string; description: string; }>;
 }
 
 export interface CookingMethod {
@@ -372,6 +409,7 @@ export interface BanchanTranslation {
 
 export interface Banchan {
   id: string;
+  course?: CourseType;
   slug: string;
   uksc_code: string;
   food_type: string;

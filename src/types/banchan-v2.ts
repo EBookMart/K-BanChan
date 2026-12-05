@@ -1,18 +1,24 @@
 // 자동 생성 파일. 직접 수정하지 마라.
 
 export type Locale = 'ko' | 'en' | 'ja' | 'zh' | 'es' | 'ar' | 'ru' | 'fr';
+export type CourseType = 'banchan' | 'staple' | 'dessert';
+
+export interface SectionInfo {
+  id: string;
+  translations: Record<string, { name: string; description: string; }>;
+}
 
 export interface FoodType {
   id: string;
   group_name: string;
   type_name: string;
-  translations: Record<string, { criteria: string; examples: string; }>;
+  translations: Record<string, { label?: string; criteria: string; examples: string; }>;
 }
 
 export interface FoodGroup {
   id: string;
   group_name: string;
-  translations: Record<string, { description: string; }>;
+  translations: Record<string, { label?: string; description: string; }>;
 }
 
 export interface CookingMethod {
@@ -49,6 +55,7 @@ export interface BanchanTranslation {
 
 export interface Banchan {
   id: string;
+  course?: CourseType;
   slug: string;
   uksc_code: string;
   food_type: string;

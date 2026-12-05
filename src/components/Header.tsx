@@ -4,6 +4,7 @@ import { useState } from "react";
 import { Link, usePathname } from "@/i18n/routing";
 import { useLocale, useTranslations } from "next-intl";
 import { Globe, ChevronDown, Check, Menu, X } from "lucide-react";
+import stapleLocales from "../../data/generated/staple_locales.json";
 
 export default function Header() {
   const tHeader = useTranslations("header");
@@ -28,6 +29,7 @@ export default function Header() {
 
   // 현재 활성화된 언어 정보를 찾습니다.
   const activeLang = languages.find((lang) => lang.code === currentLocale) || languages[0];
+  const showStaple = ((stapleLocales as Record<string, number>)[currentLocale] ?? 0) > 0;
 
   return (
     <header className="sticky top-0 z-50 w-full bg-slate-950/80 backdrop-blur-md border-b border-slate-900/80 transition-all duration-300">
@@ -40,6 +42,38 @@ export default function Header() {
 
         {/* 2. 네비게이션 링크 (데스크톱 전용, 좌측 정렬로 이동) */}
         <nav className="hidden md:flex flex-wrap items-center gap-x-4 lg:gap-x-5 gap-y-1 font-semibold text-xs lg:text-sm mr-auto">
+          <Link
+            href="/banchan"
+            className={`transition-colors ${
+              pathname.startsWith("/banchan") && !pathname.startsWith("/banchan-guide")
+                ? "text-amber-400"
+                : "text-slate-300 hover:text-white"
+            }`}
+          >
+            {tNav("banchan")}
+          </Link>
+          {showStaple && (
+            <Link
+              href="/staple"
+              className={`transition-colors ${
+                pathname.startsWith("/staple")
+                  ? "text-amber-400"
+                  : "text-slate-300 hover:text-white"
+              }`}
+            >
+              {tNav("staple")}
+            </Link>
+          )}
+          <Link
+            href="/ingredients"
+            className={`transition-colors ${
+              pathname.startsWith("/ingredients") || pathname.startsWith("/cooking-methods")
+                ? "text-emerald-400"
+                : "text-slate-300 hover:text-white"
+            }`}
+          >
+            {tNav("ingredients")}
+          </Link>
           <Link
             href="/articles"
             className={`tracking-wider transition-colors ${
@@ -59,26 +93,6 @@ export default function Header() {
             }`}
           >
             {tNav("banchan_guide")}
-          </Link>
-          <Link
-            href="/ingredients"
-            className={`transition-colors ${
-              pathname.startsWith("/ingredients") || pathname.startsWith("/cooking-methods")
-                ? "text-emerald-400"
-                : "text-slate-300 hover:text-white"
-            }`}
-          >
-            {tNav("ingredients")}
-          </Link>
-          <Link
-            href="/banchan"
-            className={`transition-colors ${
-              pathname.startsWith("/banchan") && !pathname.startsWith("/banchan-guide")
-                ? "text-amber-400"
-                : "text-slate-300 hover:text-white"
-            }`}
-          >
-            {tNav("banchan")}
           </Link>
           <Link
             href="/hot"
@@ -178,6 +192,41 @@ export default function Header() {
         <div className="md:hidden border-t border-slate-900/80 bg-slate-950/95 backdrop-blur-lg animate-in fade-in slide-in-from-top-3 duration-200">
           <nav className="flex flex-col p-4 gap-4 font-semibold text-sm">
             <Link
+              href="/banchan"
+              onClick={() => setIsMenuOpen(false)}
+              className={`p-2 rounded-lg transition-colors ${
+                pathname.startsWith("/banchan") && !pathname.startsWith("/banchan-guide")
+                  ? "bg-amber-500/10 text-amber-400"
+                  : "text-slate-300 hover:bg-slate-900/50"
+              }`}
+            >
+              {tNav("banchan")}
+            </Link>
+            {showStaple && (
+              <Link
+                href="/staple"
+                onClick={() => setIsMenuOpen(false)}
+                className={`p-2 rounded-lg transition-colors ${
+                  pathname.startsWith("/staple")
+                    ? "bg-amber-500/10 text-amber-400"
+                    : "text-slate-300 hover:bg-slate-900/50"
+                }`}
+              >
+                {tNav("staple")}
+              </Link>
+            )}
+            <Link
+              href="/ingredients"
+              onClick={() => setIsMenuOpen(false)}
+              className={`p-2 rounded-lg transition-colors ${
+                pathname.startsWith("/ingredients") || pathname.startsWith("/cooking-methods")
+                  ? "bg-emerald-500/10 text-emerald-400"
+                  : "text-slate-300 hover:bg-slate-900/50"
+              }`}
+            >
+              {tNav("ingredients")}
+            </Link>
+            <Link
               href="/articles"
               onClick={() => setIsMenuOpen(false)}
               className={`p-2 rounded-lg tracking-wider transition-colors ${
@@ -198,28 +247,6 @@ export default function Header() {
               }`}
             >
               {tNav("banchan_guide")}
-            </Link>
-            <Link
-              href="/ingredients"
-              onClick={() => setIsMenuOpen(false)}
-              className={`p-2 rounded-lg transition-colors ${
-                pathname.startsWith("/ingredients") || pathname.startsWith("/cooking-methods")
-                  ? "bg-emerald-500/10 text-emerald-400"
-                  : "text-slate-300 hover:bg-slate-900/50"
-              }`}
-            >
-              {tNav("ingredients")}
-            </Link>
-            <Link
-              href="/banchan"
-              onClick={() => setIsMenuOpen(false)}
-              className={`p-2 rounded-lg transition-colors ${
-                pathname.startsWith("/banchan") && !pathname.startsWith("/banchan-guide")
-                  ? "bg-amber-500/10 text-amber-400"
-                  : "text-slate-300 hover:bg-slate-900/50"
-              }`}
-            >
-              {tNav("banchan")}
             </Link>
             <Link
               href="/hot"

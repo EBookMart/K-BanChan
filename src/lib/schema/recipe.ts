@@ -1,6 +1,7 @@
 import { Recipe, HowToStep, RestrictedDiet, DefinedTerm } from "schema-dts";
 import {
   LocalizedBanchan,
+  getFoodGroupLabel,
   getFoodTypeLabel,
   getVerifiedImageUrl,
   getBanchanMetaDescription,
@@ -58,10 +59,17 @@ export function getRecipeSchema({ banchan, locale }: RecipeSchemaParams): Recipe
     });
   }
 
-  const categoryLabel = banchan.food_type ? getFoodTypeLabel(banchan.food_type, locale) : "";
+  const typeLabel = banchan.food_type ? getFoodTypeLabel(banchan.food_type, locale) : "";
+  const groupCode = banchan.food_type ? banchan.food_type.substring(0, 1) : "";
+  const groupLabel = groupCode ? getFoodGroupLabel(groupCode, locale) : "";
+  const isStaple = banchan.course === "staple";
+  const categoryLabel =
+    isStaple && groupLabel && typeLabel ? `${groupLabel} · ${typeLabel}` : typeLabel;
+  const routeSegment = isStaple ? "staple" : "banchan";
+
   const recipe: Recipe = {
     "@type": "Recipe",
-    "@id": `${SITE_URL}/${locale}/banchan/${banchan.slug}#recipe`,
+    "@id": `${SITE_URL}/${locale}/${routeSegment}/${banchan.slug}#recipe`,
     name: banchan.name,
     ...(categoryLabel ? { recipeCategory: categoryLabel } : {}),
     recipeCuisine: "Korean",

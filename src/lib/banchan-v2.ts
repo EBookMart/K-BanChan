@@ -1,12 +1,34 @@
 import banchanData from "../../data/generated/banchan_linked.json";
 import foodTypesData from "../../data/generated/food_types.json";
 import foodGroupsData from "../../data/generated/food_groups.json";
-import type { Banchan, FoodType, FoodGroup, Locale } from "../types/banchan-v2";
+import sectionsData from "../../data/generated/sections.json";
+import type { Banchan, FoodType, FoodGroup, SectionInfo, Locale } from "../types/banchan-v2";
 
 // Cast imported data to their respective types
 const banchans = banchanData as unknown as Banchan[];
 const foodTypes = foodTypesData as unknown as FoodType[];
 const foodGroups = foodGroupsData as unknown as FoodGroup[];
+const sections = sectionsData as unknown as SectionInfo[];
+
+export const STAPLE_GROUP_SLUGS = {
+  rice: "R",
+  juk: "J",
+  myeon: "M",
+} as const;
+
+export const STAPLE_CODE_TO_SLUG: Record<string, keyof typeof STAPLE_GROUP_SLUGS> = {
+  R: "rice",
+  J: "juk",
+  M: "myeon",
+};
+
+function isBanchanCourse(item: Banchan): boolean {
+  return !item.course || item.course === "banchan";
+}
+
+function isStapleCourse(item: Banchan): boolean {
+  return item.course === "staple";
+}
 
 export interface LocalizedBanchan extends Omit<Banchan, 'translations' | 'availableLocales'> {
   name: string;
@@ -56,60 +78,121 @@ export function isAvailableInLocale(item: Banchan, locale: Locale, includeDrafts
 // Get all banchan available in a specific locale, flattened
 export function getAllBanchan(locale: Locale, includeDrafts: boolean = false): LocalizedBanchan[] {
   return banchans
-    .filter(b => isAvailableInLocale(b, locale, includeDrafts))
+    .filter(b => isBanchanCourse(b) && isAvailableInLocale(b, locale, includeDrafts))
     .map(b => localizeBanchan(b, locale));
 }
 
-// Get a specific banchan by slug
+// Get a specific banchan by slug (excludes staple/dessert slugs -> 404 on /banchan/[slug])
 export function getBanchanBySlug(slug: string, locale: Locale, includeDrafts: boolean = false): LocalizedBanchan | undefined {
-  const item = banchans.find(b => b.slug === slug && isAvailableInLocale(b, locale, includeDrafts));
+  const item = banchans.find(b => isBanchanCourse(b) && b.slug === slug && isAvailableInLocale(b, locale, includeDrafts));
   return item ? localizeBanchan(item, locale) : undefined;
 }
 
-// Get banchan by a specific food type (e.g. UKSC-A1)
+// Get banchan by a specific food type (e.g. A1)
 export function getBanchanByFoodType(typeCode: string, locale: Locale, includeDrafts: boolean = false): LocalizedBanchan[] {
   return banchans
-    .filter(b => b.food_type === typeCode && isAvailableInLocale(b, locale, includeDrafts))
+    .filter(b => isBanchanCourse(b) && b.food_type === typeCode && isAvailableInLocale(b, locale, includeDrafts))
     .map(b => localizeBanchan(b, locale));
 }
 
-// Get banchan by a specific food group (e.g. UKSC-A)
+// Get banchan by a specific food group (e.g. A)
 export function getBanchanByFoodGroup(groupCode: string, locale: Locale, includeDrafts: boolean = false): LocalizedBanchan[] {
   return banchans
-    .filter(b => b.food_type && b.food_type.startsWith(groupCode) && isAvailableInLocale(b, locale, includeDrafts))
+    .filter(b => isBanchanCourse(b) && b.food_type && b.food_type.startsWith(groupCode) && isAvailableInLocale(b, locale, includeDrafts))
     .map(b => localizeBanchan(b, locale));
 }
 
-// Get the list of all food groups
-export function getFoodGroups(locale: Locale): FoodGroup[] {
-  return foodGroups.filter(g => g.translations && g.translations[locale] && g.translations[locale].description !== "");
+// --- Staple (밥·죽·면) helpers ---
+export function getAllStaples(locale: Locale, includeDrafts: boolean = false): LocalizedBanchan[] {
+  return banchans
+    .filter(b => isStapleCourse(b) && isAvailableInLocale(b, locale, includeDrafts))
+    .map(b => localizeBanchan(b, locale));
 }
 
-// Get the list of all food types, optionally filtered by group
+export function getStapleBySlug(slug: string, locale: Locale, includeDrafts: boolean = false): LocalizedBanchan | undefined {
+  const item = banchans.find(b => isStapleCourse(b) && b.slug === slug && isAvailableInLocale(b, locale, includeDrafts));
+  return item ? localizeBanchan(item, locale) : undefined;
+}
+
+export function getStaplesByFoodType(typeCode: string, locale: Locale, includeDrafts: boolean = false): LocalizedBanchan[] {
+  return banchans
+    .filter(b => isStapleCourse(b) && b.food_type === typeCode && isAvailableInLocale(b, locale, includeDrafts))
+    .map(b => localizeBanchan(b, locale));
+}
+
+export function getStaplesByFoodGroup(groupCode: string, locale: Locale, includeDrafts: boolean = false): LocalizedBanchan[] {
+  return banchans
+    .filter(b => isStapleCourse(b) && b.food_type && b.food_type.startsWith(groupCode) && isAvailableInLocale(b, locale, includeDrafts))
+    .map(b => localizeBanchan(b, locale));
+}
+
+export function getCountByStapleGroup(groupCode: string, locale: Locale): number {
+  return getStaplesByFoodGroup(groupCode, locale).length;
+}
+
+export function getCountByStapleType(typeCode: string, locale: Locale): number {
+  return getStaplesByFoodType(typeCode, locale).length;
+}
+
+export function getRelatedStaples(item: LocalizedBanchan, locale: Locale, limit: number = 3): LocalizedBanchan[] {
+  const all = getAllStaples(locale);
+  const sameType = all.filter(b => b.slug !== item.slug && b.food_type === item.food_type);
+  if (sameType.length >= limit) return sameType.slice(0, limit);
+  const groupCode = item.food_type ? item.food_type.substring(0, 1) : '';
+  const sameGroup = all.filter(b => b.slug !== item.slug && b.food_type !== item.food_type && b.food_type?.startsWith(groupCode));
+  return [...sameType, ...sameGroup].slice(0, limit);
+}
+
+// Get the list of banchan food groups (A~H only)
+export function getFoodGroups(locale: Locale): FoodGroup[] {
+  return foodGroups.filter(
+    g => /^[A-H]$/.test(g.id) && g.translations && g.translations[locale] && g.translations[locale].description !== ""
+  );
+}
+
+// Get the list of banchan food types (A~H only)
 export function getFoodTypes(locale: Locale, groupCode?: string): FoodType[] {
-  let types = foodTypes.filter(t => t.translations && t.translations[locale]);
+  let types = foodTypes.filter(t => /^[A-H]/.test(t.id) && t.translations && t.translations[locale]);
   if (groupCode) {
     types = types.filter(t => t.id.startsWith(groupCode));
   }
   return types;
 }
 
+export function getStapleFoodGroups(): FoodGroup[] {
+  return foodGroups.filter(g => /^[RJM]$/.test(g.id));
+}
+
+export function getStapleFoodTypes(groupCode?: string): FoodType[] {
+  let types = foodTypes.filter(t => /^[RJM]/.test(t.id));
+  if (groupCode) {
+    types = types.filter(t => t.id.startsWith(groupCode));
+  }
+  return types;
+}
+
+export function getSectionInfo(sectionId: string, locale: Locale): { name: string; description: string } {
+  const s = sections.find(x => x.id === sectionId);
+  if (!s) return { name: sectionId, description: '' };
+  const tr = s.translations?.[locale] || s.translations?.ko || s.translations?.en;
+  return {
+    name: tr?.name || s.translations?.ko?.name || sectionId,
+    description: tr?.description || s.translations?.ko?.description || '',
+  };
+}
+
 // Get localized food group label
-// eslint-disable-next-line @typescript-eslint/no-unused-vars
-export function getFoodGroupLabel(groupCode: string, _locale: Locale): string {
+export function getFoodGroupLabel(groupCode: string, locale: Locale): string {
   const g = foodGroups.find(x => x.id === groupCode);
   if (!g) return groupCode;
-  
-  return g.group_name || groupCode;
+  return g.translations?.[locale]?.label || g.group_name || groupCode;
 }
 
 // Get localized food type label
-// eslint-disable-next-line @typescript-eslint/no-unused-vars
-export function getFoodTypeLabel(typeCode: string, _locale: Locale): string {
+export function getFoodTypeLabel(typeCode: string, locale: Locale): string {
   const t = foodTypes.find(x => x.id === typeCode);
   if (!t) return typeCode;
-  
-  return t.type_name || typeCode;
+  return t.translations?.[locale]?.label || t.type_name || typeCode;
 }
 
 export function getFoodGroupInfo(groupCode: string, locale: Locale): { label: string, description: string } {
@@ -117,7 +200,7 @@ export function getFoodGroupInfo(groupCode: string, locale: Locale): { label: st
   if (!g) return { label: groupCode, description: '' };
   
   const trans = g.translations?.[locale] || g.translations?.['en'] || {};
-  const label = g.group_name || groupCode;
+  const label = g.translations?.[locale]?.label || g.group_name || groupCode;
   return {
     label,
     description: trans.description || ''
@@ -129,7 +212,7 @@ export function getFoodTypeInfo(typeCode: string, locale: Locale): { label: stri
   if (!t) return { label: typeCode, criteria: '', examples: '' };
   
   const trans = t.translations?.[locale] || t.translations?.['en'] || {};
-  const label = t.type_name || typeCode;
+  const label = t.translations?.[locale]?.label || t.type_name || typeCode;
   return {
     label,
     criteria: trans.criteria || '',
@@ -138,10 +221,18 @@ export function getFoodTypeInfo(typeCode: string, locale: Locale): { label: stri
 }
 
 export function getAllFoodGroups(): FoodGroup[] {
-  return foodGroups;
+  return foodGroups.filter(g => /^[A-H]$/.test(g.id));
 }
 
 export function getAllFoodTypes(): FoodType[] {
+  return foodTypes.filter(t => /^[A-H]/.test(t.id));
+}
+
+export function getAllUkscFoodGroups(): FoodGroup[] {
+  return foodGroups;
+}
+
+export function getAllUkscFoodTypes(): FoodType[] {
   return foodTypes;
 }
 

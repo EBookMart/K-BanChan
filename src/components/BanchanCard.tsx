@@ -19,9 +19,11 @@ export default function BanchanCard({ banchan, locale, categoryLabel }: BanchanC
   const spicyString = banchan.spicy_level && banchan.spicy_level > 0 ? "🌶️".repeat(banchan.spicy_level) : "";
   const isVegan = banchan.is_vegan || banchan.is_vegetarian;
 
+  const detailBase = banchan.course === "staple" ? "staple" : "banchan";
+
   return (
     <Link
-      href={`/${locale}/banchan/${banchan.slug}`}
+      href={`/${locale}/${detailBase}/${banchan.slug}`}
       className="group flex flex-col bg-white rounded-2xl overflow-hidden border border-gray-100 hover:border-amber-200/50 hover:shadow-xl hover:shadow-amber-900/5 transition-all duration-300 transform hover:-translate-y-1 h-full"
     >
       {/* 이미지 영역 */}

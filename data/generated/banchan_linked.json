@@ -1,6 +1,7 @@
 [
   {
     "id": "banchan-01",
+    "course": "banchan",
     "slug": "gyeran-mari",
     "uksc_code": "UKSC-C2-001",
     "food_type": "C2",
@@ -81,6 +82,7 @@
   },
   {
     "id": "banchan-02",
+    "course": "banchan",
     "slug": "myeolchi-bokkeum",
     "uksc_code": "UKSC-C4-005",
     "food_type": "C4",
@@ -150,6 +152,7 @@
   },
   {
     "id": "banchan-03",
+    "course": "banchan",
     "slug": "dubu-jorim",
     "uksc_code": "UKSC-B3-002",
     "food_type": "B3",
@@ -219,6 +222,7 @@
   },
   {
     "id": "banchan-04",
+    "course": "banchan",
     "slug": "jinmichae-muchim",
     "uksc_code": "UKSC-D4-007",
     "food_type": "D4",
@@ -288,6 +292,7 @@
   },
   {
     "id": "banchan-05",
+    "course": "banchan",
     "slug": "sogogi-jangjorim",
     "uksc_code": "UKSC-B3-004",
     "food_type": "B3",
@@ -357,6 +362,7 @@
   },
   {
     "id": "banchan-06",
+    "course": "banchan",
     "slug": "kongnamul-muchim",
     "uksc_code": "UKSC-D2-004",
     "food_type": "D2",
@@ -426,6 +432,7 @@
   },
   {
     "id": "banchan-07",
+    "course": "banchan",
     "slug": "sigeumchi-namul",
     "uksc_code": "UKSC-D2-003",
     "food_type": "D2",
@@ -495,6 +502,7 @@
   },
   {
     "id": "banchan-08",
+    "course": "banchan",
     "slug": "gamjachae-bokkeum",
     "uksc_code": "UKSC-C4-001",
     "food_type": "C4",
@@ -564,6 +572,7 @@
   },
   {
     "id": "banchan-09",
+    "course": "banchan",
     "slug": "eomuk-bokkeum",
     "uksc_code": "UKSC-C4-010",
     "food_type": "C4",
@@ -633,6 +642,7 @@
   },
   {
     "id": "banchan-10",
+    "course": "banchan",
     "slug": "oi-muchim",
     "uksc_code": "UKSC-D1-002",
     "food_type": "D1",
@@ -702,6 +712,7 @@
   },
   {
     "id": "banchan-11",
+    "course": "banchan",
     "slug": "aehobak-bokkeum",
     "uksc_code": "UKSC-C4-009",
     "food_type": "C4",
@@ -771,6 +782,7 @@
   },
   {
     "id": "banchan-12",
+    "course": "banchan",
     "slug": "gaji-namul",
     "uksc_code": "UKSC-D2-001",
     "food_type": "D2",
@@ -840,6 +852,7 @@
   },
   {
     "id": "banchan-13",
+    "course": "banchan",
     "slug": "kimchi-bokkeum",
     "uksc_code": "UKSC-C4-003",
     "food_type": "C4",
@@ -909,6 +922,7 @@
   },
   {
     "id": "banchan-14",
+    "course": "banchan",
     "slug": "mechurial-jorim",
     "uksc_code": "UKSC-B3-003",
     "food_type": "B3",
@@ -978,6 +992,7 @@
   },
   {
     "id": "banchan-15",
+    "course": "banchan",
     "slug": "sosiji-yachae-bokkeum",
     "uksc_code": "UKSC-C4-008",
     "food_type": "C4",
@@ -1047,6 +1062,7 @@
   },
   {
     "id": "banchan-16",
+    "course": "banchan",
     "slug": "musaengchae",
     "uksc_code": "UKSC-D1-001",
     "food_type": "D1",
@@ -1116,6 +1132,7 @@
   },
   {
     "id": "banchan-17",
+    "course": "banchan",
     "slug": "kkaennip-jangajji",
     "uksc_code": "UKSC-G2-002",
     "food_type": "G2",
@@ -1185,6 +1202,7 @@
   },
   {
     "id": "banchan-18",
+    "course": "banchan",
     "slug": "miyeokjulgi-bokkeum",
     "uksc_code": "UKSC-C4-006",
     "food_type": "C4",
@@ -1254,6 +1272,7 @@
   },
   {
     "id": "banchan-19",
+    "course": "banchan",
     "slug": "gosari-namul",
     "uksc_code": "UKSC-D3-001",
     "food_type": "D3",
@@ -1323,6 +1342,7 @@
   },
   {
     "id": "banchan-20",
+    "course": "banchan",
     "slug": "doraji-muchim",
     "uksc_code": "UKSC-D3-002",
     "food_type": "D3",
@@ -1392,6 +1412,7 @@
   },
   {
     "id": "banchan-21",
+    "course": "banchan",
     "slug": "gamja-jorim",
     "uksc_code": "UKSC-B3-001",
     "food_type": "B3",
@@ -1461,6 +1482,7 @@
   },
   {
     "id": "banchan-22",
+    "course": "banchan",
     "slug": "kkwarigochu-myeolchi-bokkeum",
     "uksc_code": "UKSC-C4-002",
     "food_type": "C4",
@@ -1530,6 +1552,7 @@
   },
   {
     "id": "banchan-23",
+    "course": "banchan",
     "slug": "maneuljong-bokkeum",
     "uksc_code": "UKSC-C4-004",
     "food_type": "C4",
@@ -1599,6 +1622,7 @@
   },
   {
     "id": "banchan-24",
+    "course": "banchan",
     "slug": "mumallangi-muchim",
     "uksc_code": "UKSC-D4-005",
     "food_type": "D4",
@@ -1668,6 +1692,7 @@
   },
   {
     "id": "banchan-25",
+    "course": "banchan",
     "slug": "pa-kimchi",
     "uksc_code": "UKSC-G1-003",
     "food_type": "G1",
@@ -1737,6 +1762,7 @@
   },
   {
     "id": "banchan-26",
+    "course": "banchan",
     "slug": "baechu-geotjeori",
     "uksc_code": "UKSC-G1-001",
     "food_type": "G1",
@@ -1806,6 +1832,7 @@
   },
   {
     "id": "banchan-27",
+    "course": "banchan",
     "slug": "yangpa-jangajji",
     "uksc_code": "UKSC-G2-004",
     "food_type": "G2",
@@ -1875,6 +1902,7 @@
   },
   {
     "id": "banchan-28",
+    "course": "banchan",
     "slug": "kkomak-muchim",
     "uksc_code": "UKSC-D4-001",
     "food_type": "D4",
@@ -1944,6 +1972,7 @@
   },
   {
     "id": "banchan-29",
+    "course": "banchan",
     "slug": "beoseot-bokkeum",
     "uksc_code": "UKSC-C4-007",
     "food_type": "C4",
@@ -2013,6 +2042,7 @@
   },
   {
     "id": "banchan-30",
+    "course": "banchan",
     "slug": "jeyuk-bokkeum",
     "uksc_code": "UKSC-C4-013",
     "food_type": "C4",
@@ -2082,6 +2112,7 @@
   },
   {
     "id": "banchan-31",
+    "course": "banchan",
     "slug": "ojingeo-bokkeum",
     "uksc_code": "UKSC-C4-011",
     "food_type": "C4",
@@ -2151,6 +2182,7 @@
   },
   {
     "id": "banchan-32",
+    "course": "banchan",
     "slug": "japchae",
     "uksc_code": "UKSC-C4-012",
     "food_type": "C4",
@@ -2220,6 +2252,7 @@
   },
   {
     "id": "banchan-33",
+    "course": "banchan",
     "slug": "kimchijeon",
     "uksc_code": "UKSC-C2-002",
     "food_type": "C2",
@@ -2289,6 +2322,7 @@
   },
   {
     "id": "banchan-34",
+    "course": "banchan",
     "slug": "gyeranjjim",
     "uksc_code": "UKSC-B1-001",
     "food_type": "B1",
@@ -2358,6 +2392,7 @@
   },
   {
     "id": "banchan-35",
+    "course": "banchan",
     "slug": "danmuji-muchim",
     "uksc_code": "UKSC-D4-002",
     "food_type": "D4",
@@ -2427,6 +2462,7 @@
   },
   {
     "id": "banchan-36",
+    "course": "banchan",
     "slug": "ueong-jorim",
     "uksc_code": "UKSC-B3-006",
     "food_type": "B3",
@@ -2496,6 +2532,7 @@
   },
   {
     "id": "banchan-37",
+    "course": "banchan",
     "slug": "yeongeun-jorim",
     "uksc_code": "UKSC-B3-005",
     "food_type": "B3",
@@ -2565,6 +2602,7 @@
   },
   {
     "id": "banchan-38",
+    "course": "banchan",
     "slug": "bugeopo-muchim",
     "uksc_code": "UKSC-D4-006",
     "food_type": "D4",
@@ -2634,6 +2672,7 @@
   },
   {
     "id": "banchan-39",
+    "course": "banchan",
     "slug": "totnamul-muchim",
     "uksc_code": "UKSC-D2-005",
     "food_type": "D2",
@@ -2703,6 +2742,7 @@
   },
   {
     "id": "banchan-40",
+    "course": "banchan",
     "slug": "kongjaban",
     "uksc_code": "UKSC-B3-007",
     "food_type": "B3",
@@ -2772,6 +2812,7 @@
   },
   {
     "id": "banchan-41",
+    "course": "banchan",
     "slug": "myeongranjeot-muchim",
     "uksc_code": "UKSC-D4-004",
     "food_type": "D4",
@@ -2841,6 +2882,7 @@
   },
   {
     "id": "banchan-42",
+    "course": "banchan",
     "slug": "cheonggyeongchae-bokkeum",
     "uksc_code": "UKSC-C4-014",
     "food_type": "C4",
@@ -2910,6 +2952,7 @@
   },
   {
     "id": "banchan-43",
+    "course": "banchan",
     "slug": "tangpyeongchae",
     "uksc_code": "UKSC-D4-008",
     "food_type": "D4",
@@ -2979,6 +3022,7 @@
   },
   {
     "id": "banchan-44",
+    "course": "banchan",
     "slug": "deodeok-gui",
     "uksc_code": "UKSC-C1-001",
     "food_type": "C1",
@@ -3048,6 +3092,7 @@
   },
   {
     "id": "banchan-45",
+    "course": "banchan",
     "slug": "gochu-jangajji",
     "uksc_code": "UKSC-G2-001",
     "food_type": "G2",
@@ -3117,6 +3162,7 @@
   },
   {
     "id": "banchan-46",
+    "course": "banchan",
     "slug": "chwinamul-muchim",
     "uksc_code": "UKSC-D3-003",
     "food_type": "D3",
@@ -3186,6 +3232,7 @@
   },
   {
     "id": "banchan-47",
+    "course": "banchan",
     "slug": "maneul-jangajji",
     "uksc_code": "UKSC-G2-003",
     "food_type": "G2",
@@ -3255,6 +3302,7 @@
   },
   {
     "id": "banchan-48",
+    "course": "banchan",
     "slug": "sangchu-geotjeori",
     "uksc_code": "UKSC-G1-002",
     "food_type": "G1",
@@ -3324,6 +3372,7 @@
   },
   {
     "id": "banchan-49",
+    "course": "banchan",
     "slug": "dotorimuk-muchim",
     "uksc_code": "UKSC-D4-003",
     "food_type": "D4",
@@ -3393,6 +3442,7 @@
   },
   {
     "id": "banchan-50",
+    "course": "banchan",
     "slug": "minari-namul",
     "uksc_code": "UKSC-D2-002",
     "food_type": "D2",
