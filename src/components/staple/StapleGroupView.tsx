@@ -8,6 +8,7 @@ import {
   getCountByStapleType,
   getFoodGroupInfo,
   getFoodTypeLabel,
+  getSectionInfo,
   getStapleFoodTypes,
   getStaplesByFoodGroup,
 } from "@/lib/banchan-v2";
@@ -20,9 +21,24 @@ import Footer from "@/components/Footer";
 import BanchanCard from "@/components/BanchanCard";
 import { ArrowLeft, ChefHat } from "lucide-react";
 
+const STAPLE_SECTION_KEY_BY_GROUP: Record<"R" | "J" | "M", string> = {
+  R: "staple-rice",
+  J: "staple-porridge",
+  M: "staple-noodle",
+};
+
+function getStapleGroupMeta(groupCode: "R" | "J" | "M", typedLocale: Locale) {
+  const groupInfo = getFoodGroupInfo(groupCode, typedLocale);
+  const sectionInfo = getSectionInfo(STAPLE_SECTION_KEY_BY_GROUP[groupCode], typedLocale);
+  return {
+    label: groupInfo.label,
+    description: groupInfo.description || sectionInfo.description || "",
+  };
+}
+
 export function buildStapleGroupMetadata(locale: string, groupCode: "R" | "J" | "M"): Metadata {
   const typedLocale = locale as Locale;
-  const { label, description } = getFoodGroupInfo(groupCode, typedLocale);
+  const { label, description } = getStapleGroupMeta(groupCode, typedLocale);
   const groupSlug = STAPLE_CODE_TO_SLUG[groupCode];
   const title = `${label} | K-BanChan`;
   const items = getStaplesByFoodGroup(groupCode, typedLocale);
@@ -44,7 +60,7 @@ export function buildStapleGroupMetadata(locale: string, groupCode: "R" | "J" | 
 export async function StapleGroupView({ locale, groupCode }: { locale: string; groupCode: "R" | "J" | "M" }) {
   const typedLocale = locale as Locale;
   const t = await getTranslations("banchan");
-  const { label, description } = getFoodGroupInfo(groupCode, typedLocale);
+  const { label, description } = getStapleGroupMeta(groupCode, typedLocale);
   if (!label) notFound();
 
   const items = getStaplesByFoodGroup(groupCode, typedLocale);
