@@ -710,7 +710,7 @@
     "id": "story-18",
     "slug": "patjuk-bowl-of-comfort",
     "status": "published",
-    "is_published": false,
+    "is_published": true,
     "published_date": "2026-12-05",
     "modified_date": "2026-12-05",
     "related_dishes": [
