@@ -81,6 +81,11 @@ export async function generateMetadata({ params: { locale } }: { params: { local
       description: currentDesc,
       images: ["/logos/kbanchan-logo.png"],
     },
+    verification: {
+      other: {
+        "naver-site-verification": "eb1d04222486ed2b4afad9c6dc3afe9d1edacf66",
+      },
+    },
     other: {
       copyright: "© 2026 Hangyeol Media",
       trademark: "K-BanChan is a trademark of Hangyeol Media"
