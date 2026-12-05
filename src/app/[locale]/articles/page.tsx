@@ -13,16 +13,23 @@ type Props = {
   params: { locale: string };
 };
 
+const PUBLISHED_ARTICLE_LOCALES = new Set(["ko", "en", "ja", "zh"]);
+
 // SEO 메타데이터 생성
 export async function generateMetadata({ params: { locale } }: Props) {
   const t = await getTranslations({ locale, namespace: "articles" });
-  
+  const isTranslated = PUBLISHED_ARTICLE_LOCALES.has(locale);
+
   return {
     title: `${t("index_title")} | K-BanChan`,
     description: t("index_title"),
-    alternates: {
-      canonical: `${SITE_URL}/${locale}/articles`,
-    },
+    ...(!isTranslated
+      ? { robots: { index: false, follow: false } }
+      : {
+          alternates: {
+            canonical: `${SITE_URL}/${locale}/articles`,
+          },
+        }),
     openGraph: {
       title: `${t("index_title")} | K-BanChan`,
       description: t("index_title"),

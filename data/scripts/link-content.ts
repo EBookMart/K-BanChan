@@ -54,8 +54,9 @@ function getDishInternalPath(b: any): string {
   return b?.course === 'staple' ? `/staple/${b.slug}` : `/banchan/${b.slug}`;
 }
 
-// 1. Build Dictionary from Banchan & Staple (only for locales where the dish page exists)
+// 1. Build Dictionary from Banchan & Staple (only for published dishes & locales where the dish page exists)
 banchanData.forEach((b: any) => {
+  if (b.is_published !== true) return;
   const avail = Array.isArray(b.availableLocales) ? b.availableLocales : [];
   locales.forEach((lang) => {
     if (!avail.includes(lang)) return;
@@ -115,6 +116,7 @@ const KO_CULINARY_ALIASES: Record<string, string[]> = {
 };
 
 ingredientsData.forEach((ing: any) => {
+  if (ing.is_published !== true) return;
   const avail = Array.isArray(ing.availableLocales) ? ing.availableLocales : [];
   locales.forEach((lang) => {
     if (!avail.includes(lang)) return;

@@ -61,13 +61,18 @@ export async function generateMetadata({ params: { locale, slug } }: Props) {
   const imageAlt = aiImageObj ? (aiImageObj.alt[locale as keyof typeof aiImageObj.alt] || aiImageObj.alt.en) : "K-BanChan Logo";
 
   const t = await getTranslations({ locale, namespace: "articles" });
+  const isTranslated = Boolean(art.content?.[locale]?.trim());
 
   return {
     title: `${titleText} | ${t("title")}`,
     description: summaryText,
-    alternates: {
-      canonical: `${SITE_URL}/${locale}/articles/${slug}`,
-    },
+    ...(!isTranslated
+      ? { robots: { index: false, follow: false } }
+      : {
+          alternates: {
+            canonical: `${SITE_URL}/${locale}/articles/${slug}`,
+          },
+        }),
     openGraph: {
       title: `${titleText} | ${t("title")}`,
       description: summaryText,
