@@ -133,6 +133,7 @@ export default function Header() {
           {/* 다국어 선택 드롭다운 (데스크톱 & 모바일 공통) */}
           <div className="relative">
             <button
+              type="button"
               onClick={() => setIsLangOpen(!isLangOpen)}
               className="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border border-slate-800 bg-slate-900/50 text-slate-300 text-xs font-semibold hover:bg-slate-900 hover:border-slate-700 hover:text-slate-100 transition-all duration-200"
             >
@@ -145,7 +146,7 @@ export default function Header() {
               <>
                 <div className="fixed inset-0 z-10" onClick={() => setIsLangOpen(false)} />
                 <ul className="absolute right-0 mt-2 w-40 rounded-xl border border-slate-800 bg-slate-950/95 backdrop-blur-xl p-1.5 shadow-2xl z-20 animate-in fade-in slide-in-from-top-2 duration-150">
-                  <div className="px-2 py-1.5 text-xs text-slate-500 font-semibold uppercase tracking-wider">
+                  <div className="px-2 py-1.5 text-xs text-slate-400 font-semibold uppercase tracking-wider">
                     {tHeader("language")}
                   </div>
                   {languages.map((lang) => {
@@ -178,7 +179,10 @@ export default function Header() {
 
           {/* 모바일용 햄버거 메뉴 버튼 */}
           <button
+            type="button"
             onClick={() => setIsMenuOpen(!isMenuOpen)}
+            aria-label={isMenuOpen ? "Close menu" : "Open menu"}
+            aria-expanded={isMenuOpen}
             className="md:hidden p-2 rounded-lg border border-slate-800 bg-slate-900/50 text-slate-400 hover:text-slate-200 hover:bg-slate-900 transition-colors"
           >
             {isMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}

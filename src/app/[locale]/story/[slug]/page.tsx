@@ -159,7 +159,7 @@ export default async function StoryDetailPage({ params: { locale, slug } }: Prop
                 {story.description}
               </p>
             )}
-            <div className="flex items-center gap-3 text-slate-500 text-sm">
+            <div className="flex items-center gap-3 text-slate-400 text-sm">
               <span className="font-semibold text-slate-400">{story.author}</span>
               <span>·</span>
               <span className="inline-flex items-center gap-1.5">

@@ -33,12 +33,12 @@ export default function ReferencesBlock({
               <li key={entry.id} id={`ref-${entry.id}`} className="font-normal">
                 <span>{entry.citation}</span>
                 {!entry.is_set && entry.isbn && (
-                  <span className="ml-2 text-[11px] font-mono text-slate-500">
+                  <span className="ml-2 text-[11px] font-mono text-slate-400">
                     ISBN {entry.isbn}
                   </span>
                 )}
                 {entry.issn && (
-                  <span className="ml-2 text-[11px] font-mono text-slate-500">
+                  <span className="ml-2 text-[11px] font-mono text-slate-400">
                     ISSN {entry.issn}
                   </span>
                 )}

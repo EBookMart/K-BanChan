@@ -59,7 +59,7 @@ export default async function DishDetailView({ dish, locale }: DishDetailViewPro
       <Link href={groupHref} className="hover:underline">
         {groupLabel}
       </Link>
-      <span className="text-slate-500">›</span>
+      <span className="text-slate-400">›</span>
       <Link href={typeHref} className="hover:underline">
         {typeLabel}
       </Link>
@@ -137,9 +137,9 @@ export default async function DishDetailView({ dish, locale }: DishDetailViewPro
                 <summary className="flex items-center justify-between p-5 cursor-pointer list-none [&::-webkit-details-marker]:hidden hover:bg-slate-800/50 transition-colors">
                   <div className="flex items-center gap-3">
                     <span className="w-2 h-2 rounded-full bg-amber-400" />
-                    <h3 className="text-lg font-bold text-amber-400 group-hover:text-amber-300 transition-colors">{t("detail.ingredients")}</h3>
+                    <h2 className="text-lg font-bold text-amber-400 group-hover:text-amber-300 transition-colors">{t("detail.ingredients")}</h2>
                   </div>
-                  <div className="text-slate-400 text-xs font-bold px-3 py-1.5 rounded-lg border border-slate-700 group-open:bg-amber-600 group-open:text-white group-open:border-amber-500 transition-colors">
+                  <div className="text-slate-400 text-xs font-bold px-3 py-1.5 rounded-lg border border-slate-700 group-open:bg-amber-400 group-open:text-slate-950 group-open:border-amber-400 transition-colors">
                     <span className="group-open:hidden">열기</span>
                     <span className="hidden group-open:inline">닫기</span>
                   </div>
@@ -169,9 +169,9 @@ export default async function DishDetailView({ dish, locale }: DishDetailViewPro
                       <div className="p-2 rounded-lg bg-amber-950/50 text-amber-400 group-hover:text-amber-300 transition-colors">
                         <Lightbulb size={20} />
                       </div>
-                      <h3 className="text-lg font-bold text-slate-200 group-hover:text-white transition-colors">{t("detail.tips")}</h3>
+                      <h2 className="text-lg font-bold text-slate-200 group-hover:text-white transition-colors">{t("detail.tips")}</h2>
                     </div>
-                    <div className="text-slate-400 text-xs font-bold px-3 py-1.5 rounded-lg border border-slate-700 group-open:bg-amber-600 group-open:text-white group-open:border-amber-500 transition-colors">
+                    <div className="text-slate-400 text-xs font-bold px-3 py-1.5 rounded-lg border border-slate-700 group-open:bg-amber-400 group-open:text-slate-950 group-open:border-amber-400 transition-colors">
                       <span className="group-open:hidden">열기</span>
                       <span className="hidden group-open:inline">닫기</span>
                     </div>
@@ -194,7 +194,7 @@ export default async function DishDetailView({ dish, locale }: DishDetailViewPro
                     <div className="p-2 rounded-lg bg-emerald-950/50 text-emerald-400 group-hover:text-emerald-300 transition-colors">
                       <BookOpen size={20} />
                     </div>
-                    <h3 className="text-lg font-bold text-slate-200 group-hover:text-white transition-colors">{t("detail.cooking_summary")}</h3>
+                    <h2 className="text-lg font-bold text-slate-200 group-hover:text-white transition-colors">{t("detail.cooking_summary")}</h2>
                   </div>
                   <div className="text-slate-400 text-xs font-bold px-3 py-1.5 rounded-lg border border-slate-700 group-open:bg-emerald-600 group-open:text-white group-open:border-emerald-500 transition-colors">
                     <span className="group-open:hidden">열기</span>
@@ -209,7 +209,7 @@ export default async function DishDetailView({ dish, locale }: DishDetailViewPro
                           {step.name && <span className="font-bold text-emerald-400 mr-2">[{step.name}]</span>}
                           <span>{step.text}</span>
                           {step.duration && (
-                            <span className="text-xs text-slate-500 ml-2">
+                            <span className="text-xs text-slate-400 ml-2">
                               ({formatStepDuration(step.duration, timeUnits)})
                             </span>
                           )}
@@ -228,7 +228,7 @@ export default async function DishDetailView({ dish, locale }: DishDetailViewPro
                     <div className="p-2 rounded-lg bg-blue-950/50 text-blue-400 group-hover:text-blue-300 transition-colors">
                       <ListPlus size={20} />
                     </div>
-                    <h3 className="text-lg font-bold text-slate-200 group-hover:text-white transition-colors">응용 조리법</h3>
+                    <h2 className="text-lg font-bold text-slate-200 group-hover:text-white transition-colors">응용 조리법</h2>
                   </div>
                   <div className="text-slate-400 text-xs font-bold px-3 py-1.5 rounded-lg border border-slate-700 group-open:bg-blue-600 group-open:text-white group-open:border-blue-500 transition-colors">
                     <span className="group-open:hidden">열기</span>
@@ -254,7 +254,7 @@ export default async function DishDetailView({ dish, locale }: DishDetailViewPro
                     <div className="p-2 rounded-lg bg-indigo-950/50 text-indigo-400 group-hover:text-indigo-300 transition-colors">
                       <BookOpen size={20} />
                     </div>
-                    <h4 className="text-base font-bold text-slate-200 group-hover:text-white transition-colors">{t("detail.cultural_note")}</h4>
+                    <h3 className="text-base font-bold text-slate-200 group-hover:text-white transition-colors">{t("detail.cultural_note")}</h3>
                   </div>
                   <div className="text-slate-400 text-xs font-bold px-3 py-1.5 rounded-lg border border-slate-700 group-open:bg-indigo-600 group-open:text-white group-open:border-indigo-500 transition-colors">
                     <span className="group-open:hidden">열기</span>
@@ -279,9 +279,9 @@ export default async function DishDetailView({ dish, locale }: DishDetailViewPro
                     <span>이 음식의 이야기 읽기</span>
                   </div>
                   <Link href={`/story/${relatedStory.slug}`} className="group block">
-                    <h4 className="text-base font-bold text-white group-hover:text-indigo-300 transition-colors mb-1.5">
+                    <h3 className="text-base font-bold text-white group-hover:text-indigo-300 transition-colors mb-1.5">
                       {relatedStory.title}
-                    </h4>
+                    </h3>
                     {relatedStory.description && (
                       <p className="text-sm text-slate-400 leading-relaxed line-clamp-3">
                         {relatedStory.description}
@@ -317,9 +317,9 @@ export default async function DishDetailView({ dish, locale }: DishDetailViewPro
                       <div className="p-2 rounded-lg bg-pink-950/50 text-pink-400 group-hover:text-pink-300 transition-colors">
                         <BookOpen size={20} />
                       </div>
-                      <h4 className="text-base font-bold text-slate-200 group-hover:text-white transition-colors">
+                      <h3 className="text-base font-bold text-slate-200 group-hover:text-white transition-colors">
                         {isStaple ? "이 음식이 언급된 글" : "이 반찬이 언급된 글"}
-                      </h4>
+                      </h3>
                     </div>
                     <div className="text-slate-400 text-xs font-bold px-3 py-1.5 rounded-lg border border-slate-700 group-open:bg-pink-600 group-open:text-white group-open:border-pink-500 transition-colors">
                       <span className="group-open:hidden">열기</span>
@@ -352,9 +352,9 @@ export default async function DishDetailView({ dish, locale }: DishDetailViewPro
 
           {relatedDishes.length > 0 && (
             <div className="border-t border-slate-900 pt-12">
-              <h3 className="text-2xl font-black text-white mb-8 text-center md:text-left">
+              <h2 className="text-2xl font-black text-white mb-8 text-center md:text-left">
                 {t("detail.related_banchan")}
-              </h3>
+              </h2>
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
                 {relatedDishes.map((item) => (
                   <BanchanCard
