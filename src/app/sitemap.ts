@@ -31,6 +31,8 @@ import {
 } from '@/lib/basic-cooking-v2';
 import { BASIC_COOKING_PUBLISHED_DATE } from '@/lib/schema/basic-cooking';
 import { getPublishedStories } from '@/lib/stories';
+import { getAllCurations, getBanchansForCuration } from '@/data/hot-curations';
+import { getAllCollections } from '@/lib/collections';
 import type { Locale } from '@/types/banchan-v2';
 
 function latestDate(dates: (string | undefined)[], fallback?: string): string | undefined {
@@ -426,6 +428,53 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
           changeFrequency: 'monthly',
           priority: 0.8,
           alternates: detailAlts,
+        });
+      });
+    });
+  }
+
+  // /hot 목록 및 하위 /[locale]/hot/[slug] (공개·번역된 언어만, 현재 ko만)
+  const hotAvailableLocales = locales.filter((loc) => {
+    const validCurations = getAllCurations().filter(
+      (c) => getBanchansForCuration(c, loc as Locale).length >= 2
+    );
+    const validCollections = getAllCollections(loc as Locale, true);
+    return validCurations.length > 0 || validCollections.length > 0;
+  });
+
+  if (hotAvailableLocales.length > 0) {
+    const hotListAlts: { languages: Record<string, string> } = { languages: {} };
+    hotAvailableLocales.forEach((l) => {
+      hotListAlts.languages[l] = `${baseUrl}/${l}/hot`;
+    });
+    hotListAlts.languages['x-default'] = `${baseUrl}/${hotAvailableLocales.includes('ko') ? 'ko' : hotAvailableLocales[0]}/hot`;
+
+    hotAvailableLocales.forEach((loc) => {
+      sitemapEntries.push({
+        url: `${baseUrl}/${loc}/hot`,
+        changeFrequency: 'weekly',
+        priority: 0.8,
+        alternates: hotListAlts,
+      });
+
+      const validCurations = getAllCurations().filter(
+        (c) => getBanchansForCuration(c, loc as Locale).length >= 2
+      );
+      validCurations.forEach((cur) => {
+        sitemapEntries.push({
+          url: `${baseUrl}/${loc}/hot/${cur.slug}`,
+          changeFrequency: 'monthly',
+          priority: 0.8,
+        });
+      });
+
+      getAllCollections(loc as Locale, true).forEach((col) => {
+        const detailLastMod = latestDate([col.modified_date]);
+        sitemapEntries.push({
+          url: `${baseUrl}/${loc}/hot/${col.slug}`,
+          ...(detailLastMod ? { lastModified: detailLastMod } : {}),
+          changeFrequency: 'monthly',
+          priority: 0.8,
         });
       });
     });

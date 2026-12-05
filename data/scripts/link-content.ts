@@ -485,6 +485,41 @@ if (fs.existsSync(storiesFile)) {
   fs.writeFileSync(path.join(GENERATED_DIR, 'stories_linked.json'), JSON.stringify(linkedStories, null, 2));
 }
 
+// 5. Process Collections
+const collectionsFile = path.join(GENERATED_DIR, 'collections.json');
+if (fs.existsSync(collectionsFile)) {
+  const rawCollections = JSON.parse(fs.readFileSync(collectionsFile, 'utf8'));
+  const linkedCollections: Record<string, Record<string, { body: string; faqs: { question: string; answer: string }[] }>> = {};
+  for (const col of rawCollections) {
+    if (col.status !== 'published') continue;
+    linkedCollections[col.slug] = {};
+    for (const lang of Object.keys(col.translations || {})) {
+      const tr = col.translations[lang];
+      if (!tr) continue;
+      const sourceInfo: LinkSourceInfo = {
+        id: col.id,
+        title: tr.title || '',
+        url: buildLocaleUrl(lang, `/hot/${col.slug}`),
+        type: 'article',
+      };
+      const linkedBody = tr.body
+        ? applyLinks(tr.body, lang, sourceInfo, dict[lang] || [], { maxLinks: 12 })
+        : '';
+      const linkedFaqs = Array.isArray(tr.faqs)
+        ? tr.faqs.map((faq: { question: string; answer: string }) => ({
+            question: faq.question,
+            answer: applyLinks(faq.answer, lang, sourceInfo, dict[lang] || [], { maxLinks: 4 }),
+          }))
+        : [];
+      linkedCollections[col.slug][lang] = {
+        body: linkedBody,
+        faqs: linkedFaqs,
+      };
+    }
+  }
+  fs.writeFileSync(path.join(GENERATED_DIR, 'collections_linked.json'), JSON.stringify(linkedCollections, null, 2));
+}
+
 fs.writeFileSync(path.join(GENERATED_DIR, 'back_references.json'), JSON.stringify(backRefs, null, 2));
 
 const duration = Date.now() - startTime;

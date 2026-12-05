@@ -3,6 +3,7 @@ import { Metadata } from "next";
 import Image from "next/image";
 import { Link } from "@/i18n/routing";
 import { getAllCurations, getBanchansForCuration } from "@/data/hot-curations";
+import { getCollectionBySlug } from "@/lib/collections";
 import { ArrowRight, Download } from "lucide-react";
 import MonetizationCTA from "@/components/MonetizationCTA";
 import { aiImages } from "@/data/ai-images";
@@ -63,6 +64,7 @@ export default function HotIndexPage({ params: { locale } }: Props) {
   const validCurations = allCurations.filter((cur) => {
     return getBanchansForCuration(cur, typedLocale).length >= 2;
   });
+  const dongjiCollection = getCollectionBySlug("dongji", typedLocale);
 
   const pageTitles: Record<string, string> = {
     ko: "에디터 큐레이션",
@@ -436,10 +438,19 @@ export default function HotIndexPage({ params: { locale } }: Props) {
                       <p className="text-xs text-slate-500 line-clamp-3 mb-4 flex-grow italic">
                         {summary}
                       </p>
-                      <div className="mt-auto pt-4 border-t border-slate-800/50">
-                         <span className="text-[10px] font-bold text-slate-500 uppercase tracking-widest">
+                      <div className="mt-auto pt-4 border-t border-slate-800/50 space-y-2">
+                         <span className="block text-[10px] font-bold text-slate-500 uppercase tracking-widest">
                            Curated Soon
                          </span>
+                         {season.season === 'winter' && dongjiCollection && (
+                           <Link
+                             href="/hot/dongji"
+                             className="inline-flex items-center gap-1.5 text-xs font-bold text-amber-400 hover:text-amber-300 transition-colors"
+                           >
+                             <span>동지 상차림 모아 보기</span>
+                             <ArrowRight size={13} />
+                           </Link>
+                         )}
                       </div>
                     </div>
                   );

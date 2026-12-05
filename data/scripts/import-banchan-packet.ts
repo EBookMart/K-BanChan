@@ -203,9 +203,14 @@ async function main() {
   }
 
   if (rawPath.toLowerCase().endsWith('.md')) {
+    const baseName = path.basename(rawPath).toLowerCase();
+    const targetScript =
+      baseName.startsWith('collection_') || baseName.startsWith('hot_')
+        ? 'data/scripts/import-collection-packet.ts'
+        : 'data/scripts/import-story-packet.ts';
     const tsNodeBin =
       process.platform === 'win32' ? '.\\node_modules\\.bin\\ts-node.cmd' : './node_modules/.bin/ts-node';
-    execSync(`${tsNodeBin} data/scripts/import-story-packet.ts "${rawPath}"`, {
+    execSync(`${tsNodeBin} ${targetScript} "${rawPath}"`, {
       cwd: process.cwd(),
       stdio: 'inherit',
     });

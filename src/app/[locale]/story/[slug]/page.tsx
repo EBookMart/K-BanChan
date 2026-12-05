@@ -9,6 +9,7 @@ import SimpleMarkdown from "@/components/SimpleMarkdown";
 import BanchanCard from "@/components/BanchanCard";
 import ReferencesBlock from "@/components/basic-cooking/ReferencesBlock";
 import { getPublishedStories, getStoryBySlug, getLinkedStoryBody } from "@/lib/stories";
+import { getCollectionsForStory } from "@/lib/collections";
 import { getDishBySlug, getFoodGroupLabel, getFoodTypeLabel, type LocalizedBanchan } from "@/lib/banchan-v2";
 import type { Locale } from "@/types/banchan-v2";
 import { BookOpen, Clock, ArrowLeft } from "lucide-react";
@@ -182,6 +183,25 @@ export default async function StoryDetailPage({ params: { locale, slug } }: Prop
               </div>
             </section>
           )}
+
+          {getCollectionsForStory(story.slug, typedLocale).map((col) => (
+            <section key={col.slug} className="mt-10 border-t border-slate-800 pt-8">
+              <Link
+                href={`/hot/${col.slug}`}
+                className="group flex items-center justify-between rounded-2xl border border-amber-500/30 bg-amber-950/20 hover:border-amber-400/50 p-5 transition-colors"
+              >
+                <div>
+                  <div className="text-xs font-bold text-amber-300 uppercase tracking-wider mb-1">
+                    에디터 큐레이션
+                  </div>
+                  <div className="text-base font-bold text-white group-hover:text-amber-300 transition-colors">
+                    {col.slug === "dongji" ? "동지 상차림 모아 보기" : col.title}
+                  </div>
+                </div>
+                <span className="text-sm font-bold text-amber-400 group-hover:translate-x-1 transition-transform">→</span>
+              </Link>
+            </section>
+          ))}
         </div>
 
         <script
