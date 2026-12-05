@@ -1,6 +1,6 @@
 import React from "react";
 import BanchanDetailImage from "@/components/BanchanDetailImage";
-import { Flame, Leaf } from "lucide-react";
+import { Clock, Flame, Leaf } from "lucide-react";
 
 interface Props {
   imageUrl?: string | null;
@@ -9,6 +9,14 @@ interface Props {
   subName?: string;
   categoryLabel: React.ReactNode;
   vegan: boolean;
+  veganLabel?: string;
+  vegetarian?: boolean;
+  vegetarianLabel?: string;
+  glutenFree?: boolean;
+  glutenFreeLabel?: string;
+  halalPossible?: boolean;
+  halalLabel?: string;
+  halalTooltip?: string;
   spicyLevel: number;
   spicyLabel: string;
   spicyString: string;
@@ -21,6 +29,8 @@ interface Props {
   imageCredit?: string;
   imageLicense?: string;
   imageSourceUrl?: string;
+  totalTimeLabel?: string;
+  totalTimeText?: string;
 }
 
 export default function BanchanDetailHero({
@@ -30,6 +40,14 @@ export default function BanchanDetailHero({
   subName,
   categoryLabel,
   vegan,
+  veganLabel,
+  vegetarian,
+  vegetarianLabel,
+  glutenFree,
+  glutenFreeLabel,
+  halalPossible,
+  halalLabel,
+  halalTooltip,
   spicyLabel,
   spicyString,
   viewsWeekly,
@@ -39,7 +57,9 @@ export default function BanchanDetailHero({
   objectPositionDesktop,
   imageCredit,
   imageLicense,
-  imageSourceUrl
+  imageSourceUrl,
+  totalTimeLabel,
+  totalTimeText,
 }: Props) {
   const hasImage = Boolean(imageUrl && imageUrl.trim() !== "");
   const creditLabel = imageCredit?.trim() || imageLicense?.trim() || "";
@@ -82,11 +102,30 @@ export default function BanchanDetailHero({
             {categoryLabel}
           </span>
 
-          {/* 비건 뱃지 */}
+          {/* 식이 배지 */}
           {vegan && (
             <span className="px-3 py-1 rounded-full bg-teal-600/20 border border-teal-500/40 text-teal-300 text-xs font-bold flex items-center gap-1">
               <Leaf className="w-3 h-3" />
-              Vegan
+              {veganLabel || "비건"}
+            </span>
+          )}
+          {vegetarian && (
+            <span className="px-3 py-1 rounded-full bg-emerald-600/20 border border-emerald-500/40 text-emerald-300 text-xs font-bold flex items-center gap-1">
+              <Leaf className="w-3 h-3" />
+              {vegetarianLabel || "채식"}
+            </span>
+          )}
+          {glutenFree && (
+            <span className="px-3 py-1 rounded-full bg-sky-600/20 border border-sky-500/40 text-sky-300 text-xs font-bold">
+              {glutenFreeLabel || "글루텐프리"}
+            </span>
+          )}
+          {halalPossible && (
+            <span
+              title={halalTooltip}
+              className="px-3 py-1 rounded-full bg-amber-600/20 border border-amber-500/40 text-amber-300 text-xs font-bold cursor-help"
+            >
+              {halalLabel || "할랄 가능(재료 기준)"}
             </span>
           )}
         </div>
@@ -135,6 +174,18 @@ export default function BanchanDetailHero({
               </span>
             )}
           </div>
+
+          {totalTimeText && (
+            <div className="col-span-2 border-t border-slate-800/80 pt-3 mt-1 flex items-center justify-between">
+              <span className="text-[10px] text-slate-500 uppercase tracking-wider font-bold">
+                {totalTimeLabel || "총 조리시간"}
+              </span>
+              <span className="text-sm font-semibold text-slate-200 inline-flex items-center gap-1.5">
+                <Clock className="w-4 h-4 text-amber-400" />
+                {totalTimeText}
+              </span>
+            </div>
+          )}
 
           {veganNote && (
             <div className="col-span-2 border-t border-slate-800/80 pt-3 mt-1">

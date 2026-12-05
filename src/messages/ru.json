@@ -104,12 +104,20 @@
       "cultural_note": "Культурный контекст и особенности",
       "related_banchan": "Вам также может понравиться",
       "spicy": "Острота",
-      "vegan": "Веганский",
+      "vegan": "Веганское",
       "vegan_note": "Примечание для веганов",
       "rank_suffix": "-е место",
       "back_to_list": "Назад к списку",
       "tips": "Кулинарные советы",
-      "_reviewed": false
+      "_reviewed": false,
+      "total_time_label": "Общее время",
+      "time_hour": "ч",
+      "time_minute": "мин",
+      "time_second": "с",
+      "vegetarian": "Вегетарианское",
+      "gluten_free": "Без глютена",
+      "halal_possible": "Халяль по составу",
+      "halal_tooltip": "По составу без свинины и алкоголя; не является халяль-сертификацией"
     },
     "coming_soon": "Мы готовим контент о закусках на этом языке.",
     "editor_pick": "Выбор редакции"

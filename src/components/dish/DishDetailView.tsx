@@ -65,6 +65,13 @@ export default async function DishDetailView({ dish, locale }: DishDetailViewPro
     </span>
   );
 
+  const timeUnits = {
+    hour: t("detail.time_hour"),
+    minute: t("detail.time_minute"),
+    second: t("detail.time_second"),
+  };
+  const totalTimeText = dish.total_time ? formatStepDuration(dish.total_time, timeUnits) : "";
+
   const relatedDishes = isStaple
     ? getRelatedStaples(dish, typedLocale, 3)
     : getRelatedBanchan(dish, typedLocale, 3);
@@ -102,7 +109,15 @@ export default async function DishDetailView({ dish, locale }: DishDetailViewPro
             displayName={displayName}
             subName={dish.alt_names && dish.alt_names.length > 0 ? dish.alt_names.join(", ") : undefined}
             categoryLabel={categoryLabel}
-            vegan={dish.is_vegan || dish.is_vegetarian || false}
+            vegan={dish.is_vegan || false}
+            veganLabel={t("detail.vegan")}
+            vegetarian={dish.is_vegetarian || false}
+            vegetarianLabel={t("detail.vegetarian")}
+            glutenFree={dish.is_gluten_free || false}
+            glutenFreeLabel={t("detail.gluten_free")}
+            halalPossible={dish.is_halal_possible || false}
+            halalLabel={t("detail.halal_possible")}
+            halalTooltip={t("detail.halal_tooltip")}
             spicyLevel={dish.spicy_level || 0}
             spicyLabel={t("detail.spicy")}
             spicyString={spicyString}
@@ -110,6 +125,8 @@ export default async function DishDetailView({ dish, locale }: DishDetailViewPro
             imageCredit={dish.image_credit}
             imageLicense={dish.image_license}
             imageSourceUrl={dish.image_source_url}
+            totalTimeLabel={t("detail.total_time_label")}
+            totalTimeText={totalTimeText}
           />
 
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 mb-16">
@@ -191,7 +208,7 @@ export default async function DishDetailView({ dish, locale }: DishDetailViewPro
                           <span>{step.text}</span>
                           {step.duration && (
                             <span className="text-xs text-slate-500 ml-2">
-                              ({formatStepDuration(step.duration)})
+                              ({formatStepDuration(step.duration, timeUnits)})
                             </span>
                           )}
                         </li>

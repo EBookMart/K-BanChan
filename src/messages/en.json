@@ -112,7 +112,15 @@
       "rank_suffix": "",
       "back_to_list": "Back to List",
       "tips": "Cooking Tips",
-      "_reviewed": false
+      "_reviewed": false,
+      "total_time_label": "Total Time",
+      "time_hour": "h",
+      "time_minute": "m",
+      "time_second": "s",
+      "vegetarian": "Vegetarian",
+      "gluten_free": "Gluten-Free",
+      "halal_possible": "Halal-Friendly (Ingredients)",
+      "halal_tooltip": "Based on ingredients without pork or alcohol; not Halal-certified"
     },
     "coming_soon": "Banchan content in this language is coming soon.",
     "editor_pick": "Editor's Picks"

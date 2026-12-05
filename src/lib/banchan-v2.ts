@@ -306,30 +306,38 @@ export function getBanchanMetaDescription(
  * - 60초 이상 ~ 1시간 미만: "N분" (나머지 초가 있으면 "N분 M초")
  * - 1시간 이상: "N시간" 또는 "N시간 M분"
  */
-export function formatStepDuration(duration?: string): string {
+export function formatStepDuration(
+  duration?: string,
+  units: { hour: string; minute: string; second: string } = { hour: "시간", minute: "분", second: "초" }
+): string {
   if (!duration) return "";
   const secMatch = duration.match(/^PT(\d+)S$/i);
   if (secMatch) {
     const totalSec = Number(secMatch[1]);
-    if (totalSec < 60) return `${totalSec}초`;
+    if (totalSec < 60) return `${totalSec}${units.second}`;
     if (totalSec < 3600) {
       const mins = Math.floor(totalSec / 60);
       const remSec = totalSec % 60;
-      return remSec > 0 ? `${mins}분 ${remSec}초` : `${mins}분`;
+      return remSec > 0 ? `${mins}${units.minute} ${remSec}${units.second}` : `${mins}${units.minute}`;
     }
     const hours = Math.floor(totalSec / 3600);
     const remMins = Math.floor((totalSec % 3600) / 60);
-    return remMins > 0 ? `${hours}시간 ${remMins}분` : `${hours}시간`;
+    return remMins > 0 ? `${hours}${units.hour} ${remMins}${units.minute}` : `${hours}${units.hour}`;
   }
   const minMatch = duration.match(/^PT(\d+)M$/i);
   if (minMatch) {
     const totalMin = Number(minMatch[1]);
-    if (totalMin < 60) return `${totalMin}분`;
+    if (totalMin < 60) return `${totalMin}${units.minute}`;
     const hours = Math.floor(totalMin / 60);
     const remMins = totalMin % 60;
-    return remMins > 0 ? `${hours}시간 ${remMins}분` : `${hours}시간`;
+    return remMins > 0 ? `${hours}${units.hour} ${remMins}${units.minute}` : `${hours}${units.hour}`;
   }
-  return duration.replace(/^PT/i, "").replace(/H/i, "시간 ").replace(/M/i, "분 ").replace(/S/i, "초").trim();
+  return duration
+    .replace(/^PT/i, "")
+    .replace(/H/i, `${units.hour} `)
+    .replace(/M/i, `${units.minute} `)
+    .replace(/S/i, `${units.second}`)
+    .trim();
 }
 
 export function getTopBanchan(locale: Locale, count: number = 8): LocalizedBanchan[] {

@@ -91,12 +91,20 @@
       "cultural_note": "文化的背景と特徴",
       "related_banchan": "こちらのおかずはいかがですか？",
       "spicy": "辛さ",
-      "vegan": "ビーガン",
+      "vegan": "ヴィーガン",
       "vegan_note": "ビーガンの注意書き",
       "rank_suffix": "位",
       "back_to_list": "リストに戻る",
       "tips": "調理のコツ",
-      "_reviewed": false
+      "_reviewed": false,
+      "total_time_label": "総調理時間",
+      "time_hour": "時間",
+      "time_minute": "分",
+      "time_second": "秒",
+      "vegetarian": "ベジタリアン",
+      "gluten_free": "グルテンフリー",
+      "halal_possible": "ハラール対応（食材基準）",
+      "halal_tooltip": "豚肉・アルコール不使用の食材基準であり、ハラール認証ではありません"
     },
     "coming_soon": "この言語の副菜コンテンツを準備中です。",
     "editor_pick": "おすすめ"
