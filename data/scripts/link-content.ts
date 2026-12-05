@@ -400,6 +400,13 @@ if (basicCookingData) {
     ['생강', '/ko/ingredients/seasoning/ginger'],
   ];
 
+  const publishedIngredientUrls = new Set<string>();
+  ingredientsData.forEach((ing: any) => {
+    if (ing.is_published === true) {
+      publishedIngredientUrls.add(`/ko/ingredients/${ing.section}/${ing.slug}`);
+    }
+  });
+
   (linkedBasicCooking.tables || []).forEach((tbl: any) => {
     if (tbl.table_id === 'TBL-SAU-01' && tbl.locale === 'ko' && tbl.markdown) {
       const rows = tbl.markdown.split('\n');
@@ -409,15 +416,21 @@ if (basicCookingData) {
           const cells = line.split('|');
           if (cells.length < 4) return line;
           let col1 = cells[1];
-          // Special case: 향신채(파·마늘·생강) -> link 파, 마늘, 생강 individually
+          // Special case: 향신채(파·마늘·생강) -> link only published ingredients
           if (col1.includes('향신채(파·마늘·생강)')) {
-            col1 = col1.replace(
-              '향신채(파·마늘·생강)',
-              '향신채([파](/ko/ingredients/seasoning/green-onion)·[마늘](/ko/ingredients/seasoning/garlic)·[생강](/ko/ingredients/seasoning/ginger))'
-            );
+            const pa = publishedIngredientUrls.has('/ko/ingredients/seasoning/green-onion')
+              ? '[파](/ko/ingredients/seasoning/green-onion)'
+              : '파';
+            const ma = publishedIngredientUrls.has('/ko/ingredients/seasoning/garlic')
+              ? '[마늘](/ko/ingredients/seasoning/garlic)'
+              : '마늘';
+            const sa = publishedIngredientUrls.has('/ko/ingredients/seasoning/ginger')
+              ? '[생강](/ko/ingredients/seasoning/ginger)'
+              : '생강';
+            col1 = col1.replace('향신채(파·마늘·생강)', `향신채(${pa}·${ma}·${sa})`);
           } else {
             for (const [term, url] of SEASONING_TABLE_LINKS) {
-              if (col1.includes(term) && !col1.includes(`[${term}](`)) {
+              if (publishedIngredientUrls.has(url) && col1.includes(term) && !col1.includes(`[${term}](`)) {
                 col1 = col1.replace(term, `[${term}](${url})`);
               }
             }
@@ -444,7 +457,7 @@ if (basicCookingData) {
     garnishSec.translations.ko.tips = garnishSec.translations.ko.tips.map((t: string) => {
       let out = t;
       for (const [term, url] of GARNISH_LINKS) {
-        if (out.includes(term) && !out.includes(`[${term}](`)) {
+        if (publishedIngredientUrls.has(url) && out.includes(term) && !out.includes(`[${term}](`)) {
           out = out.replace(term, `[${term}](${url})`);
         }
       }

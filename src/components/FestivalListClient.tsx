@@ -3,7 +3,7 @@
 import React, { useState } from "react";
 import { ChevronDown, MapPin, Calendar, CheckCircle2, ChevronRight } from "lucide-react";
 import { useTranslations } from "next-intl";
-import { Festival, getEventStatus } from "@/data/experience";
+import { Festival, getEventStatus, getEventYear } from "@/data/experience";
 
 interface Props {
   festivals: Festival[];
@@ -21,18 +21,23 @@ export default function FestivalListClient({ festivals, locale, isRtl = false }:
 
   const ongoingFestivals = festivals.filter(f => getEventStatus(f.startDate, f.endDate, f.status) === "ongoing");
   const upcomingFestivals = festivals.filter(f => getEventStatus(f.startDate, f.endDate, f.status) === "upcoming");
-  
-  const otherFestivals = festivals.filter(f => {
+  const archivedFestivals = festivals.filter(f => getEventStatus(f.startDate, f.endDate, f.status) === "archived");
+  const seasonalFestivals = festivals.filter(f => {
     const s = getEventStatus(f.startDate, f.endDate, f.status);
-    return s !== "ongoing" && s !== "upcoming";
+    return s !== "ongoing" && s !== "upcoming" && s !== "archived";
   });
 
-  const allOngoing = [...ongoingFestivals, ...otherFestivals];
-  const ongoingTop3 = allOngoing.slice(0, 3);
-  const ongoingRemaining = allOngoing.slice(3);
+  const activeFestivals = [...ongoingFestivals, ...upcomingFestivals, ...seasonalFestivals];
+  const ongoingTop3 = ongoingFestivals.slice(0, 3);
   const upcomingTop3 = upcomingFestivals.slice(0, 3);
 
   const renderCard = (festival: Festival, currentStatus: string) => {
+    const year = getEventYear(festival.endDate, festival.startDate);
+    const statusLabel =
+      currentStatus === "archived"
+        ? (locale === "ko" ? `지난 행사(${year})` : `Past Event (${year})`)
+        : tExp(`status.${currentStatus}`);
+
     return (
       <a 
         href={festival.officialUrl || "#"} 
@@ -48,7 +53,7 @@ export default function FestivalListClient({ festivals, locale, isRtl = false }:
             currentStatus === "seasonal" ? "bg-amber-500/10 text-amber-400 border-amber-500/20" :
             "bg-slate-800 text-slate-400 border-slate-700"
           }`}>
-            {tExp(`status.${currentStatus}`)}
+            {statusLabel}
           </span>
           {festival.featured && (
             <span className="text-[10px] bg-slate-800 text-slate-300 px-2 py-1 rounded-md font-bold">
@@ -100,17 +105,19 @@ export default function FestivalListClient({ festivals, locale, isRtl = false }:
       {!expanded ? (
         <>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {ongoingTop3.map(f => renderCard(f, getEventStatus(f.startDate, f.endDate, f.status)))}
+            {activeFestivals.map(f => renderCard(f, getEventStatus(f.startDate, f.endDate, f.status)))}
           </div>
-          <div className="flex justify-center mt-8">
-            <button
-              onClick={() => setExpanded(true)}
-              className="group flex items-center gap-2 px-6 py-3 bg-slate-900 border border-slate-800 rounded-full hover:bg-slate-800 hover:border-slate-700 transition-all text-slate-300 font-medium text-sm"
-            >
-              {tExp("labels.load_more_festivals")}
-              <ChevronDown size={16} className="text-slate-500 group-hover:text-slate-300 transition-colors" />
-            </button>
-          </div>
+          {archivedFestivals.length > 0 && (
+            <div className="flex justify-center mt-8">
+              <button
+                onClick={() => setExpanded(true)}
+                className="group flex items-center gap-2 px-6 py-3 bg-slate-900 border border-slate-800 rounded-full hover:bg-slate-800 hover:border-slate-700 transition-all text-slate-300 font-medium text-sm"
+              >
+                {locale === "ko" ? `지난 행사 ${archivedFestivals.length}건 더 보기` : tExp("labels.load_more_festivals")}
+                <ChevronDown size={16} className="text-slate-500 group-hover:text-slate-300 transition-colors" />
+              </button>
+            </div>
+          )}
         </>
       ) : (
         <div className="space-y-12">
@@ -140,14 +147,16 @@ export default function FestivalListClient({ festivals, locale, isRtl = false }:
             </div>
           </div>
 
-          {ongoingRemaining.length > 0 && (
+          {archivedFestivals.length > 0 && (
             <div className="pt-8 border-t border-slate-800/50">
               <div className="flex items-center gap-2 mb-6">
                 <div className="w-2 h-6 bg-slate-600 rounded-full"></div>
-                <h3 className="text-xl font-bold text-white">{tExp("festivals.other_ongoing")}</h3>
+                <h3 className="text-xl font-bold text-white">
+                  {locale === "ko" ? "지난 행사" : "Past Events"}
+                </h3>
               </div>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                {ongoingRemaining.map(f => renderCard(f, getEventStatus(f.startDate, f.endDate, f.status)))}
+                {archivedFestivals.map(f => renderCard(f, getEventStatus(f.startDate, f.endDate, f.status)))}
               </div>
             </div>
           )}

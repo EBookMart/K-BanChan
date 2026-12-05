@@ -6,7 +6,7 @@ import { routing } from "@/i18n/routing";
 import { SITE_URL } from "@/lib/site";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import { festivalsData, getEventStatus } from "@/data/experience";
+import { festivalsData, getEventStatus, getEventYear } from "@/data/experience";
 import { Calendar, MapPin, Building, ChevronRight, ArrowLeft, CheckCircle2 } from "lucide-react";
 import { Link } from "@/i18n/routing";
 
@@ -59,17 +59,59 @@ export default async function FestivalDetailPage({ params: { locale, slug } }: P
   const region = getLocalText(festival.region);
   const organizer = getLocalText(festival.organizer);
   const currentStatus = getEventStatus(festival.startDate, festival.endDate, festival.status);
+  const eventYear = getEventYear(festival.endDate, festival.startDate);
+  const statusLabel =
+    currentStatus === "archived"
+      ? (locale === "ko" ? `지난 행사(${eventYear})` : `Past Event (${eventYear})`)
+      : t(`status.${currentStatus}`);
+
+  const eventSchema = {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    name: title,
+    description: summary,
+    ...(festival.startDate ? { startDate: festival.startDate } : {}),
+    ...(festival.endDate ? { endDate: festival.endDate } : {}),
+    eventStatus:
+      currentStatus === "archived"
+        ? "https://schema.org/EventRescheduled"
+        : "https://schema.org/EventScheduled",
+    eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+    location: {
+      "@type": "Place",
+      name: region,
+      address: region,
+    },
+    organizer: {
+      "@type": "Organization",
+      name: organizer,
+      ...(festival.officialUrl ? { url: festival.officialUrl } : {}),
+    },
+    url: `${SITE_URL}/${locale}/experience/festivals/${slug}`,
+  };
 
   return (
     <div className="min-h-screen flex flex-col bg-slate-950 text-slate-100 transition-colors duration-300">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(eventSchema) }}
+      />
       <Header />
       
       <main className="flex-grow pt-8 pb-24 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto w-full" dir={isRtl ? "rtl" : "ltr"}>
         
-        <Link href="/experience#festivals" className="inline-flex items-center gap-2 text-sm text-slate-400 hover:text-white transition-colors mb-12">
+        <Link href="/experience#festivals" className="inline-flex items-center gap-2 text-sm text-slate-400 hover:text-white transition-colors mb-8">
           <ArrowLeft size={16} className={isRtl ? "rotate-180" : ""} />
           <span>{t("title")} 목록으로 돌아가기</span>
         </Link>
+
+        {currentStatus === "archived" && (
+          <div className="mb-8 rounded-2xl border border-amber-500/30 bg-amber-950/20 px-5 py-4 text-sm text-amber-200">
+            {locale === "ko"
+              ? `${eventYear}년 행사는 종료되었습니다. 다음 일정은 확인 중입니다.`
+              : `The ${eventYear} event has ended. Next year's schedule is being confirmed.`}
+          </div>
+        )}
 
         {/* Header */}
         <header className="mb-12 border-b border-slate-900 pb-8">
@@ -80,7 +122,7 @@ export default async function FestivalDetailPage({ params: { locale, slug } }: P
               currentStatus === "seasonal" ? "bg-amber-500/10 text-amber-400 border-amber-500/20" :
               "bg-slate-800 text-slate-400 border-slate-700"
             }`}>
-              {t(`status.${currentStatus}`)}
+              {statusLabel}
             </span>
             {festival.isVerified && festival.sourceLabel && (
               <span className="flex items-center gap-1.5 text-xs text-emerald-400 bg-emerald-500/10 px-2 py-1 rounded border border-emerald-500/20">

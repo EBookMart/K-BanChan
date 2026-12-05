@@ -74,11 +74,29 @@ function getDiffChangedUrls() {
     }
   }
 
-  // 4. If sitemap.ts changed in HEAD, also include newly added sitemap URLs vs previous commit
+  // 4. If sitemap.ts changed in HEAD, include newly added /articles, /banchan-guide, /experience, /rss.xml URLs
   try {
-    const diffFiles = execSync('git diff --name-only HEAD~1 HEAD', { encoding: 'utf8' });
-    if (diffFiles.includes('src/app/sitemap.ts')) {
-      changed.add(`https://${HOST}/ko/rss.xml`);
+    const diffSitemap = execSync('git diff HEAD~1 HEAD -- src/app/sitemap.ts', { encoding: 'utf8' });
+    if (diffSitemap.includes('/articles')) {
+      for (const l of ['ko', 'en', 'ja', 'zh']) {
+        changed.add(`https://${HOST}/${l}/articles`);
+        for (const s of ['yaksik-dongwon', 'yukmi', 'obangsaek', 'nanum', 'ingredients-terroir']) {
+          changed.add(`https://${HOST}/${l}/articles/${s}`);
+        }
+      }
+    }
+    if (diffSitemap.includes('/banchan-guide')) {
+      for (const l of ['ko', 'en', 'ja', 'zh', 'es', 'fr', 'ar', 'ru']) {
+        changed.add(`https://${HOST}/${l}/banchan-guide`);
+        for (const s of ['definition', 'history', 'culture', 'ingredients', 'tableware']) {
+          changed.add(`https://${HOST}/${l}/banchan-guide/${s}`);
+        }
+      }
+    }
+    if (diffSitemap.includes('/experience')) {
+      changed.add(`https://${HOST}/ko/experience`);
+      changed.add(`https://${HOST}/en/experience`);
+      changed.add('__INCLUDE_ALL_EXPERIENCE__');
     }
   } catch {}
 
@@ -88,10 +106,17 @@ function getDiffChangedUrls() {
 async function filterByLiveSitemap(candidates) {
   if (candidates.length === 0) return [];
   const res = await fetch(`https://${HOST}/sitemap.xml?v=${Date.now()}`);
-  if (!res.ok) return candidates;
+  if (!res.ok) return candidates.filter((u) => !u.startsWith('__'));
   const xml = await res.text();
-  const liveSet = new Set([...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]));
-  return candidates.filter((u) => liveSet.has(u) || u.endsWith('/rss.xml'));
+  const liveUrls = [...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
+  const liveSet = new Set(liveUrls);
+  const out = candidates.filter((u) => !u.startsWith('__') && (liveSet.has(u) || u.endsWith('/rss.xml')));
+  if (candidates.includes('__INCLUDE_ALL_EXPERIENCE__')) {
+    for (const u of liveUrls) {
+      if (u.includes('/experience/') && !out.includes(u)) out.push(u);
+    }
+  }
+  return out;
 }
 
 async function submitIndexNow(urlList) {

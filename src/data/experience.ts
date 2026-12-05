@@ -15,13 +15,23 @@ export interface ExperienceBase {
 
 export type FestivalStatus = "upcoming" | "ongoing" | "archived" | "seasonal" | "tbd";
 
+export function getKoreaTodayDate(): string {
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Seoul" }).format(new Date());
+}
+
+export function getEventYear(endDate?: string, startDate?: string): string {
+  const target = endDate || startDate || "";
+  const m = target.match(/^(\d{4})-/);
+  return m ? m[1] : "2026";
+}
+
 export function getEventStatus(startDate?: string, endDate?: string, defaultStatus: FestivalStatus = "tbd"): FestivalStatus {
   if (!startDate && !endDate) return defaultStatus;
-  
-  const today = new Date().toISOString().split("T")[0];
+
+  const today = getKoreaTodayDate();
   const start = startDate || endDate || "";
   const end = endDate || startDate || "";
-  
+
   if (today < start) return "upcoming";
   if (today > end) return "archived";
   return "ongoing";
