@@ -98,7 +98,10 @@
       "jorim": "Braised",
       "muchim": "Seasoned",
       "namul": "Namul",
-      "gita": "Others"
+      "gita": "Others",
+      "soup_stew": "Soups · Stews · Hot Pots",
+      "steamed_grilled": "Steamed · Grilled · Jeon",
+      "kimchi_pickled": "Kimchi · Pickles · Jeotgal"
     },
     "detail": {
       "ingredients": "Main Ingredients",
@@ -183,7 +186,10 @@
       "host": "Host",
       "location": "Location",
       "why_visit": "Why Visit",
-      "category": "Category"
+      "category": "Category",
+      "load_more_festivals": "Load More Festivals",
+      "load_more_tours": "Load More Food Tours",
+      "load_more_academic": "Load More Events"
     }
   },
   "directions": {
@@ -209,7 +215,7 @@
     "title": "Korean Food Philosophy",
     "subtitle": "Discover Korean food philosophy through Obangsaek",
     "index_title": "Philosophy & Natural Origins of Korean Cuisine",
-    "index_subtitle": "",
+    "index_subtitle": "Explore the culture, philosophy, history, and science behind Korean cuisine.",
     "read_more": "Read More",
     "direction": "Direction",
     "element": "Element",

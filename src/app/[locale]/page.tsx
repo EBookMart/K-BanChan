@@ -52,7 +52,7 @@ export default function HomePage({ params: { locale } }: Props) {
                 🔥
               </span>
               <div className="text-left">
-                <span className="text-[10px] text-slate-500 font-bold uppercase tracking-wider block mb-0.5">
+                <span className="text-[10px] text-slate-400 font-bold uppercase tracking-wider block mb-0.5">
                   Featured Curation
                 </span>
                 <p className="text-sm font-semibold text-slate-200 group-hover:text-white transition-colors">
@@ -61,9 +61,10 @@ export default function HomePage({ params: { locale } }: Props) {
                   {locale === "ja" && "テーマ別韓国料理キュレーション: [エディターセレクション] を今すぐ発見！"}
                   {locale === "zh" && "主题韩食推荐：立即探索 [编辑精选]！"}
                   {locale === "es" && "Comida coreana por temas: ¡Explore [Selección] ahora!"}
+                  {locale === "fr" && "Découvrez la cuisine coréenne par thème : explorez [Sélection de la rédaction] !"}
                   {locale === "ar" && "اكتشف الأطباق الكورية حسب الموضوع: استكشف [اختيار المحرر] الآن!"}
                   {locale === "ru" && "Корейская кухня по темам: откройте для себя [Выбор редакции]!"}
-                  {!["ko", "en", "ja", "zh", "es", "ar", "ru"].includes(locale) && "Discover Korean food by theme: Explore [Editor's Curation] now!"}
+                  {!["ko", "en", "ja", "zh", "es", "fr", "ar", "ru"].includes(locale) && "Discover Korean food by theme: Explore [Editor's Curation] now!"}
                 </p>
               </div>
             </div>
@@ -130,7 +131,7 @@ export default function HomePage({ params: { locale } }: Props) {
 
         {/* 4. 하단 언어 신속 선택 바 */}
         <div className="w-full max-w-2xl px-4 text-center mt-6 mb-20 border-t border-slate-900/60 pt-10">
-          <p className="text-[10px] text-slate-500 uppercase tracking-wider mb-4 font-semibold">
+          <p className="text-[10px] text-slate-400 uppercase tracking-wider mb-4 font-semibold">
             Language / 언어 선택
           </p>
           <div className="flex flex-wrap justify-center gap-2.5">

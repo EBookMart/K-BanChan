@@ -137,7 +137,7 @@ export const aiImages = {
     }
   },
   summerFoodsHero: {
-    src: "/images/ai/hot/summer-foods-hero.png",
+    src: "/images/ai/hot/summer-foods-hero.webp",
     alt: {
       ko: "삼계탕, 냉면, 화채 등 다채롭고 정갈한 한국 여름 음식들",
       en: "Various traditional Korean summer dishes including Samgyetang, Naengmyeon, and Hwachae",

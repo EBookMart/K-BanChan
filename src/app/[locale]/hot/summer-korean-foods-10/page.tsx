@@ -38,7 +38,7 @@ export async function generateMetadata({ params: { locale } }: Props) {
       description,
       images: [
         {
-          url: `${SITE_URL}/images/ai/hot/summer-foods-hero.png`,
+          url: `${SITE_URL}/images/ai/hot/summer-foods-hero.webp`,
           width: 1200,
           height: 630,
           alt: title
@@ -73,7 +73,7 @@ export default function SummerKoreanFoodsPage({ params: { locale } }: Props) {
       {/* 프리미엄 에디토리얼 히어로 배너 (과도한 세로 여백 축소: pt-8 pb-4 md:pt-12 md:pb-6) */}
       <div className="relative w-full pt-8 pb-4 md:pt-12 md:pb-6 flex items-center justify-center overflow-hidden border-b border-slate-900">
         <Image
-          src="/images/ai/hot/summer-foods-hero.png"
+          src="/images/ai/hot/summer-foods-hero.webp"
           alt={titleText}
           fill
           priority

@@ -4,7 +4,7 @@ import { useState } from "react";
 import { Link, usePathname } from "@/i18n/routing";
 import { useLocale, useTranslations } from "next-intl";
 import { Globe, ChevronDown, Check, Menu, X } from "lucide-react";
-import stapleLocales from "../../data/generated/staple_locales.json";
+import { getMenuVisibility } from "@/lib/menu-visibility";
 
 export default function Header() {
   const tHeader = useTranslations("header");
@@ -29,7 +29,7 @@ export default function Header() {
 
   // 현재 활성화된 언어 정보를 찾습니다.
   const activeLang = languages.find((lang) => lang.code === currentLocale) || languages[0];
-  const showStaple = ((stapleLocales as Record<string, number>)[currentLocale] ?? 0) > 0;
+  const { showBanchan, showStaple, showArticles, showHot, showStory } = getMenuVisibility(currentLocale);
 
   return (
     <header className="sticky top-0 z-50 w-full bg-slate-950/80 backdrop-blur-md border-b border-slate-900/80 transition-all duration-300">
@@ -42,16 +42,18 @@ export default function Header() {
 
         {/* 2. 네비게이션 링크 (데스크톱 전용, 좌측 정렬로 이동) */}
         <nav className="hidden md:flex flex-wrap items-center gap-x-4 lg:gap-x-5 gap-y-1 font-semibold text-xs lg:text-sm mr-auto">
-          <Link
-            href="/banchan"
-            className={`transition-colors ${
-              pathname.startsWith("/banchan") && !pathname.startsWith("/banchan-guide")
-                ? "text-amber-400"
-                : "text-slate-300 hover:text-white"
-            }`}
-          >
-            {tNav("banchan")}
-          </Link>
+          {showBanchan && (
+            <Link
+              href="/banchan"
+              className={`transition-colors ${
+                pathname.startsWith("/banchan") && !pathname.startsWith("/banchan-guide")
+                  ? "text-amber-400"
+                  : "text-slate-300 hover:text-white"
+              }`}
+            >
+              {tNav("banchan")}
+            </Link>
+          )}
           {showStaple && (
             <Link
               href="/staple"
@@ -74,16 +76,18 @@ export default function Header() {
           >
             {tNav("ingredients")}
           </Link>
-          <Link
-            href="/articles"
-            className={`tracking-wider transition-colors ${
-              pathname.startsWith("/articles")
-                ? "text-emerald-400"
-                : "text-slate-300 hover:text-white"
-            }`}
-          >
-            {tNav("articles")}
-          </Link>
+          {showArticles && (
+            <Link
+              href="/articles"
+              className={`tracking-wider transition-colors ${
+                pathname.startsWith("/articles")
+                  ? "text-emerald-400"
+                  : "text-slate-300 hover:text-white"
+              }`}
+            >
+              {tNav("articles")}
+            </Link>
+          )}
           <Link
             href="/banchan-guide"
             className={`transition-colors ${
@@ -94,17 +98,19 @@ export default function Header() {
           >
             {tNav("banchan_guide")}
           </Link>
-          <Link
-            href="/hot"
-            className={`transition-colors flex items-center gap-1.5 ${
-              pathname.startsWith("/hot")
-                ? "text-rose-400"
-                : "text-slate-300 hover:text-white"
-            }`}
-          >
-            <span className="animate-pulse">🔥</span>
-            <span>{tNav("hot")}</span>
-          </Link>
+          {showHot && (
+            <Link
+              href="/hot"
+              className={`transition-colors flex items-center gap-1.5 ${
+                pathname.startsWith("/hot")
+                  ? "text-rose-400"
+                  : "text-slate-300 hover:text-white"
+              }`}
+            >
+              <span className="animate-pulse">🔥</span>
+              <span>{tNav("hot")}</span>
+            </Link>
+          )}
           <Link
             href="/experience"
             className={`transition-colors flex items-center gap-1.5 ${
@@ -115,16 +121,18 @@ export default function Header() {
           >
             <span>{tNav("experience")}</span>
           </Link>
-          <Link
-            href="/story"
-            className={`transition-colors flex items-center gap-1.5 ${
-              pathname.startsWith("/story")
-                ? "text-indigo-400"
-                : "text-slate-300 hover:text-white"
-            }`}
-          >
-            <span>{tNav("story")}</span>
-          </Link>
+          {showStory && (
+            <Link
+              href="/story"
+              className={`transition-colors flex items-center gap-1.5 ${
+                pathname.startsWith("/story")
+                  ? "text-indigo-400"
+                  : "text-slate-300 hover:text-white"
+              }`}
+            >
+              <span>{tNav("story")}</span>
+            </Link>
+          )}
         </nav>
 
         {/* 3. 우측 다국어 선택기 & 모바일 햄버거 버튼 */}
@@ -133,6 +141,7 @@ export default function Header() {
           {/* 다국어 선택 드롭다운 (데스크톱 & 모바일 공통) */}
           <div className="relative">
             <button
+              type="button"
               onClick={() => setIsLangOpen(!isLangOpen)}
               className="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border border-slate-800 bg-slate-900/50 text-slate-300 text-xs font-semibold hover:bg-slate-900 hover:border-slate-700 hover:text-slate-100 transition-all duration-200"
             >
@@ -145,7 +154,7 @@ export default function Header() {
               <>
                 <div className="fixed inset-0 z-10" onClick={() => setIsLangOpen(false)} />
                 <ul className="absolute right-0 mt-2 w-40 rounded-xl border border-slate-800 bg-slate-950/95 backdrop-blur-xl p-1.5 shadow-2xl z-20 animate-in fade-in slide-in-from-top-2 duration-150">
-                  <div className="px-2 py-1.5 text-xs text-slate-500 font-semibold uppercase tracking-wider">
+                  <div className="px-2 py-1.5 text-xs text-slate-400 font-semibold uppercase tracking-wider">
                     {tHeader("language")}
                   </div>
                   {languages.map((lang) => {
@@ -178,7 +187,10 @@ export default function Header() {
 
           {/* 모바일용 햄버거 메뉴 버튼 */}
           <button
+            type="button"
             onClick={() => setIsMenuOpen(!isMenuOpen)}
+            aria-label={isMenuOpen ? "Close menu" : "Open menu"}
+            aria-expanded={isMenuOpen}
             className="md:hidden p-2 rounded-lg border border-slate-800 bg-slate-900/50 text-slate-400 hover:text-slate-200 hover:bg-slate-900 transition-colors"
           >
             {isMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
@@ -191,17 +203,19 @@ export default function Header() {
       {isMenuOpen && (
         <div className="md:hidden border-t border-slate-900/80 bg-slate-950/95 backdrop-blur-lg animate-in fade-in slide-in-from-top-3 duration-200">
           <nav className="flex flex-col p-4 gap-4 font-semibold text-sm">
-            <Link
-              href="/banchan"
-              onClick={() => setIsMenuOpen(false)}
-              className={`p-2 rounded-lg transition-colors ${
-                pathname.startsWith("/banchan") && !pathname.startsWith("/banchan-guide")
-                  ? "bg-amber-500/10 text-amber-400"
-                  : "text-slate-300 hover:bg-slate-900/50"
-              }`}
-            >
-              {tNav("banchan")}
-            </Link>
+            {showBanchan && (
+              <Link
+                href="/banchan"
+                onClick={() => setIsMenuOpen(false)}
+                className={`p-2 rounded-lg transition-colors ${
+                  pathname.startsWith("/banchan") && !pathname.startsWith("/banchan-guide")
+                    ? "bg-amber-500/10 text-amber-400"
+                    : "text-slate-300 hover:bg-slate-900/50"
+                }`}
+              >
+                {tNav("banchan")}
+              </Link>
+            )}
             {showStaple && (
               <Link
                 href="/staple"
@@ -226,17 +240,19 @@ export default function Header() {
             >
               {tNav("ingredients")}
             </Link>
-            <Link
-              href="/articles"
-              onClick={() => setIsMenuOpen(false)}
-              className={`p-2 rounded-lg tracking-wider transition-colors ${
-                pathname.startsWith("/articles")
-                  ? "bg-emerald-500/10 text-emerald-400"
-                  : "text-slate-300 hover:bg-slate-900/50"
-              }`}
-            >
-              {tNav("articles")}
-            </Link>
+            {showArticles && (
+              <Link
+                href="/articles"
+                onClick={() => setIsMenuOpen(false)}
+                className={`p-2 rounded-lg tracking-wider transition-colors ${
+                  pathname.startsWith("/articles")
+                    ? "bg-emerald-500/10 text-emerald-400"
+                    : "text-slate-300 hover:bg-slate-900/50"
+                }`}
+              >
+                {tNav("articles")}
+              </Link>
+            )}
             <Link
               href="/banchan-guide"
               onClick={() => setIsMenuOpen(false)}
@@ -248,18 +264,20 @@ export default function Header() {
             >
               {tNav("banchan_guide")}
             </Link>
-            <Link
-              href="/hot"
-              onClick={() => setIsMenuOpen(false)}
-              className={`p-2 rounded-lg transition-colors flex items-center gap-1.5 ${
-                pathname.startsWith("/hot")
-                  ? "bg-rose-500/10 text-rose-400"
-                  : "text-slate-300 hover:bg-slate-900/50"
-              }`}
-            >
-              <span className="animate-pulse">🔥</span>
-              <span>{tNav("hot")}</span>
-            </Link>
+            {showHot && (
+              <Link
+                href="/hot"
+                onClick={() => setIsMenuOpen(false)}
+                className={`p-2 rounded-lg transition-colors flex items-center gap-1.5 ${
+                  pathname.startsWith("/hot")
+                    ? "bg-rose-500/10 text-rose-400"
+                    : "text-slate-300 hover:bg-slate-900/50"
+                }`}
+              >
+                <span className="animate-pulse">🔥</span>
+                <span>{tNav("hot")}</span>
+              </Link>
+            )}
             <Link
               href="/experience"
               onClick={() => setIsMenuOpen(false)}
@@ -271,17 +289,19 @@ export default function Header() {
             >
               <span>{tNav("experience")}</span>
             </Link>
-            <Link
-              href="/story"
-              onClick={() => setIsMenuOpen(false)}
-              className={`p-2 rounded-lg transition-colors flex items-center gap-1.5 ${
-                pathname.startsWith("/story")
-                  ? "bg-indigo-500/10 text-indigo-400"
-                  : "text-slate-300 hover:bg-slate-900/50"
-              }`}
-            >
-              <span>{tNav("story")}</span>
-            </Link>
+            {showStory && (
+              <Link
+                href="/story"
+                onClick={() => setIsMenuOpen(false)}
+                className={`p-2 rounded-lg transition-colors flex items-center gap-1.5 ${
+                  pathname.startsWith("/story")
+                    ? "bg-indigo-500/10 text-indigo-400"
+                    : "text-slate-300 hover:bg-slate-900/50"
+                }`}
+              >
+                <span>{tNav("story")}</span>
+              </Link>
+            )}
           </nav>
         </div>
       )}

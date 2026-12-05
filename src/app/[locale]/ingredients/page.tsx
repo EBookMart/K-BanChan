@@ -411,6 +411,53 @@ export default function IngredientsPage({ params: { locale } }: Props) {
             viewDetailLabel={clientTranslations.viewDetail}
           />
         )}
+
+        {/* 계절 큐레이션 연결 (7개 외국어 고립 페이지 해소) */}
+        <section className="rounded-2xl border border-amber-500/25 bg-gradient-to-r from-amber-950/30 via-slate-900/60 to-slate-900/40 p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <div className="space-y-1">
+            <p className="text-xs font-bold uppercase tracking-wider text-amber-400">
+              {contentLocale === "ko"
+                ? "계절 큐레이션"
+                : contentLocale === "ja"
+                ? "季節のキュレーション"
+                : contentLocale === "zh"
+                ? "季节精选"
+                : contentLocale === "es"
+                ? "Selección de temporada"
+                : contentLocale === "fr"
+                ? "Sélection saisonnière"
+                : contentLocale === "ar"
+                ? "اختيارات موسمية"
+                : contentLocale === "ru"
+                ? "Сезонная подборка"
+                : "Seasonal Curation"}
+            </p>
+            <h2 className="text-lg font-bold text-white">
+              {contentLocale === "ko"
+                ? "여름에 즐기는 한국 음식 10선"
+                : contentLocale === "ja"
+                ? "夏に楽しみたい韓国料理10選"
+                : contentLocale === "zh"
+                ? "夏日必尝韩国美食10选"
+                : contentLocale === "es"
+                ? "10 platos coreanos para disfrutar en verano"
+                : contentLocale === "fr"
+                ? "10 plats coréens à savourer en été"
+                : contentLocale === "ar"
+                ? "10 أطباق كورية للاستمتاع بها في الصيف"
+                : contentLocale === "ru"
+                ? "10 корейских блюд для летнего сезона"
+                : "10 Korean Foods to Enjoy in Summer"}
+            </h2>
+          </div>
+          <Link
+            href="/hot/summer-korean-foods-10"
+            className="inline-flex items-center gap-2 rounded-xl border border-amber-500/40 bg-amber-500/10 px-4 py-2.5 text-sm font-semibold text-amber-300 hover:bg-amber-500/20 hover:text-amber-200 transition-colors shrink-0"
+          >
+            <span>{clientTranslations.viewDetail}</span>
+            <ArrowRight className={`w-4 h-4 ${isRtl ? "rotate-180" : ""}`} />
+          </Link>
+        </section>
       </main>
 
       <Footer />

@@ -119,19 +119,19 @@ export default function SimpleMarkdown({ text }: Props) {
 
         const trimmed = block.content;
         
-        // ## 소제목 처리
-        if (trimmed.startsWith('##')) {
-          const content = trimmed.replace(/^##\s*/, '');
+        // ### 소제목 처리
+        if (trimmed.startsWith('###')) {
+          const content = trimmed.replace(/^###\s*/, '');
           return (
             <h3 key={i} className="text-lg md:text-xl font-bold text-rose-400 mt-6 mb-2 border-b border-slate-700/50 pb-2">
               {renderInline(content)}
             </h3>
           );
         }
-        
-        // # 대제목 처리
-        if (trimmed.startsWith('#')) {
-          const content = trimmed.replace(/^#\s*/, '');
+
+        // ##, # 대제목 처리
+        if (trimmed.startsWith('##') || trimmed.startsWith('#')) {
+          const content = trimmed.replace(/^#{1,2}\s*/, '');
           return (
             <h2 key={i} className="text-xl md:text-2xl font-bold text-white mt-8 mb-4 border-b border-slate-700 pb-2">
               {renderInline(content)}

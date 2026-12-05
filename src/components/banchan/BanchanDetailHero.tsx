@@ -145,7 +145,7 @@ export default function BanchanDetailHero({
         {/* 매운맛 & 비건 메모 & 조회수 정보 요약 패널 */}
         <div className="grid grid-cols-2 gap-4 py-4 px-5 rounded-2xl bg-slate-900/60 border border-slate-800/80 backdrop-blur-sm">
           <div>
-            <span className="text-[10px] text-slate-500 uppercase tracking-wider block mb-1 font-bold">
+            <span className="text-[10px] text-slate-400 uppercase tracking-wider block mb-1 font-bold">
               {spicyLabel}
             </span>
             <span className="text-sm font-semibold text-slate-200">
@@ -161,7 +161,7 @@ export default function BanchanDetailHero({
           </div>
 
           <div>
-            <span className="text-[10px] text-slate-500 uppercase tracking-wider block mb-1 font-bold">
+            <span className="text-[10px] text-slate-400 uppercase tracking-wider block mb-1 font-bold">
               Popularity
             </span>
             {viewsWeekly !== undefined ? (

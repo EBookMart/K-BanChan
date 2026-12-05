@@ -333,7 +333,7 @@ export default function IngredientDetailPage({
               ))}
             </div>
           ) : (
-            <p className="text-xs text-slate-500">{copy.referencesEmpty}</p>
+            <p className="text-xs text-slate-400">{copy.referencesEmpty}</p>
           )}
         </section>
 

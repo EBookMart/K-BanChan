@@ -57,7 +57,9 @@
     "disclaimer": "Descargo de Responsabilidad",
     "disclaimer_desc": "La información sobre comida coreana y platos de acompañamiento se proporciona únicamente para referencia general, y no garantizamos su exactitud o integridad. Las decisiones de compra a través de enlaces de afiliados y todas las responsabilidades asociadas recaen en el usuario.",
     "governing_law": "Ley Aplicable y Jurisdicción",
-    "governing_law_desc": "Estos términos se regirán e interpretarán de acuerdo con las leyes de la República de Corea. Cualquier disputa derivada del uso del servicio estará sujeta a la jurisdicción exclusiva del Tribunal del Distrito Central de Seúl en Corea."
+    "governing_law_desc": "Estos términos se regirán e interpretarán de acuerdo con las leyes de la República de Corea. Cualquier disputa derivada del uso del servicio estará sujeta a la jurisdicción exclusiva del Tribunal del Distrito Central de Seúl en Corea.",
+    "terms_change_title": "Cambios en los términos",
+    "terms_change_desc": "Hangyeol Media puede modificar estos términos según cambios en el servicio o reformas legales. Los términos modificados entran en vigor tras su publicación, por lo que se recomienda revisarlos periódicamente."
   },
   "privacy_page": {
     "title": "Política de Privacidad",
@@ -96,7 +98,10 @@
       "jorim": "Guisado",
       "muchim": "Sazonado",
       "namul": "Namul",
-      "gita": "Otros"
+      "gita": "Otros",
+      "soup_stew": "Sopas · Guisos · Cazuelas",
+      "steamed_grilled": "Al vapor · A la parrilla · Tortitas",
+      "kimchi_pickled": "Kimchi · Encurtidos · Jeotgal"
     },
     "detail": {
       "ingredients": "Ingredientes principales",
@@ -181,7 +186,10 @@
       "host": "Anfitrión",
       "location": "Ubicación",
       "why_visit": "Por qué visitar",
-      "category": "Categoría"
+      "category": "Categoría",
+      "load_more_festivals": "Ver más festivales",
+      "load_more_tours": "Ver más rutas gastronómicas",
+      "load_more_academic": "Ver más eventos"
     }
   },
   "directions": {
@@ -207,7 +215,7 @@
     "title": "Filosofía de la Comida Coreana",
     "subtitle": "Descubra las características de la comida coreana a través de la filosofía Obangsaek",
     "index_title": "Filosofía y Origen Natural de la Cocina Coreana",
-    "index_subtitle": "",
+    "index_subtitle": "Explora la cultura, la filosofía, la historia y la ciencia detrás de la cocina coreana.",
     "read_more": "Leer más",
     "direction": "Dirección",
     "element": "Elemento",

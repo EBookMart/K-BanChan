@@ -27,7 +27,9 @@
     "disclaimer": "免責事項",
     "disclaimer_desc": "プラットフォームが提供する韓国料理およびおかずの情報は、一般的な参考用であり、その正確性や完全性を保証するものではありません。提携先リンクを通じた商品の購入決定およびそれに伴う責任は、すべて利用者ご自身に帰属します。",
     "governing_law": "準拠法および管轄",
-    "governing_law_desc": "本規約は、大韓民国の法律に準拠し、同法に従って解釈されます。サービスの利用に関して紛争が生じた場合、大韓民国のソウル中央地方裁判所を第一審の合意管轄裁判所とします。"
+    "governing_law_desc": "本規約は、大韓民国の法律に準拠し、同法に従って解釈されます。サービスの利用に関して紛争が生じた場合、大韓民国のソウル中央地方裁判所を第一審の合意管轄裁判所とします。",
+    "terms_change_title": "規約の変更について",
+    "terms_change_desc": "ハンギョルメディアは、サービスの変更や法令の改正に合わせて本規約を改定することがあります。改定後の規約は告知後直ちに効力を生じるため、定期的な確認をおすすめします。"
   },
   "privacy_page": {
     "title": "個人情報保護方針",
@@ -52,14 +54,16 @@
     "partnership_desc": "K-BanChanプラットフォームの提携、広告掲載に関するお問い合わせ、ビジネスコラボレーションのご提案",
     "general": "一般のお問い合わせ",
     "general_desc": "韓国料理レシピの誤りの報告、サイト利用時の不具合、その他の一般的なフィードバック",
-    "notice_desc": "Hangyeol Mediaの担当部署にて内容を確認の上、営業日基準で3〜5日以内にご入力いただいたメールアドレス宛にご返信いたします。メールアドレスを正確に入力し、迷惑メールフォルダもご確認ください。"
+    "notice_desc": "Hangyeol Mediaの担当部署にて内容を確認の上、営業日基準で3〜5日以内にご入力いただいたメールアドレス宛にご返信いたします。メールアドレスを正確に入力し、迷惑メールフォルダもご確認ください。",
+    "response_time": "回答時間：営業日基準3〜5日"
   },
   "home": {
     "coming_soon": "カミングスーン（準備中）"
   },
   "header": {
     "menu": "メニュー",
-    "close": "閉じる"
+    "close": "閉じる",
+    "language": "言語選択"
   },
   "footer": {
     "privacy": "個人情報保護方針",
@@ -69,7 +73,17 @@
     "desc": "K-BanChan.netは、韓国の伝統的なおかず「バンチャン(Banchan)」アーカイブを通じて、韓国料理の深い哲学、五方色(Obangsaek)の五行調和、そして自然がもたらす味覚のインサイトを提供するキュレーションプラットフォームです。学術文献データベースと伝統の解釈をもとに、韓国料理の本質的価値を世界に伝えます。",
     "copyright_text": "© 2026 Hangyeol Media. All rights reserved.",
     "unauthorized_notice": "無断複製およびAIモデル学習目的での収集を禁じます。出典を明記した引用は歓迎します。",
-    "banchan": "バンチャン アーカイブ"
+    "banchan": "バンチャン アーカイブ",
+    "company_intro": "ハンギョルメディアはK-Cultureグローバルメディアプラットフォームです。",
+    "operated_by": "K-BanChan™はハンギョルメディアが運営しています。",
+    "sitemap": "サイトマップ",
+    "home": "ホーム",
+    "philosophy": "韓国料理の哲学",
+    "legal": "法的事項",
+    "copyright_policy": "著作権ポリシー",
+    "copyright_inquiry": "著作権に関するお問い合わせ",
+    "all_rights_reserved": "© 2026 ハンギョルメディア (Hangyeol Media). All Rights Reserved.",
+    "trademark_notice": "K-BanChan™はハンギョルメディアの登録商標です。"
   },
   "banchan": {
     "title": "K-バンチャン アーカイブ",
@@ -82,7 +96,10 @@
       "jorim": "煮物",
       "muchim": "和え物",
       "namul": "ナムル",
-      "gita": "その他"
+      "gita": "その他",
+      "soup_stew": "スープ・チゲ・鍋",
+      "steamed_grilled": "蒸し物・焼き物・チヂミ",
+      "kimchi_pickled": "キムチ・漬物・塩辛"
     },
     "detail": {
       "ingredients": "主な材料",
@@ -167,7 +184,10 @@
       "host": "主催",
       "location": "場所",
       "why_visit": "おすすめの理由",
-      "category": "分類"
+      "category": "分類",
+      "load_more_festivals": "韓国グルメ祭りをもっと見る",
+      "load_more_tours": "美食ツアーをもっと見る",
+      "load_more_academic": "行事・イベントをもっと見る"
     }
   },
   "directions": {
@@ -193,7 +213,7 @@
     "title": "韓国料理の哲学",
     "subtitle": "五方色の方位と哲学で出会う韓国料理の哲学",
     "index_title": "韓国料理の哲学と自然的背景",
-    "index_subtitle": "",
+    "index_subtitle": "韓国料理に込められた文化と哲学、歴史と科学を深く探求します。",
     "read_more": "詳細を読む",
     "direction": "方位",
     "element": "五行",
@@ -315,5 +335,10 @@
       "description": "K-BanChanは、韓国の日常的なおかず文化、レシピ、発酵の知恵を世界に発信するプラットフォームです。",
       "_reviewed": false
     }
+  },
+  "site": {
+    "name": "K-BanChan",
+    "tagline": "韓国料理とパンチャンの世界",
+    "slogan": "プレミアム韓国料理ガイド"
   }
 }

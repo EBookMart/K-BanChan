@@ -284,6 +284,7 @@ export default function SeasonalThemeBanner({ locale }: SeasonalThemeBannerProps
         />
         <button
           type="submit"
+          aria-label={tBanchan("search_placeholder")}
           className={`absolute ${isRtl ? "left-4" : "right-4"} top-1/2 -translate-y-1/2 p-2 text-slate-400 hover:text-emerald-400 transition-colors`}
         >
           <Search size={20} />

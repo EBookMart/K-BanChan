@@ -57,7 +57,9 @@
     "disclaimer": "免责声明",
     "disclaimer_desc": "所提供的韩食和伴餐信息仅供一般参考，我们不保证其准确性或完整性。通过联盟链接购买商品的决定及所有相关责任完全由用户自行承担。",
     "governing_law": "准据法及管辖",
-    "governing_law_desc": "本条款受大韩民国法律管辖并按其解释。因使用服务引起的任何争议，应由韩国首尔中央地方法院作为专属管辖法院。"
+    "governing_law_desc": "本条款受大韩民国法律管辖并按其解释。因使用服务引起的任何争议，应由韩国首尔中央地方法院作为专属管辖法院。",
+    "terms_change_title": "条款变更说明",
+    "terms_change_desc": "Hangyeol Media可根据服务变更或法律法规修订修改本条款。修订后的条款一经公布即刻生效，建议定期查阅。"
   },
   "privacy_page": {
     "title": "隐私政策",
@@ -82,7 +84,8 @@
     "partnership_desc": "K-BanChan 平台合作、广告投放咨询以及商业合作提案",
     "general": "一般咨询",
     "general_desc": "反馈韩食食谱错误、网站使用不便问题以及其他一般反馈",
-    "notice_desc": "Hangyeol Media 相关部门在收到您的邮件后，将在3至5个工作日内回复您填写的邮箱。请准确填写邮箱地址，并检查您的垃圾邮件文件夹。"
+    "notice_desc": "Hangyeol Media 相关部门在收到您的邮件后，将在3至5个工作日内回复您填写的邮箱。请准确填写邮箱地址，并检查您的垃圾邮件文件夹。",
+    "response_time": "回复时间：3~5个工作日"
   },
   "banchan": {
     "title": "K-Banchan Archive",
@@ -95,7 +98,10 @@
       "jorim": "炖菜",
       "muchim": "凉拌菜",
       "namul": "野菜 (Namul)",
-      "gita": "其他"
+      "gita": "其他",
+      "soup_stew": "汤・锅・炖菜",
+      "steamed_grilled": "蒸菜・烤菜・煎饼",
+      "kimchi_pickled": "泡菜・酱菜・海鲜酱"
     },
     "detail": {
       "ingredients": "主要食材",
@@ -180,7 +186,10 @@
       "host": "主办",
       "location": "地点",
       "why_visit": "推荐理由",
-      "category": "分类"
+      "category": "分类",
+      "load_more_festivals": "查看更多韩国美食节",
+      "load_more_tours": "查看更多美食之旅",
+      "load_more_academic": "查看更多活动"
     }
   },
   "directions": {
@@ -206,7 +215,7 @@
     "title": "韩食的哲学",
     "subtitle": "通过五方色的方位与哲学领略韩国料理的特性",
     "index_title": "韩国料理的哲学与自然背景",
-    "index_subtitle": "",
+    "index_subtitle": "深入探索韩国料理背后蕴含的文化、哲学、历史与科学。",
     "read_more": "阅读更多",
     "direction": "方位",
     "element": "五行",
