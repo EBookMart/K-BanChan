@@ -22,7 +22,7 @@
     "content:build": "ts-node data/scripts/build-content.ts",
     "content:link": "ts-node data/scripts/link-content.ts",
     "content:report": "ts-node data/scripts/report.ts",
-    "indexnow:submit": "ts-node data/scripts/indexnow-submit.ts",
+    "indexnow:submit": "node data/scripts/indexnow-submit.js",
     "content:status": "ts-node data/scripts/report.ts",
     "report": "ts-node data/scripts/report.ts"
   },
