@@ -30,6 +30,7 @@ import {
   getBasicCookingSection,
 } from '@/lib/basic-cooking-v2';
 import { BASIC_COOKING_PUBLISHED_DATE } from '@/lib/schema/basic-cooking';
+import { getPublishedStories } from '@/lib/stories';
 import type { Locale } from '@/types/banchan-v2';
 
 function latestDate(dates: (string | undefined)[], fallback?: string): string | undefined {
@@ -381,6 +382,50 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
           changeFrequency: 'monthly',
           priority: 0.7,
           alternates: alts,
+        });
+      });
+    });
+  }
+
+  // /story 목록 & 상세 (published + is_published=true 글이 있는 언어만 포함)
+  const storyAvailableLocales = locales.filter(
+    (loc) => getPublishedStories(loc as Locale, true).length > 0
+  );
+  if (storyAvailableLocales.length > 0) {
+    const storyListAlts: { languages: Record<string, string> } = { languages: {} };
+    storyAvailableLocales.forEach((loc) => {
+      storyListAlts.languages[loc] = `${baseUrl}/${loc}/story`;
+    });
+    storyListAlts.languages['x-default'] = `${baseUrl}/${
+      storyAvailableLocales.includes('ko') ? 'ko' : storyAvailableLocales[0]
+    }/story`;
+
+    storyAvailableLocales.forEach((loc) => {
+      const items = getPublishedStories(loc as Locale, true);
+      const lastMod = latestDate(items.map((s) => s.modified_date));
+      sitemapEntries.push({
+        url: `${baseUrl}/${loc}/story`,
+        ...(lastMod ? { lastModified: lastMod } : {}),
+        changeFrequency: 'weekly',
+        priority: 0.8,
+        alternates: storyListAlts,
+      });
+
+      items.forEach((story) => {
+        const detailAlts: { languages: Record<string, string> } = { languages: {} };
+        const availForSlug = storyAvailableLocales.filter((l) =>
+          getPublishedStories(l as Locale, true).some((x) => x.slug === story.slug)
+        );
+        availForSlug.forEach((l) => {
+          detailAlts.languages[l] = `${baseUrl}/${l}/story/${story.slug}`;
+        });
+        const detailLastMod = latestDate([story.modified_date]);
+        sitemapEntries.push({
+          url: `${baseUrl}/${loc}/story/${story.slug}`,
+          ...(detailLastMod ? { lastModified: detailLastMod } : {}),
+          changeFrequency: 'monthly',
+          priority: 0.8,
+          alternates: detailAlts,
         });
       });
     });

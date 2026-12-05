@@ -23,6 +23,7 @@ import { ArrowLeft, BookOpen, Lightbulb, ListPlus } from "lucide-react";
 import BanchanDetailHero from "@/components/banchan/BanchanDetailHero";
 import SimpleMarkdown from "@/components/SimpleMarkdown";
 import LinkedInlineText from "@/components/LinkedInlineText";
+import { getStoryBySlug } from "@/lib/stories";
 import backRefsData from "../../../data/generated/back_references.json";
 
 interface DishDetailViewProps {
@@ -67,6 +68,10 @@ export default async function DishDetailView({ dish, locale }: DishDetailViewPro
   const relatedDishes = isStaple
     ? getRelatedStaples(dish, typedLocale, 3)
     : getRelatedBanchan(dish, typedLocale, 3);
+
+  const relatedStory = dish.related_story
+    ? getStoryBySlug(dish.related_story, typedLocale)
+    : null;
 
   const sectionBreadName = isStaple ? "Staple" : "Banchan";
   const groupBreadItem = `${SITE_URL}/${locale}${groupHref}`;
@@ -247,6 +252,25 @@ export default async function DishDetailView({ dish, locale }: DishDetailViewPro
                   </div>
                 </div>
               </details>
+
+              {relatedStory && (
+                <div className="border border-indigo-500/30 bg-indigo-950/20 rounded-2xl p-5 shadow-lg">
+                  <div className="flex items-center gap-2 text-xs font-bold text-indigo-300 uppercase tracking-wider mb-2">
+                    <BookOpen size={15} />
+                    <span>이 음식의 이야기 읽기</span>
+                  </div>
+                  <Link href={`/story/${relatedStory.slug}`} className="group block">
+                    <h4 className="text-base font-bold text-white group-hover:text-indigo-300 transition-colors mb-1.5">
+                      {relatedStory.title}
+                    </h4>
+                    {relatedStory.description && (
+                      <p className="text-sm text-slate-400 leading-relaxed line-clamp-3">
+                        {relatedStory.description}
+                      </p>
+                    )}
+                  </Link>
+                </div>
+              )}
 
               {(backRefsData as Record<string, { title: string; url: string; type: string }[]>)[dish.slug] &&
                 (backRefsData as Record<string, { title: string; url: string; type: string }[]>)[dish.slug].filter(r => r.url.startsWith(`/${locale}/`)).length > 0 && (

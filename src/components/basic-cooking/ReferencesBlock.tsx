@@ -30,7 +30,7 @@ export default function ReferencesBlock({
           </h2>
           <ul className="space-y-1.5 text-xs md:text-sm text-slate-400 leading-relaxed">
             {refs.map((entry) => (
-              <li key={entry.id} className="font-normal">
+              <li key={entry.id} id={`ref-${entry.id}`} className="font-normal">
                 <span>{entry.citation}</span>
                 {!entry.is_set && entry.isbn && (
                   <span className="ml-2 text-[11px] font-mono text-slate-500">

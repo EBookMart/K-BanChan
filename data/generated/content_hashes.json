@@ -270,7 +270,7 @@
     "modifiedDate": "2026-12-05"
   },
   "banchan:banchan-55": {
-    "contentHash": "c88af23f812d3ba5b1a4de011d476d99a94254a74853595f6e1af57a4caeee79",
+    "contentHash": "f2152a21d7687ecca0a114c6bde358d1592a6d497c7ea2755e9bdeaf21f488f7",
     "excelModifiedDate": "2026-12-05",
     "modifiedDate": "2026-12-05"
   },
@@ -1161,6 +1161,86 @@
   },
   "ingredient:ing-116": {
     "contentHash": "760564ac52e7bd6a48dc05d790a4b40e432bec21045452c4ce12003825aae521",
+    "excelModifiedDate": "",
+    "modifiedDate": "2026-12-05"
+  },
+  "story:story-1": {
+    "contentHash": "9247f29715b246ba466558c2b354d95672999d2b00c8dc0ee8b050a462dad1d4",
+    "excelModifiedDate": "",
+    "modifiedDate": "2026-12-05"
+  },
+  "story:story-10": {
+    "contentHash": "f3e6a5e7fabcaa609dbbae91fce9eed253736a7f916a214070ea452ddad5a95f",
+    "excelModifiedDate": "",
+    "modifiedDate": "2026-12-05"
+  },
+  "story:story-11": {
+    "contentHash": "1f27ecf300653bd9f599ba70806966a5dd6d44cdc8f35c648f4953decca39877",
+    "excelModifiedDate": "",
+    "modifiedDate": "2026-12-05"
+  },
+  "story:story-12": {
+    "contentHash": "f2950a4dc2be0fb2267e2202b6dea2163a8936315e5de3edb6f82f5d259db241",
+    "excelModifiedDate": "",
+    "modifiedDate": "2026-12-05"
+  },
+  "story:story-13": {
+    "contentHash": "be1c6a205adcd1c9ef0cfefdcb7e5dbf1823bb66d16de49edbd310d07178100a",
+    "excelModifiedDate": "",
+    "modifiedDate": "2026-12-05"
+  },
+  "story:story-14": {
+    "contentHash": "4c3eda845c5c4217a2ec6e0b82475348e87db394dd3866efb4bca8a94eed0eb4",
+    "excelModifiedDate": "",
+    "modifiedDate": "2026-12-05"
+  },
+  "story:story-15": {
+    "contentHash": "ea4152c7585735207636f0f8305863708f26e1dec27db7161e547afa72ab47ce",
+    "excelModifiedDate": "",
+    "modifiedDate": "2026-12-05"
+  },
+  "story:story-16": {
+    "contentHash": "0f4c49039004fba16243e2a6023a21176214396e0f40e2f45a36d8af2762c89d",
+    "excelModifiedDate": "",
+    "modifiedDate": "2026-12-05"
+  },
+  "story:story-2": {
+    "contentHash": "b2789e6e46897a163d93aeb9d80ebbbd2e9e5182d8ec39f5c336fdee92681a11",
+    "excelModifiedDate": "",
+    "modifiedDate": "2026-12-05"
+  },
+  "story:story-3": {
+    "contentHash": "ccb1e7cbe936b65d42b2c54ff230a83733f43783777c724e6b37611e6e53f184",
+    "excelModifiedDate": "",
+    "modifiedDate": "2026-12-05"
+  },
+  "story:story-4": {
+    "contentHash": "3760b104b8e547786b246174dac21dedfaed9a56d6b87dab8e2df04cb2a06d20",
+    "excelModifiedDate": "",
+    "modifiedDate": "2026-12-05"
+  },
+  "story:story-5": {
+    "contentHash": "b791cc7c408bc21b6d41dce3141ac51fa7fe175d9271a7221e6b9dd492ac439f",
+    "excelModifiedDate": "",
+    "modifiedDate": "2026-12-05"
+  },
+  "story:story-6": {
+    "contentHash": "837af86ed497c50fb49f4f668edf2f629de08fbd01c975dda35d45f7749c0080",
+    "excelModifiedDate": "",
+    "modifiedDate": "2026-12-05"
+  },
+  "story:story-7": {
+    "contentHash": "1e57a5b34c4f21927f44687da98981ed4d63e596b850e0ff4edb77576c9a72af",
+    "excelModifiedDate": "",
+    "modifiedDate": "2026-12-05"
+  },
+  "story:story-8": {
+    "contentHash": "19c5833fef57e8e43fd354ac7c2fd0df9fa1b85fdb69290b63051f10f5e201fb",
+    "excelModifiedDate": "",
+    "modifiedDate": "2026-12-05"
+  },
+  "story:story-9": {
+    "contentHash": "21473d81d264da0a26187e5786769a908203f51e043d889858570a5631a2bc9d",
     "excelModifiedDate": "",
     "modifiedDate": "2026-12-05"
   }
