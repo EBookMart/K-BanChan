@@ -4417,8 +4417,8 @@
       "KBC-0094",
       "KBC-0124"
     ],
-    "is_published": false,
-    "published_date": "",
+    "is_published": true,
+    "published_date": "2026-12-05",
     "modified_date": "2026-12-05",
     "total_time": "PT20M",
     "is_vegetarian": false,
@@ -4570,8 +4570,8 @@
       "KBC-0094",
       "KBC-0124"
     ],
-    "is_published": false,
-    "published_date": "",
+    "is_published": true,
+    "published_date": "2026-12-05",
     "modified_date": "2026-12-05",
     "total_time": "PT1500M",
     "is_vegetarian": true,
