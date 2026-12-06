@@ -50,9 +50,8 @@ export function buildStapleGroupMetadata(locale: string, groupCode: "R" | "J" | 
   return {
     title,
     description: metaDescription || title,
-    ...(isEmpty
-      ? { robots: { index: false, follow: false } }
-      : { alternates: { canonical: `${SITE_URL}/${locale}/staple/${groupSlug}` } }),
+    ...(isEmpty ? { robots: { index: false, follow: false } } : {}),
+    alternates: { canonical: `${SITE_URL}/${locale}/staple/${groupSlug}` },
     openGraph: {
       title,
       description: metaDescription || title,
