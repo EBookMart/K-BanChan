@@ -60,27 +60,36 @@ const BANCHAN_SLUG_REDIRECTS = [
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   async redirects() {
+    const allLocalePattern = ':locale(ko|en|ja|zh|es|fr|ar|ru)';
     const foreignLocalePattern = ':locale(en|ja|zh|es|fr|ar|ru)';
-    return BANCHAN_SLUG_REDIRECTS.flatMap(([oldSlug, newSlug]) => [
-      // (1) 한국어 옛 주소 -> 새 주소 (영구 308)
+    return [
+      // 폐지된 C6(부각·튀각) -> C5(튀김·부각·튀각) 301 영구 리다이렉트
       {
-        source: `/ko/banchan/${oldSlug}`,
-        destination: `/ko/banchan/${newSlug}`,
-        permanent: true,
+        source: `/${allLocalePattern}/banchan/type/C6`,
+        destination: '/:locale/banchan/type/C5',
+        statusCode: 301,
       },
-      // (2) 외국어 7개 옛 주소 -> 한국어 새 주소 (임시 307)
-      {
-        source: `/${foreignLocalePattern}/banchan/${oldSlug}`,
-        destination: `/ko/banchan/${newSlug}`,
-        permanent: false,
-      },
-      // (3) 외국어 7개 새 주소 직접 유입 -> 한국어 새 주소 (임시 307)
-      {
-        source: `/${foreignLocalePattern}/banchan/${newSlug}`,
-        destination: `/ko/banchan/${newSlug}`,
-        permanent: false,
-      },
-    ]);
+      ...BANCHAN_SLUG_REDIRECTS.flatMap(([oldSlug, newSlug]) => [
+        // (1) 한국어 옛 주소 -> 새 주소 (영구 308)
+        {
+          source: `/ko/banchan/${oldSlug}`,
+          destination: `/ko/banchan/${newSlug}`,
+          permanent: true,
+        },
+        // (2) 외국어 7개 옛 주소 -> 한국어 새 주소 (임시 307)
+        {
+          source: `/${foreignLocalePattern}/banchan/${oldSlug}`,
+          destination: `/ko/banchan/${newSlug}`,
+          permanent: false,
+        },
+        // (3) 외국어 7개 새 주소 직접 유입 -> 한국어 새 주소 (임시 307)
+        {
+          source: `/${foreignLocalePattern}/banchan/${newSlug}`,
+          destination: `/ko/banchan/${newSlug}`,
+          permanent: false,
+        },
+      ]),
+    ];
   },
 };
 

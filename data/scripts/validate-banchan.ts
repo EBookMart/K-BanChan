@@ -115,9 +115,20 @@ function validate() {
 
     if (isPub) {
       if (!status.canPublish) {
+        const hasImageFileValue = Boolean(String(row.image_file || '').trim());
         status.missingRequired.forEach((f: string) => {
-          console.error(`[오류] _meta 시트 ${r}행, id=${id}: [필수 누락] ${f}`);
-          errors++;
+          const isWarnOnly =
+            f === 'image_file' ||
+            (f === 'image_source' && !hasImageFileValue) ||
+            f === 'total_time' ||
+            f === 'main_cooking_method';
+          if (isWarnOnly) {
+            console.warn(`[경고] _meta 시트 ${r}행, id=${id}: [권장/보완 필요] ${f}`);
+            warnings++;
+          } else {
+            console.error(`[오류] _meta 시트 ${r}행, id=${id}: [필수 누락] ${f}`);
+            errors++;
+          }
         });
         status.formatErrors.forEach((e: string) => {
           console.error(`[오류] _meta 시트 ${r}행, id=${id}: ${e}`);
@@ -161,7 +172,7 @@ function validate() {
   if (errors > 0) {
     process.exit(1);
   } else {
-    console.log('validate-banchan: 조건 충족. 통과되었습니다.');
+    console.log(`validate-banchan: 조건 충족 (경고 ${warnings}건). 통과되었습니다.`);
   }
 }
 

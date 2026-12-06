@@ -313,8 +313,8 @@
     "storage_principle": "",
     "serving_style": "",
     "meal_role": "",
-    "image_file": "banchan-05.webp",
-    "image_url": "/images/banchan/banchan-05.webp",
+    "image_file": "",
+    "image_url": "",
     "has_image": false,
     "image_source": "",
     "image_credit": "",
@@ -325,7 +325,7 @@
     "refs": [],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-05",
+    "modified_date": "2026-12-07",
     "spicy_level": 0,
     "translations": {
       "ko": {
@@ -457,8 +457,8 @@
     "storage_principle": "",
     "serving_style": "",
     "meal_role": "",
-    "image_file": "banchan-07.webp",
-    "image_url": "/images/banchan/banchan-07.webp",
+    "image_file": "",
+    "image_url": "",
     "has_image": false,
     "image_source": "",
     "image_credit": "",
@@ -469,7 +469,7 @@
     "refs": [],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-05",
+    "modified_date": "2026-12-07",
     "spicy_level": 0,
     "translations": {
       "ko": {
@@ -1105,8 +1105,8 @@
     "storage_principle": "",
     "serving_style": "",
     "meal_role": "",
-    "image_file": "banchan-16.webp",
-    "image_url": "/images/banchan/banchan-16.webp",
+    "image_file": "",
+    "image_url": "",
     "has_image": false,
     "image_source": "",
     "image_credit": "",
@@ -1117,7 +1117,7 @@
     "refs": [],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-05",
+    "modified_date": "2026-12-07",
     "spicy_level": 0,
     "translations": {
       "ko": {
@@ -1177,8 +1177,8 @@
     "storage_principle": "",
     "serving_style": "",
     "meal_role": "",
-    "image_file": "banchan-17.webp",
-    "image_url": "/images/banchan/banchan-17.webp",
+    "image_file": "",
+    "image_url": "",
     "has_image": false,
     "image_source": "",
     "image_credit": "",
@@ -1189,7 +1189,7 @@
     "refs": [],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-05",
+    "modified_date": "2026-12-07",
     "spicy_level": 0,
     "translations": {
       "ko": {
@@ -1321,8 +1321,8 @@
     "storage_principle": "",
     "serving_style": "",
     "meal_role": "",
-    "image_file": "banchan-19.webp",
-    "image_url": "/images/banchan/banchan-19.webp",
+    "image_file": "",
+    "image_url": "",
     "has_image": false,
     "image_source": "",
     "image_credit": "",
@@ -1333,7 +1333,7 @@
     "refs": [],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-05",
+    "modified_date": "2026-12-07",
     "spicy_level": 0,
     "translations": {
       "ko": {
@@ -1393,8 +1393,8 @@
     "storage_principle": "",
     "serving_style": "",
     "meal_role": "",
-    "image_file": "banchan-20.webp",
-    "image_url": "/images/banchan/banchan-20.webp",
+    "image_file": "",
+    "image_url": "",
     "has_image": false,
     "image_source": "",
     "image_credit": "",
@@ -1405,7 +1405,7 @@
     "refs": [],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-05",
+    "modified_date": "2026-12-07",
     "spicy_level": 0,
     "translations": {
       "ko": {
@@ -1969,8 +1969,8 @@
     "storage_principle": "",
     "serving_style": "",
     "meal_role": "",
-    "image_file": "banchan-28.webp",
-    "image_url": "/images/banchan/banchan-28.webp",
+    "image_file": "",
+    "image_url": "",
     "has_image": false,
     "image_source": "",
     "image_credit": "",
@@ -1981,7 +1981,7 @@
     "refs": [],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-05",
+    "modified_date": "2026-12-07",
     "spicy_level": 0,
     "translations": {
       "ko": {
@@ -2041,8 +2041,8 @@
     "storage_principle": "",
     "serving_style": "",
     "meal_role": "",
-    "image_file": "banchan-29.webp",
-    "image_url": "/images/banchan/banchan-29.webp",
+    "image_file": "",
+    "image_url": "",
     "has_image": false,
     "image_source": "",
     "image_credit": "",
@@ -2053,7 +2053,7 @@
     "refs": [],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-05",
+    "modified_date": "2026-12-07",
     "spicy_level": 0,
     "translations": {
       "ko": {
@@ -2113,8 +2113,8 @@
     "storage_principle": "",
     "serving_style": "",
     "meal_role": "",
-    "image_file": "banchan-30.webp",
-    "image_url": "/images/banchan/banchan-30.webp",
+    "image_file": "",
+    "image_url": "",
     "has_image": false,
     "image_source": "",
     "image_credit": "",
@@ -2125,7 +2125,7 @@
     "refs": [],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-05",
+    "modified_date": "2026-12-07",
     "spicy_level": 0,
     "translations": {
       "ko": {
@@ -2185,8 +2185,8 @@
     "storage_principle": "",
     "serving_style": "",
     "meal_role": "",
-    "image_file": "banchan-31.webp",
-    "image_url": "/images/banchan/banchan-31.webp",
+    "image_file": "",
+    "image_url": "",
     "has_image": false,
     "image_source": "",
     "image_credit": "",
@@ -2197,7 +2197,7 @@
     "refs": [],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-05",
+    "modified_date": "2026-12-07",
     "spicy_level": 0,
     "translations": {
       "ko": {
@@ -2257,8 +2257,8 @@
     "storage_principle": "",
     "serving_style": "",
     "meal_role": "",
-    "image_file": "banchan-32.webp",
-    "image_url": "/images/banchan/banchan-32.webp",
+    "image_file": "",
+    "image_url": "",
     "has_image": false,
     "image_source": "",
     "image_credit": "",
@@ -2269,7 +2269,7 @@
     "refs": [],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-05",
+    "modified_date": "2026-12-07",
     "spicy_level": 0,
     "translations": {
       "ko": {
@@ -2617,8 +2617,8 @@
     "storage_principle": "",
     "serving_style": "",
     "meal_role": "",
-    "image_file": "banchan-37.webp",
-    "image_url": "/images/banchan/banchan-37.webp",
+    "image_file": "",
+    "image_url": "",
     "has_image": false,
     "image_source": "",
     "image_credit": "",
@@ -2629,7 +2629,7 @@
     "refs": [],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-05",
+    "modified_date": "2026-12-07",
     "spicy_level": 0,
     "translations": {
       "ko": {
@@ -2689,8 +2689,8 @@
     "storage_principle": "",
     "serving_style": "",
     "meal_role": "",
-    "image_file": "banchan-38.webp",
-    "image_url": "/images/banchan/banchan-38.webp",
+    "image_file": "",
+    "image_url": "",
     "has_image": false,
     "image_source": "",
     "image_credit": "",
@@ -2701,7 +2701,7 @@
     "refs": [],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-05",
+    "modified_date": "2026-12-07",
     "spicy_level": 0,
     "translations": {
       "ko": {
@@ -2761,8 +2761,8 @@
     "storage_principle": "",
     "serving_style": "",
     "meal_role": "",
-    "image_file": "banchan-39.webp",
-    "image_url": "/images/banchan/banchan-39.webp",
+    "image_file": "",
+    "image_url": "",
     "has_image": false,
     "image_source": "",
     "image_credit": "",
@@ -2773,7 +2773,7 @@
     "refs": [],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-05",
+    "modified_date": "2026-12-07",
     "spicy_level": 0,
     "translations": {
       "ko": {
@@ -2905,8 +2905,8 @@
     "storage_principle": "",
     "serving_style": "",
     "meal_role": "",
-    "image_file": "banchan-41.webp",
-    "image_url": "/images/banchan/banchan-41.webp",
+    "image_file": "",
+    "image_url": "",
     "has_image": false,
     "image_source": "",
     "image_credit": "",
@@ -2917,7 +2917,7 @@
     "refs": [],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-05",
+    "modified_date": "2026-12-07",
     "spicy_level": 0,
     "translations": {
       "ko": {
@@ -2977,8 +2977,8 @@
     "storage_principle": "",
     "serving_style": "",
     "meal_role": "",
-    "image_file": "banchan-42.webp",
-    "image_url": "/images/banchan/banchan-42.webp",
+    "image_file": "",
+    "image_url": "",
     "has_image": false,
     "image_source": "",
     "image_credit": "",
@@ -2989,7 +2989,7 @@
     "refs": [],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-05",
+    "modified_date": "2026-12-07",
     "spicy_level": 0,
     "translations": {
       "ko": {
@@ -3049,8 +3049,8 @@
     "storage_principle": "",
     "serving_style": "",
     "meal_role": "",
-    "image_file": "banchan-43.webp",
-    "image_url": "/images/banchan/banchan-43.webp",
+    "image_file": "",
+    "image_url": "",
     "has_image": false,
     "image_source": "",
     "image_credit": "",
@@ -3061,7 +3061,7 @@
     "refs": [],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-05",
+    "modified_date": "2026-12-07",
     "spicy_level": 0,
     "translations": {
       "ko": {
@@ -3121,8 +3121,8 @@
     "storage_principle": "",
     "serving_style": "",
     "meal_role": "",
-    "image_file": "banchan-44.webp",
-    "image_url": "/images/banchan/banchan-44.webp",
+    "image_file": "",
+    "image_url": "",
     "has_image": false,
     "image_source": "",
     "image_credit": "",
@@ -3133,7 +3133,7 @@
     "refs": [],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-05",
+    "modified_date": "2026-12-07",
     "spicy_level": 0,
     "translations": {
       "ko": {
@@ -3193,8 +3193,8 @@
     "storage_principle": "",
     "serving_style": "",
     "meal_role": "",
-    "image_file": "banchan-45.webp",
-    "image_url": "/images/banchan/banchan-45.webp",
+    "image_file": "",
+    "image_url": "",
     "has_image": false,
     "image_source": "",
     "image_credit": "",
@@ -3205,7 +3205,7 @@
     "refs": [],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-05",
+    "modified_date": "2026-12-07",
     "spicy_level": 0,
     "translations": {
       "ko": {
@@ -3337,8 +3337,8 @@
     "storage_principle": "",
     "serving_style": "",
     "meal_role": "",
-    "image_file": "banchan-47.webp",
-    "image_url": "/images/banchan/banchan-47.webp",
+    "image_file": "",
+    "image_url": "",
     "has_image": false,
     "image_source": "",
     "image_credit": "",
@@ -3349,7 +3349,7 @@
     "refs": [],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-05",
+    "modified_date": "2026-12-07",
     "spicy_level": 0,
     "translations": {
       "ko": {
@@ -3481,8 +3481,8 @@
     "storage_principle": "",
     "serving_style": "",
     "meal_role": "",
-    "image_file": "banchan-49.webp",
-    "image_url": "/images/banchan/banchan-49.webp",
+    "image_file": "",
+    "image_url": "",
     "has_image": false,
     "image_source": "",
     "image_credit": "",
@@ -3493,7 +3493,7 @@
     "refs": [],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-05",
+    "modified_date": "2026-12-07",
     "spicy_level": 0,
     "translations": {
       "ko": {
