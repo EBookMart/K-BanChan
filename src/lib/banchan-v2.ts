@@ -22,12 +22,28 @@ export const STAPLE_CODE_TO_SLUG: Record<string, keyof typeof STAPLE_GROUP_SLUGS
   M: "myeon",
 };
 
+export const DESSERT_GROUP_SLUGS = {
+  tteok: "T",
+  hangwa: "K",
+  eumcheong: "W",
+} as const;
+
+export const DESSERT_CODE_TO_SLUG: Record<string, keyof typeof DESSERT_GROUP_SLUGS> = {
+  T: "tteok",
+  K: "hangwa",
+  W: "eumcheong",
+};
+
 function isBanchanCourse(item: Banchan): boolean {
   return !item.course || item.course === "banchan";
 }
 
 function isStapleCourse(item: Banchan): boolean {
   return item.course === "staple";
+}
+
+function isDessertCourse(item: Banchan): boolean {
+  return item.course === "dessert";
 }
 
 export interface LocalizedBanchan extends Omit<Banchan, 'translations' | 'availableLocales'> {
@@ -148,6 +164,47 @@ export function getRelatedStaples(item: LocalizedBanchan, locale: Locale, limit:
   return [...sameType, ...sameGroup].slice(0, limit);
 }
 
+// --- Dessert (후식류: 떡·한과·음청류) helpers ---
+export function getAllDesserts(locale: Locale, includeDrafts: boolean = false): LocalizedBanchan[] {
+  return banchans
+    .filter(b => isDessertCourse(b) && isAvailableInLocale(b, locale, includeDrafts))
+    .map(b => localizeBanchan(b, locale));
+}
+
+export function getDessertBySlug(slug: string, locale: Locale, includeDrafts: boolean = false): LocalizedBanchan | undefined {
+  const item = banchans.find(b => isDessertCourse(b) && b.slug === slug && isAvailableInLocale(b, locale, includeDrafts));
+  return item ? localizeBanchan(item, locale) : undefined;
+}
+
+export function getDessertsByFoodType(typeCode: string, locale: Locale, includeDrafts: boolean = false): LocalizedBanchan[] {
+  return banchans
+    .filter(b => isDessertCourse(b) && b.food_type === typeCode && isAvailableInLocale(b, locale, includeDrafts))
+    .map(b => localizeBanchan(b, locale));
+}
+
+export function getDessertsByFoodGroup(groupCode: string, locale: Locale, includeDrafts: boolean = false): LocalizedBanchan[] {
+  return banchans
+    .filter(b => isDessertCourse(b) && b.food_type && b.food_type.startsWith(groupCode) && isAvailableInLocale(b, locale, includeDrafts))
+    .map(b => localizeBanchan(b, locale));
+}
+
+export function getCountByDessertGroup(groupCode: string, locale: Locale): number {
+  return getDessertsByFoodGroup(groupCode, locale).length;
+}
+
+export function getCountByDessertType(typeCode: string, locale: Locale): number {
+  return getDessertsByFoodType(typeCode, locale).length;
+}
+
+export function getRelatedDesserts(item: LocalizedBanchan, locale: Locale, limit: number = 3): LocalizedBanchan[] {
+  const all = getAllDesserts(locale);
+  const sameType = all.filter(b => b.slug !== item.slug && b.food_type === item.food_type);
+  if (sameType.length >= limit) return sameType.slice(0, limit);
+  const groupCode = item.food_type ? item.food_type.substring(0, 1) : '';
+  const sameGroup = all.filter(b => b.slug !== item.slug && b.food_type !== item.food_type && b.food_type?.startsWith(groupCode));
+  return [...sameType, ...sameGroup].slice(0, limit);
+}
+
 // Get the list of banchan food groups (A~H only)
 export function getFoodGroups(locale: Locale): FoodGroup[] {
   return foodGroups.filter(
@@ -170,6 +227,18 @@ export function getStapleFoodGroups(): FoodGroup[] {
 
 export function getStapleFoodTypes(groupCode?: string): FoodType[] {
   let types = foodTypes.filter(t => /^[RJM]/.test(t.id));
+  if (groupCode) {
+    types = types.filter(t => t.id.startsWith(groupCode));
+  }
+  return types;
+}
+
+export function getDessertFoodGroups(): FoodGroup[] {
+  return foodGroups.filter(g => /^[TKW]$/.test(g.id));
+}
+
+export function getDessertFoodTypes(groupCode?: string): FoodType[] {
+  let types = foodTypes.filter(t => /^[TKW]/.test(t.id));
   if (groupCode) {
     types = types.filter(t => t.id.startsWith(groupCode));
   }

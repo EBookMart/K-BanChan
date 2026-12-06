@@ -187,5 +187,153 @@
         "description": ""
       }
     }
+  },
+  {
+    "id": "dessert",
+    "translations": {
+      "ko": {
+        "name": "후식류",
+        "description": ""
+      },
+      "en": {
+        "name": "",
+        "description": ""
+      },
+      "ja": {
+        "name": "",
+        "description": ""
+      },
+      "zh": {
+        "name": "",
+        "description": ""
+      },
+      "es": {
+        "name": "",
+        "description": ""
+      },
+      "ar": {
+        "name": "",
+        "description": ""
+      },
+      "ru": {
+        "name": "",
+        "description": ""
+      },
+      "fr": {
+        "name": "",
+        "description": ""
+      }
+    }
+  },
+  {
+    "id": "dessert-tteok",
+    "translations": {
+      "ko": {
+        "name": "떡",
+        "description": ""
+      },
+      "en": {
+        "name": "",
+        "description": ""
+      },
+      "ja": {
+        "name": "",
+        "description": ""
+      },
+      "zh": {
+        "name": "",
+        "description": ""
+      },
+      "es": {
+        "name": "",
+        "description": ""
+      },
+      "ar": {
+        "name": "",
+        "description": ""
+      },
+      "ru": {
+        "name": "",
+        "description": ""
+      },
+      "fr": {
+        "name": "",
+        "description": ""
+      }
+    }
+  },
+  {
+    "id": "dessert-hangwa",
+    "translations": {
+      "ko": {
+        "name": "한과(과정류)",
+        "description": ""
+      },
+      "en": {
+        "name": "",
+        "description": ""
+      },
+      "ja": {
+        "name": "",
+        "description": ""
+      },
+      "zh": {
+        "name": "",
+        "description": ""
+      },
+      "es": {
+        "name": "",
+        "description": ""
+      },
+      "ar": {
+        "name": "",
+        "description": ""
+      },
+      "ru": {
+        "name": "",
+        "description": ""
+      },
+      "fr": {
+        "name": "",
+        "description": ""
+      }
+    }
+  },
+  {
+    "id": "dessert-eumcheong",
+    "translations": {
+      "ko": {
+        "name": "음청류",
+        "description": ""
+      },
+      "en": {
+        "name": "",
+        "description": ""
+      },
+      "ja": {
+        "name": "",
+        "description": ""
+      },
+      "zh": {
+        "name": "",
+        "description": ""
+      },
+      "es": {
+        "name": "",
+        "description": ""
+      },
+      "ar": {
+        "name": "",
+        "description": ""
+      },
+      "ru": {
+        "name": "",
+        "description": ""
+      },
+      "fr": {
+        "name": "",
+        "description": ""
+      }
+    }
   }
 ]

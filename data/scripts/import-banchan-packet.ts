@@ -274,7 +274,7 @@ async function main() {
   }
   if (!meta.course && existingMetaRowNum === -1) {
     const ft = (meta.food_type || '').toUpperCase();
-    meta.course = /^[RJM]\d/.test(ft) ? 'staple' : 'banchan';
+    meta.course = /^[RJM]\d/.test(ft) ? 'staple' : /^[TKW]\d/.test(ft) ? 'dessert' : 'banchan';
   }
 
   const changes: string[] = [];

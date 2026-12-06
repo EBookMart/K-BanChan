@@ -416,5 +416,119 @@
         "description": ""
       }
     }
+  },
+  {
+    "id": "T",
+    "group_name": "떡",
+    "translations": {
+      "ko": {
+        "label": "떡",
+        "description": ""
+      },
+      "en": {
+        "label": "",
+        "description": ""
+      },
+      "ja": {
+        "label": "",
+        "description": ""
+      },
+      "zh": {
+        "label": "",
+        "description": ""
+      },
+      "es": {
+        "label": "",
+        "description": ""
+      },
+      "ar": {
+        "label": "",
+        "description": ""
+      },
+      "ru": {
+        "label": "",
+        "description": ""
+      },
+      "fr": {
+        "label": "",
+        "description": ""
+      }
+    }
+  },
+  {
+    "id": "K",
+    "group_name": "한과(과정류)",
+    "translations": {
+      "ko": {
+        "label": "한과(과정류)",
+        "description": ""
+      },
+      "en": {
+        "label": "",
+        "description": ""
+      },
+      "ja": {
+        "label": "",
+        "description": ""
+      },
+      "zh": {
+        "label": "",
+        "description": ""
+      },
+      "es": {
+        "label": "",
+        "description": ""
+      },
+      "ar": {
+        "label": "",
+        "description": ""
+      },
+      "ru": {
+        "label": "",
+        "description": ""
+      },
+      "fr": {
+        "label": "",
+        "description": ""
+      }
+    }
+  },
+  {
+    "id": "W",
+    "group_name": "음청류",
+    "translations": {
+      "ko": {
+        "label": "음청류",
+        "description": ""
+      },
+      "en": {
+        "label": "",
+        "description": ""
+      },
+      "ja": {
+        "label": "",
+        "description": ""
+      },
+      "zh": {
+        "label": "",
+        "description": ""
+      },
+      "es": {
+        "label": "",
+        "description": ""
+      },
+      "ar": {
+        "label": "",
+        "description": ""
+      },
+      "ru": {
+        "label": "",
+        "description": ""
+      },
+      "fr": {
+        "label": "",
+        "description": ""
+      }
+    }
   }
 ]

@@ -6,6 +6,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import BanchanCard from "@/components/BanchanCard";
 import HeroSection from "@/components/HeroSection";
+import HomeCategoryGrid from "@/components/HomeCategoryGrid";
 import SecretCodeCards from "@/components/SecretCodeCards";
 import { getTopBanchan, getFoodGroupLabel, getFoodTypeLabel } from "@/lib/banchan-v2";
 
@@ -40,6 +41,9 @@ export default function HomePage({ params: { locale } }: Props) {
         
         {/* 1. Hero 섹션 */}
         <HeroSection />
+
+        {/* 1.2. 주요 카테고리 탐색 카드 (7개 순서 통일) */}
+        <HomeCategoryGrid locale={locale} />
 
         {/* 1.5. HOT 8 DISHES 특별 큐레이션 배너 */}
         <div className="w-full max-w-7xl px-4 sm:px-6 lg:px-8 mt-4">

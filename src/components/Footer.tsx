@@ -3,12 +3,13 @@
 import Image from "next/image";
 import { Link } from "@/i18n/routing";
 import { useLocale, useTranslations } from "next-intl";
-import { getMenuVisibility } from "@/lib/menu-visibility";
+import { getVisibleNavCategories } from "@/lib/navigation";
 
 export default function Footer() {
   const t = useTranslations("footer");
+  const tNav = useTranslations("nav");
   const currentLocale = useLocale();
-  const { showBanchan, showArticles } = getMenuVisibility(currentLocale);
+  const navItems = getVisibleNavCategories(currentLocale);
 
   return (
     <footer className="w-full bg-slate-950 text-slate-400 border-t border-slate-900/80 pt-16 pb-12 transition-all duration-300">
@@ -48,20 +49,14 @@ export default function Footer() {
                   {t("home")}
                 </Link>
               </li>
-              {showBanchan && (
-                <li>
-                  <Link href="/banchan" className="hover:text-emerald-400 transition-colors">
-                    {t("banchan")}
+              {navItems.map((item) => (
+                <li key={item.id}>
+                  <Link href={item.href} className="hover:text-emerald-400 transition-colors inline-flex items-center gap-1">
+                    {item.prefix && <span>{item.prefix}</span>}
+                    <span>{tNav(item.navKey)}</span>
                   </Link>
                 </li>
-              )}
-              {showArticles && (
-                <li>
-                  <Link href="/articles" className="hover:text-emerald-400 transition-colors">
-                    {t("philosophy")}
-                  </Link>
-                </li>
-              )}
+              ))}
               <li>
                 <Link href="/contact" className="hover:text-emerald-400 transition-colors">
                   {t("contact")}

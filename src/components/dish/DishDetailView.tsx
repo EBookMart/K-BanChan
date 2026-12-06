@@ -3,21 +3,26 @@ import { Link } from "@/i18n/routing";
 import { toInternalPath } from "@/lib/locale-url";
 import { getTranslations } from "next-intl/server";
 import {
+  DESSERT_CODE_TO_SLUG,
   LocalizedBanchan,
   STAPLE_CODE_TO_SLUG,
   getFoodTypeLabel,
   getFoodGroupLabel,
   getVerifiedImageUrl,
   getRelatedBanchan,
+  getRelatedDesserts,
   getRelatedStaples,
+  getSectionInfo,
   formatStepDuration,
 } from "@/lib/banchan-v2";
 import type { Locale } from "@/types/banchan-v2";
 import { getRecipeSchema } from "@/lib/schema/recipe";
+import { buildBreadcrumbListSchema } from "@/lib/schema/ingredient";
 import { SITE_URL } from "@/lib/site";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import BanchanCard from "@/components/BanchanCard";
+import ArchiveBreadcrumb from "@/components/ArchiveBreadcrumb";
 import ReferencesBlock from "@/components/basic-cooking/ReferencesBlock";
 import { ArrowLeft, BookOpen, Lightbulb, ListPlus } from "lucide-react";
 import BanchanDetailHero from "@/components/banchan/BanchanDetailHero";
@@ -35,9 +40,12 @@ interface DishDetailViewProps {
 export default async function DishDetailView({ dish, locale }: DishDetailViewProps) {
   const typedLocale = locale as Locale;
   const t = await getTranslations("banchan");
+  const tNav = await getTranslations("nav");
+  const tFooter = await getTranslations("footer");
 
   const isStaple = dish.course === "staple";
-  const baseHref = isStaple ? "/staple" : "/banchan";
+  const isDessert = dish.course === "dessert";
+  const baseHref = isStaple ? "/staple" : isDessert ? "/dessert" : "/banchan";
   const displayName = dish.name;
   const spicyString = dish.spicy_level && dish.spicy_level > 0 ? "🌶️".repeat(dish.spicy_level) : "";
   const imageUrl = getVerifiedImageUrl(dish);
@@ -51,8 +59,14 @@ export default async function DishDetailView({ dish, locale }: DishDetailViewPro
 
   const groupHref = isStaple
     ? `/staple/${STAPLE_CODE_TO_SLUG[groupCode] || "rice"}`
-    : `/banchan/group/${groupCode}`;
-  const typeHref = isStaple ? `/staple/type/${typeCode}` : `/banchan/type/${typeCode}`;
+    : isDessert
+      ? `/dessert/${DESSERT_CODE_TO_SLUG[groupCode] || "tteok"}`
+      : `/banchan/group/${groupCode}`;
+  const typeHref = isStaple
+    ? `/staple/type/${typeCode}`
+    : isDessert
+      ? `/dessert/type/${typeCode}`
+      : `/banchan/type/${typeCode}`;
 
   const categoryLabel = (
     <span className="inline-flex items-center gap-1.5">
@@ -75,17 +89,73 @@ export default async function DishDetailView({ dish, locale }: DishDetailViewPro
 
   const relatedDishes = isStaple
     ? getRelatedStaples(dish, typedLocale, 3)
-    : getRelatedBanchan(dish, typedLocale, 3);
+    : isDessert
+      ? getRelatedDesserts(dish, typedLocale, 3)
+      : getRelatedBanchan(dish, typedLocale, 3);
 
   const relatedStory = dish.related_story
     ? getStoryBySlug(dish.related_story, typedLocale)
     : null;
   const relatedCollections = getCollectionsForDish(dish.slug, typedLocale);
 
-  const sectionBreadName = isStaple ? "Staple" : "Banchan";
+  const banchanArchiveLabel = tNav("banchan");
+  const stapleSectionName = locale === "ko" ? "주식" : getSectionInfo("staple", typedLocale).name;
+  const dessertSectionName = locale === "ko" ? "후식류" : getSectionInfo("dessert", typedLocale).name;
   const groupBreadItem = `${SITE_URL}/${locale}${groupHref}`;
   const typeBreadItem = `${SITE_URL}/${locale}${typeHref}`;
   const detailBreadItem = `${SITE_URL}/${locale}${baseHref}/${dish.slug}`;
+
+  const visualBreadcrumbs = isStaple
+    ? [
+        { label: tFooter("home"), href: "/" },
+        { label: banchanArchiveLabel, href: "/banchan" },
+        { label: stapleSectionName, href: "/staple" },
+        { label: groupLabel, href: groupHref },
+        { label: typeLabel, href: typeHref },
+        { label: displayName },
+      ]
+    : isDessert
+      ? [
+          { label: tFooter("home"), href: "/" },
+          { label: banchanArchiveLabel, href: "/banchan" },
+          { label: dessertSectionName, href: "/dessert" },
+          { label: groupLabel, href: groupHref },
+          { label: typeLabel, href: typeHref },
+          { label: displayName },
+        ]
+      : [
+          { label: tFooter("home"), href: "/" },
+          { label: banchanArchiveLabel, href: "/banchan" },
+          { label: groupLabel, href: groupHref },
+          { label: typeLabel, href: typeHref },
+          { label: displayName },
+        ];
+
+  const schemaBreadcrumbItems = isStaple
+    ? [
+        { name: tFooter("home"), url: `${SITE_URL}/${locale}` },
+        { name: banchanArchiveLabel, url: `${SITE_URL}/${locale}/banchan` },
+        { name: stapleSectionName, url: `${SITE_URL}/${locale}/staple` },
+        { name: groupLabel, url: groupBreadItem },
+        { name: typeLabel, url: typeBreadItem },
+        { name: displayName, url: detailBreadItem },
+      ]
+    : isDessert
+      ? [
+          { name: tFooter("home"), url: `${SITE_URL}/${locale}` },
+          { name: banchanArchiveLabel, url: `${SITE_URL}/${locale}/banchan` },
+          { name: dessertSectionName, url: `${SITE_URL}/${locale}/dessert` },
+          { name: groupLabel, url: groupBreadItem },
+          { name: typeLabel, url: typeBreadItem },
+          { name: displayName, url: detailBreadItem },
+        ]
+      : [
+          { name: tFooter("home"), url: `${SITE_URL}/${locale}` },
+          { name: banchanArchiveLabel, url: `${SITE_URL}/${locale}/banchan` },
+          { name: groupLabel, url: groupBreadItem },
+          { name: typeLabel, url: typeBreadItem },
+          { name: displayName, url: detailBreadItem },
+        ];
 
   return (
     <>
@@ -97,6 +167,7 @@ export default async function DishDetailView({ dish, locale }: DishDetailViewPro
         <div className="absolute bottom-20 left-1/3 w-[300px] h-[300px] bg-amber-950/10 rounded-full blur-[100px] pointer-events-none" />
 
         <div className="container mx-auto px-4 max-w-5xl relative z-10">
+          <ArchiveBreadcrumb items={visualBreadcrumbs} className="mb-4" />
           <Link
             href={baseHref}
             className="inline-flex items-center gap-2 text-sm text-slate-400 hover:text-amber-400 mb-8 transition-colors group"
@@ -374,14 +445,7 @@ export default async function DishDetailView({ dish, locale }: DishDetailViewPro
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
-              "@type": "BreadcrumbList",
-              "itemListElement": [
-                { "@type": "ListItem", "position": 1, "name": "Home", "item": `${SITE_URL}/${locale}` },
-                { "@type": "ListItem", "position": 2, "name": sectionBreadName, "item": `${SITE_URL}/${locale}${baseHref}` },
-                { "@type": "ListItem", "position": 3, "name": groupLabel, "item": groupBreadItem },
-                { "@type": "ListItem", "position": 4, "name": typeLabel, "item": typeBreadItem },
-                { "@type": "ListItem", "position": 5, "name": displayName, "item": detailBreadItem }
-              ]
+              ...buildBreadcrumbListSchema(schemaBreadcrumbItems),
             })
           }}
         />

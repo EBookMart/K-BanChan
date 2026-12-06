@@ -45,8 +45,8 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params: { locale, groupCode } }: Props): Promise<Metadata> {
   const typedLocale = locale as Locale;
   const { label, description } = getFoodGroupInfo(groupCode, typedLocale);
-  
-  if (!label) {
+  const exists = getAllFoodGroups().some((g) => g.id === groupCode);
+  if (!exists || !label) {
     return { title: "Not Found" };
   }
 
@@ -80,7 +80,8 @@ export default async function BanchanGroupPage({ params: { locale, groupCode } }
   const t = await getTranslations("banchan");
   
   const { label, description } = getFoodGroupInfo(groupCode, typedLocale);
-  if (!label) {
+  const exists = getAllFoodGroups().some((g) => g.id === groupCode);
+  if (!exists || !label) {
     notFound();
   }
 

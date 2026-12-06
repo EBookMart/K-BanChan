@@ -578,61 +578,13 @@
   {
     "id": "C5",
     "group_name": "C 건열·유지 조리찬",
-    "type_name": "튀김",
-    "name_roman": "Twigim",
+    "type_name": "튀김·부각·튀각",
+    "name_roman": "Twigim·Bugak·Twigak",
     "translations": {
       "ko": {
-        "label": "튀김",
-        "criteria": "많은 기름 속에서 익히는 음식.",
-        "examples": "새우튀김, 채소튀김"
-      },
-      "en": {
-        "label": "",
-        "criteria": "",
-        "examples": ""
-      },
-      "ja": {
-        "label": "",
-        "criteria": "",
-        "examples": ""
-      },
-      "zh": {
-        "label": "",
-        "criteria": "",
-        "examples": ""
-      },
-      "es": {
-        "label": "",
-        "criteria": "",
-        "examples": ""
-      },
-      "ar": {
-        "label": "",
-        "criteria": "",
-        "examples": ""
-      },
-      "ru": {
-        "label": "",
-        "criteria": "",
-        "examples": ""
-      },
-      "fr": {
-        "label": "",
-        "criteria": "",
-        "examples": ""
-      }
-    }
-  },
-  {
-    "id": "C6",
-    "group_name": "C 건열·유지 조리찬",
-    "type_name": "부각·튀각",
-    "name_roman": "Bugak·Twigak",
-    "translations": {
-      "ko": {
-        "label": "부각·튀각",
-        "criteria": "건조 전처리 후 튀기는 전통 저장찬. 부각은 풀옷을 바르고, 튀각은 재료 자체를 말려 튀긴다.",
-        "examples": "김부각, 고추부각, 다시마튀각"
+        "label": "튀김·부각·튀각",
+        "criteria": "많은 기름 속에서 익히거나, 건조·풀칠 전처리 후 바삭하게 튀겨 내는 음식. 일반 튀김, 부각, 튀각을 포함한다.",
+        "examples": "김부각, 다시마튀각, 고추부각, 새우튀김, 채소튀김"
       },
       "en": {
         "label": "",
@@ -2202,6 +2154,774 @@
       },
       "fr": {
         "label": "Sujebi (Soupe de pâte déchirée)",
+        "criteria": "",
+        "examples": ""
+      }
+    }
+  },
+  {
+    "id": "T1",
+    "group_name": "떡",
+    "type_name": "찌는 떡",
+    "name_roman": "Jjin-tteok",
+    "translations": {
+      "ko": {
+        "label": "찌는 떡",
+        "criteria": "",
+        "examples": "백설기, 시루떡, 송편, 증편"
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      }
+    }
+  },
+  {
+    "id": "T2",
+    "group_name": "떡",
+    "type_name": "치는 떡",
+    "name_roman": "Chin-tteok",
+    "translations": {
+      "ko": {
+        "label": "치는 떡",
+        "criteria": "",
+        "examples": "인절미, 절편, 가래떡"
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      }
+    }
+  },
+  {
+    "id": "T3",
+    "group_name": "떡",
+    "type_name": "지지는 떡",
+    "name_roman": "Jijin-tteok",
+    "translations": {
+      "ko": {
+        "label": "지지는 떡",
+        "criteria": "",
+        "examples": "화전, 부꾸미, 주악"
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      }
+    }
+  },
+  {
+    "id": "T4",
+    "group_name": "떡",
+    "type_name": "삶는 떡",
+    "name_roman": "Salmeun-tteok",
+    "translations": {
+      "ko": {
+        "label": "삶는 떡",
+        "criteria": "",
+        "examples": "경단, 단자"
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      }
+    }
+  },
+  {
+    "id": "K1",
+    "group_name": "한과(과정류)",
+    "type_name": "유밀과",
+    "name_roman": "Yumilgwa",
+    "translations": {
+      "ko": {
+        "label": "유밀과",
+        "criteria": "",
+        "examples": "약과, 산자, 강정"
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      }
+    }
+  },
+  {
+    "id": "K2",
+    "group_name": "한과(과정류)",
+    "type_name": "다식",
+    "name_roman": "Dasik",
+    "translations": {
+      "ko": {
+        "label": "다식",
+        "criteria": "",
+        "examples": "송화다식, 흑임자다식, 쌀다식"
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      }
+    }
+  },
+  {
+    "id": "K3",
+    "group_name": "한과(과정류)",
+    "type_name": "정과",
+    "name_roman": "Jeonggwa",
+    "translations": {
+      "ko": {
+        "label": "정과",
+        "criteria": "",
+        "examples": "인삼정과, 도라지정과, 연근정과"
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      }
+    }
+  },
+  {
+    "id": "K4",
+    "group_name": "한과(과정류)",
+    "type_name": "과편",
+    "name_roman": "Gwapyeon",
+    "translations": {
+      "ko": {
+        "label": "과편",
+        "criteria": "",
+        "examples": "살구과편, 모과과편, 오미자과편"
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      }
+    }
+  },
+  {
+    "id": "K5",
+    "group_name": "한과(과정류)",
+    "type_name": "숙실과",
+    "name_roman": "Suksilgwa",
+    "translations": {
+      "ko": {
+        "label": "숙실과",
+        "criteria": "",
+        "examples": "밤초, 대추초, 율란, 조란"
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      }
+    }
+  },
+  {
+    "id": "K6",
+    "group_name": "한과(과정류)",
+    "type_name": "엿강정",
+    "name_roman": "Yeotgangjeong",
+    "translations": {
+      "ko": {
+        "label": "엿강정",
+        "criteria": "",
+        "examples": "깨강정, 땅콩강정, 호두강정"
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      }
+    }
+  },
+  {
+    "id": "W1",
+    "group_name": "음청류",
+    "type_name": "차",
+    "name_roman": "Cha",
+    "translations": {
+      "ko": {
+        "label": "차",
+        "criteria": "",
+        "examples": "유자차, 생강차, 대추차, 오미자차"
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      }
+    }
+  },
+  {
+    "id": "W2",
+    "group_name": "음청류",
+    "type_name": "화채",
+    "name_roman": "Hwachae",
+    "translations": {
+      "ko": {
+        "label": "화채",
+        "criteria": "",
+        "examples": "오미자화채, 수박화채, 진달래화채"
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      }
+    }
+  },
+  {
+    "id": "W3",
+    "group_name": "음청류",
+    "type_name": "식혜",
+    "name_roman": "Sikhye",
+    "translations": {
+      "ko": {
+        "label": "식혜",
+        "criteria": "",
+        "examples": "단술, 안동식혜, 호박식혜"
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      }
+    }
+  },
+  {
+    "id": "W4",
+    "group_name": "음청류",
+    "type_name": "수정과",
+    "name_roman": "Sujeonggwa",
+    "translations": {
+      "ko": {
+        "label": "수정과",
+        "criteria": "",
+        "examples": "곶감수정과"
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      }
+    }
+  },
+  {
+    "id": "W5",
+    "group_name": "음청류",
+    "type_name": "수단",
+    "name_roman": "Sudan",
+    "translations": {
+      "ko": {
+        "label": "수단",
+        "criteria": "",
+        "examples": "원소병, 보리수단"
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      }
+    }
+  },
+  {
+    "id": "W6",
+    "group_name": "음청류",
+    "type_name": "미숫가루",
+    "name_roman": "Misutgaru",
+    "translations": {
+      "ko": {
+        "label": "미숫가루",
+        "criteria": "",
+        "examples": "오곡미숫가루, 율무미숫가루"
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": ""
+      },
+      "fr": {
+        "label": "",
         "criteria": "",
         "examples": ""
       }

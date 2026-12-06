@@ -4,6 +4,8 @@ import { setRequestLocale, getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/routing";
 import {
   STAPLE_CODE_TO_SLUG,
+  getAllBanchan,
+  getAllDesserts,
   getAllStaples,
   getCountByStapleGroup,
   getFoodGroupInfo,
@@ -14,10 +16,13 @@ import {
 } from "@/lib/banchan-v2";
 import type { Locale } from "@/types/banchan-v2";
 import { getCollectionPageSchema } from "@/lib/schema/collectionPage";
+import { buildBreadcrumbListSchema } from "@/lib/schema/ingredient";
 import { SITE_URL } from "@/lib/site";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import BanchanCard from "@/components/BanchanCard";
+import ArchiveBreadcrumb from "@/components/ArchiveBreadcrumb";
+import ArchiveSectionTabs from "@/components/banchan/ArchiveSectionTabs";
 import { BookOpen, ArrowRight } from "lucide-react";
 
 type Props = {
@@ -64,10 +69,24 @@ export default async function StapleHubPage({ params: { locale } }: Props) {
   setRequestLocale(locale);
   const typedLocale = locale as Locale;
   const t = await getTranslations("banchan");
+  const tNav = await getTranslations("nav");
+  const tFooter = await getTranslations("footer");
 
   const allStaples = getAllStaples(typedLocale);
+  const allBanchan = getAllBanchan(typedLocale);
+  const allDesserts = getAllDesserts(typedLocale);
   const groups = getStapleFoodGroups();
   const section = getSectionInfo("staple", typedLocale);
+  const stapleLabel = locale === "ko" ? "주식" : section.name;
+
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    ...buildBreadcrumbListSchema([
+      { name: tFooter("home"), url: `${SITE_URL}/${locale}` },
+      { name: tNav("banchan"), url: `${SITE_URL}/${locale}/banchan` },
+      { name: stapleLabel, url: `${SITE_URL}/${locale}/staple` },
+    ]),
+  };
 
   const schema =
     allStaples.length > 0
@@ -86,6 +105,23 @@ export default async function StapleHubPage({ params: { locale } }: Props) {
     <div className="min-h-screen flex flex-col bg-slate-950 text-slate-100">
       <Header />
       <main className="flex-grow pt-10 pb-20 container mx-auto px-4 max-w-7xl">
+        <ArchiveBreadcrumb
+          className="mb-6"
+          items={[
+            { label: tFooter("home"), href: "/" },
+            { label: tNav("banchan"), href: "/banchan" },
+            { label: stapleLabel },
+          ]}
+        />
+
+        <ArchiveSectionTabs
+          activeSection="staple"
+          locale={locale}
+          banchanCount={allBanchan.length}
+          stapleCount={allStaples.length}
+          dessertCount={allDesserts.length}
+        />
+
         <div className="max-w-3xl mx-auto text-center mb-12">
           <h1 className="text-4xl md:text-5xl font-black mb-4 bg-gradient-to-r from-amber-300 via-teal-300 to-emerald-400 bg-clip-text text-transparent tracking-tight">
             {section.name}
@@ -161,6 +197,10 @@ export default async function StapleHubPage({ params: { locale } }: Props) {
             dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
           />
         )}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+        />
       </main>
       <Footer />
     </div>

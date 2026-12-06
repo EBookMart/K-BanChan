@@ -74,9 +74,9 @@ export function getPublishStatus(
   const uksc = metaRow.uksc_code ? String(metaRow.uksc_code).trim() : '';
   if (!uksc) addMissingReq('uksc_code');
   else {
-    // A~H: 반찬, R|J|M: 주식 (T|Q|U는 향후 후식용 예약)
-    if (!/^UKSC-([A-H]|[RJM])[1-9]-[0-9]{3}$/.test(uksc)) {
-      addError('uksc_code', '형식 위반 (UKSC-{A~H|R|J|M}1~9-NNN)');
+    // A~H: 반찬, R|J|M: 주식, T|K|W: 후식류
+    if (!/^UKSC-([A-H]|[RJM]|[TKW])[1-9]-[0-9]{3}$/.test(uksc)) {
+      addError('uksc_code', '형식 위반 (UKSC-{A~H|R|J|M|T|K|W}1~9-NNN)');
     } else {
       const prefix = uksc.substring(0, 7); // UKSC-XX
       if (`UKSC-${metaRow.food_type}` !== prefix) {
@@ -85,6 +85,8 @@ export function getPublishStatus(
       const groupChar = uksc.charAt(5);
       if (courseRaw === 'staple' && !/[RJM]/.test(groupChar)) {
         addError('course', `course=staple 항목의 uksc_code(${uksc})는 R/J/M 분류여야 합니다.`);
+      } else if (courseRaw === 'dessert' && !/[TKW]/.test(groupChar)) {
+        addError('course', `course=dessert 항목의 uksc_code(${uksc})는 T/K/W 분류여야 합니다.`);
       } else if (courseRaw === 'banchan' && !/[A-H]/.test(groupChar)) {
         addError('course', `course=banchan 항목의 uksc_code(${uksc})는 A~H 분류여야 합니다.`);
       }

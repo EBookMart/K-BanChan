@@ -5,17 +5,25 @@ const locales = ['ko', 'en', 'ja', 'zh', 'es', 'fr', 'ar', 'ru'];
 const baseUrl = SITE_URL;
 
 import {
+  DESSERT_CODE_TO_SLUG,
   STAPLE_CODE_TO_SLUG,
   getAllBanchan,
+  getAllDesserts,
   getAllFoodGroups,
   getAllFoodTypes,
   getAllStaples,
   getBanchanByFoodGroup,
   getBanchanByFoodType,
+  getCountByDessertGroup,
+  getCountByDessertType,
   getCountByFoodGroup,
   getCountByFoodType,
   getCountByStapleGroup,
   getCountByStapleType,
+  getDessertFoodGroups,
+  getDessertFoodTypes,
+  getDessertsByFoodGroup,
+  getDessertsByFoodType,
   getStapleFoodGroups,
   getStapleFoodTypes,
   getStaplesByFoodGroup,
@@ -383,6 +391,95 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       avail.forEach((loc) => {
         sitemapEntries.push({
           url: `${baseUrl}/${loc}/staple/${item.slug}`,
+          ...(lastMod ? { lastModified: lastMod } : {}),
+          changeFrequency: 'monthly',
+          priority: 0.7,
+          alternates: alts,
+        });
+      });
+    });
+  }
+
+  // 공개된 후식류(떡·한과·음청류) 허브 · 대분류 · 세부유형 · 개별 페이지 (공개 항목이 있는 경우만 포함)
+  const dessertAvailableLocales = locales.filter(
+    (locale) => getAllDesserts(locale as Locale).length > 0
+  );
+  if (dessertAvailableLocales.length > 0) {
+    const dessertHubAlternates: { languages: Record<string, string> } = { languages: {} };
+    dessertAvailableLocales.forEach((loc) => {
+      dessertHubAlternates.languages[loc] = `${baseUrl}/${loc}/dessert`;
+    });
+    dessertHubAlternates.languages['x-default'] = `${baseUrl}/${dessertAvailableLocales.includes('ko') ? 'ko' : dessertAvailableLocales[0]}/dessert`;
+
+    dessertAvailableLocales.forEach((loc) => {
+      const items = getAllDesserts(loc as Locale);
+      const lastMod = latestDate(items.map((b) => b.modified_date));
+      sitemapEntries.push({
+        url: `${baseUrl}/${loc}/dessert`,
+        ...(lastMod ? { lastModified: lastMod } : {}),
+        changeFrequency: 'weekly',
+        priority: 0.8,
+        alternates: dessertHubAlternates,
+      });
+    });
+
+    getDessertFoodGroups().forEach((group) => {
+      const groupSlug = DESSERT_CODE_TO_SLUG[group.id] || 'tteok';
+      const avail = locales.filter((loc) => getCountByDessertGroup(group.id, loc as Locale) > 0);
+      if (avail.length === 0) return;
+      const alts: { languages: Record<string, string> } = { languages: {} };
+      avail.forEach((loc) => {
+        alts.languages[loc] = `${baseUrl}/${loc}/dessert/${groupSlug}`;
+      });
+      alts.languages['x-default'] = `${baseUrl}/${avail.includes('ko') ? 'ko' : avail[0]}/dessert/${groupSlug}`;
+      avail.forEach((loc) => {
+        const items = getDessertsByFoodGroup(group.id, loc as Locale);
+        const lastMod = latestDate(items.map((b) => b.modified_date));
+        sitemapEntries.push({
+          url: `${baseUrl}/${loc}/dessert/${groupSlug}`,
+          ...(lastMod ? { lastModified: lastMod } : {}),
+          changeFrequency: 'weekly',
+          priority: 0.7,
+          alternates: alts,
+        });
+      });
+    });
+
+    getDessertFoodTypes().forEach((type) => {
+      const avail = locales.filter((loc) => getCountByDessertType(type.id, loc as Locale) > 0);
+      if (avail.length === 0) return;
+      const alts: { languages: Record<string, string> } = { languages: {} };
+      avail.forEach((loc) => {
+        alts.languages[loc] = `${baseUrl}/${loc}/dessert/type/${type.id}`;
+      });
+      alts.languages['x-default'] = `${baseUrl}/${avail.includes('ko') ? 'ko' : avail[0]}/dessert/type/${type.id}`;
+      avail.forEach((loc) => {
+        const items = getDessertsByFoodType(type.id, loc as Locale);
+        const lastMod = latestDate(items.map((b) => b.modified_date));
+        sitemapEntries.push({
+          url: `${baseUrl}/${loc}/dessert/type/${type.id}`,
+          ...(lastMod ? { lastModified: lastMod } : {}),
+          changeFrequency: 'weekly',
+          priority: 0.6,
+          alternates: alts,
+        });
+      });
+    });
+
+    const publishedDessertsKo = getAllDesserts('ko');
+    publishedDessertsKo.forEach((item) => {
+      const avail = locales.filter((loc) =>
+        getAllDesserts(loc as Locale).some((x) => x.slug === item.slug)
+      );
+      if (avail.length === 0) return;
+      const alts: { languages: Record<string, string> } = { languages: {} };
+      avail.forEach((loc) => {
+        alts.languages[loc] = `${baseUrl}/${loc}/dessert/${item.slug}`;
+      });
+      const lastMod = latestDate([item.modified_date]);
+      avail.forEach((loc) => {
+        sitemapEntries.push({
+          url: `${baseUrl}/${loc}/dessert/${item.slug}`,
           ...(lastMod ? { lastModified: lastMod } : {}),
           changeFrequency: 'monthly',
           priority: 0.7,

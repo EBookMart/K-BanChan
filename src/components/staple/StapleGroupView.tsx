@@ -15,11 +15,13 @@ import {
 import type { Locale } from "@/types/banchan-v2";
 import { getCollectionPageSchema } from "@/lib/schema/collectionPage";
 import { getUkscGroupTerm } from "@/lib/schema/uksc";
+import { buildBreadcrumbListSchema } from "@/lib/schema/ingredient";
 import { SITE_URL } from "@/lib/site";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import BanchanCard from "@/components/BanchanCard";
-import { ArrowLeft, ChefHat } from "lucide-react";
+import ArchiveBreadcrumb from "@/components/ArchiveBreadcrumb";
+import { ChefHat } from "lucide-react";
 
 const STAPLE_SECTION_KEY_BY_GROUP: Record<"R" | "J" | "M", string> = {
   R: "staple-rice",
@@ -69,33 +71,49 @@ export function buildStapleGroupMetadata(locale: string, groupCode: "R" | "J" | 
 export async function StapleGroupView({ locale, groupCode }: { locale: string; groupCode: "R" | "J" | "M" }) {
   const typedLocale = locale as Locale;
   const t = await getTranslations("banchan");
+  const tNav = await getTranslations("nav");
+  const tFooter = await getTranslations("footer");
   const { label, description } = getStapleGroupMeta(groupCode, typedLocale);
   if (!label) notFound();
 
   const items = getStaplesByFoodGroup(groupCode, typedLocale);
   const typesInGroup = getStapleFoodTypes(groupCode);
   const groupSlug = STAPLE_CODE_TO_SLUG[groupCode];
+  const stapleLabel = locale === "ko" ? "주식" : getSectionInfo("staple", typedLocale).name;
+
+  const breadcrumbItems = [
+    { label: tFooter("home"), href: "/" },
+    { label: tNav("banchan"), href: "/banchan" },
+    { label: stapleLabel, href: "/staple" },
+    { label },
+  ];
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    ...buildBreadcrumbListSchema([
+      { name: tFooter("home"), url: `${SITE_URL}/${locale}` },
+      { name: tNav("banchan"), url: `${SITE_URL}/${locale}/banchan` },
+      { name: stapleLabel, url: `${SITE_URL}/${locale}/staple` },
+      { name: label, url: `${SITE_URL}/${locale}/staple/${groupSlug}` },
+    ]),
+  };
 
   if (items.length === 0) {
     return (
       <div className="min-h-screen flex flex-col bg-slate-950 text-slate-100">
         <Header />
-        <main className="flex-grow flex flex-col items-center justify-center p-8 text-center mt-20 relative">
-          <Link
-            href="/staple"
-            className="absolute top-8 left-8 inline-flex items-center gap-2 text-slate-400 hover:text-white font-medium text-sm transition-colors"
-          >
-            <ArrowLeft className="w-4 h-4" />
-            <span>{t("detail.back_to_list")}</span>
-          </Link>
-          <div className="w-24 h-24 mb-6 bg-slate-900 rounded-full flex items-center justify-center opacity-50">
-            <ChefHat className="w-10 h-10 text-slate-500" />
+        <main className="flex-grow pt-10 pb-20 container mx-auto px-4 max-w-7xl flex flex-col">
+          <ArchiveBreadcrumb items={breadcrumbItems} className="mb-12" />
+          <div className="flex-grow flex flex-col items-center justify-center p-8 text-center">
+            <div className="w-24 h-24 mb-6 bg-slate-900 rounded-full flex items-center justify-center opacity-50">
+              <ChefHat className="w-10 h-10 text-slate-500" />
+            </div>
+            <h1 className="text-3xl font-black text-white mb-4">{label}</h1>
+            {description && <p className="text-slate-400 max-w-lg mb-8 leading-relaxed">{description}</p>}
+            <div className="inline-block px-6 py-4 rounded-xl bg-slate-900/80 border border-slate-800 text-slate-300">
+              <p className="text-sm font-medium">{t("coming_soon")}</p>
+            </div>
           </div>
-          <h1 className="text-3xl font-black text-white mb-4">{label}</h1>
-          {description && <p className="text-slate-400 max-w-lg mb-8 leading-relaxed">{description}</p>}
-          <div className="inline-block px-6 py-4 rounded-xl bg-slate-900/80 border border-slate-800 text-slate-300">
-            <p className="text-sm font-medium">{t("coming_soon")}</p>
-          </div>
+          <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
         </main>
         <Footer />
       </div>
@@ -119,14 +137,8 @@ export async function StapleGroupView({ locale, groupCode }: { locale: string; g
     <div className="min-h-screen flex flex-col bg-slate-950 text-slate-100">
       <Header />
       <main className="flex-grow pt-10 pb-20 container mx-auto px-4 max-w-7xl">
+        <ArchiveBreadcrumb items={breadcrumbItems} className="mb-6" />
         <div className="mb-10">
-          <Link
-            href="/staple"
-            className="inline-flex items-center gap-2 text-sm text-slate-400 hover:text-amber-400 transition-colors mb-6"
-          >
-            <ArrowLeft className="w-4 h-4" />
-            <span>{t("detail.back_to_list")}</span>
-          </Link>
           <h1 className="text-3xl md:text-5xl font-black text-white mb-4">{label}</h1>
           {description && <p className="text-slate-300 max-w-3xl text-sm md:text-base leading-relaxed">{description}</p>}
         </div>
@@ -159,6 +171,7 @@ export async function StapleGroupView({ locale, groupCode }: { locale: string; g
 
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(groupTerm) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       </main>
       <Footer />
     </div>

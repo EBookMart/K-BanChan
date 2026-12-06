@@ -44,8 +44,8 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params: { locale, typeCode } }: Props): Promise<Metadata> {
   const typedLocale = locale as Locale;
   const { label, nameRoman, criteria, examples } = getFoodTypeInfo(typeCode, typedLocale);
-  
-  if (!label) {
+  const exists = getAllFoodTypes().some((t) => t.id === typeCode);
+  if (!exists || !label) {
     return { title: "Not Found" };
   }
 
@@ -81,7 +81,8 @@ export default async function BanchanTypePage({ params: { locale, typeCode } }: 
   const t = await getTranslations("banchan");
   
   const { label, criteria, examples } = getFoodTypeInfo(typeCode, typedLocale);
-  if (!label) {
+  const exists = getAllFoodTypes().some((t) => t.id === typeCode);
+  if (!exists || !label) {
     notFound();
   }
 

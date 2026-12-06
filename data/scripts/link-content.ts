@@ -51,7 +51,15 @@ function buildLocaleUrl(locale: string, internalPath: string): string {
 }
 
 function getDishInternalPath(b: any): string {
-  return b?.course === 'staple' ? `/staple/${b.slug}` : `/banchan/${b.slug}`;
+  if (b?.course === 'staple') return `/staple/${b.slug}`;
+  if (b?.course === 'dessert') return `/dessert/${b.slug}`;
+  return `/banchan/${b.slug}`;
+}
+
+function getDishCategory(b: any): 'main_dish' | 'dessert' | 'banchan' {
+  if (b?.course === 'staple') return 'main_dish';
+  if (b?.course === 'dessert') return 'dessert';
+  return 'banchan';
 }
 
 // 1. Build Dictionary from Banchan & Staple (only for published dishes & locales where the dish page exists)
@@ -260,7 +268,7 @@ linkedBanchanData.forEach((b: any) => {
       title: trans.name,
       url: buildLocaleUrl(lang, getDishInternalPath(b)),
       type: 'dish',
-      dishCategory: b.course === 'staple' ? 'main_dish' : 'banchan'
+      dishCategory: getDishCategory(b)
     };
 
     if (trans.summary) {
@@ -328,7 +336,7 @@ if (basicCookingData) {
         url: targetUrl,
         targetId: b.slug,
         kind: 'dish',
-        dishCategory: b.course === 'staple' ? 'main_dish' : 'banchan',
+        dishCategory: getDishCategory(b),
       });
       if (Array.isArray(tr.alt_names)) {
         tr.alt_names.forEach((alt: string) => {
@@ -339,7 +347,7 @@ if (basicCookingData) {
               url: targetUrl,
               targetId: b.slug,
               kind: 'dish',
-              dishCategory: b.course === 'staple' ? 'main_dish' : 'banchan',
+              dishCategory: getDishCategory(b),
             });
           }
         });

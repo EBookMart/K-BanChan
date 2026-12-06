@@ -1,8 +1,9 @@
 import React, { Suspense } from "react";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { getAllBanchan, getFoodGroups, getFoodTypes } from "@/lib/banchan-v2";
+import { getAllBanchan, getAllDesserts, getAllStaples, getFoodGroups, getFoodTypes } from "@/lib/banchan-v2";
 import { SITE_URL } from "@/lib/site";
 import type { Locale } from "@/types/banchan-v2";
+import ArchiveSectionTabs from "@/components/banchan/ArchiveSectionTabs";
 import BanchanGrid from "@/components/BanchanGrid";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -62,6 +63,8 @@ export default async function BanchanListPage({ params: { locale } }: Props) {
   const t = await getTranslations("banchan");
   
   const allBanchan = getAllBanchan(typedLocale);
+  const allStaples = getAllStaples(typedLocale);
+  const allDesserts = getAllDesserts(typedLocale);
   const foodGroups = getFoodGroups(typedLocale);
   const foodTypes = getFoodTypes(typedLocale);
 
@@ -103,9 +106,18 @@ export default async function BanchanListPage({ params: { locale } }: Props) {
           <h1 className="text-4xl md:text-6xl font-black text-center mb-2 bg-gradient-to-r from-emerald-400 via-teal-300 to-amber-300 bg-clip-text text-transparent tracking-tight">
             {t("title")}
           </h1>
-          <p className="text-center text-slate-400 text-sm md:text-base font-medium mb-6 max-w-xl mx-auto">
+          <p className="text-center text-slate-400 text-sm md:text-base font-medium mb-8 max-w-xl mx-auto">
             {t("subtitle")}
           </p>
+
+          {/* 3개 섹션 전환 카드 (주식 · 반찬 · 후식류) */}
+          <ArchiveSectionTabs
+            activeSection="banchan"
+            locale={locale}
+            banchanCount={allBanchan.length}
+            stapleCount={allStaples.length}
+            dessertCount={allDesserts.length}
+          />
 
           {/* 목록 검색 및 그리드 */}
           <Suspense fallback={<div className="h-20" />}>

@@ -360,10 +360,18 @@ fs.writeFileSync(path.join(GENERATED_DIR, 'staple_locales.json'), JSON.stringify
 const banchanLocalesCount: Record<string, number> = {};
 langs.forEach(l => {
   banchanLocalesCount[l] = outBanchan.filter(
-    (b: any) => b.course !== 'staple' && b.is_published === true && Array.isArray(b.availableLocales) && b.availableLocales.includes(l)
+    (b: any) => (!b.course || b.course === 'banchan') && b.is_published === true && Array.isArray(b.availableLocales) && b.availableLocales.includes(l)
   ).length;
 });
 fs.writeFileSync(path.join(GENERATED_DIR, 'banchan_locales.json'), JSON.stringify(banchanLocalesCount, null, 2));
+
+const dessertLocalesCount: Record<string, number> = {};
+langs.forEach(l => {
+  dessertLocalesCount[l] = outBanchan.filter(
+    (b: any) => b.course === 'dessert' && b.is_published === true && Array.isArray(b.availableLocales) && b.availableLocales.includes(l)
+  ).length;
+});
+fs.writeFileSync(path.join(GENERATED_DIR, 'dessert_locales.json'), JSON.stringify(dessertLocalesCount, null, 2));
 fs.writeFileSync(path.join(GENERATED_DIR, 'cooking_methods.json'), JSON.stringify(outCookingMethods, null, 2));
 fs.writeFileSync(path.join(GENERATED_DIR, 'attributes.json'), JSON.stringify(outAttributes, null, 2));
 fs.writeFileSync(path.join(GENERATED_DIR, 'banchan.json'), JSON.stringify(outBanchan, null, 2));
