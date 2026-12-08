@@ -2308,5 +2308,35 @@
     "note": "",
     "is_set": false,
     "citation": "[KBC-0156] 윤덕인, 「우리나라 전통음식의 조리법과 조리기기의 변천에 관한 연구」, 한맛한얼 5(2), 2012"
+  },
+  "KBC-0157": {
+    "id": "KBC-0157",
+    "type": "단행본",
+    "title": "한국 식생활문화사",
+    "author": "정연식",
+    "publisher": "동북아역사재단",
+    "year": "2025",
+    "pages": "349",
+    "isbn": "9791171612338",
+    "issn": "",
+    "verified_status": "확인",
+    "note": "eBook",
+    "is_set": false,
+    "citation": "[KBC-0157] 정연식, 『한국 식생활문화사』, 동북아역사재단, 2025"
+  },
+  "KBC-0158": {
+    "id": "KBC-0158",
+    "type": "단행본",
+    "title": "한국 음식명의 일본어 표기",
+    "author": "박혜란",
+    "publisher": "한국학술정보㈜",
+    "year": "2008",
+    "pages": "171",
+    "isbn": "9788953404373",
+    "issn": "",
+    "verified_status": "확인",
+    "note": "번역참고",
+    "is_set": false,
+    "citation": "[KBC-0158] 박혜란, 『한국 음식명의 일본어 표기』, 한국학술정보㈜, 2008"
   }
 }

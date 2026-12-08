@@ -62,7 +62,8 @@ export default function BanchanDetailHero({
   totalTimeText,
 }: Props) {
   const hasImage = Boolean(imageUrl && imageUrl.trim() !== "");
-  const creditLabel = imageCredit?.trim() || imageLicense?.trim() || "";
+  const creditParts = [imageCredit?.trim(), imageLicense?.trim()].filter(Boolean);
+  const creditLabel = creditParts.join(" / ");
 
   return (
     <div className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 items-center mb-12">
