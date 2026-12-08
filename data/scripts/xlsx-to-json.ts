@@ -244,7 +244,16 @@ const outBanchan = metaSheet.map((row: any) => {
     modified_date: row.modified_date,
   };
 
-  if (row.total_time !== '') item.total_time = `PT${row.total_time}M`;
+  if (row.total_time !== '') {
+    const totalMins = Number(row.total_time);
+    if (Number.isFinite(totalMins) && totalMins >= 60) {
+      const hours = Math.floor(totalMins / 60);
+      const remMins = totalMins % 60;
+      item.total_time = remMins > 0 ? `PT${hours}H${remMins}M` : `PT${hours}H`;
+    } else {
+      item.total_time = `PT${row.total_time}M`;
+    }
+  }
   if (row.difficulty !== '') item.difficulty = row.difficulty;
   if (row.season !== '') item.season = row.season;
   if (row.storage_days !== '') item.storage_days = Number(row.storage_days);
