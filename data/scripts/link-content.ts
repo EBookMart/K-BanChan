@@ -159,9 +159,15 @@ ingredientsData.forEach((ing: any) => {
   });
 });
 
-// Sort dictionaries by term length descending (Longer matches first)
+// Sort dictionaries by term length descending (Longer matches first; on ties, ingredient beats dish/banchan)
 locales.forEach((lang) => {
-  dict[lang].sort((a, b) => b.term.length - a.term.length);
+  dict[lang].sort((a, b) => {
+    const lenDiff = b.term.length - a.term.length;
+    if (lenDiff !== 0) return lenDiff;
+    if (a.kind === 'ingredient' && b.kind !== 'ingredient') return -1;
+    if (a.kind !== 'ingredient' && b.kind === 'ingredient') return 1;
+    return 0;
+  });
   ingredientDict[lang].sort((a, b) => b.term.length - a.term.length);
 });
 
@@ -208,8 +214,8 @@ function applyLinks(
 
   for (const entry of entries) {
     if (linkedTermsCount >= maxLinks) break;
-    if (entry.targetId === sourceInfo.id) continue;
-    if (entry.term === sourceInfo.title) continue;
+    if (entry.targetId === sourceInfo.id && entry.kind !== 'ingredient') continue;
+    if (entry.term === sourceInfo.title && !(sourceInfo.type === 'dish' && entry.kind === 'ingredient')) continue;
 
     const escapedTerm = entry.term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
     const isSingleChar = entry.term.length === 1;
