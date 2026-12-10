@@ -3944,6 +3944,912 @@
       "dishCategory": "banchan"
     }
   ],
+  "radish": [
+    {
+      "id": "musaengchae",
+      "title": "무생채",
+      "url": "/ko/banchan/musaengchae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "mumallangi-muchim",
+      "title": "무말랭이무침",
+      "url": "/ko/banchan/mumallangi-muchim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "dongchimi",
+      "title": "동치미",
+      "url": "/ko/banchan/dongchimi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "obangsaek",
+      "title": "五方色 (五方色): 視覚的調和 - 五行",
+      "url": "/ja/articles/obangsaek",
+      "type": "article"
+    },
+    {
+      "id": "obangsaek",
+      "title": "五方色 (五方色): 视觉和谐 - 五行",
+      "url": "/zh/articles/obangsaek",
+      "type": "article"
+    },
+    {
+      "id": "bandal-sseolgi",
+      "title": "반달썰기",
+      "url": "/ko/cooking-methods/cutting/bandal-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "bandal-sseolgi",
+      "title": "Bandal-sseolgi",
+      "url": "/en/cooking-methods/cutting/bandal-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "bandal-sseolgi",
+      "title": "Bandal-sseolgi",
+      "url": "/ja/cooking-methods/cutting/bandal-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "bandal-sseolgi",
+      "title": "Bandal-sseolgi",
+      "url": "/zh/cooking-methods/cutting/bandal-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "bandal-sseolgi",
+      "title": "Bandal-sseolgi",
+      "url": "/es/cooking-methods/cutting/bandal-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "bandal-sseolgi",
+      "title": "Bandal-sseolgi",
+      "url": "/ar/cooking-methods/cutting/bandal-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "bandal-sseolgi",
+      "title": "Bandal-sseolgi",
+      "url": "/ru/cooking-methods/cutting/bandal-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "bandal-sseolgi",
+      "title": "Bandal-sseolgi",
+      "url": "/fr/cooking-methods/cutting/bandal-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "sogogi-yuksu",
+      "title": "소고기 육수(양지·사태)",
+      "url": "/ko/cooking-methods/stocks/sogogi-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "sogogi-yuksu",
+      "title": "Sogogi yuksu",
+      "url": "/en/cooking-methods/stocks/sogogi-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "sogogi-yuksu",
+      "title": "Sogogi yuksu",
+      "url": "/ja/cooking-methods/stocks/sogogi-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "sogogi-yuksu",
+      "title": "Sogogi yuksu",
+      "url": "/zh/cooking-methods/stocks/sogogi-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "sogogi-yuksu",
+      "title": "Sogogi yuksu",
+      "url": "/es/cooking-methods/stocks/sogogi-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "sogogi-yuksu",
+      "title": "Sogogi yuksu",
+      "url": "/ar/cooking-methods/stocks/sogogi-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "sogogi-yuksu",
+      "title": "Sogogi yuksu",
+      "url": "/ru/cooking-methods/stocks/sogogi-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "sogogi-yuksu",
+      "title": "Sogogi yuksu",
+      "url": "/fr/cooking-methods/stocks/sogogi-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "eunhaengip-sseolgi",
+      "title": "은행잎썰기",
+      "url": "/ko/cooking-methods/cutting/eunhaengip-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "eunhaengip-sseolgi",
+      "title": "Eunhaengip-sseolgi",
+      "url": "/en/cooking-methods/cutting/eunhaengip-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "eunhaengip-sseolgi",
+      "title": "Eunhaengip-sseolgi",
+      "url": "/ja/cooking-methods/cutting/eunhaengip-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "eunhaengip-sseolgi",
+      "title": "Eunhaengip-sseolgi",
+      "url": "/zh/cooking-methods/cutting/eunhaengip-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "eunhaengip-sseolgi",
+      "title": "Eunhaengip-sseolgi",
+      "url": "/es/cooking-methods/cutting/eunhaengip-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "eunhaengip-sseolgi",
+      "title": "Eunhaengip-sseolgi",
+      "url": "/ar/cooking-methods/cutting/eunhaengip-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "eunhaengip-sseolgi",
+      "title": "Eunhaengip-sseolgi",
+      "url": "/ru/cooking-methods/cutting/eunhaengip-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "eunhaengip-sseolgi",
+      "title": "Eunhaengip-sseolgi",
+      "url": "/fr/cooking-methods/cutting/eunhaengip-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "yalpak-sseolgi",
+      "title": "얄팍썰기(편썰기)",
+      "url": "/ko/cooking-methods/cutting/yalpak-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "yalpak-sseolgi",
+      "title": "Yalpak-sseolgi / Pyeon-sseolgi",
+      "url": "/en/cooking-methods/cutting/yalpak-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "yalpak-sseolgi",
+      "title": "Yalpak-sseolgi / Pyeon-sseolgi",
+      "url": "/ja/cooking-methods/cutting/yalpak-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "yalpak-sseolgi",
+      "title": "Yalpak-sseolgi / Pyeon-sseolgi",
+      "url": "/zh/cooking-methods/cutting/yalpak-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "yalpak-sseolgi",
+      "title": "Yalpak-sseolgi / Pyeon-sseolgi",
+      "url": "/es/cooking-methods/cutting/yalpak-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "yalpak-sseolgi",
+      "title": "Yalpak-sseolgi / Pyeon-sseolgi",
+      "url": "/ar/cooking-methods/cutting/yalpak-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "yalpak-sseolgi",
+      "title": "Yalpak-sseolgi / Pyeon-sseolgi",
+      "url": "/ru/cooking-methods/cutting/yalpak-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "yalpak-sseolgi",
+      "title": "Yalpak-sseolgi / Pyeon-sseolgi",
+      "url": "/fr/cooking-methods/cutting/yalpak-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "chaesu",
+      "title": "채소 육수(채수)",
+      "url": "/ko/cooking-methods/stocks/chaesu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "chaesu",
+      "title": "Chaesu",
+      "url": "/en/cooking-methods/stocks/chaesu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "chaesu",
+      "title": "Chaesu",
+      "url": "/ja/cooking-methods/stocks/chaesu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "chaesu",
+      "title": "Chaesu",
+      "url": "/zh/cooking-methods/stocks/chaesu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "chaesu",
+      "title": "Chaesu",
+      "url": "/es/cooking-methods/stocks/chaesu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "chaesu",
+      "title": "Chaesu",
+      "url": "/ar/cooking-methods/stocks/chaesu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "chaesu",
+      "title": "Chaesu",
+      "url": "/ru/cooking-methods/stocks/chaesu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "chaesu",
+      "title": "Chaesu",
+      "url": "/fr/cooking-methods/stocks/chaesu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "golpae-sseolgi",
+      "title": "골패썰기",
+      "url": "/ko/cooking-methods/cutting/golpae-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "golpae-sseolgi",
+      "title": "Golpae-sseolgi",
+      "url": "/en/cooking-methods/cutting/golpae-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "golpae-sseolgi",
+      "title": "Golpae-sseolgi",
+      "url": "/ja/cooking-methods/cutting/golpae-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "golpae-sseolgi",
+      "title": "Golpae-sseolgi",
+      "url": "/zh/cooking-methods/cutting/golpae-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "golpae-sseolgi",
+      "title": "Golpae-sseolgi",
+      "url": "/es/cooking-methods/cutting/golpae-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "golpae-sseolgi",
+      "title": "Golpae-sseolgi",
+      "url": "/ar/cooking-methods/cutting/golpae-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "golpae-sseolgi",
+      "title": "Golpae-sseolgi",
+      "url": "/ru/cooking-methods/cutting/golpae-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "golpae-sseolgi",
+      "title": "Golpae-sseolgi",
+      "url": "/fr/cooking-methods/cutting/golpae-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "hwangtae-yuksu",
+      "title": "황태(북어) 육수",
+      "url": "/ko/cooking-methods/stocks/hwangtae-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "hwangtae-yuksu",
+      "title": "Hwangtae yuksu",
+      "url": "/en/cooking-methods/stocks/hwangtae-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "hwangtae-yuksu",
+      "title": "Hwangtae yuksu",
+      "url": "/ja/cooking-methods/stocks/hwangtae-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "hwangtae-yuksu",
+      "title": "Hwangtae yuksu",
+      "url": "/zh/cooking-methods/stocks/hwangtae-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "hwangtae-yuksu",
+      "title": "Hwangtae yuksu",
+      "url": "/es/cooking-methods/stocks/hwangtae-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "hwangtae-yuksu",
+      "title": "Hwangtae yuksu",
+      "url": "/ar/cooking-methods/stocks/hwangtae-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "hwangtae-yuksu",
+      "title": "Hwangtae yuksu",
+      "url": "/ru/cooking-methods/stocks/hwangtae-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "hwangtae-yuksu",
+      "title": "Hwangtae yuksu",
+      "url": "/fr/cooking-methods/stocks/hwangtae-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "nabak-sseolgi",
+      "title": "나박썰기",
+      "url": "/ko/cooking-methods/cutting/nabak-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "nabak-sseolgi",
+      "title": "Nabak-sseolgi",
+      "url": "/en/cooking-methods/cutting/nabak-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "nabak-sseolgi",
+      "title": "Nabak-sseolgi",
+      "url": "/ja/cooking-methods/cutting/nabak-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "nabak-sseolgi",
+      "title": "Nabak-sseolgi",
+      "url": "/zh/cooking-methods/cutting/nabak-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "nabak-sseolgi",
+      "title": "Nabak-sseolgi",
+      "url": "/es/cooking-methods/cutting/nabak-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "nabak-sseolgi",
+      "title": "Nabak-sseolgi",
+      "url": "/ar/cooking-methods/cutting/nabak-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "nabak-sseolgi",
+      "title": "Nabak-sseolgi",
+      "url": "/ru/cooking-methods/cutting/nabak-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "nabak-sseolgi",
+      "title": "Nabak-sseolgi",
+      "url": "/fr/cooking-methods/cutting/nabak-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "kkakduk-sseolgi",
+      "title": "깍둑썰기",
+      "url": "/ko/cooking-methods/cutting/kkakduk-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "kkakduk-sseolgi",
+      "title": "Kkakduk-sseolgi",
+      "url": "/en/cooking-methods/cutting/kkakduk-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "kkakduk-sseolgi",
+      "title": "Kkakduk-sseolgi",
+      "url": "/ja/cooking-methods/cutting/kkakduk-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "kkakduk-sseolgi",
+      "title": "Kkakduk-sseolgi",
+      "url": "/zh/cooking-methods/cutting/kkakduk-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "kkakduk-sseolgi",
+      "title": "Kkakduk-sseolgi",
+      "url": "/es/cooking-methods/cutting/kkakduk-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "kkakduk-sseolgi",
+      "title": "Kkakduk-sseolgi",
+      "url": "/ar/cooking-methods/cutting/kkakduk-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "kkakduk-sseolgi",
+      "title": "Kkakduk-sseolgi",
+      "url": "/ru/cooking-methods/cutting/kkakduk-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "kkakduk-sseolgi",
+      "title": "Kkakduk-sseolgi",
+      "url": "/fr/cooking-methods/cutting/kkakduk-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "makdae-sseolgi",
+      "title": "막대썰기",
+      "url": "/ko/cooking-methods/cutting/makdae-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "makdae-sseolgi",
+      "title": "Makdae-sseolgi",
+      "url": "/en/cooking-methods/cutting/makdae-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "makdae-sseolgi",
+      "title": "Makdae-sseolgi",
+      "url": "/ja/cooking-methods/cutting/makdae-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "makdae-sseolgi",
+      "title": "Makdae-sseolgi",
+      "url": "/zh/cooking-methods/cutting/makdae-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "makdae-sseolgi",
+      "title": "Makdae-sseolgi",
+      "url": "/es/cooking-methods/cutting/makdae-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "makdae-sseolgi",
+      "title": "Makdae-sseolgi",
+      "url": "/ar/cooking-methods/cutting/makdae-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "makdae-sseolgi",
+      "title": "Makdae-sseolgi",
+      "url": "/ru/cooking-methods/cutting/makdae-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "makdae-sseolgi",
+      "title": "Makdae-sseolgi",
+      "url": "/fr/cooking-methods/cutting/makdae-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "chae-sseolgi",
+      "title": "채썰기",
+      "url": "/ko/cooking-methods/cutting/chae-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "chae-sseolgi",
+      "title": "Chae-sseolgi",
+      "url": "/en/cooking-methods/cutting/chae-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "chae-sseolgi",
+      "title": "Chae-sseolgi",
+      "url": "/ja/cooking-methods/cutting/chae-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "chae-sseolgi",
+      "title": "Chae-sseolgi",
+      "url": "/zh/cooking-methods/cutting/chae-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "chae-sseolgi",
+      "title": "Chae-sseolgi",
+      "url": "/es/cooking-methods/cutting/chae-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "chae-sseolgi",
+      "title": "Chae-sseolgi",
+      "url": "/ar/cooking-methods/cutting/chae-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "chae-sseolgi",
+      "title": "Chae-sseolgi",
+      "url": "/ru/cooking-methods/cutting/chae-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "chae-sseolgi",
+      "title": "Chae-sseolgi",
+      "url": "/fr/cooking-methods/cutting/chae-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "saengchae-yangnyeom",
+      "title": "생채양념",
+      "url": "/ko/cooking-methods/sauces/saengchae-yangnyeom",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "saengchae-yangnyeom",
+      "title": "Saengchae yangnyeom",
+      "url": "/en/cooking-methods/sauces/saengchae-yangnyeom",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "saengchae-yangnyeom",
+      "title": "Saengchae yangnyeom",
+      "url": "/ja/cooking-methods/sauces/saengchae-yangnyeom",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "saengchae-yangnyeom",
+      "title": "Saengchae yangnyeom",
+      "url": "/zh/cooking-methods/sauces/saengchae-yangnyeom",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "saengchae-yangnyeom",
+      "title": "Saengchae yangnyeom",
+      "url": "/es/cooking-methods/sauces/saengchae-yangnyeom",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "saengchae-yangnyeom",
+      "title": "Saengchae yangnyeom",
+      "url": "/ar/cooking-methods/sauces/saengchae-yangnyeom",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "saengchae-yangnyeom",
+      "title": "Saengchae yangnyeom",
+      "url": "/ru/cooking-methods/sauces/saengchae-yangnyeom",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "saengchae-yangnyeom",
+      "title": "Saengchae yangnyeom",
+      "url": "/fr/cooking-methods/sauces/saengchae-yangnyeom",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "kimchi-yangnyeom",
+      "title": "배추김치 양념(소)",
+      "url": "/ko/cooking-methods/sauces/kimchi-yangnyeom",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "kimchi-yangnyeom",
+      "title": "Baechu-kimchi yangnyeom",
+      "url": "/en/cooking-methods/sauces/kimchi-yangnyeom",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "kimchi-yangnyeom",
+      "title": "Baechu-kimchi yangnyeom",
+      "url": "/ja/cooking-methods/sauces/kimchi-yangnyeom",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "kimchi-yangnyeom",
+      "title": "Baechu-kimchi yangnyeom",
+      "url": "/zh/cooking-methods/sauces/kimchi-yangnyeom",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "kimchi-yangnyeom",
+      "title": "Baechu-kimchi yangnyeom",
+      "url": "/es/cooking-methods/sauces/kimchi-yangnyeom",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "kimchi-yangnyeom",
+      "title": "Baechu-kimchi yangnyeom",
+      "url": "/ar/cooking-methods/sauces/kimchi-yangnyeom",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "kimchi-yangnyeom",
+      "title": "Baechu-kimchi yangnyeom",
+      "url": "/ru/cooking-methods/sauces/kimchi-yangnyeom",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "kimchi-yangnyeom",
+      "title": "Baechu-kimchi yangnyeom",
+      "url": "/fr/cooking-methods/sauces/kimchi-yangnyeom",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "doryeonaeeo-sseolgi",
+      "title": "도려내어 썰기",
+      "url": "/ko/cooking-methods/cutting/doryeonaeeo-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "doryeonaeeo-sseolgi",
+      "title": "Doryeonaeeo-sseolgi",
+      "url": "/en/cooking-methods/cutting/doryeonaeeo-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "doryeonaeeo-sseolgi",
+      "title": "Doryeonaeeo-sseolgi",
+      "url": "/ja/cooking-methods/cutting/doryeonaeeo-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "doryeonaeeo-sseolgi",
+      "title": "Doryeonaeeo-sseolgi",
+      "url": "/zh/cooking-methods/cutting/doryeonaeeo-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "doryeonaeeo-sseolgi",
+      "title": "Doryeonaeeo-sseolgi",
+      "url": "/es/cooking-methods/cutting/doryeonaeeo-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "doryeonaeeo-sseolgi",
+      "title": "Doryeonaeeo-sseolgi",
+      "url": "/ar/cooking-methods/cutting/doryeonaeeo-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "doryeonaeeo-sseolgi",
+      "title": "Doryeonaeeo-sseolgi",
+      "url": "/ru/cooking-methods/cutting/doryeonaeeo-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "doryeonaeeo-sseolgi",
+      "title": "Doryeonaeeo-sseolgi",
+      "url": "/fr/cooking-methods/cutting/doryeonaeeo-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    }
+  ],
+  "gosari": [
+    {
+      "id": "gosari-namul",
+      "title": "고사리나물",
+      "url": "/ko/banchan/gosari-namul",
+      "type": "dish",
+      "dishCategory": "banchan"
+    }
+  ],
+  "doraji": [
+    {
+      "id": "doraji-muchim",
+      "title": "도라지무침",
+      "url": "/ko/banchan/doraji-muchim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "haepari-naengchae",
+      "title": "해파리냉채",
+      "url": "/ko/banchan/haepari-naengchae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "yaksik-dongwon",
+      "title": "药食同源: 食即是药",
+      "url": "/zh/articles/yaksik-dongwon",
+      "type": "article"
+    },
+    {
+      "id": "makdae-sseolgi",
+      "title": "막대썰기",
+      "url": "/ko/cooking-methods/cutting/makdae-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "makdae-sseolgi",
+      "title": "Makdae-sseolgi",
+      "url": "/en/cooking-methods/cutting/makdae-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "makdae-sseolgi",
+      "title": "Makdae-sseolgi",
+      "url": "/ja/cooking-methods/cutting/makdae-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "makdae-sseolgi",
+      "title": "Makdae-sseolgi",
+      "url": "/zh/cooking-methods/cutting/makdae-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "makdae-sseolgi",
+      "title": "Makdae-sseolgi",
+      "url": "/es/cooking-methods/cutting/makdae-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "makdae-sseolgi",
+      "title": "Makdae-sseolgi",
+      "url": "/ar/cooking-methods/cutting/makdae-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "makdae-sseolgi",
+      "title": "Makdae-sseolgi",
+      "url": "/ru/cooking-methods/cutting/makdae-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "makdae-sseolgi",
+      "title": "Makdae-sseolgi",
+      "url": "/fr/cooking-methods/cutting/makdae-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    }
+  ],
   "myeolchi-bokkeum": [
     {
       "id": "gamja-jorim",
@@ -3960,20 +4866,29 @@
       "section": "sauces"
     }
   ],
-  "dried-radish": [
-    {
-      "id": "mumallangi-muchim",
-      "title": "무말랭이무침",
-      "url": "/ko/banchan/mumallangi-muchim",
-      "type": "dish",
-      "dishCategory": "banchan"
-    }
-  ],
   "anchovy-fish-sauce": [
     {
       "id": "pa-kimchi",
       "title": "파김치",
       "url": "/ko/banchan/pa-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    }
+  ],
+  "oyster-mushroom": [
+    {
+      "id": "beoseot-bokkeum",
+      "title": "버섯볶음",
+      "url": "/ko/banchan/beoseot-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    }
+  ],
+  "king-oyster-mushroom": [
+    {
+      "id": "beoseot-bokkeum",
+      "title": "버섯볶음",
+      "url": "/ko/banchan/beoseot-bokkeum",
       "type": "dish",
       "dishCategory": "banchan"
     }
@@ -4168,6 +5083,33 @@
       "type": "article"
     }
   ],
+  "bok-choy": [
+    {
+      "id": "cheonggyeongchae-bokkeum",
+      "title": "청경채볶음",
+      "url": "/ko/banchan/cheonggyeongchae-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    }
+  ],
+  "dotorimuk": [
+    {
+      "id": "dotorimuk-muchim",
+      "title": "도토리묵무침",
+      "url": "/ko/banchan/dotorimuk-muchim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    }
+  ],
+  "non-glutinous-rice-flour": [
+    {
+      "id": "tteokguk",
+      "title": "떡국",
+      "url": "/ko/banchan/tteokguk",
+      "type": "dish",
+      "dishCategory": "banchan"
+    }
+  ],
   "tteokguk": [
     {
       "id": "sanjeok",
@@ -4207,6 +5149,189 @@
       "id": "story-18",
       "title": "팥죽 한 그릇의 위로: 고려 시인의 비취 사발에서 가짜 왕의 밤참까지",
       "url": "/ko/story/patjuk-bowl-of-comfort",
+      "type": "article"
+    }
+  ],
+  "shiitake-mushroom": [
+    {
+      "id": "doenjang-jjigae",
+      "title": "된장찌개",
+      "url": "/ko/banchan/doenjang-jjigae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "chaesu",
+      "title": "채소 육수(채수)",
+      "url": "/ko/cooking-methods/stocks/chaesu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "chaesu",
+      "title": "Chaesu",
+      "url": "/en/cooking-methods/stocks/chaesu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "chaesu",
+      "title": "Chaesu",
+      "url": "/ja/cooking-methods/stocks/chaesu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "chaesu",
+      "title": "Chaesu",
+      "url": "/zh/cooking-methods/stocks/chaesu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "chaesu",
+      "title": "Chaesu",
+      "url": "/es/cooking-methods/stocks/chaesu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "chaesu",
+      "title": "Chaesu",
+      "url": "/ar/cooking-methods/stocks/chaesu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "chaesu",
+      "title": "Chaesu",
+      "url": "/ru/cooking-methods/stocks/chaesu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "chaesu",
+      "title": "Chaesu",
+      "url": "/fr/cooking-methods/stocks/chaesu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "manneung-yuksu",
+      "title": "만능(김장) 육수",
+      "url": "/ko/cooking-methods/stocks/manneung-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "manneung-yuksu",
+      "title": "Manneung yuksu",
+      "url": "/en/cooking-methods/stocks/manneung-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "manneung-yuksu",
+      "title": "Manneung yuksu",
+      "url": "/ja/cooking-methods/stocks/manneung-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "manneung-yuksu",
+      "title": "Manneung yuksu",
+      "url": "/zh/cooking-methods/stocks/manneung-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "manneung-yuksu",
+      "title": "Manneung yuksu",
+      "url": "/es/cooking-methods/stocks/manneung-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "manneung-yuksu",
+      "title": "Manneung yuksu",
+      "url": "/ar/cooking-methods/stocks/manneung-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "manneung-yuksu",
+      "title": "Manneung yuksu",
+      "url": "/ru/cooking-methods/stocks/manneung-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "manneung-yuksu",
+      "title": "Manneung yuksu",
+      "url": "/fr/cooking-methods/stocks/manneung-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "jeomyeo-sseolgi",
+      "title": "저며썰기",
+      "url": "/ko/cooking-methods/cutting/jeomyeo-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "jeomyeo-sseolgi",
+      "title": "Jeomyeo-sseolgi",
+      "url": "/en/cooking-methods/cutting/jeomyeo-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "jeomyeo-sseolgi",
+      "title": "Jeomyeo-sseolgi",
+      "url": "/ja/cooking-methods/cutting/jeomyeo-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "jeomyeo-sseolgi",
+      "title": "Jeomyeo-sseolgi",
+      "url": "/zh/cooking-methods/cutting/jeomyeo-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "jeomyeo-sseolgi",
+      "title": "Jeomyeo-sseolgi",
+      "url": "/es/cooking-methods/cutting/jeomyeo-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "jeomyeo-sseolgi",
+      "title": "Jeomyeo-sseolgi",
+      "url": "/ar/cooking-methods/cutting/jeomyeo-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "jeomyeo-sseolgi",
+      "title": "Jeomyeo-sseolgi",
+      "url": "/ru/cooking-methods/cutting/jeomyeo-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "jeomyeo-sseolgi",
+      "title": "Jeomyeo-sseolgi",
+      "url": "/fr/cooking-methods/cutting/jeomyeo-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "story-16",
+      "title": "된장찌개 100년: 기름진 조치에서 해물 된장찌개까지",
+      "url": "/ko/story/doenjang-jjigae-100-years",
       "type": "article"
     }
   ],
@@ -4288,6 +5413,20 @@
       "url": "/ko/cooking-methods/sauces/maeun-yangnyeomjang",
       "type": "cooking_method",
       "section": "sauces"
+    }
+  ],
+  "hairtail": [
+    {
+      "id": "yukmi",
+      "title": "六味 (六味): 六味と手の味 (Sonmat)",
+      "url": "/ja/articles/yukmi",
+      "type": "article"
+    },
+    {
+      "id": "yukmi",
+      "title": "六味 (六味): 六味与手味 (Sonmat)",
+      "url": "/zh/articles/yukmi",
+      "type": "article"
     }
   ],
   "japchae": [
@@ -5983,792 +7122,6 @@
       "section": "garnish-prep"
     }
   ],
-  "radish": [
-    {
-      "id": "bandal-sseolgi",
-      "title": "반달썰기",
-      "url": "/ko/cooking-methods/cutting/bandal-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "bandal-sseolgi",
-      "title": "Bandal-sseolgi",
-      "url": "/en/cooking-methods/cutting/bandal-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "bandal-sseolgi",
-      "title": "Bandal-sseolgi",
-      "url": "/ja/cooking-methods/cutting/bandal-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "bandal-sseolgi",
-      "title": "Bandal-sseolgi",
-      "url": "/zh/cooking-methods/cutting/bandal-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "bandal-sseolgi",
-      "title": "Bandal-sseolgi",
-      "url": "/es/cooking-methods/cutting/bandal-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "bandal-sseolgi",
-      "title": "Bandal-sseolgi",
-      "url": "/ar/cooking-methods/cutting/bandal-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "bandal-sseolgi",
-      "title": "Bandal-sseolgi",
-      "url": "/ru/cooking-methods/cutting/bandal-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "bandal-sseolgi",
-      "title": "Bandal-sseolgi",
-      "url": "/fr/cooking-methods/cutting/bandal-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "sogogi-yuksu",
-      "title": "소고기 육수(양지·사태)",
-      "url": "/ko/cooking-methods/stocks/sogogi-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "sogogi-yuksu",
-      "title": "Sogogi yuksu",
-      "url": "/en/cooking-methods/stocks/sogogi-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "sogogi-yuksu",
-      "title": "Sogogi yuksu",
-      "url": "/ja/cooking-methods/stocks/sogogi-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "sogogi-yuksu",
-      "title": "Sogogi yuksu",
-      "url": "/zh/cooking-methods/stocks/sogogi-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "sogogi-yuksu",
-      "title": "Sogogi yuksu",
-      "url": "/es/cooking-methods/stocks/sogogi-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "sogogi-yuksu",
-      "title": "Sogogi yuksu",
-      "url": "/ar/cooking-methods/stocks/sogogi-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "sogogi-yuksu",
-      "title": "Sogogi yuksu",
-      "url": "/ru/cooking-methods/stocks/sogogi-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "sogogi-yuksu",
-      "title": "Sogogi yuksu",
-      "url": "/fr/cooking-methods/stocks/sogogi-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "eunhaengip-sseolgi",
-      "title": "은행잎썰기",
-      "url": "/ko/cooking-methods/cutting/eunhaengip-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "eunhaengip-sseolgi",
-      "title": "Eunhaengip-sseolgi",
-      "url": "/en/cooking-methods/cutting/eunhaengip-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "eunhaengip-sseolgi",
-      "title": "Eunhaengip-sseolgi",
-      "url": "/ja/cooking-methods/cutting/eunhaengip-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "eunhaengip-sseolgi",
-      "title": "Eunhaengip-sseolgi",
-      "url": "/zh/cooking-methods/cutting/eunhaengip-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "eunhaengip-sseolgi",
-      "title": "Eunhaengip-sseolgi",
-      "url": "/es/cooking-methods/cutting/eunhaengip-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "eunhaengip-sseolgi",
-      "title": "Eunhaengip-sseolgi",
-      "url": "/ar/cooking-methods/cutting/eunhaengip-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "eunhaengip-sseolgi",
-      "title": "Eunhaengip-sseolgi",
-      "url": "/ru/cooking-methods/cutting/eunhaengip-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "eunhaengip-sseolgi",
-      "title": "Eunhaengip-sseolgi",
-      "url": "/fr/cooking-methods/cutting/eunhaengip-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "yalpak-sseolgi",
-      "title": "얄팍썰기(편썰기)",
-      "url": "/ko/cooking-methods/cutting/yalpak-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "yalpak-sseolgi",
-      "title": "Yalpak-sseolgi / Pyeon-sseolgi",
-      "url": "/en/cooking-methods/cutting/yalpak-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "yalpak-sseolgi",
-      "title": "Yalpak-sseolgi / Pyeon-sseolgi",
-      "url": "/ja/cooking-methods/cutting/yalpak-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "yalpak-sseolgi",
-      "title": "Yalpak-sseolgi / Pyeon-sseolgi",
-      "url": "/zh/cooking-methods/cutting/yalpak-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "yalpak-sseolgi",
-      "title": "Yalpak-sseolgi / Pyeon-sseolgi",
-      "url": "/es/cooking-methods/cutting/yalpak-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "yalpak-sseolgi",
-      "title": "Yalpak-sseolgi / Pyeon-sseolgi",
-      "url": "/ar/cooking-methods/cutting/yalpak-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "yalpak-sseolgi",
-      "title": "Yalpak-sseolgi / Pyeon-sseolgi",
-      "url": "/ru/cooking-methods/cutting/yalpak-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "yalpak-sseolgi",
-      "title": "Yalpak-sseolgi / Pyeon-sseolgi",
-      "url": "/fr/cooking-methods/cutting/yalpak-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "chaesu",
-      "title": "채소 육수(채수)",
-      "url": "/ko/cooking-methods/stocks/chaesu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "chaesu",
-      "title": "Chaesu",
-      "url": "/en/cooking-methods/stocks/chaesu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "chaesu",
-      "title": "Chaesu",
-      "url": "/ja/cooking-methods/stocks/chaesu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "chaesu",
-      "title": "Chaesu",
-      "url": "/zh/cooking-methods/stocks/chaesu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "chaesu",
-      "title": "Chaesu",
-      "url": "/es/cooking-methods/stocks/chaesu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "chaesu",
-      "title": "Chaesu",
-      "url": "/ar/cooking-methods/stocks/chaesu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "chaesu",
-      "title": "Chaesu",
-      "url": "/ru/cooking-methods/stocks/chaesu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "chaesu",
-      "title": "Chaesu",
-      "url": "/fr/cooking-methods/stocks/chaesu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "golpae-sseolgi",
-      "title": "골패썰기",
-      "url": "/ko/cooking-methods/cutting/golpae-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "golpae-sseolgi",
-      "title": "Golpae-sseolgi",
-      "url": "/en/cooking-methods/cutting/golpae-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "golpae-sseolgi",
-      "title": "Golpae-sseolgi",
-      "url": "/ja/cooking-methods/cutting/golpae-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "golpae-sseolgi",
-      "title": "Golpae-sseolgi",
-      "url": "/zh/cooking-methods/cutting/golpae-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "golpae-sseolgi",
-      "title": "Golpae-sseolgi",
-      "url": "/es/cooking-methods/cutting/golpae-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "golpae-sseolgi",
-      "title": "Golpae-sseolgi",
-      "url": "/ar/cooking-methods/cutting/golpae-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "golpae-sseolgi",
-      "title": "Golpae-sseolgi",
-      "url": "/ru/cooking-methods/cutting/golpae-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "golpae-sseolgi",
-      "title": "Golpae-sseolgi",
-      "url": "/fr/cooking-methods/cutting/golpae-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "hwangtae-yuksu",
-      "title": "황태(북어) 육수",
-      "url": "/ko/cooking-methods/stocks/hwangtae-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "hwangtae-yuksu",
-      "title": "Hwangtae yuksu",
-      "url": "/en/cooking-methods/stocks/hwangtae-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "hwangtae-yuksu",
-      "title": "Hwangtae yuksu",
-      "url": "/ja/cooking-methods/stocks/hwangtae-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "hwangtae-yuksu",
-      "title": "Hwangtae yuksu",
-      "url": "/zh/cooking-methods/stocks/hwangtae-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "hwangtae-yuksu",
-      "title": "Hwangtae yuksu",
-      "url": "/es/cooking-methods/stocks/hwangtae-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "hwangtae-yuksu",
-      "title": "Hwangtae yuksu",
-      "url": "/ar/cooking-methods/stocks/hwangtae-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "hwangtae-yuksu",
-      "title": "Hwangtae yuksu",
-      "url": "/ru/cooking-methods/stocks/hwangtae-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "hwangtae-yuksu",
-      "title": "Hwangtae yuksu",
-      "url": "/fr/cooking-methods/stocks/hwangtae-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "nabak-sseolgi",
-      "title": "나박썰기",
-      "url": "/ko/cooking-methods/cutting/nabak-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "nabak-sseolgi",
-      "title": "Nabak-sseolgi",
-      "url": "/en/cooking-methods/cutting/nabak-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "nabak-sseolgi",
-      "title": "Nabak-sseolgi",
-      "url": "/ja/cooking-methods/cutting/nabak-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "nabak-sseolgi",
-      "title": "Nabak-sseolgi",
-      "url": "/zh/cooking-methods/cutting/nabak-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "nabak-sseolgi",
-      "title": "Nabak-sseolgi",
-      "url": "/es/cooking-methods/cutting/nabak-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "nabak-sseolgi",
-      "title": "Nabak-sseolgi",
-      "url": "/ar/cooking-methods/cutting/nabak-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "nabak-sseolgi",
-      "title": "Nabak-sseolgi",
-      "url": "/ru/cooking-methods/cutting/nabak-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "nabak-sseolgi",
-      "title": "Nabak-sseolgi",
-      "url": "/fr/cooking-methods/cutting/nabak-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "kkakduk-sseolgi",
-      "title": "깍둑썰기",
-      "url": "/ko/cooking-methods/cutting/kkakduk-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "kkakduk-sseolgi",
-      "title": "Kkakduk-sseolgi",
-      "url": "/en/cooking-methods/cutting/kkakduk-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "kkakduk-sseolgi",
-      "title": "Kkakduk-sseolgi",
-      "url": "/ja/cooking-methods/cutting/kkakduk-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "kkakduk-sseolgi",
-      "title": "Kkakduk-sseolgi",
-      "url": "/zh/cooking-methods/cutting/kkakduk-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "kkakduk-sseolgi",
-      "title": "Kkakduk-sseolgi",
-      "url": "/es/cooking-methods/cutting/kkakduk-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "kkakduk-sseolgi",
-      "title": "Kkakduk-sseolgi",
-      "url": "/ar/cooking-methods/cutting/kkakduk-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "kkakduk-sseolgi",
-      "title": "Kkakduk-sseolgi",
-      "url": "/ru/cooking-methods/cutting/kkakduk-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "kkakduk-sseolgi",
-      "title": "Kkakduk-sseolgi",
-      "url": "/fr/cooking-methods/cutting/kkakduk-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "makdae-sseolgi",
-      "title": "막대썰기",
-      "url": "/ko/cooking-methods/cutting/makdae-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "makdae-sseolgi",
-      "title": "Makdae-sseolgi",
-      "url": "/en/cooking-methods/cutting/makdae-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "makdae-sseolgi",
-      "title": "Makdae-sseolgi",
-      "url": "/ja/cooking-methods/cutting/makdae-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "makdae-sseolgi",
-      "title": "Makdae-sseolgi",
-      "url": "/zh/cooking-methods/cutting/makdae-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "makdae-sseolgi",
-      "title": "Makdae-sseolgi",
-      "url": "/es/cooking-methods/cutting/makdae-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "makdae-sseolgi",
-      "title": "Makdae-sseolgi",
-      "url": "/ar/cooking-methods/cutting/makdae-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "makdae-sseolgi",
-      "title": "Makdae-sseolgi",
-      "url": "/ru/cooking-methods/cutting/makdae-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "makdae-sseolgi",
-      "title": "Makdae-sseolgi",
-      "url": "/fr/cooking-methods/cutting/makdae-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "chae-sseolgi",
-      "title": "채썰기",
-      "url": "/ko/cooking-methods/cutting/chae-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "chae-sseolgi",
-      "title": "Chae-sseolgi",
-      "url": "/en/cooking-methods/cutting/chae-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "chae-sseolgi",
-      "title": "Chae-sseolgi",
-      "url": "/ja/cooking-methods/cutting/chae-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "chae-sseolgi",
-      "title": "Chae-sseolgi",
-      "url": "/zh/cooking-methods/cutting/chae-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "chae-sseolgi",
-      "title": "Chae-sseolgi",
-      "url": "/es/cooking-methods/cutting/chae-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "chae-sseolgi",
-      "title": "Chae-sseolgi",
-      "url": "/ar/cooking-methods/cutting/chae-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "chae-sseolgi",
-      "title": "Chae-sseolgi",
-      "url": "/ru/cooking-methods/cutting/chae-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "chae-sseolgi",
-      "title": "Chae-sseolgi",
-      "url": "/fr/cooking-methods/cutting/chae-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "saengchae-yangnyeom",
-      "title": "생채양념",
-      "url": "/ko/cooking-methods/sauces/saengchae-yangnyeom",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "saengchae-yangnyeom",
-      "title": "Saengchae yangnyeom",
-      "url": "/en/cooking-methods/sauces/saengchae-yangnyeom",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "saengchae-yangnyeom",
-      "title": "Saengchae yangnyeom",
-      "url": "/ja/cooking-methods/sauces/saengchae-yangnyeom",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "saengchae-yangnyeom",
-      "title": "Saengchae yangnyeom",
-      "url": "/zh/cooking-methods/sauces/saengchae-yangnyeom",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "saengchae-yangnyeom",
-      "title": "Saengchae yangnyeom",
-      "url": "/es/cooking-methods/sauces/saengchae-yangnyeom",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "saengchae-yangnyeom",
-      "title": "Saengchae yangnyeom",
-      "url": "/ar/cooking-methods/sauces/saengchae-yangnyeom",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "saengchae-yangnyeom",
-      "title": "Saengchae yangnyeom",
-      "url": "/ru/cooking-methods/sauces/saengchae-yangnyeom",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "saengchae-yangnyeom",
-      "title": "Saengchae yangnyeom",
-      "url": "/fr/cooking-methods/sauces/saengchae-yangnyeom",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "kimchi-yangnyeom",
-      "title": "배추김치 양념(소)",
-      "url": "/ko/cooking-methods/sauces/kimchi-yangnyeom",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "kimchi-yangnyeom",
-      "title": "Baechu-kimchi yangnyeom",
-      "url": "/en/cooking-methods/sauces/kimchi-yangnyeom",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "kimchi-yangnyeom",
-      "title": "Baechu-kimchi yangnyeom",
-      "url": "/ja/cooking-methods/sauces/kimchi-yangnyeom",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "kimchi-yangnyeom",
-      "title": "Baechu-kimchi yangnyeom",
-      "url": "/zh/cooking-methods/sauces/kimchi-yangnyeom",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "kimchi-yangnyeom",
-      "title": "Baechu-kimchi yangnyeom",
-      "url": "/es/cooking-methods/sauces/kimchi-yangnyeom",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "kimchi-yangnyeom",
-      "title": "Baechu-kimchi yangnyeom",
-      "url": "/ar/cooking-methods/sauces/kimchi-yangnyeom",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "kimchi-yangnyeom",
-      "title": "Baechu-kimchi yangnyeom",
-      "url": "/ru/cooking-methods/sauces/kimchi-yangnyeom",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "kimchi-yangnyeom",
-      "title": "Baechu-kimchi yangnyeom",
-      "url": "/fr/cooking-methods/sauces/kimchi-yangnyeom",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "doryeonaeeo-sseolgi",
-      "title": "도려내어 썰기",
-      "url": "/ko/cooking-methods/cutting/doryeonaeeo-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "doryeonaeeo-sseolgi",
-      "title": "Doryeonaeeo-sseolgi",
-      "url": "/en/cooking-methods/cutting/doryeonaeeo-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "doryeonaeeo-sseolgi",
-      "title": "Doryeonaeeo-sseolgi",
-      "url": "/ja/cooking-methods/cutting/doryeonaeeo-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "doryeonaeeo-sseolgi",
-      "title": "Doryeonaeeo-sseolgi",
-      "url": "/zh/cooking-methods/cutting/doryeonaeeo-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "doryeonaeeo-sseolgi",
-      "title": "Doryeonaeeo-sseolgi",
-      "url": "/es/cooking-methods/cutting/doryeonaeeo-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "doryeonaeeo-sseolgi",
-      "title": "Doryeonaeeo-sseolgi",
-      "url": "/ar/cooking-methods/cutting/doryeonaeeo-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "doryeonaeeo-sseolgi",
-      "title": "Doryeonaeeo-sseolgi",
-      "url": "/ru/cooking-methods/cutting/doryeonaeeo-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "doryeonaeeo-sseolgi",
-      "title": "Doryeonaeeo-sseolgi",
-      "url": "/fr/cooking-methods/cutting/doryeonaeeo-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    }
-  ],
   "beef": [
     {
       "id": "sogogi-yuksu",
@@ -7587,176 +7940,6 @@
       "section": "cutting"
     }
   ],
-  "shiitake-mushroom": [
-    {
-      "id": "chaesu",
-      "title": "채소 육수(채수)",
-      "url": "/ko/cooking-methods/stocks/chaesu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "chaesu",
-      "title": "Chaesu",
-      "url": "/en/cooking-methods/stocks/chaesu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "chaesu",
-      "title": "Chaesu",
-      "url": "/ja/cooking-methods/stocks/chaesu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "chaesu",
-      "title": "Chaesu",
-      "url": "/zh/cooking-methods/stocks/chaesu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "chaesu",
-      "title": "Chaesu",
-      "url": "/es/cooking-methods/stocks/chaesu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "chaesu",
-      "title": "Chaesu",
-      "url": "/ar/cooking-methods/stocks/chaesu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "chaesu",
-      "title": "Chaesu",
-      "url": "/ru/cooking-methods/stocks/chaesu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "chaesu",
-      "title": "Chaesu",
-      "url": "/fr/cooking-methods/stocks/chaesu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "manneung-yuksu",
-      "title": "만능(김장) 육수",
-      "url": "/ko/cooking-methods/stocks/manneung-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "manneung-yuksu",
-      "title": "Manneung yuksu",
-      "url": "/en/cooking-methods/stocks/manneung-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "manneung-yuksu",
-      "title": "Manneung yuksu",
-      "url": "/ja/cooking-methods/stocks/manneung-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "manneung-yuksu",
-      "title": "Manneung yuksu",
-      "url": "/zh/cooking-methods/stocks/manneung-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "manneung-yuksu",
-      "title": "Manneung yuksu",
-      "url": "/es/cooking-methods/stocks/manneung-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "manneung-yuksu",
-      "title": "Manneung yuksu",
-      "url": "/ar/cooking-methods/stocks/manneung-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "manneung-yuksu",
-      "title": "Manneung yuksu",
-      "url": "/ru/cooking-methods/stocks/manneung-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "manneung-yuksu",
-      "title": "Manneung yuksu",
-      "url": "/fr/cooking-methods/stocks/manneung-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "jeomyeo-sseolgi",
-      "title": "저며썰기",
-      "url": "/ko/cooking-methods/cutting/jeomyeo-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "jeomyeo-sseolgi",
-      "title": "Jeomyeo-sseolgi",
-      "url": "/en/cooking-methods/cutting/jeomyeo-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "jeomyeo-sseolgi",
-      "title": "Jeomyeo-sseolgi",
-      "url": "/ja/cooking-methods/cutting/jeomyeo-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "jeomyeo-sseolgi",
-      "title": "Jeomyeo-sseolgi",
-      "url": "/zh/cooking-methods/cutting/jeomyeo-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "jeomyeo-sseolgi",
-      "title": "Jeomyeo-sseolgi",
-      "url": "/es/cooking-methods/cutting/jeomyeo-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "jeomyeo-sseolgi",
-      "title": "Jeomyeo-sseolgi",
-      "url": "/ar/cooking-methods/cutting/jeomyeo-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "jeomyeo-sseolgi",
-      "title": "Jeomyeo-sseolgi",
-      "url": "/ru/cooking-methods/cutting/jeomyeo-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "jeomyeo-sseolgi",
-      "title": "Jeomyeo-sseolgi",
-      "url": "/fr/cooking-methods/cutting/jeomyeo-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    }
-  ],
   "napa-cabbage": [
     {
       "id": "chaesu",
@@ -8455,64 +8638,6 @@
       "id": "kkakduk-sseolgi",
       "title": "Kkakduk-sseolgi",
       "url": "/fr/cooking-methods/cutting/kkakduk-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    }
-  ],
-  "doraji": [
-    {
-      "id": "makdae-sseolgi",
-      "title": "막대썰기",
-      "url": "/ko/cooking-methods/cutting/makdae-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "makdae-sseolgi",
-      "title": "Makdae-sseolgi",
-      "url": "/en/cooking-methods/cutting/makdae-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "makdae-sseolgi",
-      "title": "Makdae-sseolgi",
-      "url": "/ja/cooking-methods/cutting/makdae-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "makdae-sseolgi",
-      "title": "Makdae-sseolgi",
-      "url": "/zh/cooking-methods/cutting/makdae-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "makdae-sseolgi",
-      "title": "Makdae-sseolgi",
-      "url": "/es/cooking-methods/cutting/makdae-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "makdae-sseolgi",
-      "title": "Makdae-sseolgi",
-      "url": "/ar/cooking-methods/cutting/makdae-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "makdae-sseolgi",
-      "title": "Makdae-sseolgi",
-      "url": "/ru/cooking-methods/cutting/makdae-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "makdae-sseolgi",
-      "title": "Makdae-sseolgi",
-      "url": "/fr/cooking-methods/cutting/makdae-sseolgi",
       "type": "cooking_method",
       "section": "cutting"
     }
