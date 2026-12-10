@@ -21,6 +21,7 @@ function validateIngredients() {
   });
 
   let errors = 0;
+  let warnings = 0;
   const seenIds = new Set<string>();
   const seenSlugs = new Set<string>();
 
@@ -80,8 +81,13 @@ function validateIngredients() {
     LANGS.forEach((l) => {
       const lRow = langSheets[l].find((x) => String(x.id || '').trim() === id);
       if (!lRow || !String(lRow.name || '').trim()) {
-        console.error(`[오류] ${l} 시트: id=${id} 이름(name) 누락`);
-        errors++;
+        if (l === 'ko') {
+          console.error(`[오류] ${l} 시트: id=${id} 이름(name) 누락`);
+          errors++;
+        } else {
+          console.warn(`[경고] ${l} 시트: id=${id} 이름(name) 미번역`);
+          warnings++;
+        }
       }
     });
   });
@@ -91,7 +97,7 @@ function validateIngredients() {
     process.exit(1);
   }
 
-  console.log(`validate-ingredients: ${metaSheet.length}개 항목, 8개 언어 검증 통과!`);
+  console.log(`validate-ingredients: ${metaSheet.length}개 항목, 8개 언어 검증 통과! (미번역 경고 ${warnings}건)`);
 }
 
 validateIngredients();

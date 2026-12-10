@@ -206,10 +206,10 @@ export default function IngredientSectionClient({
     );
   }
 
-  // 주재료(main) · 양념(seasoning) 페이지
+  // 주재료(main) · 양념(seasoning) 세부 분류 필터
   const showSubcategories =
     subcategories.length > 0 &&
-    (selectedCategory === "all" || selectedCategory === "어패류");
+    (selectedCategory === "all" || selectedCategory === "어패류" || selectedCategory === "발효식재료");
 
   return (
     <div className="space-y-8" dir={isRtl ? "rtl" : "ltr"}>
@@ -281,7 +281,7 @@ export default function IngredientSectionClient({
                 key={sub.key}
                 type="button"
                 onClick={() => {
-                  setSelectedCategory("어패류");
+                  setSelectedCategory(section === "seasoning" ? "발효식재료" : "어패류");
                   setSelectedSubcategory(sub.key);
                 }}
                 className={`px-3 py-1.5 rounded-lg text-xs font-semibold border transition-colors ${

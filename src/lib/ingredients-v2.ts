@@ -125,6 +125,10 @@ const CATEGORY_LABELS: Record<string, Record<Locale, string>> = {
     ko: "기초 조미료", en: "Basic Seasonings", ja: "基本調味料", zh: "基础调料",
     es: "Condimentos básicos", fr: "Condiments de base", ar: "التوابل الأساسية", ru: "Базовые приправы"
   },
+  "발효식재료": {
+    ko: "발효식재료", en: "", ja: "", zh: "",
+    es: "", fr: "", ar: "", ru: ""
+  },
   "장류": {
     ko: "장류", en: "Fermented Pastes & Soy Sauce (Jang)", ja: "醤類（ジャン）", zh: "酱类",
     es: "Pastas fermentadas (Jang)", fr: "Pâtes fermentées (Jang)", ar: "الصلصات المخمرة (جانغ)", ru: "Ферментированные пасты (Чан)"
@@ -167,6 +171,14 @@ const SUBCATEGORY_LABELS: Record<string, Record<Locale, string>> = {
   "해조류": {
     ko: "해조류", en: "Seaweeds", ja: "海藻類", zh: "海藻类",
     es: "Algas marinas", fr: "Algues", ar: "الأعشاب البحرية", ru: "Морские водоросли"
+  },
+  "장류": {
+    ko: "장류", en: "", ja: "", zh: "",
+    es: "", fr: "", ar: "", ru: ""
+  },
+  "젓갈류": {
+    ko: "젓갈류", en: "", ja: "", zh: "",
+    es: "", fr: "", ar: "", ru: ""
   },
 };
 

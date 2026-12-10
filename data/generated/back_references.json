@@ -3921,6 +3921,29 @@
       "type": "article"
     }
   ],
+  "salted-shrimp": [
+    {
+      "id": "aehobak-bokkeum",
+      "title": "애호박볶음",
+      "url": "/ko/banchan/aehobak-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "gyeranjjim",
+      "title": "계란찜",
+      "url": "/ko/banchan/gyeranjjim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "suyuk-bossam",
+      "title": "돼지고기 수육",
+      "url": "/ko/banchan/suyuk-bossam",
+      "type": "dish",
+      "dishCategory": "banchan"
+    }
+  ],
   "myeolchi-bokkeum": [
     {
       "id": "gamja-jorim",
@@ -3935,6 +3958,42 @@
       "url": "/ko/cooking-methods/sauces/danmat-jorimjang",
       "type": "cooking_method",
       "section": "sauces"
+    }
+  ],
+  "dried-radish": [
+    {
+      "id": "mumallangi-muchim",
+      "title": "무말랭이무침",
+      "url": "/ko/banchan/mumallangi-muchim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    }
+  ],
+  "anchovy-fish-sauce": [
+    {
+      "id": "pa-kimchi",
+      "title": "파김치",
+      "url": "/ko/banchan/pa-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    }
+  ],
+  "burdock-root": [
+    {
+      "id": "ueong-jorim",
+      "title": "우엉조림",
+      "url": "/ko/banchan/ueong-jorim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    }
+  ],
+  "lotus-root": [
+    {
+      "id": "yeongeun-jorim",
+      "title": "연근조림",
+      "url": "/ko/banchan/yeongeun-jorim",
+      "type": "dish",
+      "dishCategory": "banchan"
     }
   ],
   "doenjang": [
