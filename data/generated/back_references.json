@@ -2786,6 +2786,12 @@
       "section": "stocks"
     },
     {
+      "id": "story-24",
+      "title": "김치는 요리인가 식재료인가",
+      "url": "/ko/story/kimchi-dish-or-ingredient",
+      "type": "story"
+    },
+    {
       "id": "mackerel",
       "title": "고등어",
       "url": "/ko/ingredients/main/mackerel",
@@ -6004,6 +6010,12 @@
       "type": "story"
     },
     {
+      "id": "story-24",
+      "title": "김치는 요리인가 식재료인가",
+      "url": "/ko/story/kimchi-dish-or-ingredient",
+      "type": "story"
+    },
+    {
       "id": "crown-daisy",
       "title": "쑥갓",
       "url": "/ko/ingredients/main/crown-daisy",
@@ -6386,6 +6398,12 @@
       "type": "story"
     },
     {
+      "id": "story-24",
+      "title": "김치는 요리인가 식재료인가",
+      "url": "/ko/story/kimchi-dish-or-ingredient",
+      "type": "story"
+    },
+    {
       "id": "pork",
       "title": "돼지고기",
       "url": "/ko/ingredients/main/pork",
@@ -6662,6 +6680,12 @@
       "section": "cutting"
     },
     {
+      "id": "story-24",
+      "title": "김치는 요리인가 식재료인가",
+      "url": "/ko/story/kimchi-dish-or-ingredient",
+      "type": "story"
+    },
+    {
       "id": "soybean",
       "title": "대두",
       "url": "/ko/ingredients/main/soybean",
@@ -6812,6 +6836,12 @@
       "url": "/fr/cooking-methods/cutting/solbangul-kaljip",
       "type": "cooking_method",
       "section": "cutting"
+    },
+    {
+      "id": "story-24",
+      "title": "김치는 요리인가 식재료인가",
+      "url": "/ko/story/kimchi-dish-or-ingredient",
+      "type": "story"
     }
   ],
   "gochujang": [
@@ -7280,6 +7310,12 @@
       "id": "story-20",
       "title": "고추는 언제 왔을까: 한국 매운맛의 기원 논쟁",
       "url": "/ko/story/gochu-when-did-chili-arrive",
+      "type": "story"
+    },
+    {
+      "id": "story-24",
+      "title": "김치는 요리인가 식재료인가",
+      "url": "/ko/story/kimchi-dish-or-ingredient",
       "type": "story"
     },
     {
@@ -7984,6 +8020,12 @@
       "id": "story-23",
       "title": "잡채와 참기름, 잔칫상의 단짝",
       "url": "/ko/story/japchae-and-sesame-oil",
+      "type": "story"
+    },
+    {
+      "id": "story-24",
+      "title": "김치는 요리인가 식재료인가",
+      "url": "/ko/story/kimchi-dish-or-ingredient",
       "type": "story"
     },
     {
@@ -9400,6 +9442,12 @@
       "type": "story"
     },
     {
+      "id": "story-24",
+      "title": "김치는 요리인가 식재료인가",
+      "url": "/ko/story/kimchi-dish-or-ingredient",
+      "type": "story"
+    },
+    {
       "id": "gosari",
       "title": "고사리",
       "url": "/ko/ingredients/main/gosari",
@@ -9679,6 +9727,12 @@
       "type": "story"
     },
     {
+      "id": "story-24",
+      "title": "김치는 요리인가 식재료인가",
+      "url": "/ko/story/kimchi-dish-or-ingredient",
+      "type": "story"
+    },
+    {
       "id": "mung-bean",
       "title": "녹두",
       "url": "/ko/ingredients/main/mung-bean",
@@ -9767,6 +9821,12 @@
       "id": "story-21",
       "title": "냉면은 하나가 아니다: 평양·함흥·해주·진주의 냉면",
       "url": "/ko/story/naengmyeon-four-cities",
+      "type": "story"
+    },
+    {
+      "id": "story-24",
+      "title": "김치는 요리인가 식재료인가",
+      "url": "/ko/story/kimchi-dish-or-ingredient",
       "type": "story"
     },
     {
@@ -10967,6 +11027,12 @@
       "type": "story"
     },
     {
+      "id": "story-24",
+      "title": "김치는 요리인가 식재료인가",
+      "url": "/ko/story/kimchi-dish-or-ingredient",
+      "type": "story"
+    },
+    {
       "id": "dried-radish",
       "title": "무말랭이",
       "url": "/ko/ingredients/main/dried-radish",
@@ -12043,6 +12109,12 @@
       "type": "story"
     },
     {
+      "id": "story-24",
+      "title": "김치는 요리인가 식재료인가",
+      "url": "/ko/story/kimchi-dish-or-ingredient",
+      "type": "story"
+    },
+    {
       "id": "radish",
       "title": "무",
       "url": "/ko/ingredients/main/radish",
@@ -13073,6 +13145,12 @@
       "type": "story"
     },
     {
+      "id": "story-24",
+      "title": "김치는 요리인가 식재료인가",
+      "url": "/ko/story/kimchi-dish-or-ingredient",
+      "type": "story"
+    },
+    {
       "id": "wheat",
       "title": "밀",
       "url": "/ko/ingredients/main/wheat",
@@ -14015,6 +14093,12 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "story-24",
+      "title": "김치는 요리인가 식재료인가",
+      "url": "/ko/story/kimchi-dish-or-ingredient",
+      "type": "story"
+    },
+    {
       "id": "spanish-mackerel",
       "title": "삼치",
       "url": "/ko/ingredients/main/spanish-mackerel",
@@ -14349,6 +14433,12 @@
       "id": "story-16",
       "title": "된장찌개 100년: 기름진 조치에서 해물 된장찌개까지",
       "url": "/ko/story/doenjang-jjigae-100-years",
+      "type": "story"
+    },
+    {
+      "id": "story-24",
+      "title": "김치는 요리인가 식재료인가",
+      "url": "/ko/story/kimchi-dish-or-ingredient",
       "type": "story"
     },
     {
@@ -15144,6 +15234,12 @@
       "id": "story-23",
       "title": "잡채와 참기름, 잔칫상의 단짝",
       "url": "/ko/story/japchae-and-sesame-oil",
+      "type": "story"
+    },
+    {
+      "id": "story-24",
+      "title": "김치는 요리인가 식재료인가",
+      "url": "/ko/story/kimchi-dish-or-ingredient",
       "type": "story"
     }
   ],
