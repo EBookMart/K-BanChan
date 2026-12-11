@@ -918,7 +918,7 @@
           "target": "",
           "uses": "",
           "tips": [
-            "그 밖에 실고추, 잣(통잣·잣가루), 석이채, 미나리초대, 대추채, 은행 등이 한식의 대표 고명입니다. 오방색(청·적·황·백·흑)을 맞추면 상차림이 단정해 보입니다."
+            "그 밖에 [실고추](/ko/ingredients/garnish/shredded-red-chili), [잣](/ko/ingredients/garnish/pine-nut)(통잣·잣가루), [석이채](/ko/ingredients/main/seogi-mushroom), [미나리](/ko/ingredients/main/water-dropwort)초대, [대추](/ko/ingredients/main/jujube)채, [은행](/ko/ingredients/garnish/ginkgo-nut) 등이 한식의 대표 고명입니다. 오방색(청·적·황·백·흑)을 맞추면 상차림이 단정해 보입니다."
           ],
           "body": ""
         },
@@ -9650,7 +9650,7 @@
       "placement": "top",
       "order": 1,
       "title": "기본 양념 이해하기",
-      "markdown": "| 양념 | 특징 | 주로 쓰는 곳 |\n| --- | --- | --- |\n| [국간장](/ko/ingredients/seasoning/ganjang)(조선간장·청장) | 색이 연하고 짠맛이 강하며 단맛이 적음 | 국·나물무침·맑은찌개 |\n| [양조간장](/ko/ingredients/seasoning/ganjang) | 향이 좋고 가열하지 않아도 맛있음 | 초간장·만능양념장·무침 |\n| [진간장](/ko/ingredients/seasoning/ganjang) | 색이 진하고 단맛이 있으며 가열에 강함 | 불고기·조림·볶음·장조림 |\n| [된장](/ko/ingredients/seasoning/doenjang) | 구수한 맛과 감칠맛, 오래 끓일수록 깊어짐 | 찌개·국·쌈장·나물무침 |\n| [고추장](/ko/ingredients/seasoning/gochujang) | 단맛과 매운맛, 양념이 재료에 잘 붙음 | 볶음·찌개·초고추장·비빔 |\n| [고춧가루](/ko/ingredients/seasoning/chili-powder) | 깔끔한 매운맛과 색. 굵은 것은 김치, 고운 것은 고추장·생채용 | 김치·생채·찌개 |\n| 액젓(멸치·까나리)·새우젓 | 짠맛 + 깊은 감칠맛 | 김치·국·무침 |\n| 단맛([설탕](/ko/ingredients/seasoning/sugar)·물엿·조청·꿀) | 설탕은 깔끔하고, 물엿·조청은 윤기와 끈기를 더함 | 조림·볶음 마무리 |\n| 향신채([파](/ko/ingredients/seasoning/green-onion)·[마늘](/ko/ingredients/seasoning/garlic)·생강) | 잡내 제거, 향 | 거의 모든 양념장 |\n| [참기름](/ko/ingredients/seasoning/sesame-oil)·들기름·깨소금 | 고소한 향. 향이 날아가니 마지막에 넣음 | 무침·나물·재움 양념 |"
+      "markdown": "| 양념 | 특징 | 주로 쓰는 곳 |\n| --- | --- | --- |\n| [국간장](/ko/ingredients/seasoning/ganjang)(조선간장·청장) | 색이 연하고 짠맛이 강하며 단맛이 적음 | 국·나물무침·맑은찌개 |\n| [양조간장](/ko/ingredients/seasoning/ganjang) | 향이 좋고 가열하지 않아도 맛있음 | 초간장·만능양념장·무침 |\n| [진간장](/ko/ingredients/seasoning/ganjang) | 색이 진하고 단맛이 있으며 가열에 강함 | 불고기·조림·볶음·장조림 |\n| [된장](/ko/ingredients/seasoning/doenjang) | 구수한 맛과 감칠맛, 오래 끓일수록 깊어짐 | 찌개·국·쌈장·나물무침 |\n| [고추장](/ko/ingredients/seasoning/gochujang) | 단맛과 매운맛, 양념이 재료에 잘 붙음 | 볶음·찌개·초고추장·비빔 |\n| [고춧가루](/ko/ingredients/seasoning/chili-powder) | 깔끔한 매운맛과 색. 굵은 것은 김치, 고운 것은 고추장·생채용 | 김치·생채·찌개 |\n| 액젓(멸치·까나리)·새우젓 | 짠맛 + 깊은 감칠맛 | 김치·국·무침 |\n| 단맛([설탕](/ko/ingredients/seasoning/sugar)·[물엿·조청](/ko/ingredients/seasoning/jocheong)·[꿀](/ko/ingredients/seasoning/honey)) | 설탕은 깔끔하고, 물엿·조청은 윤기와 끈기를 더함 | 조림·볶음 마무리 |\n| 향신채([파](/ko/ingredients/seasoning/green-onion)·[마늘](/ko/ingredients/seasoning/garlic)·[생강](/ko/ingredients/seasoning/ginger)) | 잡내 제거, 향 | 거의 모든 양념장 |\n| [참기름](/ko/ingredients/seasoning/sesame-oil)·[들기름](/ko/ingredients/seasoning/perilla-oil)·[깨소금](/ko/ingredients/seasoning/sesame-seed) | 고소한 향. 향이 날아가니 마지막에 넣음 | 무침·나물·재움 양념 |"
     },
     {
       "table_id": "TBL-MEAS-02",

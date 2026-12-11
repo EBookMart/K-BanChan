@@ -161,6 +161,10 @@ const SUBCATEGORY_LABELS: Record<string, Record<Locale, string>> = {
     ko: "어류", en: "Fish & Cephalopods", ja: "魚類", zh: "鱼类",
     es: "Pescados", fr: "Poissons", ar: "الأسماك", ru: "Рыба и головоногие"
   },
+  "패류·갑각류": {
+    ko: "패류·갑각류", en: "Shellfish & Crustaceans", ja: "貝類・甲殻類", zh: "贝类与甲壳类",
+    es: "Mariscos y crustáceos", fr: "Coquillages et crustacés", ar: "المحار والقشريات", ru: "Моллюски и ракообразные"
+  },
   "패류": {
     ko: "패류", en: "Shellfish", ja: "貝類", zh: "贝类",
     es: "Moluscos", fr: "Coquillages", ar: "المحار والرخويات", ru: "Моллюски"
