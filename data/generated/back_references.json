@@ -903,6 +903,41 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "baechu-kimchi",
+      "title": "배추김치",
+      "url": "/ko/banchan/baechu-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "kkakdugi",
+      "title": "깍두기",
+      "url": "/ko/banchan/kkakdugi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "baek-kimchi",
+      "title": "백김치",
+      "url": "/ko/banchan/baek-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "chonggak-kimchi",
+      "title": "총각김치",
+      "url": "/ko/banchan/chonggak-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "mu-chae",
+      "title": "무초절임",
+      "url": "/ko/banchan/mu-chae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "story-17",
       "title": "바다가 키운 검은 반도체: 김 한 장에 담긴 600년의 과학과 역사",
       "url": "/ko/story/gim-sea-forest",
@@ -1232,6 +1267,13 @@
       "id": "dongchimi",
       "title": "동치미",
       "url": "/ko/banchan/dongchimi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "baechu-kimchi",
+      "title": "배추김치",
+      "url": "/ko/banchan/baechu-kimchi",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -1612,6 +1654,34 @@
       "url": "/ko/staple/patjuk",
       "type": "dish",
       "dishCategory": "main_dish"
+    },
+    {
+      "id": "baechu-kimchi",
+      "title": "배추김치",
+      "url": "/ko/banchan/baechu-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "kkakdugi",
+      "title": "깍두기",
+      "url": "/ko/banchan/kkakdugi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "chonggak-kimchi",
+      "title": "총각김치",
+      "url": "/ko/banchan/chonggak-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "mu-chae",
+      "title": "무초절임",
+      "url": "/ko/banchan/mu-chae",
+      "type": "dish",
+      "dishCategory": "banchan"
     },
     {
       "id": "ganjang-yangnyeomjang",
@@ -2204,6 +2274,13 @@
       "id": "doenjang-jjigae",
       "title": "된장찌개",
       "url": "/ko/banchan/doenjang-jjigae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "chonggak-kimchi",
+      "title": "총각김치",
+      "url": "/ko/banchan/chonggak-kimchi",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -3613,6 +3690,41 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "baechu-kimchi",
+      "title": "배추김치",
+      "url": "/ko/banchan/baechu-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "kkakdugi",
+      "title": "깍두기",
+      "url": "/ko/banchan/kkakdugi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "baek-kimchi",
+      "title": "백김치",
+      "url": "/ko/banchan/baek-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "chonggak-kimchi",
+      "title": "총각김치",
+      "url": "/ko/banchan/chonggak-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "mu-chae",
+      "title": "무초절임",
+      "url": "/ko/banchan/mu-chae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "yukmi",
       "title": "육미 (六味)와 손맛",
       "url": "/ko/articles/yukmi",
@@ -4178,6 +4290,13 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "baek-kimchi",
+      "title": "백김치",
+      "url": "/ko/banchan/baek-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "sogogi-yuksu",
       "title": "소고기 육수(양지·사태)",
       "url": "/ko/cooking-methods/stocks/sogogi-yuksu",
@@ -4407,6 +4526,13 @@
       "id": "doenjang-jjigae",
       "title": "된장찌개",
       "url": "/ko/banchan/doenjang-jjigae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "baechu-kimchi",
+      "title": "배추김치",
+      "url": "/ko/banchan/baechu-kimchi",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -4815,6 +4941,34 @@
       "id": "dongchimi",
       "title": "동치미",
       "url": "/ko/banchan/dongchimi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "baechu-kimchi",
+      "title": "배추김치",
+      "url": "/ko/banchan/baechu-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "kkakdugi",
+      "title": "깍두기",
+      "url": "/ko/banchan/kkakdugi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "baek-kimchi",
+      "title": "백김치",
+      "url": "/ko/banchan/baek-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "chonggak-kimchi",
+      "title": "총각김치",
+      "url": "/ko/banchan/chonggak-kimchi",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -6548,6 +6702,13 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "mu-chae",
+      "title": "무초절임",
+      "url": "/ko/banchan/mu-chae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "yukmi",
       "title": "육미 (六味)와 손맛",
       "url": "/ko/articles/yukmi",
@@ -7057,6 +7218,34 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "baechu-kimchi",
+      "title": "배추김치",
+      "url": "/ko/banchan/baechu-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "kkakdugi",
+      "title": "깍두기",
+      "url": "/ko/banchan/kkakdugi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "baek-kimchi",
+      "title": "백김치",
+      "url": "/ko/banchan/baek-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "chonggak-kimchi",
+      "title": "총각김치",
+      "url": "/ko/banchan/chonggak-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "squash",
       "title": "호박",
       "url": "/ko/ingredients/main/squash",
@@ -7485,6 +7674,13 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "chonggak-kimchi",
+      "title": "총각김치",
+      "url": "/ko/banchan/chonggak-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "myeolchi-dasima-yuksu",
       "title": "멸치다시마 육수",
       "url": "/ko/cooking-methods/stocks/myeolchi-dasima-yuksu",
@@ -7746,6 +7942,34 @@
       "id": "dongchimi",
       "title": "동치미",
       "url": "/ko/banchan/dongchimi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "baechu-kimchi",
+      "title": "배추김치",
+      "url": "/ko/banchan/baechu-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "kkakdugi",
+      "title": "깍두기",
+      "url": "/ko/banchan/kkakdugi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "baek-kimchi",
+      "title": "백김치",
+      "url": "/ko/banchan/baek-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "mu-chae",
+      "title": "무초절임",
+      "url": "/ko/banchan/mu-chae",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -8990,6 +9214,27 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "kkakdugi",
+      "title": "깍두기",
+      "url": "/ko/banchan/kkakdugi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "baek-kimchi",
+      "title": "백김치",
+      "url": "/ko/banchan/baek-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "chonggak-kimchi",
+      "title": "총각김치",
+      "url": "/ko/banchan/chonggak-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "songsong-sseolgi",
       "title": "송송썰기",
       "url": "/ko/cooking-methods/cutting/songsong-sseolgi",
@@ -9067,6 +9312,20 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "baechu-kimchi",
+      "title": "배추김치",
+      "url": "/ko/banchan/baechu-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "chonggak-kimchi",
+      "title": "총각김치",
+      "url": "/ko/banchan/chonggak-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "anchovy",
       "title": "멸치",
       "url": "/ko/ingredients/main/anchovy",
@@ -9091,6 +9350,27 @@
       "id": "kimchijeon",
       "title": "김치전",
       "url": "/ko/banchan/kimchijeon",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "baechu-kimchi",
+      "title": "배추김치",
+      "url": "/ko/banchan/baechu-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "kkakdugi",
+      "title": "깍두기",
+      "url": "/ko/banchan/kkakdugi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "baek-kimchi",
+      "title": "백김치",
+      "url": "/ko/banchan/baek-kimchi",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -9355,6 +9635,13 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "mu-chae",
+      "title": "무초절임",
+      "url": "/ko/banchan/mu-chae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "yukmi",
       "title": "Yukmi (六味): Six Tastes & the Hand-Touch Flavor",
       "url": "/en/articles/yukmi",
@@ -9565,6 +9852,13 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "mu-chae",
+      "title": "무초절임",
+      "url": "/ko/banchan/mu-chae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "wheat",
       "title": "밀",
       "url": "/ko/ingredients/main/wheat",
@@ -9604,6 +9898,60 @@
       "id": "noodles",
       "title": "국수",
       "url": "/ko/ingredients/main/noodles",
+      "type": "ingredient"
+    }
+  ],
+  "baechu-kimchi": [
+    {
+      "id": "kimchijeon",
+      "title": "김치전",
+      "url": "/ko/banchan/kimchijeon",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "baek-kimchi",
+      "title": "백김치",
+      "url": "/ko/banchan/baek-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "chonggak-kimchi",
+      "title": "총각김치",
+      "url": "/ko/banchan/chonggak-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "mu-chae",
+      "title": "무초절임",
+      "url": "/ko/banchan/mu-chae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "story-20",
+      "title": "고추는 언제 왔을까: 한국 매운맛의 기원 논쟁",
+      "url": "/ko/story/gochu-when-did-chili-arrive",
+      "type": "story"
+    },
+    {
+      "id": "water-dropwort",
+      "title": "미나리",
+      "url": "/ko/ingredients/main/water-dropwort",
+      "type": "ingredient"
+    },
+    {
+      "id": "oyster",
+      "title": "굴",
+      "url": "/ko/ingredients/main/oyster",
+      "type": "ingredient"
+    },
+    {
+      "id": "scallion",
+      "title": "실파",
+      "url": "/ko/ingredients/seasoning/scallion",
       "type": "ingredient"
     }
   ],
@@ -10041,6 +10389,34 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "baechu-kimchi",
+      "title": "배추김치",
+      "url": "/ko/banchan/baechu-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "kkakdugi",
+      "title": "깍두기",
+      "url": "/ko/banchan/kkakdugi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "baek-kimchi",
+      "title": "백김치",
+      "url": "/ko/banchan/baek-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "chonggak-kimchi",
+      "title": "총각김치",
+      "url": "/ko/banchan/chonggak-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "yalpak-sseolgi",
       "title": "얄팍썰기(편썰기)",
       "url": "/ko/cooking-methods/cutting/yalpak-sseolgi",
@@ -10278,6 +10654,27 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "baechu-kimchi",
+      "title": "배추김치",
+      "url": "/ko/banchan/baechu-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "kkakdugi",
+      "title": "깍두기",
+      "url": "/ko/banchan/kkakdugi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "baek-kimchi",
+      "title": "백김치",
+      "url": "/ko/banchan/baek-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "story-19",
       "title": "손바닥 위의 밥상: 상추쌈 1,500년",
       "url": "/ko/story/ssam-a-meal-in-your-palm",
@@ -10314,6 +10711,13 @@
       "id": "dongchimi",
       "title": "동치미",
       "url": "/ko/banchan/dongchimi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "mu-chae",
+      "title": "무초절임",
+      "url": "/ko/banchan/mu-chae",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -10631,6 +11035,41 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "baechu-kimchi",
+      "title": "배추김치",
+      "url": "/ko/banchan/baechu-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "kkakdugi",
+      "title": "깍두기",
+      "url": "/ko/banchan/kkakdugi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "baek-kimchi",
+      "title": "백김치",
+      "url": "/ko/banchan/baek-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "chonggak-kimchi",
+      "title": "총각김치",
+      "url": "/ko/banchan/chonggak-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "mu-chae",
+      "title": "무초절임",
+      "url": "/ko/banchan/mu-chae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "ganjang-yangnyeomjang",
       "title": "간장 양념장(불고기·갈비)",
       "url": "/ko/cooking-methods/sauces/ganjang-yangnyeomjang",
@@ -10699,6 +11138,13 @@
       "id": "yukhoe",
       "title": "육회",
       "url": "/ko/banchan/yukhoe",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "baek-kimchi",
+      "title": "백김치",
+      "url": "/ko/banchan/baek-kimchi",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -10847,6 +11293,13 @@
       "id": "doenjang-jjigae",
       "title": "된장찌개",
       "url": "/ko/banchan/doenjang-jjigae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "baek-kimchi",
+      "title": "백김치",
+      "url": "/ko/banchan/baek-kimchi",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -11101,6 +11554,20 @@
       "dishCategory": "main_dish"
     },
     {
+      "id": "baechu-kimchi",
+      "title": "배추김치",
+      "url": "/ko/banchan/baechu-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "chonggak-kimchi",
+      "title": "총각김치",
+      "url": "/ko/banchan/chonggak-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "kimchi-yangnyeom",
       "title": "배추김치 양념(소)",
       "url": "/ko/cooking-methods/sauces/kimchi-yangnyeom",
@@ -11205,6 +11672,13 @@
       "dishCategory": "main_dish"
     },
     {
+      "id": "mu-chae",
+      "title": "무초절임",
+      "url": "/ko/banchan/mu-chae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "story-18",
       "title": "팥죽 한 그릇의 위로: 고려 시인의 비취 사발에서 가짜 왕의 밤참까지",
       "url": "/ko/story/patjuk-bowl-of-comfort",
@@ -11298,6 +11772,133 @@
       "type": "ingredient"
     }
   ],
+  "hairtail": [
+    {
+      "id": "baechu-kimchi",
+      "title": "배추김치",
+      "url": "/ko/banchan/baechu-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "yukmi",
+      "title": "六味 (六味): 六味と手の味 (Sonmat)",
+      "url": "/ja/articles/yukmi",
+      "type": "article"
+    },
+    {
+      "id": "yukmi",
+      "title": "六味 (六味): 六味与手味 (Sonmat)",
+      "url": "/zh/articles/yukmi",
+      "type": "article"
+    },
+    {
+      "id": "squash",
+      "title": "호박",
+      "url": "/ko/ingredients/main/squash",
+      "type": "ingredient"
+    }
+  ],
+  "mu-chae": [
+    {
+      "id": "baechu-kimchi",
+      "title": "배추김치",
+      "url": "/ko/banchan/baechu-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    }
+  ],
+  "shredded-red-chili": [
+    {
+      "id": "baek-kimchi",
+      "title": "백김치",
+      "url": "/ko/banchan/baek-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "red-chili-pepper",
+      "title": "홍고추",
+      "url": "/ko/ingredients/seasoning/red-chili-pepper",
+      "type": "ingredient"
+    }
+  ],
+  "jujube": [
+    {
+      "id": "baek-kimchi",
+      "title": "백김치",
+      "url": "/ko/banchan/baek-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "story-18",
+      "title": "팥죽 한 그릇의 위로: 고려 시인의 비취 사발에서 가짜 왕의 밤참까지",
+      "url": "/ko/story/patjuk-bowl-of-comfort",
+      "type": "story"
+    },
+    {
+      "id": "seogi-mushroom",
+      "title": "석이버섯",
+      "url": "/ko/ingredients/main/seogi-mushroom",
+      "type": "ingredient"
+    },
+    {
+      "id": "chestnut",
+      "title": "밤",
+      "url": "/ko/ingredients/garnish/chestnut",
+      "type": "ingredient"
+    },
+    {
+      "id": "collection-1",
+      "title": "동지 상차림: 팥죽과 동치미로 맞는 가장 긴 밤",
+      "url": "/ko/hot/dongji",
+      "type": "article"
+    }
+  ],
+  "chestnut": [
+    {
+      "id": "baek-kimchi",
+      "title": "백김치",
+      "url": "/ko/banchan/baek-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    }
+  ],
+  "kkakdugi": [
+    {
+      "id": "chonggak-kimchi",
+      "title": "총각김치",
+      "url": "/ko/banchan/chonggak-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "kkakduk-sseolgi",
+      "title": "깍둑썰기",
+      "url": "/ko/cooking-methods/cutting/kkakduk-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "radish",
+      "title": "무",
+      "url": "/ko/ingredients/main/radish",
+      "type": "ingredient"
+    },
+    {
+      "id": "scallion",
+      "title": "실파",
+      "url": "/ko/ingredients/seasoning/scallion",
+      "type": "ingredient"
+    },
+    {
+      "id": "salted-shrimp",
+      "title": "새우젓",
+      "url": "/ko/ingredients/seasoning/salted-shrimp",
+      "type": "ingredient"
+    }
+  ],
   "doraji-muchim": [
     {
       "id": "yaksik-dongwon",
@@ -11339,26 +11940,6 @@
       "id": "pork",
       "title": "돼지고기",
       "url": "/ko/ingredients/main/pork",
-      "type": "ingredient"
-    }
-  ],
-  "hairtail": [
-    {
-      "id": "yukmi",
-      "title": "六味 (六味): 六味と手の味 (Sonmat)",
-      "url": "/ja/articles/yukmi",
-      "type": "article"
-    },
-    {
-      "id": "yukmi",
-      "title": "六味 (六味): 六味与手味 (Sonmat)",
-      "url": "/zh/articles/yukmi",
-      "type": "article"
-    },
-    {
-      "id": "squash",
-      "title": "호박",
-      "url": "/ko/ingredients/main/squash",
       "type": "ingredient"
     }
   ],
@@ -12134,32 +12715,6 @@
       "type": "article"
     }
   ],
-  "jujube": [
-    {
-      "id": "story-18",
-      "title": "팥죽 한 그릇의 위로: 고려 시인의 비취 사발에서 가짜 왕의 밤참까지",
-      "url": "/ko/story/patjuk-bowl-of-comfort",
-      "type": "story"
-    },
-    {
-      "id": "seogi-mushroom",
-      "title": "석이버섯",
-      "url": "/ko/ingredients/main/seogi-mushroom",
-      "type": "ingredient"
-    },
-    {
-      "id": "chestnut",
-      "title": "밤",
-      "url": "/ko/ingredients/garnish/chestnut",
-      "type": "ingredient"
-    },
-    {
-      "id": "collection-1",
-      "title": "동지 상차림: 팥죽과 동치미로 맞는 가장 긴 밤",
-      "url": "/ko/hot/dongji",
-      "type": "article"
-    }
-  ],
   "cinnamon": [
     {
       "id": "story-18",
@@ -12380,6 +12935,14 @@
       "type": "ingredient"
     }
   ],
+  "chonggak-kimchi": [
+    {
+      "id": "radish",
+      "title": "무",
+      "url": "/ko/ingredients/main/radish",
+      "type": "ingredient"
+    }
+  ],
   "abalone": [
     {
       "id": "carrot",
@@ -12443,6 +13006,20 @@
       "id": "black-sesame",
       "title": "흑임자",
       "url": "/ko/ingredients/garnish/black-sesame",
+      "type": "ingredient"
+    }
+  ],
+  "baek-kimchi": [
+    {
+      "id": "korean-pear",
+      "title": "배",
+      "url": "/ko/ingredients/main/korean-pear",
+      "type": "ingredient"
+    },
+    {
+      "id": "shredded-red-chili",
+      "title": "실고추",
+      "url": "/ko/ingredients/garnish/shredded-red-chili",
       "type": "ingredient"
     }
   ],
@@ -12619,14 +13196,6 @@
     }
   ],
   "gochu-when-did-chili-arrive": [
-    {
-      "id": "red-chili-pepper",
-      "title": "홍고추",
-      "url": "/ko/ingredients/seasoning/red-chili-pepper",
-      "type": "ingredient"
-    }
-  ],
-  "shredded-red-chili": [
     {
       "id": "red-chili-pepper",
       "title": "홍고추",

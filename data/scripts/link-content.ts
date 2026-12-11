@@ -188,12 +188,13 @@ function applyLinks(
   locale: string,
   sourceInfo: LinkSourceInfo,
   entries: DictEntry[],
-  options?: { maxLinks?: number; allowCulinaryPrefix?: boolean }
+  options?: { maxLinks?: number; allowCulinaryPrefix?: boolean; skipBackRef?: boolean }
 ): string {
   if (!text) return text;
 
   const maxLinks = options?.maxLinks ?? 10;
   const allowCulinaryPrefix = options?.allowCulinaryPrefix ?? false;
+  const skipBackRef = options?.skipBackRef ?? false;
   let linkedTermsCount = 0;
 
   const parts: { text: string; linkable: boolean }[] = [];
@@ -244,7 +245,9 @@ function applyLinks(
 
           matchedThisTerm = true;
           linkedTermsCount++;
-          addBackRef(entry.targetId, sourceInfo);
+          if (!skipBackRef) {
+            addBackRef(entry.targetId, sourceInfo);
+          }
 
           const subParts: { text: string; linkable: boolean }[] = [];
           if (before) subParts.push({ text: before, linkable: true });
@@ -277,10 +280,13 @@ linkedBanchanData.forEach((b: any) => {
       dishCategory: getDishCategory(b)
     };
 
+    const skipBackRef = b.is_published !== true;
+
     if (trans.summary) {
       trans.summary = applyLinks(trans.summary, lang, dishSource, dict[lang], {
         maxLinks: 10,
-        allowCulinaryPrefix: false
+        allowCulinaryPrefix: false,
+        skipBackRef
       });
     }
 
@@ -288,7 +294,8 @@ linkedBanchanData.forEach((b: any) => {
       trans.ingredients = trans.ingredients.map((line: string) =>
         applyLinks(line, lang, dishSource, ingredientDict[lang], {
           maxLinks: 20,
-          allowCulinaryPrefix: true
+          allowCulinaryPrefix: true,
+          skipBackRef
         })
       );
     }
