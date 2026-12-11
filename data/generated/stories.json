@@ -462,48 +462,6 @@
     }
   },
   {
-    "id": "story-12",
-    "slug": "kimchi-ingredient-or-dish",
-    "status": "planned",
-    "is_published": false,
-    "modified_date": "2026-12-12",
-    "author": "K-BanChan 편집부",
-    "translations": {
-      "ko": {
-        "title": "김치는 요리인가, 식재료인가?",
-        "description": "발효의 미학에서 수만 가지 요리의 바탕이 되기까지"
-      },
-      "en": {
-        "title": "Is Kimchi a dish or an ingredient?",
-        "description": "From the aesthetics of fermentation to the foundation of tens of thousands of dishes"
-      },
-      "ja": {
-        "title": "キムチは料理なのか、食材なのか？",
-        "description": "発酵の美学から何万もの料理の基礎になるまで"
-      },
-      "zh": {
-        "title": "泡菜是菜肴还是食材？",
-        "description": "从发酵的美学到成为成千上万道菜的基础"
-      },
-      "es": {
-        "title": "¿Es el Kimchi un plato o un ingrediente?",
-        "description": "De la estética de la fermentación a la base de decenas de miles de platos"
-      },
-      "ar": {
-        "title": "هل الكيمتشي طبق أم مكون؟",
-        "description": "من جماليات التخمير إلى أساس لعشرات الآلاف من الأطباق"
-      },
-      "ru": {
-        "title": "Кимчи — это блюдо или ингредиент?",
-        "description": "От эстетики ферментации до основы десятков тысяч блюд"
-      },
-      "fr": {
-        "title": "Le Kimchi est-il un plat ou un ingrédient ?",
-        "description": "De l'esthétique de la fermentation à la base de dizaines de milliers de plats"
-      }
-    }
-  },
-  {
     "id": "story-13",
     "slug": "harmony-in-korean-food",
     "status": "planned",
