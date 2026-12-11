@@ -13906,6 +13906,15 @@
       "type": "ingredient"
     }
   ],
+  "chestnut": [
+    {
+      "id": "baek-kimchi",
+      "title": "백김치",
+      "url": "/ko/banchan/baek-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    }
+  ],
   "jujube": [
     {
       "id": "baek-kimchi",
@@ -13937,15 +13946,6 @@
       "title": "동지 상차림: 팥죽과 동치미로 맞는 가장 긴 밤",
       "url": "/ko/hot/dongji",
       "type": "article"
-    }
-  ],
-  "chestnut": [
-    {
-      "id": "baek-kimchi",
-      "title": "백김치",
-      "url": "/ko/banchan/baek-kimchi",
-      "type": "dish",
-      "dishCategory": "banchan"
     }
   ],
   "kkakdugi": [
