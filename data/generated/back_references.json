@@ -3387,7 +3387,7 @@
       "type": "ingredient"
     }
   ],
-  "sesame-seed": [
+  "whole-sesame": [
     {
       "id": "myeolchi-bokkeum",
       "title": "멸치볶음",
@@ -3427,27 +3427,6 @@
       "id": "myeongranjeot-muchim",
       "title": "명란젓무침",
       "url": "/ko/banchan/myeongranjeot-muchim",
-      "type": "dish",
-      "dishCategory": "banchan"
-    },
-    {
-      "id": "suyuk-bossam",
-      "title": "돼지고기 수육",
-      "url": "/ko/banchan/suyuk-bossam",
-      "type": "dish",
-      "dishCategory": "banchan"
-    },
-    {
-      "id": "sanjeok",
-      "title": "소고기 산적",
-      "url": "/ko/banchan/sanjeok",
-      "type": "dish",
-      "dishCategory": "banchan"
-    },
-    {
-      "id": "yukhoe",
-      "title": "육회",
-      "url": "/ko/banchan/yukhoe",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -3515,51 +3494,15 @@
       "section": "garnish-prep"
     },
     {
-      "id": "perilla-leaf",
-      "title": "들깻잎",
-      "url": "/ko/ingredients/main/perilla-leaf",
-      "type": "ingredient"
-    },
-    {
-      "id": "crown-daisy",
-      "title": "쑥갓",
-      "url": "/ko/ingredients/main/crown-daisy",
-      "type": "ingredient"
-    },
-    {
-      "id": "green-laver",
-      "title": "파래",
-      "url": "/ko/ingredients/main/green-laver",
-      "type": "ingredient"
-    },
-    {
-      "id": "perilla-oil",
-      "title": "들기름",
-      "url": "/ko/ingredients/seasoning/perilla-oil",
-      "type": "ingredient"
-    },
-    {
-      "id": "sesame-oil",
-      "title": "참기름",
-      "url": "/ko/ingredients/seasoning/sesame-oil",
+      "id": "sesame-seed",
+      "title": "참깨",
+      "url": "/ko/ingredients/seasoning/sesame-seed",
       "type": "ingredient"
     },
     {
       "id": "egg-white-jidan",
       "title": "계란 흰자 지단",
       "url": "/ko/ingredients/garnish/egg-white-jidan",
-      "type": "ingredient"
-    },
-    {
-      "id": "whole-sesame",
-      "title": "통깨",
-      "url": "/ko/ingredients/garnish/whole-sesame",
-      "type": "ingredient"
-    },
-    {
-      "id": "black-sesame",
-      "title": "흑임자",
-      "url": "/ko/ingredients/garnish/black-sesame",
       "type": "ingredient"
     }
   ],
@@ -9947,6 +9890,134 @@
       "type": "ingredient"
     }
   ],
+  "sesame-seed": [
+    {
+      "id": "kongjaban",
+      "title": "콩자반",
+      "url": "/ko/banchan/kongjaban",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "suyuk-bossam",
+      "title": "돼지고기 수육",
+      "url": "/ko/banchan/suyuk-bossam",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "sanjeok",
+      "title": "소고기 산적",
+      "url": "/ko/banchan/sanjeok",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "yukhoe",
+      "title": "육회",
+      "url": "/ko/banchan/yukhoe",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "silkkae",
+      "title": "실깨",
+      "url": "/ko/cooking-methods/garnish-prep/silkkae",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "silkkae",
+      "title": "Silkkae",
+      "url": "/en/cooking-methods/garnish-prep/silkkae",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "silkkae",
+      "title": "Silkkae",
+      "url": "/ja/cooking-methods/garnish-prep/silkkae",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "silkkae",
+      "title": "Silkkae",
+      "url": "/zh/cooking-methods/garnish-prep/silkkae",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "silkkae",
+      "title": "Silkkae",
+      "url": "/es/cooking-methods/garnish-prep/silkkae",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "silkkae",
+      "title": "Silkkae",
+      "url": "/ar/cooking-methods/garnish-prep/silkkae",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "silkkae",
+      "title": "Silkkae",
+      "url": "/ru/cooking-methods/garnish-prep/silkkae",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "silkkae",
+      "title": "Silkkae",
+      "url": "/fr/cooking-methods/garnish-prep/silkkae",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "perilla-leaf",
+      "title": "들깻잎",
+      "url": "/ko/ingredients/main/perilla-leaf",
+      "type": "ingredient"
+    },
+    {
+      "id": "crown-daisy",
+      "title": "쑥갓",
+      "url": "/ko/ingredients/main/crown-daisy",
+      "type": "ingredient"
+    },
+    {
+      "id": "green-laver",
+      "title": "파래",
+      "url": "/ko/ingredients/main/green-laver",
+      "type": "ingredient"
+    },
+    {
+      "id": "perilla-oil",
+      "title": "들기름",
+      "url": "/ko/ingredients/seasoning/perilla-oil",
+      "type": "ingredient"
+    },
+    {
+      "id": "sesame-oil",
+      "title": "참기름",
+      "url": "/ko/ingredients/seasoning/sesame-oil",
+      "type": "ingredient"
+    },
+    {
+      "id": "whole-sesame",
+      "title": "통깨",
+      "url": "/ko/ingredients/garnish/whole-sesame",
+      "type": "ingredient"
+    },
+    {
+      "id": "black-sesame",
+      "title": "흑임자",
+      "url": "/ko/ingredients/garnish/black-sesame",
+      "type": "ingredient"
+    }
+  ],
   "ginger": [
     {
       "id": "kongjaban",
@@ -11587,70 +11658,6 @@
       "type": "ingredient"
     }
   ],
-  "whole-sesame": [
-    {
-      "id": "silkkae",
-      "title": "실깨",
-      "url": "/ko/cooking-methods/garnish-prep/silkkae",
-      "type": "cooking_method",
-      "section": "garnish-prep"
-    },
-    {
-      "id": "silkkae",
-      "title": "Silkkae",
-      "url": "/en/cooking-methods/garnish-prep/silkkae",
-      "type": "cooking_method",
-      "section": "garnish-prep"
-    },
-    {
-      "id": "silkkae",
-      "title": "Silkkae",
-      "url": "/ja/cooking-methods/garnish-prep/silkkae",
-      "type": "cooking_method",
-      "section": "garnish-prep"
-    },
-    {
-      "id": "silkkae",
-      "title": "Silkkae",
-      "url": "/zh/cooking-methods/garnish-prep/silkkae",
-      "type": "cooking_method",
-      "section": "garnish-prep"
-    },
-    {
-      "id": "silkkae",
-      "title": "Silkkae",
-      "url": "/es/cooking-methods/garnish-prep/silkkae",
-      "type": "cooking_method",
-      "section": "garnish-prep"
-    },
-    {
-      "id": "silkkae",
-      "title": "Silkkae",
-      "url": "/ar/cooking-methods/garnish-prep/silkkae",
-      "type": "cooking_method",
-      "section": "garnish-prep"
-    },
-    {
-      "id": "silkkae",
-      "title": "Silkkae",
-      "url": "/ru/cooking-methods/garnish-prep/silkkae",
-      "type": "cooking_method",
-      "section": "garnish-prep"
-    },
-    {
-      "id": "silkkae",
-      "title": "Silkkae",
-      "url": "/fr/cooking-methods/garnish-prep/silkkae",
-      "type": "cooking_method",
-      "section": "garnish-prep"
-    },
-    {
-      "id": "sesame-seed",
-      "title": "참깨",
-      "url": "/ko/ingredients/seasoning/sesame-seed",
-      "type": "ingredient"
-    }
-  ],
   "chicken": [
     {
       "id": "dak-yuksu",
@@ -12487,6 +12494,12 @@
       "title": "민어",
       "url": "/ko/ingredients/main/croaker",
       "type": "ingredient"
+    },
+    {
+      "id": "nakji",
+      "title": "낙지",
+      "url": "/ko/ingredients/main/nakji",
+      "type": "ingredient"
     }
   ],
   "mackerel": [
@@ -12506,6 +12519,20 @@
       "id": "horse-mackerel",
       "title": "전갱이",
       "url": "/ko/ingredients/main/horse-mackerel",
+      "type": "ingredient"
+    }
+  ],
+  "nakji": [
+    {
+      "id": "small-octopus",
+      "title": "주꾸미",
+      "url": "/ko/ingredients/main/small-octopus",
+      "type": "ingredient"
+    },
+    {
+      "id": "croaker",
+      "title": "민어",
+      "url": "/ko/ingredients/main/croaker",
       "type": "ingredient"
     }
   ],

@@ -195,7 +195,7 @@
         "description": "칼슘의 왕. 견과류를 넣어 염도를 낮추는 건강식 레시피가 유행.",
         "ingredients": [
           "잔[멸치](/ko/ingredients/main/anchovy) 100g, 아몬드/[호두](/ko/ingredients/garnish/walnut)",
-          "[간장](/ko/ingredients/seasoning/ganjang) 1T, 올리고당 2T, [통깨](/ko/ingredients/seasoning/sesame-seed)"
+          "[간장](/ko/ingredients/seasoning/ganjang) 1T, 올리고당 2T, [통깨](/ko/ingredients/garnish/whole-sesame)"
         ],
         "instructions": [
           {
@@ -303,7 +303,7 @@
           "[다진 마늘](/ko/ingredients/seasoning/garlic) 1작은술",
           "[대파](/ko/ingredients/seasoning/green-onion) 1/3대",
           "[참기름](/ko/ingredients/seasoning/sesame-oil) 1작은술",
-          "[통깨](/ko/ingredients/seasoning/sesame-seed) 1작은술"
+          "[통깨](/ko/ingredients/garnish/whole-sesame) 1작은술"
         ],
         "instructions": [
           {
@@ -1770,7 +1770,7 @@
           "[풋고추](/ko/ingredients/seasoning/green-chili-pepper) 1개",
           "[홍고추](/ko/ingredients/seasoning/red-chili-pepper) 1/2개",
           "[참기름](/ko/ingredients/seasoning/sesame-oil) 1작은술",
-          "[통깨](/ko/ingredients/seasoning/sesame-seed) 1작은술"
+          "[통깨](/ko/ingredients/garnish/whole-sesame) 1작은술"
         ],
         "instructions": [
           {
@@ -3101,7 +3101,7 @@
           "물 1컵",
           "[조청](/ko/ingredients/seasoning/jocheong) 1큰술",
           "[참기름](/ko/ingredients/seasoning/sesame-oil) 1작은술",
-          "[통깨](/ko/ingredients/seasoning/sesame-seed) 1작은술"
+          "[통깨](/ko/ingredients/garnish/whole-sesame) 1작은술"
         ],
         "instructions": [
           {
@@ -3475,7 +3475,7 @@
           "[진간장](/ko/ingredients/seasoning/ganjang) 2큰술",
           "[조청](/ko/ingredients/seasoning/jocheong) 1큰술",
           "[참기름](/ko/ingredients/seasoning/sesame-oil) 1작은술",
-          "[통깨](/ko/ingredients/seasoning/sesame-seed) 1작은술"
+          "[통깨](/ko/ingredients/garnish/whole-sesame) 1작은술"
         ],
         "instructions": [
           {
@@ -3600,7 +3600,7 @@
         "description": "뇌 건강에 좋은 오메가3 풍부. 껍질 제거 고급 레시피가 인기.",
         "ingredients": [
           "명란젓 3~4덩이, [청양고추](/ko/ingredients/seasoning/green-chili-pepper)",
-          "[참기름](/ko/ingredients/seasoning/sesame-oil) 1T, [마늘](/ko/ingredients/seasoning/garlic), [통깨](/ko/ingredients/seasoning/sesame-seed)"
+          "[참기름](/ko/ingredients/seasoning/sesame-oil) 1T, [마늘](/ko/ingredients/seasoning/garlic), [통깨](/ko/ingredients/garnish/whole-sesame)"
         ],
         "instructions": [
           {
@@ -5278,7 +5278,7 @@
           "[다시마](/ko/ingredients/main/dashima) 우린 물 1컵",
           "[소금](/ko/ingredients/seasoning/salt) 1/2작은술",
           "[설탕](/ko/ingredients/seasoning/sugar) 1작은술",
-          "[통깨](/ko/ingredients/seasoning/sesame-seed) 1큰술",
+          "[통깨](/ko/ingredients/garnish/whole-sesame) 1큰술",
           "식용유 3컵"
         ],
         "instructions": [

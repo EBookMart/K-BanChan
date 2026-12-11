@@ -5730,7 +5730,7 @@
         ]
       },
       "en": {
-        "name": "Long-arm Octopus (Nakji)",
+        "name": "Webfoot Octopus (Jukkumi)",
         "alt_names": [],
         "description": "",
         "summary": "",
@@ -5740,7 +5740,7 @@
         "keywords": []
       },
       "ja": {
-        "name": "テナガダコ",
+        "name": "イイダコ",
         "alt_names": [],
         "description": "",
         "summary": "",
@@ -5750,7 +5750,7 @@
         "keywords": []
       },
       "zh": {
-        "name": "章鱼（长臂蛸）",
+        "name": "短蛸",
         "alt_names": [],
         "description": "",
         "summary": "",
@@ -5760,7 +5760,7 @@
         "keywords": []
       },
       "es": {
-        "name": "Pulpo pequeño (Nakji)",
+        "name": "Pulpo pequeño (jukkumi)",
         "alt_names": [],
         "description": "",
         "summary": "",
@@ -5770,7 +5770,7 @@
         "keywords": []
       },
       "ar": {
-        "name": "أخطبوط صغير",
+        "name": "الأخطبوط الصغير (جوكّومي)",
         "alt_names": [],
         "description": "",
         "summary": "",
@@ -5780,7 +5780,7 @@
         "keywords": []
       },
       "ru": {
-        "name": "Мелкий осьминог (накчи)",
+        "name": "Осьминог-крошка (чуккуми)",
         "alt_names": [],
         "description": "",
         "summary": "",
@@ -5790,7 +5790,7 @@
         "keywords": []
       },
       "fr": {
-        "name": "Petit poulpe (Nakji)",
+        "name": "Petit poulpe (jukkumi)",
         "alt_names": [],
         "description": "",
         "summary": "",
@@ -10771,7 +10771,6 @@
         "name": "참깨",
         "alt_names": [
           "깨",
-          "통깨",
           "깨소금",
           "흰깨",
           "볶은 깨",
@@ -10784,7 +10783,6 @@
         "season": "파종 6월, 수확 8월 하순~9월 상순\r\n햇깨는 가을에 나옵니다.\r\n사계절 구할 수 있습니다.",
         "keywords": [
           "참깨",
-          "통깨",
           "깨소금",
           "깨 볶는 법",
           "깨소금 만들기",
@@ -15663,6 +15661,124 @@
           "cheonggyeongchae",
           "pak choi",
           "baby bok choy"
+        ]
+      },
+      "en": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ja": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "zh": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "es": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ar": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ru": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "fr": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "ing-126",
+    "slug": "nakji",
+    "section": "main",
+    "category": "어패류",
+    "subcategory": "어류",
+    "obangsaek": "",
+    "image_file": "",
+    "image_url": "",
+    "refs": [
+      "KBC-0095"
+    ],
+    "is_published": true,
+    "modified_date": "2026-12-12",
+    "translations": {
+      "ko": {
+        "name": "낙지",
+        "alt_names": [
+          "산낙지",
+          "세발낙지",
+          "석거(石距)",
+          "소팔초어(小八梢魚)",
+          "낙제(絡蹄)"
+        ],
+        "description": "낙지는 갯벌에 사는 다리가 긴 두족류로, 낙지볶음·연포탕·산낙지로 즐기며 옛날에는 숙회·전유어로 먹고 배추통김치와 보쌈김치에도 넣었습니다.",
+        "summary": "낙지는 문어목 문어과의 연체동물로, 서해와 남해의 갯벌 구멍 속에 삽니다. 몸에 비해 다리가 길고 가늘며, 주꾸미보다 크고 문어보다 작습니다. 옛 문헌에는 낙제(絡蹄), 석거(石距), 장거어(章擧魚) 등 여러 이름으로 나오는데, 『해동역사』는 허준의 말을 빌려 팔초어(문어)보다 작은 소팔초어를 세속에서 낙지라 부른다고 적었습니다.\r\n\r\n지금은 매콤한 낙지볶음과 산낙지가 대표 요리지만, 조선시대에는 낙지를 숙회, 전유어, 누르미로 다양하게 먹었습니다. 『조선무쌍신식요리제법』과 『조선요리제법』에는 낙지 전유어 만드는 법이 실려 있습니다. 『시의전서』의 배추통김치와 손정규의 『우리음식』 보쌈김치에는 날낙지를 썰어 다른 해산물과 함께 넣었습니다. 『이조궁정요리통고』는 굴, 낙지, 조기를 넣는 것이 젓국지의 특징이라고 했습니다.\r\n\r\n전남 무안·신안 갯벌에서 나는 가늘고 작은 세발낙지가 유명하고, 낙지를 맑게 끓인 연포탕, 낙지호롱구이도 향토 음식으로 전합니다. 일을 조금씩 해치우는 것을 '묵은 낙지 캐듯'이라 하는 속담도 있습니다. 낙지는 지방이 적고 타우린이 풍부한 식재료로 알려져 있습니다.",
+        "prep_method": "고르는 법: 몸통과 다리에 탄력이 있고 빨판이 살아 있으며, 빛깔이 선명한 회갈색인 것을 고릅니다. 산낙지는 활발하게 움직이는 것이 싱싱합니다.\r\n손질: 머리를 뒤집어 먹물 주머니와 내장을 떼어 내고, 밀가루나 굵은소금을 넣어 바락바락 주물러 빨판의 이물질과 미끈거림을 없앤 뒤 헹굽니다.\r\n데치기: 끓는 물에 다리부터 넣어 30초~1분만 데칩니다. 오래 익히면 질겨집니다.\r\n산낙지를 먹을 때는 빨판이 목에 붙을 수 있으니 잘게 썰어 꼭꼭 씹어 먹고, 어린이와 어르신은 특히 조심합니다.",
+        "storage_method": "손질해 1~2일 안에 먹고, 오래 둘 때는 손질한 뒤 물기를 빼서 냉동합니다.",
+        "season": "제철: 가을(9~11월)\r\n세발낙지: 봄·가을",
+        "keywords": [
+          "낙지",
+          "산낙지",
+          "세발낙지",
+          "낙지 손질",
+          "낙지볶음",
+          "연포탕",
+          "낙지 데치는 시간",
+          "long-arm octopus",
+          "nakji",
+          "Korean spicy stir-fried octopus",
+          "nakji bokkeum"
         ]
       },
       "en": {

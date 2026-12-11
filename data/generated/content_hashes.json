@@ -835,7 +835,7 @@
     "modifiedDate": "2026-12-12"
   },
   "ingredient:ing-046": {
-    "contentHash": "d978326d6facc0b572b4dcaf379e67c0dcba5066151998e877f6adaa6f1c616f",
+    "contentHash": "28f083a8962db3d37eebd494f012c52d4ded19026e3b3299ea808004abe2a364",
     "excelModifiedDate": "",
     "modifiedDate": "2026-12-12"
   },
@@ -1035,7 +1035,7 @@
     "modifiedDate": "2026-12-12"
   },
   "ingredient:ing-086": {
-    "contentHash": "8bd83a5f7eeac61045d25eb4a2d2ca54bca2e85054beea9fb4b0b5b2c86826f6",
+    "contentHash": "3b0cd167d584db94aed6154a88b5d01aa7a9121a7402f357cc7cc18c69d2d396",
     "excelModifiedDate": "",
     "modifiedDate": "2026-12-12"
   },
@@ -1233,6 +1233,11 @@
     "contentHash": "a58d5bd981f78d1d6470691dd82129e20c80b0e286c50a25995de71603c6a1c0",
     "excelModifiedDate": "",
     "modifiedDate": "2026-12-11"
+  },
+  "ingredient:ing-126": {
+    "contentHash": "001bcba737f1f9786075df01008579b8b5f007e691575971005574c9a8a64de9",
+    "excelModifiedDate": "",
+    "modifiedDate": "2026-12-12"
   },
   "story:story-1": {
     "contentHash": "c6ced0704ff139bbfde424d0c88fa886d6015ef768cad2cd4077ade69d92e209",
