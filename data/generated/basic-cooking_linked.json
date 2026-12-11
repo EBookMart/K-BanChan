@@ -2208,7 +2208,7 @@
           ],
           "spec": "",
           "target": "",
-          "uses": "[떡국](/ko/banchan/tteokguk)·소고기무국·전골·육개장·냉면",
+          "uses": "[떡국](/ko/banchan/tteokguk)·소고기무국·전골·육개장·[냉면](/ko/staple/mul-naengmyeon)",
           "tips": [],
           "body": ""
         },
@@ -4398,7 +4398,7 @@
           ],
           "spec": "",
           "target": "",
-          "uses": "[두부조림](/ko/banchan/dubu-jorim)·고등어조림·갈치조림",
+          "uses": "[두부조림](/ko/banchan/dubu-jorim)·고등어조림·[갈치조림](/ko/banchan/galchi-jorim)",
           "tips": [
             "조림장은 한 번 끓여 쓰면 맛이 어우러집니다. 물엿은 마지막에 넣어야 윤기가 나고 딱딱해지지 않습니다. 맵지 않은 풋고추나 마른 홍고추를 넣으면 살짝 칼칼한 맛이 돌아 단맛이 더 살아납니다."
           ],
@@ -5797,7 +5797,7 @@
           ],
           "spec": "주재료 300g 기준",
           "target": "",
-          "uses": "[시금치나물](/ko/banchan/sigeumchi-namul)·[고사리나물](/ko/banchan/gosari-namul)·[콩나물무침](/ko/banchan/kongnamul-muchim)·숙주나물",
+          "uses": "[시금치나물](/ko/banchan/sigeumchi-namul)·[고사리나물](/ko/banchan/gosari-namul)·[콩나물무침](/ko/banchan/kongnamul-muchim)·[숙주나물](/ko/banchan/sukju-namul)",
           "tips": [
             "미리 만들어 두기보다 무치기 직전에 만들어야 향이 살아있습니다.",
             "나물은 물기를 꼭 짜고 손끝으로 조물조물 무쳐야 양념이 골고루 배고 물러지지 않습니다."
@@ -6744,7 +6744,7 @@
           ],
           "spec": "주재료 300g 기준",
           "target": "",
-          "uses": "[무생채](/ko/banchan/musaengchae)·도라지생채·더덕생채",
+          "uses": "[무생채](/ko/banchan/musaengchae)·[도라지생채](/ko/banchan/doraji-muchim)·더덕생채",
           "tips": [
             "미리 만들어 두기보다 무치기 직전에 만들어야 향이 살아있습니다.",
             "생채는 고춧가루로 먼저 물을 들인 뒤 나머지 양념을 넣으면 색이 고릅니다. 무는 소금에 물이 빠지므로 상에 내기 직전에 무칩니다."
@@ -7989,7 +7989,7 @@
           ],
           "spec": "",
           "target": "",
-          "uses": "두부부침·도토리묵·콩나물밥·김",
+          "uses": "두부부침·[도토리묵](/ko/banchan/dotorimuk-muchim)·콩나물밥·김",
           "tips": [],
           "body": ""
         },
