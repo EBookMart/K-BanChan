@@ -29,6 +29,7 @@ export interface IngredientsPortalCopy {
   seasonLabel: string;
   usedInDishesLabel: string;
   usedInDishesEmpty: string;
+  usedInStoriesLabel: string;
   referencesLabel: string;
   referencesEmpty: string;
   obangsaekTagLabel: string;
@@ -65,6 +66,7 @@ export const INGREDIENTS_PORTAL_COPY: Record<Locale, IngredientsPortalCopy> = {
     seasonLabel: "제철",
     usedInDishesLabel: "이 재료로 만드는 요리 (반찬)",
     usedInDishesEmpty: "연계된 요리 목록은 식재료·요리 자동 연계 적용 후 이곳에 표시됩니다.",
+    usedInStoriesLabel: "관련 스토리 한식",
     referencesLabel: "참고자료",
     referencesEmpty: "참고문헌 식별기호(KBC) 등록 예정입니다.",
     obangsaekTagLabel: "오방색 고명",
@@ -99,6 +101,7 @@ export const INGREDIENTS_PORTAL_COPY: Record<Locale, IngredientsPortalCopy> = {
     seasonLabel: "Peak Season",
     usedInDishesLabel: "Dishes Made with This Ingredient",
     usedInDishesEmpty: "Linked dishes will appear here automatically once ingredient-to-dish linking is enabled.",
+    usedInStoriesLabel: "Related Korean Food Stories",
     referencesLabel: "References",
     referencesEmpty: "Archive reference codes (KBC) will be added soon.",
     obangsaekTagLabel: "Obangsaek Garnish",
@@ -133,6 +136,7 @@ export const INGREDIENTS_PORTAL_COPY: Record<Locale, IngredientsPortalCopy> = {
     seasonLabel: "旬の時期",
     usedInDishesLabel: "この食材で作る料理（おかず）",
     usedInDishesEmpty: "関連料理リストは自動連携の適用後に表示されます。",
+    usedInStoriesLabel: "関連ストーリー韓食",
     referencesLabel: "参考文献",
     referencesEmpty: "参考文献コード（KBC）は今後登録予定です。",
     obangsaekTagLabel: "五方色の飾り",
@@ -167,6 +171,7 @@ export const INGREDIENTS_PORTAL_COPY: Record<Locale, IngredientsPortalCopy> = {
     seasonLabel: "应季时令",
     usedInDishesLabel: "使用该食材制作的菜肴（小菜）",
     usedInDishesEmpty: "启用食材与菜肴自动关联后，相关菜肴列表将在此显示。",
+    usedInStoriesLabel: "相关韩食故事",
     referencesLabel: "参考文献",
     referencesEmpty: "文献编号（KBC）即将补充。",
     obangsaekTagLabel: "五方色点缀",
@@ -201,6 +206,7 @@ export const INGREDIENTS_PORTAL_COPY: Record<Locale, IngredientsPortalCopy> = {
     seasonLabel: "Temporada",
     usedInDishesLabel: "Platos elaborados con este ingrediente",
     usedInDishesEmpty: "Los platos vinculados aparecerán aquí automáticamente tras activar el enlace de ingredientes.",
+    usedInStoriesLabel: "Historias relacionadas",
     referencesLabel: "Referencias",
     referencesEmpty: "Las referencias bibliográficas (KBC) se añadirán próximamente.",
     obangsaekTagLabel: "Guarnición Obangsaek",
@@ -235,6 +241,7 @@ export const INGREDIENTS_PORTAL_COPY: Record<Locale, IngredientsPortalCopy> = {
     seasonLabel: "Saison",
     usedInDishesLabel: "Plats préparés avec cet ingrédient",
     usedInDishesEmpty: "Les plats associés s'afficheront ici automatiquement après l'activation des liens.",
+    usedInStoriesLabel: "Histoires associées",
     referencesLabel: "Références",
     referencesEmpty: "Les références d'archive (KBC) seront ajoutées ultérieurement.",
     obangsaekTagLabel: "Garniture Obangsaek",
@@ -269,6 +276,7 @@ export const INGREDIENTS_PORTAL_COPY: Record<Locale, IngredientsPortalCopy> = {
     seasonLabel: "الموسم",
     usedInDishesLabel: "أطباق تُحضّر بهذا المكون",
     usedInDishesEmpty: "ستظهر الأطباق المرتبطة هنا تلقائياً عند تفعيل الربط التلقائي.",
+    usedInStoriesLabel: "قصص ذات صلة",
     referencesLabel: "المراجع",
     referencesEmpty: "سيتم إدراج رموز المراجع (KBC) لاحقاً.",
     obangsaekTagLabel: "زينة الألوان الخمسة",
@@ -303,6 +311,7 @@ export const INGREDIENTS_PORTAL_COPY: Record<Locale, IngredientsPortalCopy> = {
     seasonLabel: "Сезон",
     usedInDishesLabel: "Блюда из этого ингредиента",
     usedInDishesEmpty: "Связанные блюда появятся здесь автоматически после настройки перекрёстных ссылок.",
+    usedInStoriesLabel: "Связанные истории",
     referencesLabel: "Источники",
     referencesEmpty: "Коды источников (KBC) будут добавлены позже.",
     obangsaekTagLabel: "Украшение Обансэк",

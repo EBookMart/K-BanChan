@@ -12,8 +12,13 @@ import { getPublishedStories, getStoryBySlug, getLinkedStoryBody } from "@/lib/s
 import { getCollectionsForStory } from "@/lib/collections";
 import { stripDuplicateLeadingHeading, stripMarkdownLinks } from "@/lib/markdown-utils";
 import { getDishBySlug, getFoodGroupLabel, getFoodTypeLabel, type LocalizedBanchan } from "@/lib/banchan-v2";
+import {
+  getIngredientBySlugAnySection,
+  getSectionLabel,
+  type LocalizedIngredient,
+} from "@/lib/ingredients-v2";
 import type { Locale } from "@/types/banchan-v2";
-import { BookOpen, Clock, ArrowLeft } from "lucide-react";
+import { BookOpen, Clock, ArrowLeft, Sprout } from "lucide-react";
 import { Link } from "@/i18n/routing";
 
 type Props = {
@@ -78,6 +83,31 @@ export default async function StoryDetailPage({ params: { locale, slug } }: Prop
   const relatedDishes: LocalizedBanchan[] = story.related_dishes
     .map((dishSlug) => getDishBySlug(dishSlug, typedLocale))
     .filter((d): d is LocalizedBanchan => Boolean(d));
+
+  const relatedIngredients: LocalizedIngredient[] = story.related_ingredients
+    .map((ingSlug) => getIngredientBySlugAnySection(ingSlug, typedLocale, { publishedOnly: true }))
+    .filter((ing): ing is LocalizedIngredient => Boolean(ing));
+
+  const RELATED_INGREDIENTS_LABEL: Record<Locale, string> = {
+    ko: "관련 식재료",
+    en: "Related Ingredients",
+    ja: "関連食材",
+    zh: "相关食材",
+    es: "Ingredientes relacionados",
+    fr: "Ingrédients associés",
+    ar: "المكونات ذات الصلة",
+    ru: "Связанные ингредиенты",
+  };
+  const RELATED_DISHES_LABEL: Record<Locale, string> = {
+    ko: "관련 요리 레시피",
+    en: "Related Dish Recipes",
+    ja: "関連料理レシピ",
+    zh: "相关料理食谱",
+    es: "Recetas relacionadas",
+    fr: "Recettes associées",
+    ar: "وصفات ذات صلة",
+    ru: "Связанные рецепты",
+  };
 
   const storyUrl = `${SITE_URL}/${locale}/story/${slug}`;
 
@@ -179,9 +209,36 @@ export default async function StoryDetailPage({ params: { locale, slug } }: Prop
             </div>
           )}
 
+          {relatedIngredients.length > 0 && (
+            <section className="border-t border-slate-800 pt-10 mb-10">
+              <h2 className="text-xl font-black text-white mb-5 flex items-center gap-2">
+                <Sprout className="w-5 h-5 text-emerald-400" />
+                <span>{RELATED_INGREDIENTS_LABEL[typedLocale] || RELATED_INGREDIENTS_LABEL.en}</span>
+              </h2>
+              <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
+                {relatedIngredients.map((ing) => (
+                  <Link
+                    key={ing.slug}
+                    href={`/ingredients/${ing.section}/${ing.slug}`}
+                    className="group rounded-xl border border-slate-800 bg-slate-900/50 hover:border-emerald-500/50 px-4 py-3 transition-colors"
+                  >
+                    <div className="text-xs text-slate-400 mb-0.5">
+                      {getSectionLabel(ing.section, typedLocale)}
+                    </div>
+                    <div className="font-bold text-emerald-300 group-hover:text-emerald-200 transition-colors">
+                      {ing.name}
+                    </div>
+                  </Link>
+                ))}
+              </div>
+            </section>
+          )}
+
           {relatedDishes.length > 0 && (
             <section className="border-t border-slate-800 pt-10">
-              <h2 className="text-xl font-black text-white mb-6">관련 요리 레시피</h2>
+              <h2 className="text-xl font-black text-white mb-6">
+                {RELATED_DISHES_LABEL[typedLocale] || RELATED_DISHES_LABEL.en}
+              </h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
                 {relatedDishes.map((dish) => (
                   <BanchanCard

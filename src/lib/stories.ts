@@ -17,6 +17,7 @@ export interface StoryItem {
   published_date?: string;
   modified_date?: string;
   related_dishes?: string[];
+  related_ingredients?: string[];
   refs?: string[];
   author?: string;
   translations: Partial<Record<Locale, StoryTranslation>>;
@@ -30,6 +31,7 @@ export interface LocalizedStory {
   published_date?: string;
   modified_date?: string;
   related_dishes: string[];
+  related_ingredients: string[];
   refs: string[];
   author: string;
   title: string;
@@ -59,6 +61,7 @@ function toLocalized(item: StoryItem, locale: Locale): LocalizedStory {
     published_date: item.published_date,
     modified_date: item.modified_date,
     related_dishes: item.related_dishes || [],
+    related_ingredients: item.related_ingredients || [],
     refs: item.refs || [],
     author: item.author || "K-BanChan 편집부",
     title: tr.title || "",

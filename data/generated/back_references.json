@@ -153,19 +153,85 @@
       "id": "story-16",
       "title": "된장찌개 100년: 기름진 조치에서 해물 된장찌개까지",
       "url": "/ko/story/doenjang-jjigae-100-years",
-      "type": "article"
+      "type": "story"
     },
     {
       "id": "story-17",
       "title": "바다가 키운 검은 반도체: 김 한 장에 담긴 600년의 과학과 역사",
       "url": "/ko/story/gim-sea-forest",
-      "type": "article"
+      "type": "story"
     },
     {
       "id": "story-18",
       "title": "팥죽 한 그릇의 위로: 고려 시인의 비취 사발에서 가짜 왕의 밤참까지",
       "url": "/ko/story/patjuk-bowl-of-comfort",
-      "type": "article"
+      "type": "story"
+    },
+    {
+      "id": "doraji",
+      "title": "도라지",
+      "url": "/ko/ingredients/main/doraji",
+      "type": "ingredient"
+    },
+    {
+      "id": "gosari",
+      "title": "고사리",
+      "url": "/ko/ingredients/main/gosari",
+      "type": "ingredient"
+    },
+    {
+      "id": "mung-bean-sprouts",
+      "title": "숙주",
+      "url": "/ko/ingredients/main/mung-bean-sprouts",
+      "type": "ingredient"
+    },
+    {
+      "id": "hairtail",
+      "title": "갈치",
+      "url": "/ko/ingredients/main/hairtail",
+      "type": "ingredient"
+    },
+    {
+      "id": "doenjang",
+      "title": "된장",
+      "url": "/ko/ingredients/seasoning/doenjang",
+      "type": "ingredient"
+    },
+    {
+      "id": "gochujang",
+      "title": "고추장",
+      "url": "/ko/ingredients/seasoning/gochujang",
+      "type": "ingredient"
+    },
+    {
+      "id": "non-glutinous-rice-flour",
+      "title": "멥쌀가루",
+      "url": "/ko/ingredients/seasoning/non-glutinous-rice-flour",
+      "type": "ingredient"
+    },
+    {
+      "id": "salted-shrimp",
+      "title": "새우젓",
+      "url": "/ko/ingredients/seasoning/salted-shrimp",
+      "type": "ingredient"
+    },
+    {
+      "id": "anchovy-fish-sauce",
+      "title": "멸치액젓",
+      "url": "/ko/ingredients/seasoning/anchovy-fish-sauce",
+      "type": "ingredient"
+    },
+    {
+      "id": "king-oyster-mushroom",
+      "title": "새송이버섯",
+      "url": "/ko/ingredients/main/king-oyster-mushroom",
+      "type": "ingredient"
+    },
+    {
+      "id": "bok-choy",
+      "title": "청경채",
+      "url": "/ko/ingredients/main/bok-choy",
+      "type": "ingredient"
     },
     {
       "id": "collection-1",
@@ -475,6 +541,12 @@
       "url": "/fr/cooking-methods/sauces/yangnyeom-ganjang",
       "type": "cooking_method",
       "section": "sauces"
+    },
+    {
+      "id": "burdock-root",
+      "title": "우엉",
+      "url": "/ko/ingredients/main/burdock-root",
+      "type": "ingredient"
     }
   ],
   "sugar": [
@@ -1177,6 +1249,12 @@
       "url": "/fr/cooking-methods/sauces/gyeojajang",
       "type": "cooking_method",
       "section": "sauces"
+    },
+    {
+      "id": "gochujang",
+      "title": "고추장",
+      "url": "/ko/ingredients/seasoning/gochujang",
+      "type": "ingredient"
     },
     {
       "id": "collection-1",
@@ -2054,7 +2132,49 @@
       "id": "story-16",
       "title": "된장찌개 100년: 기름진 조치에서 해물 된장찌개까지",
       "url": "/ko/story/doenjang-jjigae-100-years",
-      "type": "article"
+      "type": "story"
+    },
+    {
+      "id": "doenjang",
+      "title": "된장",
+      "url": "/ko/ingredients/seasoning/doenjang",
+      "type": "ingredient"
+    },
+    {
+      "id": "gochujang",
+      "title": "고추장",
+      "url": "/ko/ingredients/seasoning/gochujang",
+      "type": "ingredient"
+    },
+    {
+      "id": "dotorimuk",
+      "title": "도토리묵",
+      "url": "/ko/ingredients/seasoning/dotorimuk",
+      "type": "ingredient"
+    },
+    {
+      "id": "lotus-root",
+      "title": "연근",
+      "url": "/ko/ingredients/main/lotus-root",
+      "type": "ingredient"
+    },
+    {
+      "id": "burdock-root",
+      "title": "우엉",
+      "url": "/ko/ingredients/main/burdock-root",
+      "type": "ingredient"
+    },
+    {
+      "id": "anchovy-fish-sauce",
+      "title": "멸치액젓",
+      "url": "/ko/ingredients/seasoning/anchovy-fish-sauce",
+      "type": "ingredient"
+    },
+    {
+      "id": "king-oyster-mushroom",
+      "title": "새송이버섯",
+      "url": "/ko/ingredients/main/king-oyster-mushroom",
+      "type": "ingredient"
     }
   ],
   "chili-powder": [
@@ -2566,6 +2686,36 @@
       "url": "/fr/cooking-methods/sauces/yangnyeom-ganjang",
       "type": "cooking_method",
       "section": "sauces"
+    },
+    {
+      "id": "story-20",
+      "title": "고추는 언제 왔을까: 한국 매운맛의 기원 논쟁",
+      "url": "/ko/story/gochu-when-did-chili-arrive",
+      "type": "story"
+    },
+    {
+      "id": "gochujang",
+      "title": "고추장",
+      "url": "/ko/ingredients/seasoning/gochujang",
+      "type": "ingredient"
+    },
+    {
+      "id": "red-chili-pepper",
+      "title": "홍고추",
+      "url": "/ko/ingredients/seasoning/red-chili-pepper",
+      "type": "ingredient"
+    },
+    {
+      "id": "dried-radish",
+      "title": "무말랭이",
+      "url": "/ko/ingredients/main/dried-radish",
+      "type": "ingredient"
+    },
+    {
+      "id": "bok-choy",
+      "title": "청경채",
+      "url": "/ko/ingredients/main/bok-choy",
+      "type": "ingredient"
     }
   ],
   "garlic": [
@@ -2852,7 +3002,31 @@
       "id": "story-16",
       "title": "된장찌개 100년: 기름진 조치에서 해물 된장찌개까지",
       "url": "/ko/story/doenjang-jjigae-100-years",
-      "type": "article"
+      "type": "story"
+    },
+    {
+      "id": "story-20",
+      "title": "고추는 언제 왔을까: 한국 매운맛의 기원 논쟁",
+      "url": "/ko/story/gochu-when-did-chili-arrive",
+      "type": "story"
+    },
+    {
+      "id": "red-chili-pepper",
+      "title": "홍고추",
+      "url": "/ko/ingredients/seasoning/red-chili-pepper",
+      "type": "ingredient"
+    },
+    {
+      "id": "green-onion",
+      "title": "대파",
+      "url": "/ko/ingredients/seasoning/green-onion",
+      "type": "ingredient"
+    },
+    {
+      "id": "bok-choy",
+      "title": "청경채",
+      "url": "/ko/ingredients/main/bok-choy",
+      "type": "ingredient"
     }
   ],
   "sesame-oil": [
@@ -3098,7 +3272,19 @@
       "id": "story-16",
       "title": "된장찌개 100년: 기름진 조치에서 해물 된장찌개까지",
       "url": "/ko/story/doenjang-jjigae-100-years",
-      "type": "article"
+      "type": "story"
+    },
+    {
+      "id": "mung-bean-sprouts",
+      "title": "숙주",
+      "url": "/ko/ingredients/main/mung-bean-sprouts",
+      "type": "ingredient"
+    },
+    {
+      "id": "king-oyster-mushroom",
+      "title": "새송이버섯",
+      "url": "/ko/ingredients/main/king-oyster-mushroom",
+      "type": "ingredient"
     }
   ],
   "gochujang": [
@@ -3534,7 +3720,37 @@
       "id": "story-16",
       "title": "된장찌개 100년: 기름진 조치에서 해물 된장찌개까지",
       "url": "/ko/story/doenjang-jjigae-100-years",
-      "type": "article"
+      "type": "story"
+    },
+    {
+      "id": "story-19",
+      "title": "손바닥 위의 밥상: 상추쌈 1,500년",
+      "url": "/ko/story/ssam-a-meal-in-your-palm",
+      "type": "story"
+    },
+    {
+      "id": "story-20",
+      "title": "고추는 언제 왔을까: 한국 매운맛의 기원 논쟁",
+      "url": "/ko/story/gochu-when-did-chili-arrive",
+      "type": "story"
+    },
+    {
+      "id": "doenjang",
+      "title": "된장",
+      "url": "/ko/ingredients/seasoning/doenjang",
+      "type": "ingredient"
+    },
+    {
+      "id": "red-chili-pepper",
+      "title": "홍고추",
+      "url": "/ko/ingredients/seasoning/red-chili-pepper",
+      "type": "ingredient"
+    },
+    {
+      "id": "chili-powder",
+      "title": "고춧가루",
+      "url": "/ko/ingredients/seasoning/chili-powder",
+      "type": "ingredient"
     }
   ],
   "vinegar": [
@@ -3918,7 +4134,13 @@
       "id": "story-17",
       "title": "바다가 키운 검은 반도체: 김 한 장에 담긴 600년의 과학과 역사",
       "url": "/ko/story/gim-sea-forest",
-      "type": "article"
+      "type": "story"
+    },
+    {
+      "id": "lotus-root",
+      "title": "연근",
+      "url": "/ko/ingredients/main/lotus-root",
+      "type": "ingredient"
     }
   ],
   "salted-shrimp": [
@@ -3942,6 +4164,12 @@
       "url": "/ko/banchan/suyuk-bossam",
       "type": "dish",
       "dishCategory": "banchan"
+    },
+    {
+      "id": "anchovy-fish-sauce",
+      "title": "멸치액젓",
+      "url": "/ko/ingredients/seasoning/anchovy-fish-sauce",
+      "type": "ingredient"
     }
   ],
   "radish": [
@@ -4761,6 +4989,12 @@
       "url": "/fr/cooking-methods/cutting/doryeonaeeo-sseolgi",
       "type": "cooking_method",
       "section": "cutting"
+    },
+    {
+      "id": "dried-radish",
+      "title": "무말랭이",
+      "url": "/ko/ingredients/main/dried-radish",
+      "type": "ingredient"
     }
   ],
   "gosari": [
@@ -4770,6 +5004,18 @@
       "url": "/ko/banchan/gosari-namul",
       "type": "dish",
       "dishCategory": "banchan"
+    },
+    {
+      "id": "doraji",
+      "title": "도라지",
+      "url": "/ko/ingredients/main/doraji",
+      "type": "ingredient"
+    },
+    {
+      "id": "shiitake-mushroom",
+      "title": "표고버섯",
+      "url": "/ko/ingredients/main/shiitake-mushroom",
+      "type": "ingredient"
     }
   ],
   "doraji": [
@@ -4848,6 +5094,12 @@
       "url": "/fr/cooking-methods/cutting/makdae-sseolgi",
       "type": "cooking_method",
       "section": "cutting"
+    },
+    {
+      "id": "gosari",
+      "title": "고사리",
+      "url": "/ko/ingredients/main/gosari",
+      "type": "ingredient"
     }
   ],
   "myeolchi-bokkeum": [
@@ -4864,6 +5116,170 @@
       "url": "/ko/cooking-methods/sauces/danmat-jorimjang",
       "type": "cooking_method",
       "section": "sauces"
+    }
+  ],
+  "red-chili-pepper": [
+    {
+      "id": "gamja-jorim",
+      "title": "감자조림",
+      "url": "/ko/banchan/gamja-jorim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "dongchimi",
+      "title": "동치미",
+      "url": "/ko/banchan/dongchimi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "obangsaek",
+      "title": "시각적 조화: 오방색 (五方色)과 오행",
+      "url": "/ko/articles/obangsaek",
+      "type": "article"
+    },
+    {
+      "id": "obangsaek",
+      "title": "五方色 (五方色): 視覚的調和 - 五行",
+      "url": "/ja/articles/obangsaek",
+      "type": "article"
+    },
+    {
+      "id": "obangsaek",
+      "title": "五方色 (五方色): 视觉和谐 - 五行",
+      "url": "/zh/articles/obangsaek",
+      "type": "article"
+    },
+    {
+      "id": "danmat-jorimjang",
+      "title": "단맛 조림장",
+      "url": "/ko/cooking-methods/sauces/danmat-jorimjang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "danmat-jorimjang",
+      "title": "Danmat jorimjang",
+      "url": "/en/cooking-methods/sauces/danmat-jorimjang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "danmat-jorimjang",
+      "title": "Danmat jorimjang",
+      "url": "/ja/cooking-methods/sauces/danmat-jorimjang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "danmat-jorimjang",
+      "title": "Danmat jorimjang",
+      "url": "/zh/cooking-methods/sauces/danmat-jorimjang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "danmat-jorimjang",
+      "title": "Danmat jorimjang",
+      "url": "/es/cooking-methods/sauces/danmat-jorimjang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "danmat-jorimjang",
+      "title": "Danmat jorimjang",
+      "url": "/ar/cooking-methods/sauces/danmat-jorimjang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "danmat-jorimjang",
+      "title": "Danmat jorimjang",
+      "url": "/ru/cooking-methods/sauces/danmat-jorimjang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "danmat-jorimjang",
+      "title": "Danmat jorimjang",
+      "url": "/fr/cooking-methods/sauces/danmat-jorimjang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "eoseut-sseolgi",
+      "title": "어슷썰기",
+      "url": "/ko/cooking-methods/cutting/eoseut-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "eoseut-sseolgi",
+      "title": "Eoseut-sseolgi",
+      "url": "/en/cooking-methods/cutting/eoseut-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "eoseut-sseolgi",
+      "title": "Eoseut-sseolgi",
+      "url": "/ja/cooking-methods/cutting/eoseut-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "eoseut-sseolgi",
+      "title": "Eoseut-sseolgi",
+      "url": "/zh/cooking-methods/cutting/eoseut-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "eoseut-sseolgi",
+      "title": "Eoseut-sseolgi",
+      "url": "/es/cooking-methods/cutting/eoseut-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "eoseut-sseolgi",
+      "title": "Eoseut-sseolgi",
+      "url": "/ar/cooking-methods/cutting/eoseut-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "eoseut-sseolgi",
+      "title": "Eoseut-sseolgi",
+      "url": "/ru/cooking-methods/cutting/eoseut-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "eoseut-sseolgi",
+      "title": "Eoseut-sseolgi",
+      "url": "/fr/cooking-methods/cutting/eoseut-sseolgi",
+      "type": "cooking_method",
+      "section": "cutting"
+    },
+    {
+      "id": "story-16",
+      "title": "된장찌개 100년: 기름진 조치에서 해물 된장찌개까지",
+      "url": "/ko/story/doenjang-jjigae-100-years",
+      "type": "story"
+    },
+    {
+      "id": "story-20",
+      "title": "고추는 언제 왔을까: 한국 매운맛의 기원 논쟁",
+      "url": "/ko/story/gochu-when-did-chili-arrive",
+      "type": "story"
+    },
+    {
+      "id": "chili-powder",
+      "title": "고춧가루",
+      "url": "/ko/ingredients/seasoning/chili-powder",
+      "type": "ingredient"
     }
   ],
   "anchovy-fish-sauce": [
@@ -5080,7 +5496,25 @@
       "id": "story-16",
       "title": "된장찌개 100년: 기름진 조치에서 해물 된장찌개까지",
       "url": "/ko/story/doenjang-jjigae-100-years",
-      "type": "article"
+      "type": "story"
+    },
+    {
+      "id": "ganjang",
+      "title": "간장",
+      "url": "/ko/ingredients/seasoning/ganjang",
+      "type": "ingredient"
+    },
+    {
+      "id": "gochujang",
+      "title": "고추장",
+      "url": "/ko/ingredients/seasoning/gochujang",
+      "type": "ingredient"
+    },
+    {
+      "id": "king-oyster-mushroom",
+      "title": "새송이버섯",
+      "url": "/ko/ingredients/main/king-oyster-mushroom",
+      "type": "ingredient"
     }
   ],
   "bok-choy": [
@@ -5140,16 +5574,16 @@
       "section": "stocks"
     },
     {
-      "id": "story-16",
-      "title": "된장찌개 100년: 기름진 조치에서 해물 된장찌개까지",
-      "url": "/ko/story/doenjang-jjigae-100-years",
-      "type": "article"
-    },
-    {
       "id": "story-18",
       "title": "팥죽 한 그릇의 위로: 고려 시인의 비취 사발에서 가짜 왕의 밤참까지",
       "url": "/ko/story/patjuk-bowl-of-comfort",
-      "type": "article"
+      "type": "story"
+    },
+    {
+      "id": "non-glutinous-rice-flour",
+      "title": "멥쌀가루",
+      "url": "/ko/ingredients/seasoning/non-glutinous-rice-flour",
+      "type": "ingredient"
     }
   ],
   "shiitake-mushroom": [
@@ -5332,7 +5766,13 @@
       "id": "story-16",
       "title": "된장찌개 100년: 기름진 조치에서 해물 된장찌개까지",
       "url": "/ko/story/doenjang-jjigae-100-years",
-      "type": "article"
+      "type": "story"
+    },
+    {
+      "id": "oyster-mushroom",
+      "title": "느타리버섯",
+      "url": "/ko/ingredients/main/oyster-mushroom",
+      "type": "ingredient"
     }
   ],
   "dongchimi": [
@@ -5347,7 +5787,13 @@
       "id": "story-18",
       "title": "팥죽 한 그릇의 위로: 고려 시인의 비취 사발에서 가짜 왕의 밤참까지",
       "url": "/ko/story/patjuk-bowl-of-comfort",
-      "type": "article"
+      "type": "story"
+    },
+    {
+      "id": "radish",
+      "title": "무",
+      "url": "/ko/ingredients/main/radish",
+      "type": "ingredient"
     },
     {
       "id": "collection-1",
@@ -5368,7 +5814,7 @@
       "id": "story-18",
       "title": "팥죽 한 그릇의 위로: 고려 시인의 비취 사발에서 가짜 왕의 밤참까지",
       "url": "/ko/story/patjuk-bowl-of-comfort",
-      "type": "article"
+      "type": "story"
     },
     {
       "id": "collection-1",
@@ -5449,6 +5895,24 @@
       "url": "/ko/cooking-methods/cutting/chae-sseolgi",
       "type": "cooking_method",
       "section": "cutting"
+    },
+    {
+      "id": "shiitake-mushroom",
+      "title": "표고버섯",
+      "url": "/ko/ingredients/main/shiitake-mushroom",
+      "type": "ingredient"
+    },
+    {
+      "id": "red-chili-pepper",
+      "title": "홍고추",
+      "url": "/ko/ingredients/seasoning/red-chili-pepper",
+      "type": "ingredient"
+    },
+    {
+      "id": "oyster-mushroom",
+      "title": "느타리버섯",
+      "url": "/ko/ingredients/main/oyster-mushroom",
+      "type": "ingredient"
     }
   ],
   "cucumber": [
@@ -6887,7 +7351,7 @@
       "id": "story-16",
       "title": "된장찌개 100년: 기름진 조치에서 해물 된장찌개까지",
       "url": "/ko/story/doenjang-jjigae-100-years",
-      "type": "article"
+      "type": "story"
     }
   ],
   "korean-pear": [
@@ -7703,120 +8167,6 @@
       "section": "stocks"
     }
   ],
-  "red-chili-pepper": [
-    {
-      "id": "danmat-jorimjang",
-      "title": "단맛 조림장",
-      "url": "/ko/cooking-methods/sauces/danmat-jorimjang",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "danmat-jorimjang",
-      "title": "Danmat jorimjang",
-      "url": "/en/cooking-methods/sauces/danmat-jorimjang",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "danmat-jorimjang",
-      "title": "Danmat jorimjang",
-      "url": "/ja/cooking-methods/sauces/danmat-jorimjang",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "danmat-jorimjang",
-      "title": "Danmat jorimjang",
-      "url": "/zh/cooking-methods/sauces/danmat-jorimjang",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "danmat-jorimjang",
-      "title": "Danmat jorimjang",
-      "url": "/es/cooking-methods/sauces/danmat-jorimjang",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "danmat-jorimjang",
-      "title": "Danmat jorimjang",
-      "url": "/ar/cooking-methods/sauces/danmat-jorimjang",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "danmat-jorimjang",
-      "title": "Danmat jorimjang",
-      "url": "/ru/cooking-methods/sauces/danmat-jorimjang",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "danmat-jorimjang",
-      "title": "Danmat jorimjang",
-      "url": "/fr/cooking-methods/sauces/danmat-jorimjang",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "eoseut-sseolgi",
-      "title": "어슷썰기",
-      "url": "/ko/cooking-methods/cutting/eoseut-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "eoseut-sseolgi",
-      "title": "Eoseut-sseolgi",
-      "url": "/en/cooking-methods/cutting/eoseut-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "eoseut-sseolgi",
-      "title": "Eoseut-sseolgi",
-      "url": "/ja/cooking-methods/cutting/eoseut-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "eoseut-sseolgi",
-      "title": "Eoseut-sseolgi",
-      "url": "/zh/cooking-methods/cutting/eoseut-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "eoseut-sseolgi",
-      "title": "Eoseut-sseolgi",
-      "url": "/es/cooking-methods/cutting/eoseut-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "eoseut-sseolgi",
-      "title": "Eoseut-sseolgi",
-      "url": "/ar/cooking-methods/cutting/eoseut-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "eoseut-sseolgi",
-      "title": "Eoseut-sseolgi",
-      "url": "/ru/cooking-methods/cutting/eoseut-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    },
-    {
-      "id": "eoseut-sseolgi",
-      "title": "Eoseut-sseolgi",
-      "url": "/fr/cooking-methods/cutting/eoseut-sseolgi",
-      "type": "cooking_method",
-      "section": "cutting"
-    }
-  ],
   "gamja-jorim": [
     {
       "id": "danmat-jorimjang",
@@ -7938,6 +8288,12 @@
       "url": "/fr/cooking-methods/cutting/songsong-sseolgi",
       "type": "cooking_method",
       "section": "cutting"
+    },
+    {
+      "id": "story-20",
+      "title": "고추는 언제 왔을까: 한국 매운맛의 기원 논쟁",
+      "url": "/ko/story/gochu-when-did-chili-arrive",
+      "type": "story"
     }
   ],
   "napa-cabbage": [
@@ -8582,6 +8938,12 @@
       "url": "/ko/cooking-methods/sauces/gukganjang-namul-yangnyeom",
       "type": "cooking_method",
       "section": "sauces"
+    },
+    {
+      "id": "gosari",
+      "title": "고사리",
+      "url": "/ko/ingredients/main/gosari",
+      "type": "ingredient"
     }
   ],
   "tofu": [
@@ -8658,6 +9020,12 @@
       "url": "/ko/cooking-methods/sauces/saengchae-yangnyeom",
       "type": "cooking_method",
       "section": "sauces"
+    },
+    {
+      "id": "radish",
+      "title": "무",
+      "url": "/ko/ingredients/main/radish",
+      "type": "ingredient"
     }
   ],
   "glutinous-rice-flour": [
@@ -8725,6 +9093,12 @@
       "url": "/ko/cooking-methods/cutting/kkakka-sseolgi",
       "type": "cooking_method",
       "section": "cutting"
+    },
+    {
+      "id": "burdock-root",
+      "title": "우엉",
+      "url": "/ko/ingredients/main/burdock-root",
+      "type": "ingredient"
     }
   ],
   "haepari-naengchae": [
@@ -8980,15 +9354,101 @@
       "id": "story-17",
       "title": "바다가 키운 검은 반도체: 김 한 장에 담긴 600년의 과학과 역사",
       "url": "/ko/story/gim-sea-forest",
-      "type": "article"
+      "type": "story"
     }
   ],
-  "nanum": [
+  "suyuk-bossam": [
     {
-      "id": "story-18",
-      "title": "팥죽 한 그릇의 위로: 고려 시인의 비취 사발에서 가짜 왕의 밤참까지",
-      "url": "/ko/story/patjuk-bowl-of-comfort",
-      "type": "article"
+      "id": "story-19",
+      "title": "손바닥 위의 밥상: 상추쌈 1,500년",
+      "url": "/ko/story/ssam-a-meal-in-your-palm",
+      "type": "story"
+    },
+    {
+      "id": "salted-shrimp",
+      "title": "새우젓",
+      "url": "/ko/ingredients/seasoning/salted-shrimp",
+      "type": "ingredient"
+    }
+  ],
+  "lettuce": [
+    {
+      "id": "story-19",
+      "title": "손바닥 위의 밥상: 상추쌈 1,500년",
+      "url": "/ko/story/ssam-a-meal-in-your-palm",
+      "type": "story"
+    }
+  ],
+  "perilla-leaf": [
+    {
+      "id": "story-19",
+      "title": "손바닥 위의 밥상: 상추쌈 1,500년",
+      "url": "/ko/story/ssam-a-meal-in-your-palm",
+      "type": "story"
+    }
+  ],
+  "crown-daisy": [
+    {
+      "id": "story-19",
+      "title": "손바닥 위의 밥상: 상추쌈 1,500년",
+      "url": "/ko/story/ssam-a-meal-in-your-palm",
+      "type": "story"
+    }
+  ],
+  "gim": [
+    {
+      "id": "story-19",
+      "title": "손바닥 위의 밥상: 상추쌈 1,500년",
+      "url": "/ko/story/ssam-a-meal-in-your-palm",
+      "type": "story"
+    }
+  ],
+  "gochu-jangajji": [
+    {
+      "id": "story-20",
+      "title": "고추는 언제 왔을까: 한국 매운맛의 기원 논쟁",
+      "url": "/ko/story/gochu-when-did-chili-arrive",
+      "type": "story"
+    }
+  ],
+  "sancho": [
+    {
+      "id": "story-20",
+      "title": "고추는 언제 왔을까: 한국 매운맛의 기원 논쟁",
+      "url": "/ko/story/gochu-when-did-chili-arrive",
+      "type": "story"
+    }
+  ],
+  "black-pepper": [
+    {
+      "id": "story-20",
+      "title": "고추는 언제 왔을까: 한국 매운맛의 기원 논쟁",
+      "url": "/ko/story/gochu-when-did-chili-arrive",
+      "type": "story"
+    }
+  ],
+  "gochu-when-did-chili-arrive": [
+    {
+      "id": "red-chili-pepper",
+      "title": "홍고추",
+      "url": "/ko/ingredients/seasoning/red-chili-pepper",
+      "type": "ingredient"
+    }
+  ],
+  "mumallangi-muchim": [
+    {
+      "id": "dried-radish",
+      "title": "무말랭이",
+      "url": "/ko/ingredients/main/dried-radish",
+      "type": "ingredient"
+    }
+  ],
+  "cheonggyeongchae-bokkeum": [
+    {
+      "id": "bok-choy",
+      "title": "청경채",
+      "url": "/ko/ingredients/main/bok-choy",
+      "type": "ingredient"
     }
   ]
 }

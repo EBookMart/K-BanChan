@@ -37,6 +37,14 @@ function inferLocaleFromFilename(filePath: string): string {
   return m ? m[1].toLowerCase() : 'ko';
 }
 
+function stripEditorialTrailer(rawBody: string): string {
+  return rawBody
+    .replace(/\n---\s*\n+##\s*참고\s*자료[\s\S]*$/m, '')
+    .replace(/\n---\s*\n+##\s*확인\s*필요[\s\S]*$/m, '')
+    .replace(/\n+##\s*확인\s*필요[\s\S]*$/m, '')
+    .trim();
+}
+
 function parseMarkdownPacket(filePath: string): {
   locale: string;
   frontmatter: Record<string, string>;
@@ -60,7 +68,7 @@ function parseMarkdownPacket(filePath: string): {
     if (key) frontmatter[key] = val;
   }
 
-  const body = match[2].trim();
+  const body = stripEditorialTrailer(match[2].trim());
   const locale = (frontmatter.locale && ALL_LANGS.includes(frontmatter.locale.toLowerCase()))
     ? frontmatter.locale.toLowerCase()
     : inferLocaleFromFilename(filePath);
@@ -110,6 +118,15 @@ async function importStoryPacket(rawPath: string) {
   const isPubCol = metaHeaders.get('is_published')!;
   const pubDateCol = metaHeaders.get('published_date')!;
   const relDishesCol = metaHeaders.get('related_dishes')!;
+  let relIngCol: number;
+  const existingRelIngCol = metaHeaders.get('related_ingredients');
+  if (existingRelIngCol) {
+    relIngCol = existingRelIngCol;
+  } else {
+    relIngCol = metaWs.columnCount + 1;
+    metaWs.getRow(1).getCell(relIngCol).value = 'related_ingredients';
+    metaHeaders.set('related_ingredients', relIngCol);
+  }
   const refsCol = metaHeaders.get('refs')!;
   const authorCol = metaHeaders.get('author')!;
 
@@ -130,12 +147,20 @@ async function importStoryPacket(rawPath: string) {
     .map((s) => s.trim())
     .filter(Boolean)
     .join(';');
+  const relatedIngredients = (frontmatter.related_ingredients || '')
+    .split(/[;,]/)
+    .map((s) => s.trim())
+    .filter(Boolean)
+    .join(';');
   const refs = (frontmatter.refs || '')
     .split(/[;,]/)
     .map((s) => s.trim())
     .filter(Boolean)
     .join(';');
-  const publishedDate = frontmatter.datePublished || frontmatter.published_date || '2026-12-05';
+  const hasExplicitPublish = typeof frontmatter.is_published === 'string' && frontmatter.is_published.trim() !== '';
+  const isPublishedStr = String(frontmatter.is_published || '').trim().toUpperCase() === 'TRUE' ? 'TRUE' : 'FALSE';
+  const todayKst = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Seoul' }).format(new Date());
+  const publishedDate = frontmatter.datePublished || frontmatter.published_date || todayKst;
   const author = frontmatter.author || 'K-BanChan 편집부';
 
   if (isNew) {
@@ -144,9 +169,10 @@ async function importStoryPacket(rawPath: string) {
     newRow.getCell(idCol).value = targetId;
     newRow.getCell(slugCol).value = slug;
     newRow.getCell(statusCol).value = 'published';
-    newRow.getCell(isPubCol).value = 'FALSE';
+    newRow.getCell(isPubCol).value = isPublishedStr;
     newRow.getCell(pubDateCol).value = publishedDate;
     newRow.getCell(relDishesCol).value = relatedDishes;
+    newRow.getCell(relIngCol).value = relatedIngredients;
     newRow.getCell(refsCol).value = refs;
     newRow.getCell(authorCol).value = author;
 
@@ -167,10 +193,14 @@ async function importStoryPacket(rawPath: string) {
   } else {
     const metaRow = metaWs.getRow(existingMetaRowNum);
     metaRow.getCell(statusCol).value = 'published';
+    if (hasExplicitPublish) {
+      metaRow.getCell(isPubCol).value = isPublishedStr;
+    }
     if (!cellToString(metaRow.getCell(pubDateCol).value)) {
       metaRow.getCell(pubDateCol).value = publishedDate;
     }
     if (relatedDishes) metaRow.getCell(relDishesCol).value = relatedDishes;
+    if (relatedIngredients) metaRow.getCell(relIngCol).value = relatedIngredients;
     if (refs) metaRow.getCell(refsCol).value = refs;
     if (author) metaRow.getCell(authorCol).value = author;
 

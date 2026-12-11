@@ -23,7 +23,7 @@ interface DictEntry {
   term: string;
   url: string;
   targetId: string;
-  kind: 'banchan' | 'concept' | 'ingredient' | 'dish';
+  kind: 'banchan' | 'concept' | 'ingredient' | 'dish' | 'story';
   dishCategory?: 'banchan' | 'main_dish' | 'dessert';
 }
 
@@ -31,7 +31,7 @@ interface LinkSourceInfo {
   id: string;
   title: string;
   url: string;
-  type: 'dish' | 'banchan' | 'article' | 'cooking_method';
+  type: 'dish' | 'banchan' | 'article' | 'story' | 'cooking_method' | 'ingredient';
   dishCategory?: 'banchan' | 'main_dish' | 'dessert';
   section?: string;
 }
@@ -214,7 +214,7 @@ function applyLinks(
 
   for (const entry of entries) {
     if (linkedTermsCount >= maxLinks) break;
-    if (entry.targetId === sourceInfo.id && entry.kind !== 'ingredient') continue;
+    if (entry.targetId === sourceInfo.id && !(sourceInfo.type === 'dish' && entry.kind === 'ingredient')) continue;
     if (entry.term === sourceInfo.title && !(sourceInfo.type === 'dish' && entry.kind === 'ingredient')) continue;
 
     const escapedTerm = entry.term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -488,33 +488,101 @@ if (basicCookingData) {
 
 // 4. Process Stories
 const storiesFile = path.join(GENERATED_DIR, 'stories.json');
+const publishedStories: any[] = [];
 if (fs.existsSync(storiesFile)) {
   const rawStories = JSON.parse(fs.readFileSync(storiesFile, 'utf8'));
   const linkedStories: Record<string, Record<string, string>> = {};
   for (const story of rawStories) {
-    if (story.status !== 'published') continue;
+    if (story.status !== 'published' || story.is_published !== true) continue;
+    publishedStories.push(story);
     linkedStories[story.slug] = {};
+    const relIngs: string[] = Array.isArray(story.related_ingredients) ? story.related_ingredients : [];
     for (const lang of Object.keys(story.translations || {})) {
       const tr = story.translations[lang];
       if (!tr || !tr.body) continue;
+      const storySource: LinkSourceInfo = {
+        id: story.id,
+        title: tr.title || '',
+        url: buildLocaleUrl(lang, `/story/${story.slug}`),
+        type: 'story',
+      };
       linkedStories[story.slug][lang] = applyLinks(
         tr.body,
         lang,
-        {
-          id: story.id,
-          title: tr.title || '',
-          url: buildLocaleUrl(lang, `/story/${story.slug}`),
-          type: 'article',
-        },
+        storySource,
         dict[lang] || [],
         { maxLinks: 12 }
       );
+      relIngs.forEach((ingSlug) => {
+        if (ingSlug) addBackRef(ingSlug, storySource);
+      });
     }
   }
   fs.writeFileSync(path.join(GENERATED_DIR, 'stories_linked.json'), JSON.stringify(linkedStories, null, 2));
 }
 
-// 5. Process Collections
+// 5. Process Ingredients (summary auto-linking -> ingredients_linked.json)
+const STORY_LINK_PHRASES: Record<string, Record<string, string[]>> = {
+  'gochu-when-did-chili-arrive': {
+    ko: ['전래 시기는 아직 논쟁 중입니다', '전래 시기'],
+  },
+};
+
+const linkedIngredientsSummary: Record<string, Record<string, string>> = {};
+for (const ing of ingredientsData) {
+  if (ing.is_published !== true) continue;
+  const avail = Array.isArray(ing.availableLocales) ? ing.availableLocales : [];
+  linkedIngredientsSummary[ing.slug] = {};
+  for (const lang of avail) {
+    const tr = ing.translations?.[lang];
+    if (!tr?.summary) continue;
+
+    // Include related published story triggers first, then general dictionary
+    const storyEntries: DictEntry[] = [];
+    for (const story of publishedStories) {
+      const relIngs: string[] = Array.isArray(story.related_ingredients) ? story.related_ingredients : [];
+      if (!relIngs.includes(ing.slug)) continue;
+      const str = story.translations?.[lang];
+      if (!str?.title || !str?.body) continue;
+      const sUrl = buildLocaleUrl(lang, `/story/${story.slug}`);
+      const phrases = STORY_LINK_PHRASES[story.slug]?.[lang] || [];
+      for (const phrase of phrases) {
+        storyEntries.push({
+          term: phrase,
+          url: sUrl,
+          targetId: story.slug,
+          kind: 'story',
+        });
+      }
+      if (str.title.length >= 2) {
+        storyEntries.push({
+          term: str.title,
+          url: sUrl,
+          targetId: story.slug,
+          kind: 'story',
+        });
+      }
+    }
+
+    const combinedDict = [...storyEntries, ...(dict[lang] || [])];
+    const ingSource: LinkSourceInfo = {
+      id: ing.slug,
+      title: tr.name || ing.slug,
+      url: buildLocaleUrl(lang, `/ingredients/${ing.section}/${ing.slug}`),
+      type: 'ingredient',
+    };
+    linkedIngredientsSummary[ing.slug][lang] = applyLinks(tr.summary, lang, ingSource, combinedDict, {
+      maxLinks: 10,
+      allowCulinaryPrefix: false,
+    });
+  }
+}
+fs.writeFileSync(
+  path.join(GENERATED_DIR, 'ingredients_linked.json'),
+  JSON.stringify(linkedIngredientsSummary, null, 2)
+);
+
+// 6. Process Collections
 const collectionsFile = path.join(GENERATED_DIR, 'collections.json');
 if (fs.existsSync(collectionsFile)) {
   const rawCollections = JSON.parse(fs.readFileSync(collectionsFile, 'utf8'));

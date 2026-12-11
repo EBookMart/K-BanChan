@@ -1,4 +1,5 @@
 import ingredientsData from "../../data/generated/ingredients.json";
+import ingredientsLinkedData from "../../data/generated/ingredients_linked.json";
 import backRefsData from "../../data/generated/back_references.json";
 import type { Locale } from "../types/banchan-v2";
 import type {
@@ -372,4 +373,38 @@ export function getCookingMethodsUsingIngredient(
     (ref) =>
       ref.url.startsWith(`/${locale}/`) && ref.type === "cooking_method"
   );
+}
+
+export function getStoriesUsingIngredient(
+  slug: string,
+  locale: Locale
+): DishBackReference[] {
+  const map = backRefsData as unknown as Record<string, DishBackReference[]>;
+  const entries = map[slug] || map[`ing:${slug}`] || [];
+  return entries.filter(
+    (ref) => ref.url.startsWith(`/${locale}/`) && ref.type === "story"
+  );
+}
+
+export function getIngredientBySlugAnySection(
+  slug: string,
+  locale: Locale,
+  options?: { publishedOnly?: boolean }
+): LocalizedIngredient | undefined {
+  const publishedOnly = options?.publishedOnly ?? false;
+  const found = ingredients.find((item) => {
+    if (item.slug !== slug) return false;
+    if (publishedOnly && item.is_published !== true) return false;
+    return item.availableLocales.includes(locale);
+  });
+  return found ? localizeIngredient(found, locale) : undefined;
+}
+
+export function getLinkedIngredientSummary(
+  slug: string,
+  locale: Locale,
+  fallback: string
+): string {
+  const map = ingredientsLinkedData as unknown as Record<string, Record<string, string>>;
+  return map[slug]?.[locale] || fallback;
 }

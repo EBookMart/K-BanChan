@@ -5,6 +5,7 @@ import { Link, routing } from "@/i18n/routing";
 import { toInternalPath } from "@/lib/locale-url";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import SimpleMarkdown from "@/components/SimpleMarkdown";
 import SectionSwitcher from "@/components/ingredients/SectionSwitcher";
 import { getPortalCopy } from "@/data/i18n/ingredients-portal";
 import { getBasicCookingUiCopy } from "@/data/i18n/basic-cooking-ui";
@@ -14,8 +15,10 @@ import {
   getDishesUsingIngredient,
   getIngredientBySlug,
   getIngredientStaticParams,
+  getLinkedIngredientSummary,
   getObangsaekMeta,
   getSectionLabel,
+  getStoriesUsingIngredient,
   getSubcategoryLabel,
   isValidSection,
 } from "@/lib/ingredients-v2";
@@ -120,6 +123,8 @@ export default function IngredientDetailPage({
   const obangsaekMeta = getObangsaekMeta(ingredient.obangsaek);
   const dishes = getDishesUsingIngredient(slug, typedLocale);
   const cookingMethods = getCookingMethodsUsingIngredient(slug, typedLocale);
+  const stories = getStoriesUsingIngredient(slug, typedLocale);
+  const linkedSummary = getLinkedIngredientSummary(slug, typedLocale, ingredient.summary);
 
   const schemaGraph = getIngredientSchemaGraph({
     ingredient,
@@ -231,9 +236,15 @@ export default function IngredientDetailPage({
               <BookOpen className="w-5 h-5 text-emerald-400" />
               <span>{copy.summaryLabel}</span>
             </h2>
-            <p className="text-sm md:text-base text-slate-300 leading-relaxed whitespace-pre-line">
-              {ingredient.summary || copy.preparingField}
-            </p>
+            {linkedSummary ? (
+              <div className="text-sm md:text-base leading-relaxed">
+                <SimpleMarkdown text={linkedSummary} />
+              </div>
+            ) : (
+              <p className="text-sm md:text-base text-slate-300 leading-relaxed">
+                {copy.preparingField}
+              </p>
+            )}
           </section>
 
           {/* 우측: 손질법 / 보관법 / 제철 */}
@@ -309,6 +320,28 @@ export default function IngredientDetailPage({
                     className="block rounded-xl border border-slate-800 bg-slate-950/70 px-4 py-3 text-sm font-semibold text-amber-300 hover:border-amber-500/50 transition-colors"
                   >
                     {method.title}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
+        {/* 관련 스토리 한식 (역참조 자동 생성) */}
+        {stories.length > 0 && (
+          <section className="rounded-2xl border border-slate-800 bg-slate-900/40 p-6 space-y-4">
+            <h2 className="text-lg font-bold text-white flex items-center gap-2">
+              <BookOpen className="w-5 h-5 text-indigo-400" />
+              <span>{copy.usedInStoriesLabel}</span>
+            </h2>
+            <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              {stories.map((st, idx) => (
+                <li key={idx}>
+                  <Link
+                    href={toInternalPath(st.url)}
+                    className="block rounded-xl border border-slate-800 bg-slate-950/70 px-4 py-3 text-sm font-semibold text-indigo-300 hover:border-indigo-500/50 transition-colors"
+                  >
+                    {st.title}
                   </Link>
                 </li>
               ))}

@@ -76,6 +76,11 @@ function main() {
       .map((s: string) => s.trim())
       .filter(Boolean);
 
+    const related_ingredients = String(row.related_ingredients || '')
+      .split(/[;,]/)
+      .map((s: string) => s.trim())
+      .filter(Boolean);
+
     const refs = String(row.refs || '')
       .split(';')
       .map((s: string) => s.trim())
@@ -121,6 +126,7 @@ function main() {
       slug,
       status,
       related_dishes,
+      related_ingredients,
       refs,
       author,
       translations,
@@ -141,6 +147,7 @@ function main() {
       ...(published_date ? { published_date } : {}),
       modified_date: modifiedDate,
       ...(related_dishes.length > 0 ? { related_dishes } : {}),
+      ...(related_ingredients.length > 0 ? { related_ingredients } : {}),
       ...(refs.length > 0 ? { refs } : {}),
       author,
       translations,
