@@ -14733,6 +14733,34 @@
       "dishCategory": "banchan"
     }
   ],
+  "maesil": [
+    {
+      "id": "ueong-jorim",
+      "title": "우엉조림",
+      "url": "/ko/banchan/ueong-jorim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "baechu-kimchi",
+      "title": "배추김치",
+      "url": "/ko/banchan/baechu-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "yukmi",
+      "title": "육미 (六味)와 손맛",
+      "url": "/ko/articles/yukmi",
+      "type": "article"
+    },
+    {
+      "id": "vinegar",
+      "title": "식초",
+      "url": "/ko/ingredients/seasoning/vinegar",
+      "type": "ingredient"
+    }
+  ],
   "glutinous-rice-flour": [
     {
       "id": "yeongeun-jorim",
@@ -18667,14 +18695,6 @@
       "id": "maesaengi",
       "title": "매생이",
       "url": "/ko/ingredients/main/maesaengi",
-      "type": "ingredient"
-    }
-  ],
-  "maesil": [
-    {
-      "id": "vinegar",
-      "title": "식초",
-      "url": "/ko/ingredients/seasoning/vinegar",
       "type": "ingredient"
     }
   ],

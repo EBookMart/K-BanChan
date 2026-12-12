@@ -12,6 +12,7 @@ import IngredientSectionClient, {
 } from "@/components/ingredients/IngredientSectionClient";
 import { getPortalCopy } from "@/data/i18n/ingredients-portal";
 import {
+  SUBCATEGORY_ORDER,
   getCategoryLabel,
   getGarnishIngredientsByColor,
   getIngredientsBySection,
@@ -130,13 +131,20 @@ export default function IngredientSectionPage({
     })
   );
 
-  const subcategories: SubcategoryOption[] = Array.from(
-    subCounts.entries()
-  ).map(([key, count]) => ({
-    key,
-    label: getSubcategoryLabel(key, typedLocale),
-    count,
-  }));
+  const subcategories: SubcategoryOption[] = Array.from(subCounts.entries())
+    .sort(([a], [b]) => {
+      const ia = SUBCATEGORY_ORDER.indexOf(a);
+      const ib = SUBCATEGORY_ORDER.indexOf(b);
+      if (ia === -1 && ib === -1) return a.localeCompare(b);
+      if (ia === -1) return 1;
+      if (ib === -1) return -1;
+      return ia - ib;
+    })
+    .map(([key, count]) => ({
+      key,
+      label: getSubcategoryLabel(key, typedLocale),
+      count,
+    }));
 
   const obangsaekGroups: ObangsaekGroupView[] | undefined =
     section === "garnish"

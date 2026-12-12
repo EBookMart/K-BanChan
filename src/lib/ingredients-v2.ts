@@ -156,14 +156,27 @@ const CATEGORY_LABELS: Record<string, Record<Locale, string>> = {
   },
 };
 
+export const SUBCATEGORY_ORDER: readonly string[] = [
+  "어류",
+  "패류·갑각류",
+  "연체류·기타",
+  "해조류",
+  "장류",
+  "젓갈류",
+];
+
 const SUBCATEGORY_LABELS: Record<string, Record<Locale, string>> = {
   "어류": {
-    ko: "어류", en: "Fish & Cephalopods", ja: "魚類", zh: "鱼类",
-    es: "Pescados", fr: "Poissons", ar: "الأسماك", ru: "Рыба и головоногие"
+    ko: "어류", en: "Fish", ja: "魚類", zh: "鱼类",
+    es: "Pescados", fr: "Poissons", ar: "الأسماك", ru: "Рыба"
   },
   "패류·갑각류": {
     ko: "패류·갑각류", en: "Shellfish & Crustaceans", ja: "貝類・甲殻類", zh: "贝类与甲壳类",
     es: "Mariscos y crustáceos", fr: "Coquillages et crustacés", ar: "المحار والقشريات", ru: "Моллюски и ракообразные"
+  },
+  "연체류·기타": {
+    ko: "연체류·기타", en: "Mollusks & Others", ja: "", zh: "",
+    es: "", fr: "", ar: "", ru: ""
   },
   "패류": {
     ko: "패류", en: "Shellfish", ja: "貝類", zh: "贝类",
