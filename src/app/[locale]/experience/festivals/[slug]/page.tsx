@@ -154,7 +154,22 @@ export default async function FestivalDetailPage({ params: { locale, slug } }: P
               <p className="text-slate-300 leading-relaxed text-lg font-light">
                 {summary}
               </p>
-              
+
+              {festival.relatedLinks && festival.relatedLinks.length > 0 && (
+                <div className="mt-8 pt-6 border-t border-slate-800/80 flex flex-wrap gap-3">
+                  {festival.relatedLinks.map((item) => (
+                    <Link
+                      key={item.href}
+                      href={item.href}
+                      className="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-slate-800 bg-slate-900/50 text-xs md:text-sm font-semibold text-emerald-300 hover:border-emerald-500/50 hover:bg-slate-900/80 transition-colors"
+                    >
+                      <span>{getLocalText(item.label)}</span>
+                      <ChevronRight size={14} className={isRtl ? "rotate-180" : ""} />
+                    </Link>
+                  ))}
+                </div>
+              )}
+
               {/* Placeholder for future rich content */}
               <div className="mt-12 p-8 bg-slate-900/30 border border-slate-800 border-dashed rounded-2xl text-center">
                 <p className="text-slate-500 text-sm">상세 콘텐츠 준비중입니다. 향후 이미지 및 리뷰 등 다채로운 정보가 추가될 예정입니다.</p>

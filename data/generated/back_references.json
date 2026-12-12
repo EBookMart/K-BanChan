@@ -4342,6 +4342,12 @@
       "type": "story"
     },
     {
+      "id": "story-25",
+      "title": "곰이 먹은 풀, 한국인이 사랑한 마늘",
+      "url": "/ko/story/garlic-and-koreans",
+      "type": "story"
+    },
+    {
       "id": "soybean",
       "title": "대두",
       "url": "/ko/ingredients/main/soybean",
@@ -5014,6 +5020,12 @@
       "id": "story-20",
       "title": "고추는 언제 왔을까: 한국 매운맛의 기원 논쟁",
       "url": "/ko/story/gochu-when-did-chili-arrive",
+      "type": "story"
+    },
+    {
+      "id": "story-25",
+      "title": "곰이 먹은 풀, 한국인이 사랑한 마늘",
+      "url": "/ko/story/garlic-and-koreans",
       "type": "story"
     },
     {
@@ -5783,6 +5795,12 @@
       "id": "story-23",
       "title": "잡채와 참기름, 잔칫상의 단짝",
       "url": "/ko/story/japchae-and-sesame-oil",
+      "type": "story"
+    },
+    {
+      "id": "story-25",
+      "title": "곰이 먹은 풀, 한국인이 사랑한 마늘",
+      "url": "/ko/story/garlic-and-koreans",
       "type": "story"
     },
     {
@@ -6714,6 +6732,12 @@
       "id": "story-24",
       "title": "김치는 요리인가 식재료인가",
       "url": "/ko/story/kimchi-dish-or-ingredient",
+      "type": "story"
+    },
+    {
+      "id": "story-25",
+      "title": "곰이 먹은 풀, 한국인이 사랑한 마늘",
+      "url": "/ko/story/garlic-and-koreans",
       "type": "story"
     },
     {
@@ -8978,6 +9002,12 @@
       "id": "story-21",
       "title": "냉면은 하나가 아니다: 평양·함흥·해주·진주의 냉면",
       "url": "/ko/story/naengmyeon-four-cities",
+      "type": "story"
+    },
+    {
+      "id": "story-25",
+      "title": "곰이 먹은 풀, 한국인이 사랑한 마늘",
+      "url": "/ko/story/garlic-and-koreans",
       "type": "story"
     },
     {
@@ -11503,6 +11533,12 @@
       "type": "story"
     },
     {
+      "id": "story-25",
+      "title": "곰이 먹은 풀, 한국인이 사랑한 마늘",
+      "url": "/ko/story/garlic-and-koreans",
+      "type": "story"
+    },
+    {
       "id": "mung-bean",
       "title": "녹두",
       "url": "/ko/ingredients/main/mung-bean",
@@ -12985,6 +13021,12 @@
       "type": "story"
     },
     {
+      "id": "story-25",
+      "title": "곰이 먹은 풀, 한국인이 사랑한 마늘",
+      "url": "/ko/story/garlic-and-koreans",
+      "type": "story"
+    },
+    {
       "id": "perilla-leaf",
       "title": "들깻잎",
       "url": "/ko/ingredients/main/perilla-leaf",
@@ -13721,6 +13763,12 @@
       "url": "/ko/banchan/mareunsaeu-maneuljong-bokkeum",
       "type": "dish",
       "dishCategory": "banchan"
+    },
+    {
+      "id": "story-25",
+      "title": "곰이 먹은 풀, 한국인이 사랑한 마늘",
+      "url": "/ko/story/garlic-and-koreans",
+      "type": "story"
     },
     {
       "id": "garlic",
@@ -18587,6 +18635,54 @@
       "type": "story"
     }
   ],
+  "dallae": [
+    {
+      "id": "story-25",
+      "title": "곰이 먹은 풀, 한국인이 사랑한 마늘",
+      "url": "/ko/story/garlic-and-koreans",
+      "type": "story"
+    },
+    {
+      "id": "garlic-chives",
+      "title": "부추",
+      "url": "/ko/ingredients/main/garlic-chives",
+      "type": "ingredient"
+    },
+    {
+      "id": "garlic",
+      "title": "마늘",
+      "url": "/ko/ingredients/seasoning/garlic",
+      "type": "ingredient"
+    },
+    {
+      "id": "deodeok",
+      "title": "더덕",
+      "url": "/ko/ingredients/main/deodeok",
+      "type": "ingredient"
+    },
+    {
+      "id": "naengi",
+      "title": "냉이",
+      "url": "/ko/ingredients/main/naengi",
+      "type": "ingredient"
+    }
+  ],
+  "maneul-jangajji": [
+    {
+      "id": "story-25",
+      "title": "곰이 먹은 풀, 한국인이 사랑한 마늘",
+      "url": "/ko/story/garlic-and-koreans",
+      "type": "story"
+    }
+  ],
+  "ssuk": [
+    {
+      "id": "story-25",
+      "title": "곰이 먹은 풀, 한국인이 사랑한 마늘",
+      "url": "/ko/story/garlic-and-koreans",
+      "type": "story"
+    }
+  ],
   "barley": [
     {
       "id": "rice",
@@ -18766,32 +18862,6 @@
       "id": "water-dropwort",
       "title": "미나리",
       "url": "/ko/ingredients/main/water-dropwort",
-      "type": "ingredient"
-    }
-  ],
-  "dallae": [
-    {
-      "id": "garlic-chives",
-      "title": "부추",
-      "url": "/ko/ingredients/main/garlic-chives",
-      "type": "ingredient"
-    },
-    {
-      "id": "garlic",
-      "title": "마늘",
-      "url": "/ko/ingredients/seasoning/garlic",
-      "type": "ingredient"
-    },
-    {
-      "id": "deodeok",
-      "title": "더덕",
-      "url": "/ko/ingredients/main/deodeok",
-      "type": "ingredient"
-    },
-    {
-      "id": "naengi",
-      "title": "냉이",
-      "url": "/ko/ingredients/main/naengi",
       "type": "ingredient"
     }
   ],

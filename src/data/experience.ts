@@ -38,6 +38,11 @@ export function getEventStatus(startDate?: string, endDate?: string, defaultStat
 }
 
 // 2. 축제 (Festivals)
+export interface FestivalRelatedLink {
+  label: Record<string, string>;
+  href: string;
+}
+
 export interface Festival extends ExperienceBase {
   slug: string;
   title: Record<string, string>;
@@ -50,6 +55,7 @@ export interface Festival extends ExperienceBase {
   status: FestivalStatus;
   summary: Record<string, string>;
   featured: boolean;
+  relatedLinks?: FestivalRelatedLink[];
 }
 
 export const festivalsData: Festival[] = [
@@ -211,6 +217,66 @@ export const festivalsData: Festival[] = [
     status: "upcoming",
     summary: { ko: "가을의 보석이라 불리는 자연산 송이버섯을 직접 맛보고 체험할 수 있는 명품 생태 축제.", en: "A premium eco-festival where you can taste and experience wild pine mushrooms, the jewel of autumn." },
     featured: false,
+  },
+  {
+    slug: "uiseong-superfood-garlic",
+    title: { ko: "의성슈퍼푸드마늘축제" },
+    region: { ko: "경북 의성군 의성읍 남대천 구봉공원 일원" },
+    organizer: { ko: "의성군축제추진위원회" },
+    officialUrl: "http://www.garlicfestival.kr/",
+    startDate: "2026-10-03",
+    endDate: "2026-10-05",
+    status: "archived",
+    summary: { ko: "'의성마늘'의 고장 의성군이 해마다 가을에 여는 마늘축제입니다. 의성마늘과 지역 농산물을 활용한 요리경연대회, 마늘 직거래장터, 먹거리 장터와 함께 달리기·체험 행사가 열립니다." },
+    featured: false,
+    sourceLabel: { ko: "의성마늘축제 공식 누리집" },
+    sourceType: "official",
+    isVerified: true,
+    lastCheckedAt: "2026-12-12",
+    relatedLinks: [
+      { label: { ko: "스토리: 곰이 먹은 풀, 한국인이 사랑한 마늘" }, href: "/story/garlic-and-koreans" },
+      { label: { ko: "식재료: 마늘" }, href: "/ingredients/seasoning/garlic" },
+    ],
+  },
+  {
+    slug: "seosan-6jjok-garlic",
+    title: { ko: "서산6쪽마늘축제" },
+    region: { ko: "충남 서산시 해미면 해미읍성 일원" },
+    organizer: { ko: "서산6쪽마늘축제추진위원회" },
+    officialUrl: "https://www.seosan.go.kr/tour/contents.do?key=6099",
+    startDate: "2026-06-26",
+    endDate: "2026-06-28",
+    status: "archived",
+    summary: { ko: "한 통에 대여섯 쪽이 고르게 드는 재래종 한지형 마늘 '서산 6쪽마늘'을 햇마늘 수확 무렵 해미읍성에서 선보이는 축제입니다. 크기별로 등급을 나눈 직거래 장터와 마늘빵, 구운 마늘 같은 먹거리가 마련됩니다." },
+    featured: false,
+    sourceLabel: { ko: "서산시청 문화관광 공식 안내" },
+    sourceType: "official",
+    isVerified: true,
+    lastCheckedAt: "2026-12-12",
+    relatedLinks: [
+      { label: { ko: "스토리: 곰이 먹은 풀, 한국인이 사랑한 마늘" }, href: "/story/garlic-and-koreans" },
+      { label: { ko: "식재료: 마늘" }, href: "/ingredients/seasoning/garlic" },
+    ],
+  },
+  {
+    slug: "danyang-garlic",
+    title: { ko: "한지형 단양마늘축제" },
+    region: { ko: "충북 단양군 단양생태체육공원 일원" },
+    organizer: { ko: "단양마늘축제위원회 (주관: NH농협 단양군지부, 단양마늘생산자협의회)" },
+    officialUrl: "https://www.danyang.go.kr/tour/1924?action=read&action-value=54f101cd336625ebd6edefc84336fcca&chathead=%EC%B6%95%EC%A0%9C",
+    startDate: "2026-07-17",
+    endDate: "2026-07-19",
+    status: "archived",
+    summary: { ko: "석회암 지대에서 자라 단단하고 향이 진한 단양 한지형 마늘을 알리는 여름 축제입니다. 풋마늘 김치 만들기 같은 체험과 직거래 장터가 열리며, 가까운 단양구경시장에서는 마늘 순댓국, 마늘 떡갈비 같은 마늘 음식을 늘 맛볼 수 있습니다." },
+    featured: false,
+    sourceLabel: { ko: "단양군청 문화관광 공식 안내" },
+    sourceType: "official",
+    isVerified: true,
+    lastCheckedAt: "2026-12-12",
+    relatedLinks: [
+      { label: { ko: "스토리: 곰이 먹은 풀, 한국인이 사랑한 마늘" }, href: "/story/garlic-and-koreans" },
+      { label: { ko: "식재료: 마늘" }, href: "/ingredients/seasoning/garlic" },
+    ],
   }
 ];
 
