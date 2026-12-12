@@ -165,8 +165,8 @@ function validateBasicCooking() {
     }
   });
 
-  if (metaRows.length !== 55) {
-    console.error(`[오류] 전체 항목 수가 55개가 아닙니다 (현재 ${metaRows.length}개)`);
+  if (metaRows.length !== 65) {
+    console.error(`[오류] 전체 항목 수가 65개가 아닙니다 (현재 ${metaRows.length}개)`);
     errors++;
   }
 

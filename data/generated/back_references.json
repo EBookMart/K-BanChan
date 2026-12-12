@@ -29,13 +29,6 @@
       "dishCategory": "banchan"
     },
     {
-      "id": "bibim-guksu",
-      "title": "비빔국수",
-      "url": "/ko/staple/bibim-guksu",
-      "type": "dish",
-      "dishCategory": "main_dish"
-    },
-    {
       "id": "seogi-mushroom",
       "title": "석이버섯",
       "url": "/ko/ingredients/main/seogi-mushroom",
@@ -99,6 +92,24 @@
       "id": "black-sesame",
       "title": "흑임자",
       "url": "/ko/ingredients/garnish/black-sesame",
+      "type": "ingredient"
+    },
+    {
+      "id": "eggplant",
+      "title": "가지",
+      "url": "/ko/ingredients/main/eggplant",
+      "type": "ingredient"
+    },
+    {
+      "id": "bell-pepper",
+      "title": "피망·파프리카",
+      "url": "/ko/ingredients/main/bell-pepper",
+      "type": "ingredient"
+    },
+    {
+      "id": "wood-ear-mushroom",
+      "title": "목이버섯",
+      "url": "/ko/ingredients/main/wood-ear-mushroom",
       "type": "ingredient"
     }
   ],
@@ -810,6 +821,174 @@
       "section": "garnish-prep"
     },
     {
+      "id": "minari-chodae",
+      "title": "미나리초대",
+      "url": "/ko/cooking-methods/garnish-prep/minari-chodae",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "minari-chodae",
+      "title": "미나리초대",
+      "url": "/en/cooking-methods/garnish-prep/minari-chodae",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "minari-chodae",
+      "title": "미나리초대",
+      "url": "/ja/cooking-methods/garnish-prep/minari-chodae",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "minari-chodae",
+      "title": "미나리초대",
+      "url": "/zh/cooking-methods/garnish-prep/minari-chodae",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "minari-chodae",
+      "title": "미나리초대",
+      "url": "/es/cooking-methods/garnish-prep/minari-chodae",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "minari-chodae",
+      "title": "미나리초대",
+      "url": "/ar/cooking-methods/garnish-prep/minari-chodae",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "minari-chodae",
+      "title": "미나리초대",
+      "url": "/ru/cooking-methods/garnish-prep/minari-chodae",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "minari-chodae",
+      "title": "미나리초대",
+      "url": "/fr/cooking-methods/garnish-prep/minari-chodae",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-wanja",
+      "title": "고기완자",
+      "url": "/ko/cooking-methods/garnish-prep/gogi-wanja",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-wanja",
+      "title": "고기완자",
+      "url": "/en/cooking-methods/garnish-prep/gogi-wanja",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-wanja",
+      "title": "고기완자",
+      "url": "/ja/cooking-methods/garnish-prep/gogi-wanja",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-wanja",
+      "title": "고기완자",
+      "url": "/zh/cooking-methods/garnish-prep/gogi-wanja",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-wanja",
+      "title": "고기완자",
+      "url": "/es/cooking-methods/garnish-prep/gogi-wanja",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-wanja",
+      "title": "고기완자",
+      "url": "/ar/cooking-methods/garnish-prep/gogi-wanja",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-wanja",
+      "title": "고기완자",
+      "url": "/ru/cooking-methods/garnish-prep/gogi-wanja",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-wanja",
+      "title": "고기완자",
+      "url": "/fr/cooking-methods/garnish-prep/gogi-wanja",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "alssam",
+      "title": "알쌈",
+      "url": "/ko/cooking-methods/garnish-prep/alssam",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "alssam",
+      "title": "알쌈",
+      "url": "/en/cooking-methods/garnish-prep/alssam",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "alssam",
+      "title": "알쌈",
+      "url": "/ja/cooking-methods/garnish-prep/alssam",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "alssam",
+      "title": "알쌈",
+      "url": "/zh/cooking-methods/garnish-prep/alssam",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "alssam",
+      "title": "알쌈",
+      "url": "/es/cooking-methods/garnish-prep/alssam",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "alssam",
+      "title": "알쌈",
+      "url": "/ar/cooking-methods/garnish-prep/alssam",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "alssam",
+      "title": "알쌈",
+      "url": "/ru/cooking-methods/garnish-prep/alssam",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "alssam",
+      "title": "알쌈",
+      "url": "/fr/cooking-methods/garnish-prep/alssam",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
       "id": "story-17",
       "title": "바다가 키운 검은 반도체: 김 한 장에 담긴 600년의 과학과 역사",
       "url": "/ko/story/gim-sea-forest",
@@ -861,6 +1040,12 @@
       "id": "egg-white-jidan",
       "title": "계란 흰자 지단",
       "url": "/ko/ingredients/garnish/egg-white-jidan",
+      "type": "ingredient"
+    },
+    {
+      "id": "eggplant",
+      "title": "가지",
+      "url": "/ko/ingredients/main/eggplant",
       "type": "ingredient"
     }
   ],
@@ -925,13 +1110,6 @@
       "id": "musaengchae",
       "title": "무생채",
       "url": "/ko/banchan/musaengchae",
-      "type": "dish",
-      "dishCategory": "banchan"
-    },
-    {
-      "id": "miyeokjulgi-bokkeum",
-      "title": "미역줄기볶음",
-      "url": "/ko/banchan/miyeokjulgi-bokkeum",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -1146,6 +1324,62 @@
       "dishCategory": "dessert"
     },
     {
+      "id": "eunhaeng-bokki",
+      "title": "은행 볶기",
+      "url": "/ko/cooking-methods/garnish-prep/eunhaeng-bokki",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "eunhaeng-bokki",
+      "title": "은행 볶기",
+      "url": "/en/cooking-methods/garnish-prep/eunhaeng-bokki",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "eunhaeng-bokki",
+      "title": "은행 볶기",
+      "url": "/ja/cooking-methods/garnish-prep/eunhaeng-bokki",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "eunhaeng-bokki",
+      "title": "은행 볶기",
+      "url": "/zh/cooking-methods/garnish-prep/eunhaeng-bokki",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "eunhaeng-bokki",
+      "title": "은행 볶기",
+      "url": "/es/cooking-methods/garnish-prep/eunhaeng-bokki",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "eunhaeng-bokki",
+      "title": "은행 볶기",
+      "url": "/ar/cooking-methods/garnish-prep/eunhaeng-bokki",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "eunhaeng-bokki",
+      "title": "은행 볶기",
+      "url": "/ru/cooking-methods/garnish-prep/eunhaeng-bokki",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "eunhaeng-bokki",
+      "title": "은행 볶기",
+      "url": "/fr/cooking-methods/garnish-prep/eunhaeng-bokki",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
       "id": "story-17",
       "title": "바다가 키운 검은 반도체: 김 한 장에 담긴 600년의 과학과 역사",
       "url": "/ko/story/gim-sea-forest",
@@ -1344,6 +1578,24 @@
       "type": "ingredient"
     },
     {
+      "id": "dallae",
+      "title": "달래",
+      "url": "/ko/ingredients/main/dallae",
+      "type": "ingredient"
+    },
+    {
+      "id": "miyeok-julgi",
+      "title": "미역줄기",
+      "url": "/ko/ingredients/main/miyeok-julgi",
+      "type": "ingredient"
+    },
+    {
+      "id": "memilmuk",
+      "title": "메밀묵",
+      "url": "/ko/ingredients/seasoning/memilmuk",
+      "type": "ingredient"
+    },
+    {
       "id": "collection-1",
       "title": "동지 상차림: 팥죽과 동치미로 맞는 가장 긴 밤",
       "url": "/ko/hot/dongji",
@@ -1495,13 +1747,6 @@
       "id": "yukhoe",
       "title": "육회",
       "url": "/ko/banchan/yukhoe",
-      "type": "dish",
-      "dishCategory": "banchan"
-    },
-    {
-      "id": "dongchimi",
-      "title": "동치미",
-      "url": "/ko/banchan/dongchimi",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -2013,13 +2258,6 @@
       "id": "gungchae-namul",
       "title": "궁채나물",
       "url": "/ko/banchan/gungchae-namul",
-      "type": "dish",
-      "dishCategory": "banchan"
-    },
-    {
-      "id": "goguma-julgi-muchim",
-      "title": "고구마줄기무침",
-      "url": "/ko/banchan/goguma-julgi-muchim",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -2596,6 +2834,18 @@
       "type": "ingredient"
     },
     {
+      "id": "onion",
+      "title": "양파",
+      "url": "/ko/ingredients/main/onion",
+      "type": "ingredient"
+    },
+    {
+      "id": "yeotgireum",
+      "title": "엿기름",
+      "url": "/ko/ingredients/seasoning/yeotgireum",
+      "type": "ingredient"
+    },
+    {
       "id": "collection-1",
       "title": "동지 상차림: 팥죽과 동치미로 맞는 가장 긴 밤",
       "url": "/ko/hot/dongji",
@@ -2825,6 +3075,12 @@
       "id": "anchovy-fish-sauce",
       "title": "멸치액젓",
       "url": "/ko/ingredients/seasoning/anchovy-fish-sauce",
+      "type": "ingredient"
+    },
+    {
+      "id": "garlic-scape",
+      "title": "마늘종",
+      "url": "/ko/ingredients/main/garlic-scape",
       "type": "ingredient"
     }
   ],
@@ -3519,6 +3775,62 @@
       "section": "sauces"
     },
     {
+      "id": "gogi-gomyeong",
+      "title": "고기고명",
+      "url": "/ko/cooking-methods/garnish-prep/gogi-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-gomyeong",
+      "title": "고기고명",
+      "url": "/en/cooking-methods/garnish-prep/gogi-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-gomyeong",
+      "title": "고기고명",
+      "url": "/ja/cooking-methods/garnish-prep/gogi-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-gomyeong",
+      "title": "고기고명",
+      "url": "/zh/cooking-methods/garnish-prep/gogi-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-gomyeong",
+      "title": "고기고명",
+      "url": "/es/cooking-methods/garnish-prep/gogi-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-gomyeong",
+      "title": "고기고명",
+      "url": "/ar/cooking-methods/garnish-prep/gogi-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-gomyeong",
+      "title": "고기고명",
+      "url": "/ru/cooking-methods/garnish-prep/gogi-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-gomyeong",
+      "title": "고기고명",
+      "url": "/fr/cooking-methods/garnish-prep/gogi-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
       "id": "manneung-ganjang",
       "title": "만능간장",
       "url": "/ko/cooking-methods/sauces/manneung-ganjang",
@@ -3958,6 +4270,36 @@
       "id": "king-oyster-mushroom",
       "title": "새송이버섯",
       "url": "/ko/ingredients/main/king-oyster-mushroom",
+      "type": "ingredient"
+    },
+    {
+      "id": "potato",
+      "title": "감자",
+      "url": "/ko/ingredients/main/potato",
+      "type": "ingredient"
+    },
+    {
+      "id": "chwinamul",
+      "title": "취나물",
+      "url": "/ko/ingredients/main/chwinamul",
+      "type": "ingredient"
+    },
+    {
+      "id": "dallae",
+      "title": "달래",
+      "url": "/ko/ingredients/main/dallae",
+      "type": "ingredient"
+    },
+    {
+      "id": "mussel",
+      "title": "홍합",
+      "url": "/ko/ingredients/main/mussel",
+      "type": "ingredient"
+    },
+    {
+      "id": "garaetteok",
+      "title": "가래떡",
+      "url": "/ko/ingredients/main/garaetteok",
       "type": "ingredient"
     }
   ],
@@ -4444,12 +4786,6 @@
       "type": "story"
     },
     {
-      "id": "story-22",
-      "title": "나물 민족: 잎과 줄기와 뿌리를 다 먹는 까닭",
-      "url": "/ko/story/namul-people",
-      "type": "story"
-    },
-    {
       "id": "garlic-chives",
       "title": "부추",
       "url": "/ko/ingredients/main/garlic-chives",
@@ -4501,6 +4837,36 @@
       "id": "bok-choy",
       "title": "청경채",
       "url": "/ko/ingredients/main/bok-choy",
+      "type": "ingredient"
+    },
+    {
+      "id": "garlic-scape",
+      "title": "마늘종",
+      "url": "/ko/ingredients/main/garlic-scape",
+      "type": "ingredient"
+    },
+    {
+      "id": "young-radish",
+      "title": "열무",
+      "url": "/ko/ingredients/main/young-radish",
+      "type": "ingredient"
+    },
+    {
+      "id": "dallae",
+      "title": "달래",
+      "url": "/ko/ingredients/main/dallae",
+      "type": "ingredient"
+    },
+    {
+      "id": "ssuk",
+      "title": "쑥",
+      "url": "/ko/ingredients/main/ssuk",
+      "type": "ingredient"
+    },
+    {
+      "id": "miyeok-julgi",
+      "title": "미역줄기",
+      "url": "/ko/ingredients/main/miyeok-julgi",
       "type": "ingredient"
     }
   ],
@@ -4717,6 +5083,18 @@
       "id": "walnut",
       "title": "호두",
       "url": "/ko/ingredients/garnish/walnut",
+      "type": "ingredient"
+    },
+    {
+      "id": "garaetteok",
+      "title": "가래떡",
+      "url": "/ko/ingredients/main/garaetteok",
+      "type": "ingredient"
+    },
+    {
+      "id": "yeotgireum",
+      "title": "엿기름",
+      "url": "/ko/ingredients/seasoning/yeotgireum",
       "type": "ingredient"
     }
   ],
@@ -5021,6 +5399,62 @@
       "url": "/fr/cooking-methods/sauces/gogi-mitgan",
       "type": "cooking_method",
       "section": "sauces"
+    },
+    {
+      "id": "gogi-gomyeong",
+      "title": "고기고명",
+      "url": "/ko/cooking-methods/garnish-prep/gogi-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-gomyeong",
+      "title": "고기고명",
+      "url": "/en/cooking-methods/garnish-prep/gogi-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-gomyeong",
+      "title": "고기고명",
+      "url": "/ja/cooking-methods/garnish-prep/gogi-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-gomyeong",
+      "title": "고기고명",
+      "url": "/zh/cooking-methods/garnish-prep/gogi-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-gomyeong",
+      "title": "고기고명",
+      "url": "/es/cooking-methods/garnish-prep/gogi-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-gomyeong",
+      "title": "고기고명",
+      "url": "/ar/cooking-methods/garnish-prep/gogi-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-gomyeong",
+      "title": "고기고명",
+      "url": "/ru/cooking-methods/garnish-prep/gogi-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-gomyeong",
+      "title": "고기고명",
+      "url": "/fr/cooking-methods/garnish-prep/gogi-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
     },
     {
       "id": "gukganjang-namul-yangnyeom",
@@ -6104,6 +6538,18 @@
       "title": "청경채",
       "url": "/ko/ingredients/main/bok-choy",
       "type": "ingredient"
+    },
+    {
+      "id": "young-radish",
+      "title": "열무",
+      "url": "/ko/ingredients/main/young-radish",
+      "type": "ingredient"
+    },
+    {
+      "id": "memilmuk",
+      "title": "메밀묵",
+      "url": "/ko/ingredients/seasoning/memilmuk",
+      "type": "ingredient"
     }
   ],
   "beef": [
@@ -6318,6 +6764,174 @@
       "section": "stocks"
     },
     {
+      "id": "gogi-wanja",
+      "title": "고기완자",
+      "url": "/ko/cooking-methods/garnish-prep/gogi-wanja",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-wanja",
+      "title": "고기완자",
+      "url": "/en/cooking-methods/garnish-prep/gogi-wanja",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-wanja",
+      "title": "고기완자",
+      "url": "/ja/cooking-methods/garnish-prep/gogi-wanja",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-wanja",
+      "title": "고기완자",
+      "url": "/zh/cooking-methods/garnish-prep/gogi-wanja",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-wanja",
+      "title": "고기완자",
+      "url": "/es/cooking-methods/garnish-prep/gogi-wanja",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-wanja",
+      "title": "고기완자",
+      "url": "/ar/cooking-methods/garnish-prep/gogi-wanja",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-wanja",
+      "title": "고기완자",
+      "url": "/ru/cooking-methods/garnish-prep/gogi-wanja",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-wanja",
+      "title": "고기완자",
+      "url": "/fr/cooking-methods/garnish-prep/gogi-wanja",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "alssam",
+      "title": "알쌈",
+      "url": "/ko/cooking-methods/garnish-prep/alssam",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "alssam",
+      "title": "알쌈",
+      "url": "/en/cooking-methods/garnish-prep/alssam",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "alssam",
+      "title": "알쌈",
+      "url": "/ja/cooking-methods/garnish-prep/alssam",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "alssam",
+      "title": "알쌈",
+      "url": "/zh/cooking-methods/garnish-prep/alssam",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "alssam",
+      "title": "알쌈",
+      "url": "/es/cooking-methods/garnish-prep/alssam",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "alssam",
+      "title": "알쌈",
+      "url": "/ar/cooking-methods/garnish-prep/alssam",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "alssam",
+      "title": "알쌈",
+      "url": "/ru/cooking-methods/garnish-prep/alssam",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "alssam",
+      "title": "알쌈",
+      "url": "/fr/cooking-methods/garnish-prep/alssam",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-gomyeong",
+      "title": "고기고명",
+      "url": "/ko/cooking-methods/garnish-prep/gogi-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-gomyeong",
+      "title": "고기고명",
+      "url": "/en/cooking-methods/garnish-prep/gogi-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-gomyeong",
+      "title": "고기고명",
+      "url": "/ja/cooking-methods/garnish-prep/gogi-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-gomyeong",
+      "title": "고기고명",
+      "url": "/zh/cooking-methods/garnish-prep/gogi-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-gomyeong",
+      "title": "고기고명",
+      "url": "/es/cooking-methods/garnish-prep/gogi-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-gomyeong",
+      "title": "고기고명",
+      "url": "/ar/cooking-methods/garnish-prep/gogi-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-gomyeong",
+      "title": "고기고명",
+      "url": "/ru/cooking-methods/garnish-prep/gogi-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-gomyeong",
+      "title": "고기고명",
+      "url": "/fr/cooking-methods/garnish-prep/gogi-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
       "id": "yakgochujang",
       "title": "약고추장",
       "url": "/ko/cooking-methods/sauces/yakgochujang",
@@ -6431,6 +7045,24 @@
       "id": "dambukjang",
       "title": "담북장",
       "url": "/ko/ingredients/seasoning/dambukjang",
+      "type": "ingredient"
+    },
+    {
+      "id": "garlic-scape",
+      "title": "마늘종",
+      "url": "/ko/ingredients/main/garlic-scape",
+      "type": "ingredient"
+    },
+    {
+      "id": "taro",
+      "title": "토란",
+      "url": "/ko/ingredients/main/taro",
+      "type": "ingredient"
+    },
+    {
+      "id": "garaetteok",
+      "title": "가래떡",
+      "url": "/ko/ingredients/main/garaetteok",
       "type": "ingredient"
     }
   ],
@@ -6624,6 +7256,62 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "gogi-wanja",
+      "title": "고기완자",
+      "url": "/ko/cooking-methods/garnish-prep/gogi-wanja",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-wanja",
+      "title": "고기완자",
+      "url": "/en/cooking-methods/garnish-prep/gogi-wanja",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-wanja",
+      "title": "고기완자",
+      "url": "/ja/cooking-methods/garnish-prep/gogi-wanja",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-wanja",
+      "title": "고기완자",
+      "url": "/zh/cooking-methods/garnish-prep/gogi-wanja",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-wanja",
+      "title": "고기완자",
+      "url": "/es/cooking-methods/garnish-prep/gogi-wanja",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-wanja",
+      "title": "고기완자",
+      "url": "/ar/cooking-methods/garnish-prep/gogi-wanja",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-wanja",
+      "title": "고기완자",
+      "url": "/ru/cooking-methods/garnish-prep/gogi-wanja",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-wanja",
+      "title": "고기완자",
+      "url": "/fr/cooking-methods/garnish-prep/gogi-wanja",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
       "id": "kkakduk-sseolgi",
       "title": "깍둑썰기",
       "url": "/ko/cooking-methods/cutting/kkakduk-sseolgi",
@@ -6719,6 +7407,174 @@
       "id": "dambukjang",
       "title": "담북장",
       "url": "/ko/ingredients/seasoning/dambukjang",
+      "type": "ingredient"
+    }
+  ],
+  "eggplant": [
+    {
+      "id": "dubu-jorim",
+      "title": "두부조림",
+      "url": "/ko/banchan/dubu-jorim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "gaji-namul",
+      "title": "가지나물",
+      "url": "/ko/banchan/gaji-namul",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "myeolchi-gyeongwaryu-bokkeum",
+      "title": "멸치견과류볶음",
+      "url": "/ko/banchan/myeolchi-gyeongwaryu-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "songpyeon",
+      "title": "송편",
+      "url": "/ko/dessert/songpyeon",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "yukmi",
+      "title": "육미 (六味)와 손맛",
+      "url": "/ko/articles/yukmi",
+      "type": "article"
+    },
+    {
+      "id": "obangsaek",
+      "title": "시각적 조화: 오방색 (五方色)과 오행",
+      "url": "/ko/articles/obangsaek",
+      "type": "article"
+    },
+    {
+      "id": "nanum",
+      "title": "나눔(Sharing)과 공동체",
+      "url": "/ko/articles/nanum",
+      "type": "article"
+    },
+    {
+      "id": "barley",
+      "title": "보리",
+      "url": "/ko/ingredients/main/barley",
+      "type": "ingredient"
+    },
+    {
+      "id": "wheat",
+      "title": "밀",
+      "url": "/ko/ingredients/main/wheat",
+      "type": "ingredient"
+    },
+    {
+      "id": "squash",
+      "title": "호박",
+      "url": "/ko/ingredients/main/squash",
+      "type": "ingredient"
+    },
+    {
+      "id": "cucumber",
+      "title": "오이",
+      "url": "/ko/ingredients/main/cucumber",
+      "type": "ingredient"
+    },
+    {
+      "id": "carrot",
+      "title": "당근",
+      "url": "/ko/ingredients/main/carrot",
+      "type": "ingredient"
+    },
+    {
+      "id": "soybean-sprouts",
+      "title": "콩나물",
+      "url": "/ko/ingredients/main/soybean-sprouts",
+      "type": "ingredient"
+    },
+    {
+      "id": "omija",
+      "title": "오미자",
+      "url": "/ko/ingredients/main/omija",
+      "type": "ingredient"
+    },
+    {
+      "id": "chicken",
+      "title": "닭고기",
+      "url": "/ko/ingredients/main/chicken",
+      "type": "ingredient"
+    },
+    {
+      "id": "flounder",
+      "title": "가자미",
+      "url": "/ko/ingredients/main/flounder",
+      "type": "ingredient"
+    },
+    {
+      "id": "gim",
+      "title": "김",
+      "url": "/ko/ingredients/main/gim",
+      "type": "ingredient"
+    },
+    {
+      "id": "tot",
+      "title": "톳",
+      "url": "/ko/ingredients/main/tot",
+      "type": "ingredient"
+    },
+    {
+      "id": "maesaengi",
+      "title": "매생이",
+      "url": "/ko/ingredients/main/maesaengi",
+      "type": "ingredient"
+    },
+    {
+      "id": "garlic",
+      "title": "마늘",
+      "url": "/ko/ingredients/seasoning/garlic",
+      "type": "ingredient"
+    },
+    {
+      "id": "perilla-oil",
+      "title": "들기름",
+      "url": "/ko/ingredients/seasoning/perilla-oil",
+      "type": "ingredient"
+    },
+    {
+      "id": "buckwheat",
+      "title": "메밀",
+      "url": "/ko/ingredients/main/buckwheat",
+      "type": "ingredient"
+    },
+    {
+      "id": "potato",
+      "title": "감자",
+      "url": "/ko/ingredients/main/potato",
+      "type": "ingredient"
+    },
+    {
+      "id": "sweet-potato",
+      "title": "고구마",
+      "url": "/ko/ingredients/main/sweet-potato",
+      "type": "ingredient"
+    },
+    {
+      "id": "bell-pepper",
+      "title": "피망·파프리카",
+      "url": "/ko/ingredients/main/bell-pepper",
+      "type": "ingredient"
+    },
+    {
+      "id": "siraegi",
+      "title": "시래기",
+      "url": "/ko/ingredients/main/siraegi",
+      "type": "ingredient"
+    },
+    {
+      "id": "chwinamul",
+      "title": "취나물",
+      "url": "/ko/ingredients/main/chwinamul",
       "type": "ingredient"
     }
   ],
@@ -7383,6 +8239,24 @@
       "title": "찹쌀가루",
       "url": "/ko/ingredients/seasoning/glutinous-rice-flour",
       "type": "ingredient"
+    },
+    {
+      "id": "deodeok",
+      "title": "더덕",
+      "url": "/ko/ingredients/main/deodeok",
+      "type": "ingredient"
+    },
+    {
+      "id": "garaetteok",
+      "title": "가래떡",
+      "url": "/ko/ingredients/main/garaetteok",
+      "type": "ingredient"
+    },
+    {
+      "id": "yeotgireum",
+      "title": "엿기름",
+      "url": "/ko/ingredients/seasoning/yeotgireum",
+      "type": "ingredient"
     }
   ],
   "vinegar": [
@@ -7798,12 +8672,6 @@
       "section": "sauces"
     },
     {
-      "id": "story-17",
-      "title": "바다가 키운 검은 반도체: 김 한 장에 담긴 600년의 과학과 역사",
-      "url": "/ko/story/gim-sea-forest",
-      "type": "story"
-    },
-    {
       "id": "story-21",
       "title": "냉면은 하나가 아니다: 평양·함흥·해주·진주의 냉면",
       "url": "/ko/story/naengmyeon-four-cities",
@@ -7831,6 +8699,12 @@
       "id": "lotus-root",
       "title": "연근",
       "url": "/ko/ingredients/main/lotus-root",
+      "type": "ingredient"
+    },
+    {
+      "id": "dallae",
+      "title": "달래",
+      "url": "/ko/ingredients/main/dallae",
       "type": "ingredient"
     }
   ],
@@ -8039,6 +8913,12 @@
       "title": "숙주",
       "url": "/ko/ingredients/main/mung-bean-sprouts",
       "type": "ingredient"
+    },
+    {
+      "id": "yeotgireum",
+      "title": "엿기름",
+      "url": "/ko/ingredients/seasoning/yeotgireum",
+      "type": "ingredient"
     }
   ],
   "spinach": [
@@ -8159,6 +9039,319 @@
       "title": "파래",
       "url": "/ko/ingredients/main/green-laver",
       "type": "ingredient"
+    },
+    {
+      "id": "bell-pepper",
+      "title": "피망·파프리카",
+      "url": "/ko/ingredients/main/bell-pepper",
+      "type": "ingredient"
+    }
+  ],
+  "sweet-potato": [
+    {
+      "id": "gamjachae-bokkeum",
+      "title": "감자채볶음",
+      "url": "/ko/banchan/gamjachae-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "gamja-jorim",
+      "title": "감자조림",
+      "url": "/ko/banchan/gamja-jorim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "dongchimi",
+      "title": "동치미",
+      "url": "/ko/banchan/dongchimi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "goguma-julgi-muchim",
+      "title": "고구마줄기무침",
+      "url": "/ko/banchan/goguma-julgi-muchim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "story-22",
+      "title": "나물 민족: 잎과 줄기와 뿌리를 다 먹는 까닭",
+      "url": "/ko/story/namul-people",
+      "type": "story"
+    },
+    {
+      "id": "jocheong",
+      "title": "조청",
+      "url": "/ko/ingredients/seasoning/jocheong",
+      "type": "ingredient"
+    },
+    {
+      "id": "cheongpomuk",
+      "title": "청포묵",
+      "url": "/ko/ingredients/seasoning/cheongpomuk",
+      "type": "ingredient"
+    },
+    {
+      "id": "king-oyster-mushroom",
+      "title": "새송이버섯",
+      "url": "/ko/ingredients/main/king-oyster-mushroom",
+      "type": "ingredient"
+    },
+    {
+      "id": "potato",
+      "title": "감자",
+      "url": "/ko/ingredients/main/potato",
+      "type": "ingredient"
+    },
+    {
+      "id": "goguma-julgi",
+      "title": "고구마줄기",
+      "url": "/ko/ingredients/main/goguma-julgi",
+      "type": "ingredient"
+    },
+    {
+      "id": "dangmyeon",
+      "title": "당면",
+      "url": "/ko/ingredients/main/dangmyeon",
+      "type": "ingredient"
+    }
+  ],
+  "onion": [
+    {
+      "id": "gamjachae-bokkeum",
+      "title": "감자채볶음",
+      "url": "/ko/banchan/gamjachae-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "eomuk-bokkeum",
+      "title": "어묵볶음",
+      "url": "/ko/banchan/eomuk-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "oi-muchim",
+      "title": "오이무침",
+      "url": "/ko/banchan/oi-muchim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "aehobak-bokkeum",
+      "title": "애호박볶음",
+      "url": "/ko/banchan/aehobak-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "kimchi-bokkeum",
+      "title": "김치볶음",
+      "url": "/ko/banchan/kimchi-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "sosiji-yachae-bokkeum",
+      "title": "소시지야채볶음",
+      "url": "/ko/banchan/sosiji-yachae-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "miyeokjulgi-bokkeum",
+      "title": "미역줄기볶음",
+      "url": "/ko/banchan/miyeokjulgi-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "yangpa-jangajji",
+      "title": "양파장아찌",
+      "url": "/ko/banchan/yangpa-jangajji",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "beoseot-bokkeum",
+      "title": "버섯볶음",
+      "url": "/ko/banchan/beoseot-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "jeyuk-bokkeum",
+      "title": "제육볶음",
+      "url": "/ko/banchan/jeyuk-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "ojingeo-bokkeum",
+      "title": "오징어볶음",
+      "url": "/ko/banchan/ojingeo-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "japchae",
+      "title": "잡채",
+      "url": "/ko/banchan/japchae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "sangchu-geotjeori",
+      "title": "상추겉절이",
+      "url": "/ko/banchan/sangchu-geotjeori",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "dotorimuk-muchim",
+      "title": "도토리묵무침",
+      "url": "/ko/banchan/dotorimuk-muchim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "suyuk-bossam",
+      "title": "돼지고기 수육",
+      "url": "/ko/banchan/suyuk-bossam",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "doenjang-jjigae",
+      "title": "된장찌개",
+      "url": "/ko/banchan/doenjang-jjigae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "baechu-kimchi",
+      "title": "배추김치",
+      "url": "/ko/banchan/baechu-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "chonggak-kimchi",
+      "title": "총각김치",
+      "url": "/ko/banchan/chonggak-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "galchi-jorim",
+      "title": "갈치조림",
+      "url": "/ko/banchan/galchi-jorim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "bibim-guksu",
+      "title": "비빔국수",
+      "url": "/ko/staple/bibim-guksu",
+      "type": "dish",
+      "dishCategory": "main_dish"
+    },
+    {
+      "id": "quail-egg",
+      "title": "메추리알",
+      "url": "/ko/ingredients/main/quail-egg",
+      "type": "ingredient"
+    },
+    {
+      "id": "sugar",
+      "title": "설탕",
+      "url": "/ko/ingredients/seasoning/sugar",
+      "type": "ingredient"
+    },
+    {
+      "id": "miyeok-julgi",
+      "title": "미역줄기",
+      "url": "/ko/ingredients/main/miyeok-julgi",
+      "type": "ingredient"
+    }
+  ],
+  "potato": [
+    {
+      "id": "gamjachae-bokkeum",
+      "title": "감자채볶음",
+      "url": "/ko/banchan/gamjachae-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "gamja-jorim",
+      "title": "감자조림",
+      "url": "/ko/banchan/gamja-jorim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "doenjang-jjigae",
+      "title": "된장찌개",
+      "url": "/ko/banchan/doenjang-jjigae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "carrot",
+      "title": "당근",
+      "url": "/ko/ingredients/main/carrot",
+      "type": "ingredient"
+    },
+    {
+      "id": "yuja",
+      "title": "유자",
+      "url": "/ko/ingredients/main/yuja",
+      "type": "ingredient"
+    },
+    {
+      "id": "pomegranate",
+      "title": "석류",
+      "url": "/ko/ingredients/main/pomegranate",
+      "type": "ingredient"
+    },
+    {
+      "id": "cheongpomuk",
+      "title": "청포묵",
+      "url": "/ko/ingredients/seasoning/cheongpomuk",
+      "type": "ingredient"
+    },
+    {
+      "id": "bell-pepper",
+      "title": "피망·파프리카",
+      "url": "/ko/ingredients/main/bell-pepper",
+      "type": "ingredient"
+    },
+    {
+      "id": "dangmyeon",
+      "title": "당면",
+      "url": "/ko/ingredients/main/dangmyeon",
+      "type": "ingredient"
+    }
+  ],
+  "bell-pepper": [
+    {
+      "id": "gamjachae-bokkeum",
+      "title": "감자채볶음",
+      "url": "/ko/banchan/gamjachae-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "sosiji-yachae-bokkeum",
+      "title": "소시지야채볶음",
+      "url": "/ko/banchan/sosiji-yachae-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
     }
   ],
   "black-pepper": [
@@ -8250,6 +9443,15 @@
       "title": "배",
       "url": "/ko/ingredients/main/korean-pear",
       "type": "ingredient"
+    }
+  ],
+  "eomuk": [
+    {
+      "id": "eomuk-bokkeum",
+      "title": "어묵볶음",
+      "url": "/ko/banchan/eomuk-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
     }
   ],
   "green-chili-pepper": [
@@ -8653,6 +9855,62 @@
       "url": "/fr/cooking-methods/cutting/eoseut-sseolgi",
       "type": "cooking_method",
       "section": "cutting"
+    },
+    {
+      "id": "silgochu",
+      "title": "실고추",
+      "url": "/ko/cooking-methods/garnish-prep/silgochu",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "silgochu",
+      "title": "실고추",
+      "url": "/en/cooking-methods/garnish-prep/silgochu",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "silgochu",
+      "title": "실고추",
+      "url": "/ja/cooking-methods/garnish-prep/silgochu",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "silgochu",
+      "title": "실고추",
+      "url": "/zh/cooking-methods/garnish-prep/silgochu",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "silgochu",
+      "title": "실고추",
+      "url": "/es/cooking-methods/garnish-prep/silgochu",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "silgochu",
+      "title": "실고추",
+      "url": "/ar/cooking-methods/garnish-prep/silgochu",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "silgochu",
+      "title": "실고추",
+      "url": "/ru/cooking-methods/garnish-prep/silgochu",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "silgochu",
+      "title": "실고추",
+      "url": "/fr/cooking-methods/garnish-prep/silgochu",
+      "type": "cooking_method",
+      "section": "garnish-prep"
     },
     {
       "id": "story-16",
@@ -9383,6 +10641,12 @@
       "title": "한천",
       "url": "/ko/ingredients/seasoning/agar",
       "type": "ingredient"
+    },
+    {
+      "id": "siraegi",
+      "title": "시래기",
+      "url": "/ko/ingredients/main/siraegi",
+      "type": "ingredient"
     }
   ],
   "perilla-oil": [
@@ -9463,6 +10727,24 @@
       "id": "sesame-oil",
       "title": "참기름",
       "url": "/ko/ingredients/seasoning/sesame-oil",
+      "type": "ingredient"
+    },
+    {
+      "id": "chwinamul",
+      "title": "취나물",
+      "url": "/ko/ingredients/main/chwinamul",
+      "type": "ingredient"
+    },
+    {
+      "id": "goguma-julgi",
+      "title": "고구마줄기",
+      "url": "/ko/ingredients/main/goguma-julgi",
+      "type": "ingredient"
+    },
+    {
+      "id": "perilla-seed",
+      "title": "들깨",
+      "url": "/ko/ingredients/seasoning/perilla-seed",
       "type": "ingredient"
     }
   ],
@@ -9846,6 +11128,24 @@
       "title": "실파",
       "url": "/ko/ingredients/seasoning/scallion",
       "type": "ingredient"
+    },
+    {
+      "id": "young-radish",
+      "title": "열무",
+      "url": "/ko/ingredients/main/young-radish",
+      "type": "ingredient"
+    },
+    {
+      "id": "mustard-greens",
+      "title": "갓",
+      "url": "/ko/ingredients/main/mustard-greens",
+      "type": "ingredient"
+    },
+    {
+      "id": "memilmuk",
+      "title": "메밀묵",
+      "url": "/ko/ingredients/seasoning/memilmuk",
+      "type": "ingredient"
     }
   ],
   "dashima": [
@@ -10151,6 +11451,12 @@
       "id": "shiitake-mushroom",
       "title": "표고버섯",
       "url": "/ko/ingredients/main/shiitake-mushroom",
+      "type": "ingredient"
+    },
+    {
+      "id": "taro",
+      "title": "토란",
+      "url": "/ko/ingredients/main/taro",
       "type": "ingredient"
     }
   ],
@@ -11037,6 +12343,12 @@
       "title": "무말랭이",
       "url": "/ko/ingredients/main/dried-radish",
       "type": "ingredient"
+    },
+    {
+      "id": "siraegi",
+      "title": "시래기",
+      "url": "/ko/ingredients/main/siraegi",
+      "type": "ingredient"
     }
   ],
   "sesame-seed": [
@@ -11212,6 +12524,18 @@
       "id": "black-sesame",
       "title": "흑임자",
       "url": "/ko/ingredients/garnish/black-sesame",
+      "type": "ingredient"
+    },
+    {
+      "id": "memilmuk",
+      "title": "메밀묵",
+      "url": "/ko/ingredients/seasoning/memilmuk",
+      "type": "ingredient"
+    },
+    {
+      "id": "perilla-seed",
+      "title": "들깨",
+      "url": "/ko/ingredients/seasoning/perilla-seed",
       "type": "ingredient"
     }
   ],
@@ -11433,6 +12757,12 @@
       "title": "조청",
       "url": "/ko/ingredients/seasoning/jocheong",
       "type": "ingredient"
+    },
+    {
+      "id": "young-radish",
+      "title": "열무",
+      "url": "/ko/ingredients/main/young-radish",
+      "type": "ingredient"
     }
   ],
   "korean-pear": [
@@ -11623,6 +12953,21 @@
       "title": "나물 민족: 잎과 줄기와 뿌리를 다 먹는 까닭",
       "url": "/ko/story/namul-people",
       "type": "story"
+    },
+    {
+      "id": "perilla-seed",
+      "title": "들깨",
+      "url": "/ko/ingredients/seasoning/perilla-seed",
+      "type": "ingredient"
+    }
+  ],
+  "miyeok-julgi": [
+    {
+      "id": "miyeokjulgi-bokkeum",
+      "title": "미역줄기볶음",
+      "url": "/ko/banchan/miyeokjulgi-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
     }
   ],
   "miyeok": [
@@ -11643,6 +12988,12 @@
       "id": "sesame-oil",
       "title": "참기름",
       "url": "/ko/ingredients/seasoning/sesame-oil",
+      "type": "ingredient"
+    },
+    {
+      "id": "miyeok-julgi",
+      "title": "미역줄기",
+      "url": "/ko/ingredients/main/miyeok-julgi",
       "type": "ingredient"
     }
   ],
@@ -11766,6 +13117,12 @@
       "title": "조청",
       "url": "/ko/ingredients/seasoning/jocheong",
       "type": "ingredient"
+    },
+    {
+      "id": "deodeok",
+      "title": "더덕",
+      "url": "/ko/ingredients/main/deodeok",
+      "type": "ingredient"
     }
   ],
   "gosari": [
@@ -11817,6 +13174,40 @@
       "id": "perilla-oil",
       "title": "들기름",
       "url": "/ko/ingredients/seasoning/perilla-oil",
+      "type": "ingredient"
+    },
+    {
+      "id": "deodeok",
+      "title": "더덕",
+      "url": "/ko/ingredients/main/deodeok",
+      "type": "ingredient"
+    },
+    {
+      "id": "perilla-seed",
+      "title": "들깨",
+      "url": "/ko/ingredients/seasoning/perilla-seed",
+      "type": "ingredient"
+    }
+  ],
+  "garlic-scape": [
+    {
+      "id": "maneuljong-bokkeum",
+      "title": "마늘종볶음",
+      "url": "/ko/banchan/maneuljong-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "mareunsaeu-maneuljong-bokkeum",
+      "title": "마른새우마늘종볶음",
+      "url": "/ko/banchan/mareunsaeu-maneuljong-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "garlic",
+      "title": "마늘",
+      "url": "/ko/ingredients/seasoning/garlic",
       "type": "ingredient"
     }
   ],
@@ -12143,6 +13534,12 @@
       "title": "청경채",
       "url": "/ko/ingredients/main/bok-choy",
       "type": "ingredient"
+    },
+    {
+      "id": "young-radish",
+      "title": "열무",
+      "url": "/ko/ingredients/main/young-radish",
+      "type": "ingredient"
     }
   ],
   "garlic-chives": [
@@ -12166,6 +13563,15 @@
       "type": "ingredient"
     }
   ],
+  "cockle": [
+    {
+      "id": "kkomak-muchim",
+      "title": "꼬막무침",
+      "url": "/ko/banchan/kkomak-muchim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    }
+  ],
   "oyster-mushroom": [
     {
       "id": "beoseot-bokkeum",
@@ -12180,6 +13586,12 @@
       "url": "/ko/banchan/eobok-jaengban",
       "type": "dish",
       "dishCategory": "banchan"
+    },
+    {
+      "id": "wood-ear-mushroom",
+      "title": "목이버섯",
+      "url": "/ko/ingredients/main/wood-ear-mushroom",
+      "type": "ingredient"
     }
   ],
   "king-oyster-mushroom": [
@@ -12330,6 +13742,62 @@
       "section": "stocks"
     },
     {
+      "id": "beoseot-gomyeong",
+      "title": "버섯고명(표고·석이·목이)",
+      "url": "/ko/cooking-methods/garnish-prep/beoseot-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "beoseot-gomyeong",
+      "title": "버섯고명(표고·석이·목이)",
+      "url": "/en/cooking-methods/garnish-prep/beoseot-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "beoseot-gomyeong",
+      "title": "버섯고명(표고·석이·목이)",
+      "url": "/ja/cooking-methods/garnish-prep/beoseot-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "beoseot-gomyeong",
+      "title": "버섯고명(표고·석이·목이)",
+      "url": "/zh/cooking-methods/garnish-prep/beoseot-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "beoseot-gomyeong",
+      "title": "버섯고명(표고·석이·목이)",
+      "url": "/es/cooking-methods/garnish-prep/beoseot-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "beoseot-gomyeong",
+      "title": "버섯고명(표고·석이·목이)",
+      "url": "/ar/cooking-methods/garnish-prep/beoseot-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "beoseot-gomyeong",
+      "title": "버섯고명(표고·석이·목이)",
+      "url": "/ru/cooking-methods/garnish-prep/beoseot-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "beoseot-gomyeong",
+      "title": "버섯고명(표고·석이·목이)",
+      "url": "/fr/cooking-methods/garnish-prep/beoseot-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
       "id": "manneung-yuksu",
       "title": "만능(김장) 육수",
       "url": "/ko/cooking-methods/stocks/manneung-yuksu",
@@ -12458,6 +13926,12 @@
       "title": "느타리버섯",
       "url": "/ko/ingredients/main/oyster-mushroom",
       "type": "ingredient"
+    },
+    {
+      "id": "wood-ear-mushroom",
+      "title": "목이버섯",
+      "url": "/ko/ingredients/main/wood-ear-mushroom",
+      "type": "ingredient"
     }
   ],
   "seogi-mushroom": [
@@ -12467,6 +13941,62 @@
       "url": "/ko/banchan/beoseot-bokkeum",
       "type": "dish",
       "dishCategory": "banchan"
+    },
+    {
+      "id": "beoseot-gomyeong",
+      "title": "버섯고명(표고·석이·목이)",
+      "url": "/ko/cooking-methods/garnish-prep/beoseot-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "beoseot-gomyeong",
+      "title": "버섯고명(표고·석이·목이)",
+      "url": "/en/cooking-methods/garnish-prep/beoseot-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "beoseot-gomyeong",
+      "title": "버섯고명(표고·석이·목이)",
+      "url": "/ja/cooking-methods/garnish-prep/beoseot-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "beoseot-gomyeong",
+      "title": "버섯고명(표고·석이·목이)",
+      "url": "/zh/cooking-methods/garnish-prep/beoseot-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "beoseot-gomyeong",
+      "title": "버섯고명(표고·석이·목이)",
+      "url": "/es/cooking-methods/garnish-prep/beoseot-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "beoseot-gomyeong",
+      "title": "버섯고명(표고·석이·목이)",
+      "url": "/ar/cooking-methods/garnish-prep/beoseot-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "beoseot-gomyeong",
+      "title": "버섯고명(표고·석이·목이)",
+      "url": "/ru/cooking-methods/garnish-prep/beoseot-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "beoseot-gomyeong",
+      "title": "버섯고명(표고·석이·목이)",
+      "url": "/fr/cooking-methods/garnish-prep/beoseot-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
     },
     {
       "id": "shiitake-mushroom",
@@ -12484,6 +14014,12 @@
       "id": "black-sesame",
       "title": "흑임자",
       "url": "/ko/ingredients/garnish/black-sesame",
+      "type": "ingredient"
+    },
+    {
+      "id": "wood-ear-mushroom",
+      "title": "목이버섯",
+      "url": "/ko/ingredients/main/wood-ear-mushroom",
       "type": "ingredient"
     }
   ],
@@ -12538,6 +14074,62 @@
       "dishCategory": "main_dish"
     },
     {
+      "id": "minari-chodae",
+      "title": "미나리초대",
+      "url": "/ko/cooking-methods/garnish-prep/minari-chodae",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "minari-chodae",
+      "title": "미나리초대",
+      "url": "/en/cooking-methods/garnish-prep/minari-chodae",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "minari-chodae",
+      "title": "미나리초대",
+      "url": "/ja/cooking-methods/garnish-prep/minari-chodae",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "minari-chodae",
+      "title": "미나리초대",
+      "url": "/zh/cooking-methods/garnish-prep/minari-chodae",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "minari-chodae",
+      "title": "미나리초대",
+      "url": "/es/cooking-methods/garnish-prep/minari-chodae",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "minari-chodae",
+      "title": "미나리초대",
+      "url": "/ar/cooking-methods/garnish-prep/minari-chodae",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "minari-chodae",
+      "title": "미나리초대",
+      "url": "/ru/cooking-methods/garnish-prep/minari-chodae",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "minari-chodae",
+      "title": "미나리초대",
+      "url": "/fr/cooking-methods/garnish-prep/minari-chodae",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
       "id": "story-19",
       "title": "손바닥 위의 밥상: 상추쌈 1,500년",
       "url": "/ko/story/ssam-a-meal-in-your-palm",
@@ -12571,6 +14163,12 @@
       "id": "cheongpomuk",
       "title": "청포묵",
       "url": "/ko/ingredients/seasoning/cheongpomuk",
+      "type": "ingredient"
+    },
+    {
+      "id": "young-radish",
+      "title": "열무",
+      "url": "/ko/ingredients/main/young-radish",
       "type": "ingredient"
     }
   ],
@@ -12618,6 +14216,118 @@
       "dishCategory": "main_dish"
     },
     {
+      "id": "minari-chodae",
+      "title": "미나리초대",
+      "url": "/ko/cooking-methods/garnish-prep/minari-chodae",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "minari-chodae",
+      "title": "미나리초대",
+      "url": "/en/cooking-methods/garnish-prep/minari-chodae",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "minari-chodae",
+      "title": "미나리초대",
+      "url": "/ja/cooking-methods/garnish-prep/minari-chodae",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "minari-chodae",
+      "title": "미나리초대",
+      "url": "/zh/cooking-methods/garnish-prep/minari-chodae",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "minari-chodae",
+      "title": "미나리초대",
+      "url": "/es/cooking-methods/garnish-prep/minari-chodae",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "minari-chodae",
+      "title": "미나리초대",
+      "url": "/ar/cooking-methods/garnish-prep/minari-chodae",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "minari-chodae",
+      "title": "미나리초대",
+      "url": "/ru/cooking-methods/garnish-prep/minari-chodae",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "minari-chodae",
+      "title": "미나리초대",
+      "url": "/fr/cooking-methods/garnish-prep/minari-chodae",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-wanja",
+      "title": "고기완자",
+      "url": "/ko/cooking-methods/garnish-prep/gogi-wanja",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-wanja",
+      "title": "고기완자",
+      "url": "/en/cooking-methods/garnish-prep/gogi-wanja",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-wanja",
+      "title": "고기완자",
+      "url": "/ja/cooking-methods/garnish-prep/gogi-wanja",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-wanja",
+      "title": "고기완자",
+      "url": "/zh/cooking-methods/garnish-prep/gogi-wanja",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-wanja",
+      "title": "고기완자",
+      "url": "/es/cooking-methods/garnish-prep/gogi-wanja",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-wanja",
+      "title": "고기완자",
+      "url": "/ar/cooking-methods/garnish-prep/gogi-wanja",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-wanja",
+      "title": "고기완자",
+      "url": "/ru/cooking-methods/garnish-prep/gogi-wanja",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-wanja",
+      "title": "고기완자",
+      "url": "/fr/cooking-methods/garnish-prep/gogi-wanja",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
       "id": "wheat",
       "title": "밀",
       "url": "/ko/ingredients/main/wheat",
@@ -12657,6 +14367,39 @@
       "id": "noodles",
       "title": "국수",
       "url": "/ko/ingredients/main/noodles",
+      "type": "ingredient"
+    },
+    {
+      "id": "garlic-scape",
+      "title": "마늘종",
+      "url": "/ko/ingredients/main/garlic-scape",
+      "type": "ingredient"
+    },
+    {
+      "id": "eomuk",
+      "title": "어묵",
+      "url": "/ko/ingredients/main/eomuk",
+      "type": "ingredient"
+    },
+    {
+      "id": "dangmyeon",
+      "title": "당면",
+      "url": "/ko/ingredients/main/dangmyeon",
+      "type": "ingredient"
+    }
+  ],
+  "dangmyeon": [
+    {
+      "id": "japchae",
+      "title": "잡채",
+      "url": "/ko/banchan/japchae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "sweet-potato",
+      "title": "고구마",
+      "url": "/ko/ingredients/main/sweet-potato",
       "type": "ingredient"
     }
   ],
@@ -12784,6 +14527,12 @@
       "title": "멥쌀가루",
       "url": "/ko/ingredients/seasoning/non-glutinous-rice-flour",
       "type": "ingredient"
+    },
+    {
+      "id": "yeotgireum",
+      "title": "엿기름",
+      "url": "/ko/ingredients/seasoning/yeotgireum",
+      "type": "ingredient"
     }
   ],
   "lotus-root": [
@@ -12793,12 +14542,6 @@
       "url": "/ko/banchan/yeongeun-jorim",
       "type": "dish",
       "dishCategory": "banchan"
-    },
-    {
-      "id": "story-22",
-      "title": "나물 민족: 잎과 줄기와 뿌리를 다 먹는 까닭",
-      "url": "/ko/story/namul-people",
-      "type": "story"
     },
     {
       "id": "jocheong",
@@ -13056,6 +14799,30 @@
       "title": "새송이버섯",
       "url": "/ko/ingredients/main/king-oyster-mushroom",
       "type": "ingredient"
+    },
+    {
+      "id": "chwinamul",
+      "title": "취나물",
+      "url": "/ko/ingredients/main/chwinamul",
+      "type": "ingredient"
+    },
+    {
+      "id": "dallae",
+      "title": "달래",
+      "url": "/ko/ingredients/main/dallae",
+      "type": "ingredient"
+    },
+    {
+      "id": "ssuk",
+      "title": "쑥",
+      "url": "/ko/ingredients/main/ssuk",
+      "type": "ingredient"
+    },
+    {
+      "id": "meowi",
+      "title": "머위",
+      "url": "/ko/ingredients/main/meowi",
+      "type": "ingredient"
     }
   ],
   "soybean": [
@@ -13217,6 +14984,18 @@
       "type": "ingredient"
     },
     {
+      "id": "young-radish",
+      "title": "열무",
+      "url": "/ko/ingredients/main/young-radish",
+      "type": "ingredient"
+    },
+    {
+      "id": "dangmyeon",
+      "title": "당면",
+      "url": "/ko/ingredients/main/dangmyeon",
+      "type": "ingredient"
+    },
+    {
       "id": "collection-1",
       "title": "동지 상차림: 팥죽과 동치미로 맞는 가장 긴 밤",
       "url": "/ko/hot/dongji",
@@ -13235,6 +15014,60 @@
       "id": "mung-bean",
       "title": "녹두",
       "url": "/ko/ingredients/main/mung-bean",
+      "type": "ingredient"
+    },
+    {
+      "id": "memilmuk",
+      "title": "메밀묵",
+      "url": "/ko/ingredients/seasoning/memilmuk",
+      "type": "ingredient"
+    }
+  ],
+  "deodeok": [
+    {
+      "id": "deodeok-gui",
+      "title": "더덕구이",
+      "url": "/ko/banchan/deodeok-gui",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "burdock-root",
+      "title": "우엉",
+      "url": "/ko/ingredients/main/burdock-root",
+      "type": "ingredient"
+    }
+  ],
+  "chwinamul": [
+    {
+      "id": "chwinamul-muchim",
+      "title": "취나물무침",
+      "url": "/ko/banchan/chwinamul-muchim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "story-17",
+      "title": "바다가 키운 검은 반도체: 김 한 장에 담긴 600년의 과학과 역사",
+      "url": "/ko/story/gim-sea-forest",
+      "type": "story"
+    },
+    {
+      "id": "story-19",
+      "title": "손바닥 위의 밥상: 상추쌈 1,500년",
+      "url": "/ko/story/ssam-a-meal-in-your-palm",
+      "type": "story"
+    },
+    {
+      "id": "perilla-oil",
+      "title": "들기름",
+      "url": "/ko/ingredients/seasoning/perilla-oil",
+      "type": "ingredient"
+    },
+    {
+      "id": "non-glutinous-rice-flour",
+      "title": "멥쌀가루",
+      "url": "/ko/ingredients/seasoning/non-glutinous-rice-flour",
       "type": "ingredient"
     }
   ],
@@ -13276,6 +15109,12 @@
       "id": "perilla-leaf",
       "title": "들깻잎",
       "url": "/ko/ingredients/main/perilla-leaf",
+      "type": "ingredient"
+    },
+    {
+      "id": "chwinamul",
+      "title": "취나물",
+      "url": "/ko/ingredients/main/chwinamul",
       "type": "ingredient"
     }
   ],
@@ -13341,6 +15180,52 @@
       "title": "밀가루",
       "url": "/ko/ingredients/seasoning/wheat-flour",
       "type": "ingredient"
+    },
+    {
+      "id": "ssuk",
+      "title": "쑥",
+      "url": "/ko/ingredients/main/ssuk",
+      "type": "ingredient"
+    },
+    {
+      "id": "garaetteok",
+      "title": "가래떡",
+      "url": "/ko/ingredients/main/garaetteok",
+      "type": "ingredient"
+    }
+  ],
+  "garaetteok": [
+    {
+      "id": "tteokguk",
+      "title": "떡국",
+      "url": "/ko/banchan/tteokguk",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "sanjeok",
+      "title": "소고기 산적",
+      "url": "/ko/banchan/sanjeok",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "rice",
+      "title": "멥쌀",
+      "url": "/ko/ingredients/main/rice",
+      "type": "ingredient"
+    },
+    {
+      "id": "jocheong",
+      "title": "조청",
+      "url": "/ko/ingredients/seasoning/jocheong",
+      "type": "ingredient"
+    },
+    {
+      "id": "non-glutinous-rice-flour",
+      "title": "멥쌀가루",
+      "url": "/ko/ingredients/seasoning/non-glutinous-rice-flour",
+      "type": "ingredient"
     }
   ],
   "sancho": [
@@ -13356,12 +15241,6 @@
       "title": "고추는 언제 왔을까: 한국 매운맛의 기원 논쟁",
       "url": "/ko/story/gochu-when-did-chili-arrive",
       "type": "story"
-    },
-    {
-      "id": "gochujang",
-      "title": "고추장",
-      "url": "/ko/ingredients/seasoning/gochujang",
-      "type": "ingredient"
     },
     {
       "id": "red-chili-pepper",
@@ -13386,6 +15265,13 @@
       "section": "stocks"
     },
     {
+      "id": "gogi-wanja",
+      "title": "고기완자",
+      "url": "/ko/cooking-methods/garnish-prep/gogi-wanja",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
       "id": "eoseut-sseolgi",
       "title": "어슷썰기",
       "url": "/ko/cooking-methods/cutting/eoseut-sseolgi",
@@ -13393,11 +15279,32 @@
       "section": "cutting"
     },
     {
+      "id": "gogi-gomyeong",
+      "title": "고기고명",
+      "url": "/ko/cooking-methods/garnish-prep/gogi-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
       "id": "hwangtae-yuksu",
       "title": "황태(북어) 육수",
       "url": "/ko/cooking-methods/stocks/hwangtae-yuksu",
       "type": "cooking_method",
       "section": "stocks"
+    },
+    {
+      "id": "beoseot-gomyeong",
+      "title": "버섯고명(표고·석이·목이)",
+      "url": "/ko/cooking-methods/garnish-prep/beoseot-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "silgochu",
+      "title": "실고추",
+      "url": "/ko/cooking-methods/garnish-prep/silgochu",
+      "type": "cooking_method",
+      "section": "garnish-prep"
     },
     {
       "id": "story-18",
@@ -13452,6 +15359,12 @@
       "title": "계란 흰자 지단",
       "url": "/ko/ingredients/garnish/egg-white-jidan",
       "type": "ingredient"
+    },
+    {
+      "id": "garaetteok",
+      "title": "가래떡",
+      "url": "/ko/ingredients/main/garaetteok",
+      "type": "ingredient"
     }
   ],
   "pine-nut": [
@@ -13482,6 +15395,62 @@
       "url": "/ko/banchan/eobok-jaengban",
       "type": "dish",
       "dishCategory": "banchan"
+    },
+    {
+      "id": "jat-gomyeong",
+      "title": "잣 고명(통잣·비늘잣·잣가루)",
+      "url": "/ko/cooking-methods/garnish-prep/jat-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "jat-gomyeong",
+      "title": "잣 고명(통잣·비늘잣·잣가루)",
+      "url": "/en/cooking-methods/garnish-prep/jat-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "jat-gomyeong",
+      "title": "잣 고명(통잣·비늘잣·잣가루)",
+      "url": "/ja/cooking-methods/garnish-prep/jat-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "jat-gomyeong",
+      "title": "잣 고명(통잣·비늘잣·잣가루)",
+      "url": "/zh/cooking-methods/garnish-prep/jat-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "jat-gomyeong",
+      "title": "잣 고명(통잣·비늘잣·잣가루)",
+      "url": "/es/cooking-methods/garnish-prep/jat-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "jat-gomyeong",
+      "title": "잣 고명(통잣·비늘잣·잣가루)",
+      "url": "/ar/cooking-methods/garnish-prep/jat-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "jat-gomyeong",
+      "title": "잣 고명(통잣·비늘잣·잣가루)",
+      "url": "/ru/cooking-methods/garnish-prep/jat-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "jat-gomyeong",
+      "title": "잣 고명(통잣·비늘잣·잣가루)",
+      "url": "/fr/cooking-methods/garnish-prep/jat-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
     },
     {
       "id": "yakgochujang",
@@ -13630,15 +15599,21 @@
       "type": "story"
     },
     {
-      "id": "story-22",
-      "title": "나물 민족: 잎과 줄기와 뿌리를 다 먹는 까닭",
-      "url": "/ko/story/namul-people",
-      "type": "story"
-    },
-    {
       "id": "carrot",
       "title": "당근",
       "url": "/ko/ingredients/main/carrot",
+      "type": "ingredient"
+    },
+    {
+      "id": "mustard-greens",
+      "title": "갓",
+      "url": "/ko/ingredients/main/mustard-greens",
+      "type": "ingredient"
+    },
+    {
+      "id": "dallae",
+      "title": "달래",
+      "url": "/ko/ingredients/main/dallae",
       "type": "ingredient"
     }
   ],
@@ -13718,6 +15693,12 @@
       "title": "새우젓",
       "url": "/ko/ingredients/seasoning/salted-shrimp",
       "type": "ingredient"
+    },
+    {
+      "id": "garlic-scape",
+      "title": "마늘종",
+      "url": "/ko/ingredients/main/garlic-scape",
+      "type": "ingredient"
     }
   ],
   "cod": [
@@ -13765,6 +15746,12 @@
       "id": "glutinous-rice-flour",
       "title": "찹쌀가루",
       "url": "/ko/ingredients/seasoning/glutinous-rice-flour",
+      "type": "ingredient"
+    },
+    {
+      "id": "ssuk",
+      "title": "쑥",
+      "url": "/ko/ingredients/main/ssuk",
       "type": "ingredient"
     },
     {
@@ -13834,6 +15821,12 @@
       "id": "korean-pear",
       "title": "배",
       "url": "/ko/ingredients/main/korean-pear",
+      "type": "ingredient"
+    },
+    {
+      "id": "mustard-greens",
+      "title": "갓",
+      "url": "/ko/ingredients/main/mustard-greens",
       "type": "ingredient"
     },
     {
@@ -13951,13 +15944,26 @@
       "title": "호박",
       "url": "/ko/ingredients/main/squash",
       "type": "ingredient"
+    },
+    {
+      "id": "goguma-julgi",
+      "title": "고구마줄기",
+      "url": "/ko/ingredients/main/goguma-julgi",
+      "type": "ingredient"
     }
   ],
-  "mu-chae": [
+  "mustard-greens": [
     {
       "id": "baechu-kimchi",
       "title": "배추김치",
       "url": "/ko/banchan/baechu-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "baek-kimchi",
+      "title": "백김치",
+      "url": "/ko/banchan/baek-kimchi",
       "type": "dish",
       "dishCategory": "banchan"
     }
@@ -13978,6 +15984,62 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "silgochu",
+      "title": "실고추",
+      "url": "/ko/cooking-methods/garnish-prep/silgochu",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "silgochu",
+      "title": "실고추",
+      "url": "/en/cooking-methods/garnish-prep/silgochu",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "silgochu",
+      "title": "실고추",
+      "url": "/ja/cooking-methods/garnish-prep/silgochu",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "silgochu",
+      "title": "실고추",
+      "url": "/zh/cooking-methods/garnish-prep/silgochu",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "silgochu",
+      "title": "실고추",
+      "url": "/es/cooking-methods/garnish-prep/silgochu",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "silgochu",
+      "title": "실고추",
+      "url": "/ar/cooking-methods/garnish-prep/silgochu",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "silgochu",
+      "title": "실고추",
+      "url": "/ru/cooking-methods/garnish-prep/silgochu",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "silgochu",
+      "title": "실고추",
+      "url": "/fr/cooking-methods/garnish-prep/silgochu",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
       "id": "red-chili-pepper",
       "title": "홍고추",
       "url": "/ko/ingredients/seasoning/red-chili-pepper",
@@ -13991,6 +16053,62 @@
       "url": "/ko/banchan/baek-kimchi",
       "type": "dish",
       "dishCategory": "banchan"
+    },
+    {
+      "id": "bam-gomyeong",
+      "title": "밤 고명(밤채·편밤)",
+      "url": "/ko/cooking-methods/garnish-prep/bam-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "bam-gomyeong",
+      "title": "밤 고명(밤채·편밤)",
+      "url": "/en/cooking-methods/garnish-prep/bam-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "bam-gomyeong",
+      "title": "밤 고명(밤채·편밤)",
+      "url": "/ja/cooking-methods/garnish-prep/bam-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "bam-gomyeong",
+      "title": "밤 고명(밤채·편밤)",
+      "url": "/zh/cooking-methods/garnish-prep/bam-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "bam-gomyeong",
+      "title": "밤 고명(밤채·편밤)",
+      "url": "/es/cooking-methods/garnish-prep/bam-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "bam-gomyeong",
+      "title": "밤 고명(밤채·편밤)",
+      "url": "/ar/cooking-methods/garnish-prep/bam-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "bam-gomyeong",
+      "title": "밤 고명(밤채·편밤)",
+      "url": "/ru/cooking-methods/garnish-prep/bam-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "bam-gomyeong",
+      "title": "밤 고명(밤채·편밤)",
+      "url": "/fr/cooking-methods/garnish-prep/bam-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
     }
   ],
   "jujube": [
@@ -14000,6 +16118,62 @@
       "url": "/ko/banchan/baek-kimchi",
       "type": "dish",
       "dishCategory": "banchan"
+    },
+    {
+      "id": "daechu-gomyeong",
+      "title": "대추 고명(대추채·대추꽃)",
+      "url": "/ko/cooking-methods/garnish-prep/daechu-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "daechu-gomyeong",
+      "title": "대추 고명(대추채·대추꽃)",
+      "url": "/en/cooking-methods/garnish-prep/daechu-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "daechu-gomyeong",
+      "title": "대추 고명(대추채·대추꽃)",
+      "url": "/ja/cooking-methods/garnish-prep/daechu-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "daechu-gomyeong",
+      "title": "대추 고명(대추채·대추꽃)",
+      "url": "/zh/cooking-methods/garnish-prep/daechu-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "daechu-gomyeong",
+      "title": "대추 고명(대추채·대추꽃)",
+      "url": "/es/cooking-methods/garnish-prep/daechu-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "daechu-gomyeong",
+      "title": "대추 고명(대추채·대추꽃)",
+      "url": "/ar/cooking-methods/garnish-prep/daechu-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "daechu-gomyeong",
+      "title": "대추 고명(대추채·대추꽃)",
+      "url": "/ru/cooking-methods/garnish-prep/daechu-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "daechu-gomyeong",
+      "title": "대추 고명(대추채·대추꽃)",
+      "url": "/fr/cooking-methods/garnish-prep/daechu-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
     },
     {
       "id": "story-18",
@@ -14017,6 +16191,12 @@
       "id": "chestnut",
       "title": "밤",
       "url": "/ko/ingredients/garnish/chestnut",
+      "type": "ingredient"
+    },
+    {
+      "id": "wood-ear-mushroom",
+      "title": "목이버섯",
+      "url": "/ko/ingredients/main/wood-ear-mushroom",
       "type": "ingredient"
     },
     {
@@ -14067,6 +16247,62 @@
       "url": "/ko/banchan/myeolchi-gyeongwaryu-bokkeum",
       "type": "dish",
       "dishCategory": "banchan"
+    },
+    {
+      "id": "eunhaeng-bokki",
+      "title": "은행 볶기",
+      "url": "/ko/cooking-methods/garnish-prep/eunhaeng-bokki",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "eunhaeng-bokki",
+      "title": "은행 볶기",
+      "url": "/en/cooking-methods/garnish-prep/eunhaeng-bokki",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "eunhaeng-bokki",
+      "title": "은행 볶기",
+      "url": "/ja/cooking-methods/garnish-prep/eunhaeng-bokki",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "eunhaeng-bokki",
+      "title": "은행 볶기",
+      "url": "/zh/cooking-methods/garnish-prep/eunhaeng-bokki",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "eunhaeng-bokki",
+      "title": "은행 볶기",
+      "url": "/es/cooking-methods/garnish-prep/eunhaeng-bokki",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "eunhaeng-bokki",
+      "title": "은행 볶기",
+      "url": "/ar/cooking-methods/garnish-prep/eunhaeng-bokki",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "eunhaeng-bokki",
+      "title": "은행 볶기",
+      "url": "/ru/cooking-methods/garnish-prep/eunhaeng-bokki",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "eunhaeng-bokki",
+      "title": "은행 볶기",
+      "url": "/fr/cooking-methods/garnish-prep/eunhaeng-bokki",
+      "type": "cooking_method",
+      "section": "garnish-prep"
     }
   ],
   "walnut": [
@@ -14115,6 +16351,105 @@
       "title": "전갱이",
       "url": "/ko/ingredients/main/horse-mackerel",
       "type": "ingredient"
+    },
+    {
+      "id": "siraegi",
+      "title": "시래기",
+      "url": "/ko/ingredients/main/siraegi",
+      "type": "ingredient"
+    }
+  ],
+  "perilla-seed": [
+    {
+      "id": "gungchae-namul",
+      "title": "궁채나물",
+      "url": "/ko/banchan/gungchae-namul",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "perilla-leaf",
+      "title": "들깻잎",
+      "url": "/ko/ingredients/main/perilla-leaf",
+      "type": "ingredient"
+    },
+    {
+      "id": "miyeok",
+      "title": "미역",
+      "url": "/ko/ingredients/main/miyeok",
+      "type": "ingredient"
+    },
+    {
+      "id": "sesame-seed",
+      "title": "참깨",
+      "url": "/ko/ingredients/seasoning/sesame-seed",
+      "type": "ingredient"
+    },
+    {
+      "id": "perilla-oil",
+      "title": "들기름",
+      "url": "/ko/ingredients/seasoning/perilla-oil",
+      "type": "ingredient"
+    },
+    {
+      "id": "taro",
+      "title": "토란",
+      "url": "/ko/ingredients/main/taro",
+      "type": "ingredient"
+    },
+    {
+      "id": "meowi",
+      "title": "머위",
+      "url": "/ko/ingredients/main/meowi",
+      "type": "ingredient"
+    }
+  ],
+  "goguma-julgi": [
+    {
+      "id": "goguma-julgi-muchim",
+      "title": "고구마줄기무침",
+      "url": "/ko/banchan/goguma-julgi-muchim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "story-22",
+      "title": "나물 민족: 잎과 줄기와 뿌리를 다 먹는 까닭",
+      "url": "/ko/story/namul-people",
+      "type": "story"
+    },
+    {
+      "id": "sweet-potato",
+      "title": "고구마",
+      "url": "/ko/ingredients/main/sweet-potato",
+      "type": "ingredient"
+    },
+    {
+      "id": "meowi",
+      "title": "머위",
+      "url": "/ko/ingredients/main/meowi",
+      "type": "ingredient"
+    }
+  ],
+  "taro": [
+    {
+      "id": "goguma-julgi-muchim",
+      "title": "고구마줄기무침",
+      "url": "/ko/banchan/goguma-julgi-muchim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "goguma-julgi",
+      "title": "고구마줄기",
+      "url": "/ko/ingredients/main/goguma-julgi",
+      "type": "ingredient"
+    },
+    {
+      "id": "perilla-seed",
+      "title": "들깨",
+      "url": "/ko/ingredients/seasoning/perilla-seed",
+      "type": "ingredient"
     }
   ],
   "mung-bean-sprouts": [
@@ -14135,6 +16470,12 @@
       "id": "cheongpomuk",
       "title": "청포묵",
       "url": "/ko/ingredients/seasoning/cheongpomuk",
+      "type": "ingredient"
+    },
+    {
+      "id": "yeotgireum",
+      "title": "엿기름",
+      "url": "/ko/ingredients/seasoning/yeotgireum",
       "type": "ingredient"
     }
   ],
@@ -14168,6 +16509,12 @@
       "id": "agar",
       "title": "한천",
       "url": "/ko/ingredients/seasoning/agar",
+      "type": "ingredient"
+    },
+    {
+      "id": "dangmyeon",
+      "title": "당면",
+      "url": "/ko/ingredients/main/dangmyeon",
       "type": "ingredient"
     }
   ],
@@ -14245,6 +16592,27 @@
       "title": "동지 상차림: 팥죽과 동치미로 맞는 가장 긴 밤",
       "url": "/ko/hot/dongji",
       "type": "article"
+    }
+  ],
+  "cabbage": [
+    {
+      "id": "bibim-guksu",
+      "title": "비빔국수",
+      "url": "/ko/staple/bibim-guksu",
+      "type": "dish",
+      "dishCategory": "main_dish"
+    },
+    {
+      "id": "carrot",
+      "title": "당근",
+      "url": "/ko/ingredients/main/carrot",
+      "type": "ingredient"
+    },
+    {
+      "id": "mustard",
+      "title": "겨자",
+      "url": "/ko/ingredients/seasoning/mustard",
+      "type": "ingredient"
     }
   ],
   "oyster": [
@@ -14346,11 +16714,32 @@
       "section": "sauces"
     },
     {
+      "id": "minari-chodae",
+      "title": "미나리초대",
+      "url": "/ko/cooking-methods/garnish-prep/minari-chodae",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "beoseot-gomyeong",
+      "title": "버섯고명(표고·석이·목이)",
+      "url": "/ko/cooking-methods/garnish-prep/beoseot-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
       "id": "chae-sseolgi",
       "title": "채썰기",
       "url": "/ko/cooking-methods/cutting/chae-sseolgi",
       "type": "cooking_method",
       "section": "cutting"
+    },
+    {
+      "id": "bam-gomyeong",
+      "title": "밤 고명(밤채·편밤)",
+      "url": "/ko/cooking-methods/garnish-prep/bam-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
     },
     {
       "id": "green-pea",
@@ -14383,12 +16772,6 @@
       "type": "ingredient"
     },
     {
-      "id": "mustard",
-      "title": "겨자",
-      "url": "/ko/ingredients/seasoning/mustard",
-      "type": "ingredient"
-    },
-    {
       "id": "egg-yolk-jidan",
       "title": "계란 노른자 지단",
       "url": "/ko/ingredients/garnish/egg-yolk-jidan",
@@ -14404,6 +16787,30 @@
       "id": "oyster-mushroom",
       "title": "느타리버섯",
       "url": "/ko/ingredients/main/oyster-mushroom",
+      "type": "ingredient"
+    },
+    {
+      "id": "onion",
+      "title": "양파",
+      "url": "/ko/ingredients/main/onion",
+      "type": "ingredient"
+    },
+    {
+      "id": "bell-pepper",
+      "title": "피망·파프리카",
+      "url": "/ko/ingredients/main/bell-pepper",
+      "type": "ingredient"
+    },
+    {
+      "id": "wood-ear-mushroom",
+      "title": "목이버섯",
+      "url": "/ko/ingredients/main/wood-ear-mushroom",
+      "type": "ingredient"
+    },
+    {
+      "id": "dangmyeon",
+      "title": "당면",
+      "url": "/ko/ingredients/main/dangmyeon",
       "type": "ingredient"
     }
   ],
@@ -14487,6 +16894,18 @@
       "id": "tofu",
       "title": "두부",
       "url": "/ko/ingredients/main/tofu",
+      "type": "ingredient"
+    },
+    {
+      "id": "potato",
+      "title": "감자",
+      "url": "/ko/ingredients/main/potato",
+      "type": "ingredient"
+    },
+    {
+      "id": "dallae",
+      "title": "달래",
+      "url": "/ko/ingredients/main/dallae",
       "type": "ingredient"
     }
   ],
@@ -14645,6 +17064,21 @@
       "type": "ingredient"
     }
   ],
+  "tangpyeongchae": [
+    {
+      "id": "minari-chodae",
+      "title": "미나리초대",
+      "url": "/ko/cooking-methods/garnish-prep/minari-chodae",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "cheongpomuk",
+      "title": "청포묵",
+      "url": "/ko/ingredients/seasoning/cheongpomuk",
+      "type": "ingredient"
+    }
+  ],
   "chicken": [
     {
       "id": "dak-yuksu",
@@ -14716,6 +17150,12 @@
       "url": "/ko/cooking-methods/sauces/danmat-jorimjang",
       "type": "cooking_method",
       "section": "sauces"
+    },
+    {
+      "id": "potato",
+      "title": "감자",
+      "url": "/ko/ingredients/main/potato",
+      "type": "ingredient"
     }
   ],
   "dubu-jorim": [
@@ -14886,6 +17326,34 @@
       "type": "ingredient"
     }
   ],
+  "dotorimuk-muchim": [
+    {
+      "id": "gogi-gomyeong",
+      "title": "고기고명",
+      "url": "/ko/cooking-methods/garnish-prep/gogi-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "yangnyeom-ganjang",
+      "title": "양념간장",
+      "url": "/ko/cooking-methods/sauces/yangnyeom-ganjang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "cheongpomuk",
+      "title": "청포묵",
+      "url": "/ko/ingredients/seasoning/cheongpomuk",
+      "type": "ingredient"
+    },
+    {
+      "id": "memilmuk",
+      "title": "메밀묵",
+      "url": "/ko/ingredients/seasoning/memilmuk",
+      "type": "ingredient"
+    }
+  ],
   "maneuljong-bokkeum": [
     {
       "id": "manneung-ganjang",
@@ -14893,6 +17361,76 @@
       "url": "/ko/cooking-methods/sauces/manneung-ganjang",
       "type": "cooking_method",
       "section": "sauces"
+    },
+    {
+      "id": "garlic-scape",
+      "title": "마늘종",
+      "url": "/ko/ingredients/main/garlic-scape",
+      "type": "ingredient"
+    }
+  ],
+  "wood-ear-mushroom": [
+    {
+      "id": "beoseot-gomyeong",
+      "title": "버섯고명(표고·석이·목이)",
+      "url": "/ko/cooking-methods/garnish-prep/beoseot-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "beoseot-gomyeong",
+      "title": "버섯고명(표고·석이·목이)",
+      "url": "/en/cooking-methods/garnish-prep/beoseot-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "beoseot-gomyeong",
+      "title": "버섯고명(표고·석이·목이)",
+      "url": "/ja/cooking-methods/garnish-prep/beoseot-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "beoseot-gomyeong",
+      "title": "버섯고명(표고·석이·목이)",
+      "url": "/zh/cooking-methods/garnish-prep/beoseot-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "beoseot-gomyeong",
+      "title": "버섯고명(표고·석이·목이)",
+      "url": "/es/cooking-methods/garnish-prep/beoseot-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "beoseot-gomyeong",
+      "title": "버섯고명(표고·석이·목이)",
+      "url": "/ar/cooking-methods/garnish-prep/beoseot-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "beoseot-gomyeong",
+      "title": "버섯고명(표고·석이·목이)",
+      "url": "/ru/cooking-methods/garnish-prep/beoseot-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "beoseot-gomyeong",
+      "title": "버섯고명(표고·석이·목이)",
+      "url": "/fr/cooking-methods/garnish-prep/beoseot-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "story-23",
+      "title": "잡채와 참기름, 잔칫상의 단짝",
+      "url": "/ko/story/japchae-and-sesame-oil",
+      "type": "story"
     }
   ],
   "kongnamul-muchim": [
@@ -14973,6 +17511,40 @@
       "type": "ingredient"
     }
   ],
+  "baek-kimchi": [
+    {
+      "id": "bam-gomyeong",
+      "title": "밤 고명(밤채·편밤)",
+      "url": "/ko/cooking-methods/garnish-prep/bam-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "silgochu",
+      "title": "실고추",
+      "url": "/ko/cooking-methods/garnish-prep/silgochu",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "korean-pear",
+      "title": "배",
+      "url": "/ko/ingredients/main/korean-pear",
+      "type": "ingredient"
+    },
+    {
+      "id": "shredded-red-chili",
+      "title": "실고추",
+      "url": "/ko/ingredients/garnish/shredded-red-chili",
+      "type": "ingredient"
+    },
+    {
+      "id": "mustard-greens",
+      "title": "갓",
+      "url": "/ko/ingredients/main/mustard-greens",
+      "type": "ingredient"
+    }
+  ],
   "ueong-jorim": [
     {
       "id": "kkakka-sseolgi",
@@ -15007,21 +17579,6 @@
       "id": "mustard",
       "title": "겨자",
       "url": "/ko/ingredients/seasoning/mustard",
-      "type": "ingredient"
-    }
-  ],
-  "dotorimuk-muchim": [
-    {
-      "id": "yangnyeom-ganjang",
-      "title": "양념간장",
-      "url": "/ko/cooking-methods/sauces/yangnyeom-ganjang",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "cheongpomuk",
-      "title": "청포묵",
-      "url": "/ko/ingredients/seasoning/cheongpomuk",
       "type": "ingredient"
     }
   ],
@@ -15213,6 +17770,12 @@
       "title": "국수",
       "url": "/ko/ingredients/main/noodles",
       "type": "ingredient"
+    },
+    {
+      "id": "memilmuk",
+      "title": "메밀묵",
+      "url": "/ko/ingredients/seasoning/memilmuk",
+      "type": "ingredient"
     }
   ],
   "mumallangi-muchim": [
@@ -15226,6 +17789,32 @@
       "id": "dried-radish",
       "title": "무말랭이",
       "url": "/ko/ingredients/main/dried-radish",
+      "type": "ingredient"
+    }
+  ],
+  "siraegi": [
+    {
+      "id": "story-22",
+      "title": "나물 민족: 잎과 줄기와 뿌리를 다 먹는 까닭",
+      "url": "/ko/story/namul-people",
+      "type": "story"
+    },
+    {
+      "id": "radish",
+      "title": "무",
+      "url": "/ko/ingredients/main/radish",
+      "type": "ingredient"
+    },
+    {
+      "id": "doenjang",
+      "title": "된장",
+      "url": "/ko/ingredients/seasoning/doenjang",
+      "type": "ingredient"
+    },
+    {
+      "id": "perilla-oil",
+      "title": "들기름",
+      "url": "/ko/ingredients/seasoning/perilla-oil",
       "type": "ingredient"
     }
   ],
@@ -15285,6 +17874,12 @@
       "title": "조청",
       "url": "/ko/ingredients/seasoning/jocheong",
       "type": "ingredient"
+    },
+    {
+      "id": "yeotgireum",
+      "title": "엿기름",
+      "url": "/ko/ingredients/seasoning/yeotgireum",
+      "type": "ingredient"
     }
   ],
   "songpyeon": [
@@ -15317,11 +17912,31 @@
       "title": "참깨",
       "url": "/ko/ingredients/seasoning/sesame-seed",
       "type": "ingredient"
+    }
+  ],
+  "yeotgireum": [
+    {
+      "id": "barley",
+      "title": "보리",
+      "url": "/ko/ingredients/main/barley",
+      "type": "ingredient"
     },
     {
-      "id": "non-glutinous-rice-flour",
-      "title": "멥쌀가루",
-      "url": "/ko/ingredients/seasoning/non-glutinous-rice-flour",
+      "id": "flounder",
+      "title": "가자미",
+      "url": "/ko/ingredients/main/flounder",
+      "type": "ingredient"
+    },
+    {
+      "id": "gochujang",
+      "title": "고추장",
+      "url": "/ko/ingredients/seasoning/gochujang",
+      "type": "ingredient"
+    },
+    {
+      "id": "jocheong",
+      "title": "조청",
+      "url": "/ko/ingredients/seasoning/jocheong",
       "type": "ingredient"
     }
   ],
@@ -15383,6 +17998,32 @@
       "type": "ingredient"
     }
   ],
+  "dallae": [
+    {
+      "id": "garlic-chives",
+      "title": "부추",
+      "url": "/ko/ingredients/main/garlic-chives",
+      "type": "ingredient"
+    },
+    {
+      "id": "garlic",
+      "title": "마늘",
+      "url": "/ko/ingredients/seasoning/garlic",
+      "type": "ingredient"
+    },
+    {
+      "id": "deodeok",
+      "title": "더덕",
+      "url": "/ko/ingredients/main/deodeok",
+      "type": "ingredient"
+    },
+    {
+      "id": "naengi",
+      "title": "냉이",
+      "url": "/ko/ingredients/main/naengi",
+      "type": "ingredient"
+    }
+  ],
   "aehobak-bokkeum": [
     {
       "id": "squash",
@@ -15423,19 +18064,11 @@
       "title": "겨자",
       "url": "/ko/ingredients/seasoning/mustard",
       "type": "ingredient"
-    }
-  ],
-  "baek-kimchi": [
-    {
-      "id": "korean-pear",
-      "title": "배",
-      "url": "/ko/ingredients/main/korean-pear",
-      "type": "ingredient"
     },
     {
-      "id": "shredded-red-chili",
-      "title": "실고추",
-      "url": "/ko/ingredients/garnish/shredded-red-chili",
+      "id": "mussel",
+      "title": "홍합",
+      "url": "/ko/ingredients/main/mussel",
       "type": "ingredient"
     }
   ],
@@ -15531,9 +18164,23 @@
       "title": "미역",
       "url": "/ko/ingredients/main/miyeok",
       "type": "ingredient"
+    },
+    {
+      "id": "miyeok-julgi",
+      "title": "미역줄기",
+      "url": "/ko/ingredients/main/miyeok-julgi",
+      "type": "ingredient"
     }
   ],
   "flounder": [
+    {
+      "id": "miyeok",
+      "title": "미역",
+      "url": "/ko/ingredients/main/miyeok",
+      "type": "ingredient"
+    }
+  ],
+  "mussel": [
     {
       "id": "miyeok",
       "title": "미역",
@@ -15574,6 +18221,20 @@
       "id": "doenjang",
       "title": "된장",
       "url": "/ko/ingredients/seasoning/doenjang",
+      "type": "ingredient"
+    }
+  ],
+  "naengi": [
+    {
+      "id": "doenjang",
+      "title": "된장",
+      "url": "/ko/ingredients/seasoning/doenjang",
+      "type": "ingredient"
+    },
+    {
+      "id": "dallae",
+      "title": "달래",
+      "url": "/ko/ingredients/main/dallae",
       "type": "ingredient"
     }
   ],
@@ -15629,19 +18290,25 @@
       "type": "ingredient"
     }
   ],
+  "octopus": [
+    {
+      "id": "non-glutinous-rice-flour",
+      "title": "멥쌀가루",
+      "url": "/ko/ingredients/seasoning/non-glutinous-rice-flour",
+      "type": "ingredient"
+    },
+    {
+      "id": "nakji",
+      "title": "낙지",
+      "url": "/ko/ingredients/main/nakji",
+      "type": "ingredient"
+    }
+  ],
   "wheat": [
     {
       "id": "wheat-flour",
       "title": "밀가루",
       "url": "/ko/ingredients/seasoning/wheat-flour",
-      "type": "ingredient"
-    }
-  ],
-  "tangpyeongchae": [
-    {
-      "id": "cheongpomuk",
-      "title": "청포묵",
-      "url": "/ko/ingredients/seasoning/cheongpomuk",
       "type": "ingredient"
     }
   ],
@@ -15669,6 +18336,14 @@
       "type": "ingredient"
     }
   ],
+  "memilmuk": [
+    {
+      "id": "buckwheat",
+      "title": "메밀",
+      "url": "/ko/ingredients/main/buckwheat",
+      "type": "ingredient"
+    }
+  ],
   "neungi-mushroom": [
     {
       "id": "oyster-mushroom",
@@ -15682,6 +18357,102 @@
       "id": "bok-choy",
       "title": "청경채",
       "url": "/ko/ingredients/main/bok-choy",
+      "type": "ingredient"
+    }
+  ],
+  "yangpa-jangajji": [
+    {
+      "id": "onion",
+      "title": "양파",
+      "url": "/ko/ingredients/main/onion",
+      "type": "ingredient"
+    }
+  ],
+  "hard-clam": [
+    {
+      "id": "onion",
+      "title": "양파",
+      "url": "/ko/ingredients/main/onion",
+      "type": "ingredient"
+    },
+    {
+      "id": "dallae",
+      "title": "달래",
+      "url": "/ko/ingredients/main/dallae",
+      "type": "ingredient"
+    }
+  ],
+  "gamjachae-bokkeum": [
+    {
+      "id": "potato",
+      "title": "감자",
+      "url": "/ko/ingredients/main/potato",
+      "type": "ingredient"
+    },
+    {
+      "id": "bell-pepper",
+      "title": "피망·파프리카",
+      "url": "/ko/ingredients/main/bell-pepper",
+      "type": "ingredient"
+    }
+  ],
+  "eomuk-bokkeum": [
+    {
+      "id": "bell-pepper",
+      "title": "피망·파프리카",
+      "url": "/ko/ingredients/main/bell-pepper",
+      "type": "ingredient"
+    },
+    {
+      "id": "eomuk",
+      "title": "어묵",
+      "url": "/ko/ingredients/main/eomuk",
+      "type": "ingredient"
+    }
+  ],
+  "saury": [
+    {
+      "id": "siraegi",
+      "title": "시래기",
+      "url": "/ko/ingredients/main/siraegi",
+      "type": "ingredient"
+    }
+  ],
+  "goguma-julgi-muchim": [
+    {
+      "id": "goguma-julgi",
+      "title": "고구마줄기",
+      "url": "/ko/ingredients/main/goguma-julgi",
+      "type": "ingredient"
+    }
+  ],
+  "meowi": [
+    {
+      "id": "goguma-julgi",
+      "title": "고구마줄기",
+      "url": "/ko/ingredients/main/goguma-julgi",
+      "type": "ingredient"
+    },
+    {
+      "id": "perilla-seed",
+      "title": "들깨",
+      "url": "/ko/ingredients/seasoning/perilla-seed",
+      "type": "ingredient"
+    }
+  ],
+  "kkomak-muchim": [
+    {
+      "id": "cockle",
+      "title": "꼬막",
+      "url": "/ko/ingredients/main/cockle",
+      "type": "ingredient"
+    }
+  ],
+  "sea-bream": [
+    {
+      "id": "eomuk",
+      "title": "어묵",
+      "url": "/ko/ingredients/main/eomuk",
       "type": "ingredient"
     }
   ]

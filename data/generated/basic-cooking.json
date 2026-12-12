@@ -906,19 +906,19 @@
       ],
       "web_refs": [],
       "is_published": true,
-      "modified_date": "2026-12-05",
+      "modified_date": "2026-12-12",
       "translations": {
         "ko": {
           "name": "고명 만들기",
           "aka": [],
-          "description": "달걀지단과 실깨를 만드는 법, 그리고 오방색 고명으로 상차림을 완성하는 요령을 정리했습니다.",
+          "description": "달걀지단, 미나리초대, 고기완자, 알쌈, 버섯·견과·대추·밤 고명, 실고추처럼 한식의 대표 고명을 만드는 법과 오방색으로 상차림을 완성하는 요령을 정리했습니다.",
           "method": [],
           "ingredients_amount": [],
           "spec": "",
           "target": "",
           "uses": "",
           "tips": [
-            "그 밖에 실고추, 잣(통잣·잣가루), 석이채, 미나리초대, 대추채, 은행 등이 한식의 대표 고명입니다. 오방색(청·적·황·백·흑)을 맞추면 상차림이 단정해 보입니다."
+            "고명은 음식의 모양과 빛깔을 살리고 주재료에 모자란 영양을 채워 줍니다. 음식 위에 고명을 얹는 것은 누구도 손대지 않은 정성 들인 음식이라는 뜻도 담고 있습니다. 붉은색·초록·노랑·흰색·검정 오방색을 맞추면 상차림이 단정해 보입니다."
           ],
           "body": ""
         },
@@ -3246,6 +3246,144 @@
       ]
     },
     {
+      "id": "KCM-GAR-003",
+      "slug": "minari-chodae",
+      "section": "garnish-prep",
+      "group": "",
+      "order": 3,
+      "related_ingredients": [
+        "water-dropwort",
+        "egg",
+        "wheat-flour"
+      ],
+      "related_methods": [
+        "dalgyal-jidan",
+        "golpae-sseolgi"
+      ],
+      "image_file": "",
+      "image_url": "",
+      "refs": [
+        "KBC-0124"
+      ],
+      "refs_inherited": false,
+      "web_refs": [],
+      "is_published": true,
+      "modified_date": "2026-12-05",
+      "translations": {
+        "ko": {
+          "name": "미나리초대",
+          "aka": [
+            "Minari chodae",
+            "Water dropwort egg-coated garnish"
+          ],
+          "description": "미나리 줄기를 꼬치에 나란히 꿰어 밀가루와 달걀물을 입혀 얇게 지진 뒤 골패나 마름모로 써는 초록 고명입니다.",
+          "method": [
+            "미나리는 잎을 떼고 줄기만 다듬어 씻고, 길이를 맞춰 자릅니다(꼬치 길이 10cm 안팎).",
+            "줄기의 굵은 쪽과 가는 쪽을 엇갈리게 놓고, 꼬치 두 개로 위아래를 나란히 꿰어 납작한 판 모양을 만듭니다.",
+            "앞뒤에 밀가루를 얇게 묻히고 털어 낸 뒤 소금 간한 달걀물을 입힙니다.",
+            "기름을 얇게 두른 팬에 약불로 앞뒤를 지지고, 식으면 꼬치를 빼서 골패형이나 마름모꼴로 썹니다."
+          ],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "신선로, 전골, 국수장국, 탕평채, 잡채의 초록 고명",
+          "tips": [
+            "미나리를 꿰기 전에 끓는 소금물에 살짝 데쳐 숨을 죽이면 꿰기 쉽고 평평하게 지져집니다.",
+            "달걀물은 노른자만 쓰면 노란빛과 초록빛이 함께 살아 더 곱습니다.",
+            "실파나 쪽파로 같은 방법으로 만들면 파초대가 됩니다."
+          ],
+          "body": ""
+        },
+        "en": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "ja": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "zh": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "es": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "fr": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "ar": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "ru": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        }
+      },
+      "availableBodyLocales": [
+        "ko"
+      ]
+    },
+    {
       "id": "KCM-TOL-004",
       "slug": "gayeol-jori-dogu",
       "section": "tools",
@@ -3782,6 +3920,145 @@
             "Danmat jorimjang",
             "Sweet soy braising sauce"
           ],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "ja": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "zh": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "es": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "fr": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "ar": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "ru": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        }
+      },
+      "availableBodyLocales": [
+        "ko"
+      ]
+    },
+    {
+      "id": "KCM-GAR-004",
+      "slug": "gogi-wanja",
+      "section": "garnish-prep",
+      "group": "",
+      "order": 4,
+      "related_ingredients": [
+        "beef",
+        "tofu",
+        "egg",
+        "wheat-flour"
+      ],
+      "related_methods": [
+        "dajigi",
+        "gogi-mitgan"
+      ],
+      "image_file": "",
+      "image_url": "",
+      "refs": [
+        "KBC-0124"
+      ],
+      "refs_inherited": false,
+      "web_refs": [],
+      "is_published": true,
+      "modified_date": "2026-12-05",
+      "translations": {
+        "ko": {
+          "name": "고기완자",
+          "aka": [
+            "Gogi wanja",
+            "Beef & tofu meatball garnish"
+          ],
+          "description": "쇠고기와 두부를 곱게 다져 양념해 작게 빚고 밀가루·달걀물을 입혀 굴리며 지진 고명으로, 신선로와 전골에 올립니다.",
+          "method": [
+            "쇠고기 살코기를 곱게 다지고, 두부는 물기를 꼭 짜서 으깹니다(고기와 두부 3:1 정도).",
+            "다진 파·마늘, 간장 조금, 참기름, 깨소금, 후춧가루로 양념해 끈기가 생기도록 오래 치댑니다.",
+            "지름 1~1.5cm 크기로 동그랗게 빚습니다.",
+            "밀가루를 얇게 입히고 달걀물을 씌운 뒤, 기름 두른 팬에서 굴려 가며 고르게 지집니다."
+          ],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "신선로, 전골, 떡국·만둣국 고명, 완자탕",
+          "tips": [
+            "손에 기름을 살짝 바르고 빚으면 반죽이 들러붙지 않고 표면이 매끈합니다.",
+            "고명용은 작게, 완자전이나 완자탕용은 조금 크게 빚습니다.",
+            "팬을 기울여 기름을 한쪽에 모으고 그 안에서 굴리면 동그란 모양이 유지됩니다."
+          ],
+          "body": ""
+        },
+        "en": {
+          "name": "",
+          "aka": [],
           "description": "",
           "method": [],
           "ingredients_amount": [],
@@ -4497,6 +4774,142 @@
       ]
     },
     {
+      "id": "KCM-GAR-005",
+      "slug": "alssam",
+      "section": "garnish-prep",
+      "group": "",
+      "order": 5,
+      "related_ingredients": [
+        "egg",
+        "beef"
+      ],
+      "related_methods": [
+        "dalgyal-jidan",
+        "gogi-wanja"
+      ],
+      "image_file": "",
+      "image_url": "",
+      "refs": [
+        "KBC-0124"
+      ],
+      "refs_inherited": false,
+      "web_refs": [],
+      "is_published": true,
+      "modified_date": "2026-12-05",
+      "translations": {
+        "ko": {
+          "name": "알쌈",
+          "aka": [
+            "Alssam",
+            "Egg-wrapped beef garnish"
+          ],
+          "description": "양념한 다진 쇠고기 소를 작게 지져 둥글게 부친 달걀 위에 얹고 반달 모양으로 접어 지진 고명입니다.",
+          "method": [
+            "쇠고기를 곱게 다져 간장, 다진 파·마늘, 참기름, 후춧가루로 양념하고 작은 타원형으로 빚어 팬에 지져 소를 만듭니다.",
+            "달걀을 잘 풀어 소금 간을 합니다.",
+            "약불로 달군 팬에 기름을 얇게 바르고 달걀물을 한 숟가락씩 떠 놓아 타원형으로 부칩니다.",
+            "달걀이 반쯤 익었을 때 한쪽에 고기 소를 놓고 반으로 접어 반달 모양으로 붙여 지집니다."
+          ],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "신선로, 전골, 찜, 잔칫상 고명",
+          "tips": [
+            "달걀이 다 익기 전에 접어야 가장자리가 잘 붙습니다.",
+            "흰자와 노른자를 따로 부치면 노란 알쌈과 흰 알쌈 두 빛깔을 낼 수 있습니다."
+          ],
+          "body": ""
+        },
+        "en": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "ja": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "zh": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "es": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "fr": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "ar": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "ru": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        }
+      },
+      "availableBodyLocales": [
+        "ko"
+      ]
+    },
+    {
       "id": "KCM-CUT-006",
       "slug": "songsong-sseolgi",
       "section": "cutting",
@@ -4874,6 +5287,143 @@
             "Jangjorimjang",
             "Braising liquid for jangjorim (soy-braised beef)"
           ],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "ja": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "zh": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "es": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "fr": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "ar": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "ru": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        }
+      },
+      "availableBodyLocales": [
+        "ko"
+      ]
+    },
+    {
+      "id": "KCM-GAR-006",
+      "slug": "gogi-gomyeong",
+      "section": "garnish-prep",
+      "group": "",
+      "order": 6,
+      "related_ingredients": [
+        "beef",
+        "ganjang",
+        "sesame-oil"
+      ],
+      "related_methods": [
+        "dajigi",
+        "chae-sseolgi",
+        "gogi-mitgan"
+      ],
+      "image_file": "",
+      "image_url": "",
+      "refs": [
+        "KBC-0124"
+      ],
+      "refs_inherited": false,
+      "web_refs": [],
+      "is_published": true,
+      "modified_date": "2026-12-05",
+      "translations": {
+        "ko": {
+          "name": "고기고명",
+          "aka": [
+            "Gogi gomyeong",
+            "Seasoned beef garnish"
+          ],
+          "description": "쇠고기를 곱게 다지거나 가늘게 채 썰어 양념해 볶은 고명으로, 국수장국·떡국·비빔밥 위에 얹어 맛과 영양을 더합니다.",
+          "method": [
+            "쇠고기 우둔이나 홍두깨살을 곱게 다지거나 결대로 가늘게 채 썹니다.",
+            "간장, 다진 파·마늘, 참기름, 깨소금, 후춧가루로 양념합니다.",
+            "달군 팬에 기름을 조금 두르고 고기가 뭉치지 않게 젓가락으로 풀어 가며 보슬보슬하게 볶습니다."
+          ],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "떡국, 국수장국, 비빔밥, 묵무침, 죽 고명",
+          "tips": [
+            "다진 고기는 물기 없이 볶아야 보슬보슬한 고명이 됩니다.",
+            "양념은 싱겁게 합니다. 국물이나 다른 양념과 함께 먹는 고명이기 때문입니다."
+          ],
+          "body": ""
+        },
+        "en": {
+          "name": "",
+          "aka": [],
           "description": "",
           "method": [],
           "ingredients_amount": [],
@@ -5341,6 +5891,143 @@
             "Manneung ganjang",
             "All-purpose soy sauce with ground pork"
           ],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "ja": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "zh": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "es": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "fr": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "ar": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "ru": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        }
+      },
+      "availableBodyLocales": [
+        "ko"
+      ]
+    },
+    {
+      "id": "KCM-GAR-007",
+      "slug": "beoseot-gomyeong",
+      "section": "garnish-prep",
+      "group": "",
+      "order": 7,
+      "related_ingredients": [
+        "shiitake-mushroom",
+        "seogi-mushroom",
+        "wood-ear-mushroom"
+      ],
+      "related_methods": [
+        "chae-sseolgi",
+        "golpae-sseolgi"
+      ],
+      "image_file": "",
+      "image_url": "",
+      "refs": [
+        "KBC-0124"
+      ],
+      "refs_inherited": false,
+      "web_refs": [],
+      "is_published": true,
+      "modified_date": "2026-12-05",
+      "translations": {
+        "ko": {
+          "name": "버섯고명(표고·석이·목이)",
+          "aka": [
+            "Beoseot gomyeong",
+            "Mushroom garnish (shiitake, rock tripe, wood ear)"
+          ],
+          "description": "불린 표고와 석이는 채 썰거나 골패로 썰고, 목이는 손으로 찢어 양념해 살짝 볶은 고명으로, 오방색의 검정을 맡습니다.",
+          "method": [
+            "표고: 마른 표고를 미지근한 물에 불려 기둥을 떼고, 물기를 짜서 곱게 채 썰거나 골패 모양으로 썹니다. 간장·참기름으로 밑간해 살짝 볶습니다.",
+            "석이: 따뜻한 물에 불린 뒤 손바닥으로 비벼 이끼와 가운데 배꼽을 떼어 내고 여러 번 헹굽니다. 돌돌 말아 곱게 채 썰어 참기름과 소금을 조금 넣고 살짝 볶습니다.",
+            "목이: 물에 불려 딱딱한 밑동을 떼고 씻은 뒤 손으로 먹기 좋게 찢어 양념해 볶습니다."
+          ],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "잡채, 국수장국, 떡국, 전골, 떡·한과 웃기",
+          "tips": [
+            "석이는 이물질이 많아 비벼 씻기를 여러 번 해야 합니다. 볶을 때 기름을 조금만 써야 검은빛이 선명합니다.",
+            "표고 불린 물은 버리지 말고 육수에 씁니다.",
+            "석이채는 잡채, 국수, 떡, 전골에 검은빛을 더하는 가장 고급스러운 고명입니다."
+          ],
+          "body": ""
+        },
+        "en": {
+          "name": "",
+          "aka": [],
           "description": "",
           "method": [],
           "ingredients_amount": [],
@@ -5897,6 +6584,141 @@
       ]
     },
     {
+      "id": "KCM-GAR-008",
+      "slug": "eunhaeng-bokki",
+      "section": "garnish-prep",
+      "group": "",
+      "order": 8,
+      "related_ingredients": [
+        "ginkgo-nut",
+        "salt"
+      ],
+      "related_methods": [
+        "silkkae"
+      ],
+      "image_file": "",
+      "image_url": "",
+      "refs": [
+        "KBC-0124"
+      ],
+      "refs_inherited": false,
+      "web_refs": [],
+      "is_published": true,
+      "modified_date": "2026-12-05",
+      "translations": {
+        "ko": {
+          "name": "은행 볶기",
+          "aka": [
+            "Eunhaeng bokki",
+            "Pan-roasted ginkgo nuts"
+          ],
+          "description": "겉껍질을 깐 은행을 소금 조금과 기름에 굴려 볶으면서 속껍질을 벗겨 내는 고명으로, 연둣빛이 신선로와 찜을 돋보이게 합니다.",
+          "method": [
+            "은행의 단단한 겉껍질을 망치나 칼등으로 살짝 두드려 깹니다.",
+            "팬에 기름을 조금 두르고 은행과 소금 약간을 넣어 중약불에서 굴려 가며 볶습니다.",
+            "속껍질이 들뜨면 키친타월로 감싸 비벼 속껍질을 벗깁니다."
+          ],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "신선로, 찜, 전골, 약식, 꼬치 고명",
+          "tips": [
+            "은행은 날로 먹지 않으며, 한 번에 많이 먹지 않습니다. 특히 어린이는 몇 알만 먹게 합니다.",
+            "볶은 은행을 꼬치에 서너 알씩 꿰면 술안주나 고명으로 쓰기 좋습니다.",
+            "전자레인지에 봉투째 돌려 익히는 방법도 있지만, 팬에 볶아야 빛깔이 곱습니다."
+          ],
+          "body": ""
+        },
+        "en": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "ja": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "zh": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "es": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "fr": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "ar": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "ru": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        }
+      },
+      "availableBodyLocales": [
+        "ko"
+      ]
+    },
+    {
       "id": "KCM-CUT-009",
       "slug": "kkakduk-sseolgi",
       "section": "cutting",
@@ -6121,6 +6943,141 @@
             "Doenjang namul yangnyeom",
             "Fermented soybean paste dressing for namul"
           ],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "ja": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "zh": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "es": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "fr": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "ar": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "ru": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        }
+      },
+      "availableBodyLocales": [
+        "ko"
+      ]
+    },
+    {
+      "id": "KCM-GAR-009",
+      "slug": "jat-gomyeong",
+      "section": "garnish-prep",
+      "group": "",
+      "order": 9,
+      "related_ingredients": [
+        "pine-nut"
+      ],
+      "related_methods": [
+        "dajigi"
+      ],
+      "image_file": "",
+      "image_url": "",
+      "refs": [
+        "KBC-0124"
+      ],
+      "refs_inherited": false,
+      "web_refs": [],
+      "is_published": true,
+      "modified_date": "2026-12-05",
+      "translations": {
+        "ko": {
+          "name": "잣 고명(통잣·비늘잣·잣가루)",
+          "aka": [
+            "Jat gomyeong",
+            "Pine nut garnish (whole, sliced, ground)"
+          ],
+          "description": "고깔을 뗀 잣을 통째로 얹거나, 반으로 갈라 비늘잣을 만들거나, 다져 잣가루를 만들어 음식과 음청류에 흰빛과 고소함을 더합니다.",
+          "method": [
+            "잣의 뾰족한 끝에 붙은 고깔(작은 껍질)을 손톱으로 떼어 냅니다.",
+            "통잣: 그대로 화채, 식혜, 수정과, 차에 띄우거나 음식 위에 얹습니다.",
+            "비늘잣: 잣을 세워 길이로 반을 갈라 얇은 비늘 모양을 만듭니다.",
+            "잣가루: 키친타월(한지)을 깔고 잣을 칼로 곱게 다집니다. 종이가 기름을 빨아들여 보슬보슬한 가루가 됩니다."
+          ],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "화채, 식혜, 수정과, 구절판, 전, 육포, 떡·한과",
+          "tips": [
+            "잣가루를 믹서에 갈면 기름이 나와 뭉치니 칼로 다지는 것이 좋습니다.",
+            "잣은 기름이 많아 쉽게 산패하므로 밀봉해 냉동 보관합니다.",
+            "잣가루는 구절판, 회, 전, 약과, 육포 위에 뿌리면 고급스러워집니다."
+          ],
+          "body": ""
+        },
+        "en": {
+          "name": "",
+          "aka": [],
           "description": "",
           "method": [],
           "ingredients_amount": [],
@@ -6526,6 +7483,141 @@
       ]
     },
     {
+      "id": "KCM-GAR-010",
+      "slug": "daechu-gomyeong",
+      "section": "garnish-prep",
+      "group": "",
+      "order": 10,
+      "related_ingredients": [
+        "jujube"
+      ],
+      "related_methods": [
+        "dollyeo-kkakgi",
+        "chae-sseolgi"
+      ],
+      "image_file": "",
+      "image_url": "",
+      "refs": [
+        "KBC-0124"
+      ],
+      "refs_inherited": false,
+      "web_refs": [],
+      "is_published": true,
+      "modified_date": "2026-12-05",
+      "translations": {
+        "ko": {
+          "name": "대추 고명(대추채·대추꽃)",
+          "aka": [
+            "Daechu gomyeong",
+            "Jujube garnish (julienne, rolled flower)"
+          ],
+          "description": "대추를 돌려 깎아 씨를 빼고 밀대로 밀어 곱게 채 썰거나 돌돌 말아 썰어 꽃 모양을 내는 붉은 고명입니다.",
+          "method": [
+            "대추를 깨끗이 닦고, 과도로 씨를 중심으로 돌려 깎아 과육만 길게 벗겨 냅니다.",
+            "깎은 과육을 펴서 밀대로 얇게 밉니다.",
+            "대추채: 곱게 채 썹니다.",
+            "대추꽃: 민 과육을 돌돌 말아 얇게 썰면 꽃 모양이 됩니다."
+          ],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "떡, 약식, 식혜, 수정과, 화채, 삼계탕, 찜 고명",
+          "tips": [
+            "대추가 너무 마르면 김에 잠시 쪄서 부드럽게 한 뒤 깎습니다.",
+            "깎고 남은 씨 부분은 버리지 말고 물에 끓여 대추차나 육수로 씁니다."
+          ],
+          "body": ""
+        },
+        "en": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "ja": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "zh": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "es": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "fr": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "ar": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "ru": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        }
+      },
+      "availableBodyLocales": [
+        "ko"
+      ]
+    },
+    {
       "id": "KCM-CUT-011",
       "slug": "chae-sseolgi",
       "section": "cutting",
@@ -6844,6 +7936,141 @@
       ]
     },
     {
+      "id": "KCM-GAR-011",
+      "slug": "bam-gomyeong",
+      "section": "garnish-prep",
+      "group": "",
+      "order": 11,
+      "related_ingredients": [
+        "chestnut"
+      ],
+      "related_methods": [
+        "jeomyeo-sseolgi",
+        "chae-sseolgi"
+      ],
+      "image_file": "",
+      "image_url": "",
+      "refs": [
+        "KBC-0124"
+      ],
+      "refs_inherited": false,
+      "web_refs": [],
+      "is_published": true,
+      "modified_date": "2026-12-05",
+      "translations": {
+        "ko": {
+          "name": "밤 고명(밤채·편밤)",
+          "aka": [
+            "Bam gomyeong",
+            "Chestnut garnish (julienne, slices)"
+          ],
+          "description": "속껍질까지 벗긴 생밤을 얇게 저미거나 곱게 채 썬 고명으로, 보쌈김치·백김치·잡채·떡에 흰빛과 단맛을 더합니다.",
+          "method": [
+            "겉껍질과 속껍질을 모두 벗깁니다. 속껍질은 과도로 얇게 깎아 냅니다.",
+            "편밤: 모양대로 얇게 저며 썹니다.",
+            "밤채: 얇게 저민 것을 겹쳐 곱게 채 썹니다."
+          ],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "백김치·보쌈김치, 잡채, 떡, 약식, 겨자채",
+          "tips": [
+            "물에 담갔다가 썰면 부서지기 쉬우니 마른 상태에서 썹니다.",
+            "썬 밤은 공기에 닿으면 색이 변하니 쓰기 직전에 썹니다.",
+            "밤채는 백김치, 보쌈김치, 장김치의 소와 고명으로도 씁니다."
+          ],
+          "body": ""
+        },
+        "en": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "ja": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "zh": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "es": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "fr": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "ar": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "ru": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        }
+      },
+      "availableBodyLocales": [
+        "ko"
+      ]
+    },
+    {
       "id": "KCM-CUT-012",
       "slug": "dajigi",
       "section": "cutting",
@@ -7068,6 +8295,141 @@
             "Geotjeori yangnyeom",
             "Seasoning for geotjeori (fresh, unfermented kimchi)"
           ],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "ja": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "zh": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "es": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "fr": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "ar": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "ru": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        }
+      },
+      "availableBodyLocales": [
+        "ko"
+      ]
+    },
+    {
+      "id": "KCM-GAR-012",
+      "slug": "silgochu",
+      "section": "garnish-prep",
+      "group": "",
+      "order": 12,
+      "related_ingredients": [
+        "shredded-red-chili",
+        "red-chili-pepper"
+      ],
+      "related_methods": [
+        "chae-sseolgi"
+      ],
+      "image_file": "",
+      "image_url": "",
+      "refs": [
+        "KBC-0124"
+      ],
+      "refs_inherited": false,
+      "web_refs": [],
+      "is_published": true,
+      "modified_date": "2026-12-05",
+      "translations": {
+        "ko": {
+          "name": "실고추",
+          "aka": [
+            "Silgochu",
+            "Shredded red chili threads"
+          ],
+          "description": "말린 붉은 고추를 갈라 씨를 빼고 실처럼 가늘게 썬 고명으로, 국수와 나물, 김치, 전 위에 붉은빛을 더합니다.",
+          "method": [
+            "말린 붉은 고추를 젖은 행주로 닦고, 마르지 않도록 살짝 눅눅하게 둡니다.",
+            "반으로 갈라 씨를 털어 내고, 여러 장을 돌돌 말거나 겹칩니다.",
+            "잘 드는 칼로 실처럼 가늘게 채 썬 뒤, 고명으로 쓸 때는 2~3cm 길이로 자릅니다."
+          ],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "국수, 나물, 백김치·나박김치, 전, 찜, 떡국 고명",
+          "tips": [
+            "고추가 너무 바삭하면 부서지니, 젖은 행주로 감싸 잠시 두었다가 썹니다.",
+            "시판 실고추를 쓸 때는 원산지와 색을 확인하고, 밀봉해 냉동 보관합니다.",
+            "실고추는 매운맛보다 빛깔을 내는 고명입니다. 조금만 얹어도 색이 삽니다."
+          ],
+          "body": ""
+        },
+        "en": {
+          "name": "",
+          "aka": [],
           "description": "",
           "method": [],
           "ingredients_amount": [],
