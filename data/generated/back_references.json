@@ -1608,6 +1608,18 @@
       "type": "ingredient"
     },
     {
+      "id": "sseumbagwi",
+      "title": "씀바귀",
+      "url": "/ko/ingredients/main/sseumbagwi",
+      "type": "ingredient"
+    },
+    {
+      "id": "gondeure",
+      "title": "곤드레",
+      "url": "/ko/ingredients/main/gondeure",
+      "type": "ingredient"
+    },
+    {
       "id": "collection-1",
       "title": "동지 상차림: 팥죽과 동치미로 맞는 가장 긴 밤",
       "url": "/ko/hot/dongji",
@@ -4324,12 +4336,6 @@
       "section": "sauces"
     },
     {
-      "id": "story-22",
-      "title": "나물 민족: 잎과 줄기와 뿌리를 다 먹는 까닭",
-      "url": "/ko/story/namul-people",
-      "type": "story"
-    },
-    {
       "id": "story-23",
       "title": "잡채와 참기름, 잔칫상의 단짝",
       "url": "/ko/story/japchae-and-sesame-oil",
@@ -4513,6 +4519,18 @@
       "id": "garaetteok",
       "title": "가래떡",
       "url": "/ko/ingredients/main/garaetteok",
+      "type": "ingredient"
+    },
+    {
+      "id": "wonchuri",
+      "title": "원추리",
+      "url": "/ko/ingredients/main/wonchuri",
+      "type": "ingredient"
+    },
+    {
+      "id": "eel",
+      "title": "장어",
+      "url": "/ko/ingredients/main/eel",
       "type": "ingredient"
     }
   ],
@@ -5098,6 +5116,12 @@
       "id": "cheonggak",
       "title": "청각",
       "url": "/ko/ingredients/main/cheonggak",
+      "type": "ingredient"
+    },
+    {
+      "id": "godeulppaegi",
+      "title": "고들빼기",
+      "url": "/ko/ingredients/main/godeulppaegi",
       "type": "ingredient"
     }
   ],
@@ -6792,6 +6816,18 @@
       "id": "memilmuk",
       "title": "메밀묵",
       "url": "/ko/ingredients/seasoning/memilmuk",
+      "type": "ingredient"
+    },
+    {
+      "id": "sseumbagwi",
+      "title": "씀바귀",
+      "url": "/ko/ingredients/main/sseumbagwi",
+      "type": "ingredient"
+    },
+    {
+      "id": "godeulppaegi",
+      "title": "고들빼기",
+      "url": "/ko/ingredients/main/godeulppaegi",
       "type": "ingredient"
     }
   ],
@@ -8506,6 +8542,24 @@
       "title": "엿기름",
       "url": "/ko/ingredients/seasoning/yeotgireum",
       "type": "ingredient"
+    },
+    {
+      "id": "sseumbagwi",
+      "title": "씀바귀",
+      "url": "/ko/ingredients/main/sseumbagwi",
+      "type": "ingredient"
+    },
+    {
+      "id": "eel",
+      "title": "장어",
+      "url": "/ko/ingredients/main/eel",
+      "type": "ingredient"
+    },
+    {
+      "id": "duck",
+      "title": "오리고기",
+      "url": "/ko/ingredients/main/duck",
+      "type": "ingredient"
     }
   ],
   "vinegar": [
@@ -8979,6 +9033,12 @@
       "title": "해삼",
       "url": "/ko/ingredients/main/sea-cucumber",
       "type": "ingredient"
+    },
+    {
+      "id": "wonchuri",
+      "title": "원추리",
+      "url": "/ko/ingredients/main/wonchuri",
+      "type": "ingredient"
     }
   ],
   "scallion": [
@@ -9390,6 +9450,12 @@
       "title": "당면",
       "url": "/ko/ingredients/main/dangmyeon",
       "type": "ingredient"
+    },
+    {
+      "id": "starch",
+      "title": "녹말",
+      "url": "/ko/ingredients/seasoning/starch",
+      "type": "ingredient"
     }
   ],
   "onion": [
@@ -9609,6 +9675,12 @@
       "title": "당면",
       "url": "/ko/ingredients/main/dangmyeon",
       "type": "ingredient"
+    },
+    {
+      "id": "starch",
+      "title": "녹말",
+      "url": "/ko/ingredients/seasoning/starch",
+      "type": "ingredient"
     }
   ],
   "bell-pepper": [
@@ -9625,6 +9697,125 @@
       "url": "/ko/banchan/sosiji-yachae-bokkeum",
       "type": "dish",
       "dishCategory": "banchan"
+    }
+  ],
+  "starch": [
+    {
+      "id": "gamjachae-bokkeum",
+      "title": "감자채볶음",
+      "url": "/ko/banchan/gamjachae-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "kimchijeon",
+      "title": "김치전",
+      "url": "/ko/banchan/kimchijeon",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "ueong-jorim",
+      "title": "우엉조림",
+      "url": "/ko/banchan/ueong-jorim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "glutinous-rice",
+      "title": "찹쌀",
+      "url": "/ko/ingredients/main/glutinous-rice",
+      "type": "ingredient"
+    },
+    {
+      "id": "mung-bean",
+      "title": "녹두",
+      "url": "/ko/ingredients/main/mung-bean",
+      "type": "ingredient"
+    },
+    {
+      "id": "kidney-bean",
+      "title": "강낭콩",
+      "url": "/ko/ingredients/main/kidney-bean",
+      "type": "ingredient"
+    },
+    {
+      "id": "radish",
+      "title": "무",
+      "url": "/ko/ingredients/main/radish",
+      "type": "ingredient"
+    },
+    {
+      "id": "chinese-herring",
+      "title": "준치",
+      "url": "/ko/ingredients/main/chinese-herring",
+      "type": "ingredient"
+    },
+    {
+      "id": "non-glutinous-rice-flour",
+      "title": "멥쌀가루",
+      "url": "/ko/ingredients/seasoning/non-glutinous-rice-flour",
+      "type": "ingredient"
+    },
+    {
+      "id": "wheat-flour",
+      "title": "밀가루",
+      "url": "/ko/ingredients/seasoning/wheat-flour",
+      "type": "ingredient"
+    },
+    {
+      "id": "cheongpomuk",
+      "title": "청포묵",
+      "url": "/ko/ingredients/seasoning/cheongpomuk",
+      "type": "ingredient"
+    },
+    {
+      "id": "agar",
+      "title": "한천",
+      "url": "/ko/ingredients/seasoning/agar",
+      "type": "ingredient"
+    },
+    {
+      "id": "chestnut",
+      "title": "밤",
+      "url": "/ko/ingredients/garnish/chestnut",
+      "type": "ingredient"
+    },
+    {
+      "id": "lotus-root",
+      "title": "연근",
+      "url": "/ko/ingredients/main/lotus-root",
+      "type": "ingredient"
+    },
+    {
+      "id": "burdock-root",
+      "title": "우엉",
+      "url": "/ko/ingredients/main/burdock-root",
+      "type": "ingredient"
+    },
+    {
+      "id": "sweet-potato",
+      "title": "고구마",
+      "url": "/ko/ingredients/main/sweet-potato",
+      "type": "ingredient"
+    },
+    {
+      "id": "eomuk",
+      "title": "어묵",
+      "url": "/ko/ingredients/main/eomuk",
+      "type": "ingredient"
+    },
+    {
+      "id": "dangmyeon",
+      "title": "당면",
+      "url": "/ko/ingredients/main/dangmyeon",
+      "type": "ingredient"
+    },
+    {
+      "id": "yeotgireum",
+      "title": "엿기름",
+      "url": "/ko/ingredients/seasoning/yeotgireum",
+      "type": "ingredient"
     }
   ],
   "black-pepper": [
@@ -11037,6 +11228,12 @@
       "title": "올리브유",
       "url": "/ko/ingredients/seasoning/olive-oil",
       "type": "ingredient"
+    },
+    {
+      "id": "gondeure",
+      "title": "곤드레",
+      "url": "/ko/ingredients/main/gondeure",
+      "type": "ingredient"
     }
   ],
   "salted-shrimp": [
@@ -11436,6 +11633,12 @@
       "id": "memilmuk",
       "title": "메밀묵",
       "url": "/ko/ingredients/seasoning/memilmuk",
+      "type": "ingredient"
+    },
+    {
+      "id": "godeulppaegi",
+      "title": "고들빼기",
+      "url": "/ko/ingredients/main/godeulppaegi",
       "type": "ingredient"
     }
   ],
@@ -13066,6 +13269,12 @@
       "title": "열무",
       "url": "/ko/ingredients/main/young-radish",
       "type": "ingredient"
+    },
+    {
+      "id": "godeulppaegi",
+      "title": "고들빼기",
+      "url": "/ko/ingredients/main/godeulppaegi",
+      "type": "ingredient"
     }
   ],
   "korean-pear": [
@@ -14485,6 +14694,18 @@
       "title": "해삼",
       "url": "/ko/ingredients/main/sea-cucumber",
       "type": "ingredient"
+    },
+    {
+      "id": "chamnamul",
+      "title": "참나물",
+      "url": "/ko/ingredients/main/chamnamul",
+      "type": "ingredient"
+    },
+    {
+      "id": "duck",
+      "title": "오리고기",
+      "url": "/ko/ingredients/main/duck",
+      "type": "ingredient"
     }
   ],
   "wheat-flour": [
@@ -14707,6 +14928,12 @@
       "title": "돌나물",
       "url": "/ko/ingredients/main/dolnamul",
       "type": "ingredient"
+    },
+    {
+      "id": "soybean-flour",
+      "title": "콩가루",
+      "url": "/ko/ingredients/seasoning/soybean-flour",
+      "type": "ingredient"
     }
   ],
   "dangmyeon": [
@@ -14721,6 +14948,12 @@
       "id": "sweet-potato",
       "title": "고구마",
       "url": "/ko/ingredients/main/sweet-potato",
+      "type": "ingredient"
+    },
+    {
+      "id": "starch",
+      "title": "녹말",
+      "url": "/ko/ingredients/seasoning/starch",
       "type": "ingredient"
     }
   ],
@@ -14893,9 +15126,9 @@
       "dishCategory": "banchan"
     },
     {
-      "id": "jocheong",
-      "title": "조청",
-      "url": "/ko/ingredients/seasoning/jocheong",
+      "id": "starch",
+      "title": "녹말",
+      "url": "/ko/ingredients/seasoning/starch",
       "type": "ingredient"
     }
   ],
@@ -15357,6 +15590,24 @@
       "type": "ingredient"
     },
     {
+      "id": "soybean-flour",
+      "title": "콩가루",
+      "url": "/ko/ingredients/seasoning/soybean-flour",
+      "type": "ingredient"
+    },
+    {
+      "id": "starch",
+      "title": "녹말",
+      "url": "/ko/ingredients/seasoning/starch",
+      "type": "ingredient"
+    },
+    {
+      "id": "coriander",
+      "title": "고수",
+      "url": "/ko/ingredients/seasoning/coriander",
+      "type": "ingredient"
+    },
+    {
       "id": "collection-1",
       "title": "동지 상차림: 팥죽과 동치미로 맞는 가장 긴 밤",
       "url": "/ko/hot/dongji",
@@ -15381,6 +15632,12 @@
       "id": "memilmuk",
       "title": "메밀묵",
       "url": "/ko/ingredients/seasoning/memilmuk",
+      "type": "ingredient"
+    },
+    {
+      "id": "starch",
+      "title": "녹말",
+      "url": "/ko/ingredients/seasoning/starch",
       "type": "ingredient"
     }
   ],
@@ -15435,6 +15692,12 @@
       "id": "non-glutinous-rice-flour",
       "title": "멥쌀가루",
       "url": "/ko/ingredients/seasoning/non-glutinous-rice-flour",
+      "type": "ingredient"
+    },
+    {
+      "id": "gondeure",
+      "title": "곤드레",
+      "url": "/ko/ingredients/main/gondeure",
       "type": "ingredient"
     }
   ],
@@ -15497,6 +15760,12 @@
       "id": "egg-yolk-jidan",
       "title": "계란 노른자 지단",
       "url": "/ko/ingredients/garnish/egg-yolk-jidan",
+      "type": "ingredient"
+    },
+    {
+      "id": "starch",
+      "title": "녹말",
+      "url": "/ko/ingredients/seasoning/starch",
       "type": "ingredient"
     }
   ],
@@ -15722,12 +15991,6 @@
       "id": "dashima",
       "title": "다시마",
       "url": "/ko/ingredients/main/dashima",
-      "type": "ingredient"
-    },
-    {
-      "id": "non-glutinous-rice-flour",
-      "title": "멥쌀가루",
-      "url": "/ko/ingredients/seasoning/non-glutinous-rice-flour",
       "type": "ingredient"
     },
     {
@@ -16733,6 +16996,12 @@
       "title": "곶감",
       "url": "/ko/ingredients/main/dried-persimmon",
       "type": "ingredient"
+    },
+    {
+      "id": "mideodeok",
+      "title": "미더덕",
+      "url": "/ko/ingredients/main/mideodeok",
+      "type": "ingredient"
     }
   ],
   "mackerel": [
@@ -16817,6 +17086,12 @@
       "title": "머위",
       "url": "/ko/ingredients/main/meowi",
       "type": "ingredient"
+    },
+    {
+      "id": "duck",
+      "title": "오리고기",
+      "url": "/ko/ingredients/main/duck",
+      "type": "ingredient"
     }
   ],
   "goguma-julgi": [
@@ -16892,6 +17167,12 @@
       "title": "엿기름",
       "url": "/ko/ingredients/seasoning/yeotgireum",
       "type": "ingredient"
+    },
+    {
+      "id": "sseumbagwi",
+      "title": "씀바귀",
+      "url": "/ko/ingredients/main/sseumbagwi",
+      "type": "ingredient"
     }
   ],
   "mung-bean": [
@@ -16930,6 +17211,12 @@
       "id": "dangmyeon",
       "title": "당면",
       "url": "/ko/ingredients/main/dangmyeon",
+      "type": "ingredient"
+    },
+    {
+      "id": "starch",
+      "title": "녹말",
+      "url": "/ko/ingredients/seasoning/starch",
       "type": "ingredient"
     }
   ],
@@ -17324,6 +17611,12 @@
       "id": "dallae",
       "title": "달래",
       "url": "/ko/ingredients/main/dallae",
+      "type": "ingredient"
+    },
+    {
+      "id": "mideodeok",
+      "title": "미더덕",
+      "url": "/ko/ingredients/main/mideodeok",
       "type": "ingredient"
     }
   ],
@@ -18206,6 +18499,18 @@
       "title": "메밀묵",
       "url": "/ko/ingredients/seasoning/memilmuk",
       "type": "ingredient"
+    },
+    {
+      "id": "chamnamul",
+      "title": "참나물",
+      "url": "/ko/ingredients/main/chamnamul",
+      "type": "ingredient"
+    },
+    {
+      "id": "gondeure",
+      "title": "곤드레",
+      "url": "/ko/ingredients/main/gondeure",
+      "type": "ingredient"
     }
   ],
   "mumallangi-muchim": [
@@ -18219,6 +18524,20 @@
       "id": "dried-radish",
       "title": "무말랭이",
       "url": "/ko/ingredients/main/dried-radish",
+      "type": "ingredient"
+    }
+  ],
+  "godeulppaegi": [
+    {
+      "id": "story-22",
+      "title": "나물 민족: 잎과 줄기와 뿌리를 다 먹는 까닭",
+      "url": "/ko/story/namul-people",
+      "type": "story"
+    },
+    {
+      "id": "sseumbagwi",
+      "title": "씀바귀",
+      "url": "/ko/ingredients/main/sseumbagwi",
       "type": "ingredient"
     }
   ],
@@ -18245,6 +18564,12 @@
       "id": "perilla-oil",
       "title": "들기름",
       "url": "/ko/ingredients/seasoning/perilla-oil",
+      "type": "ingredient"
+    },
+    {
+      "id": "soybean-flour",
+      "title": "콩가루",
+      "url": "/ko/ingredients/seasoning/soybean-flour",
       "type": "ingredient"
     }
   ],
@@ -18404,6 +18729,14 @@
       "type": "ingredient"
     }
   ],
+  "soybean-flour": [
+    {
+      "id": "soybean",
+      "title": "대두",
+      "url": "/ko/ingredients/main/soybean",
+      "type": "ingredient"
+    }
+  ],
   "kongjaban": [
     {
       "id": "soybean",
@@ -18541,6 +18874,20 @@
       "id": "beef",
       "title": "쇠고기",
       "url": "/ko/ingredients/main/beef",
+      "type": "ingredient"
+    }
+  ],
+  "duck": [
+    {
+      "id": "chicken",
+      "title": "닭고기",
+      "url": "/ko/ingredients/main/chicken",
+      "type": "ingredient"
+    },
+    {
+      "id": "oyster-mushroom",
+      "title": "느타리버섯",
+      "url": "/ko/ingredients/main/oyster-mushroom",
       "type": "ingredient"
     }
   ],
@@ -18718,6 +19065,18 @@
       "title": "달래",
       "url": "/ko/ingredients/main/dallae",
       "type": "ingredient"
+    },
+    {
+      "id": "sseumbagwi",
+      "title": "씀바귀",
+      "url": "/ko/ingredients/main/sseumbagwi",
+      "type": "ingredient"
+    },
+    {
+      "id": "soybean-flour",
+      "title": "콩가루",
+      "url": "/ko/ingredients/seasoning/soybean-flour",
+      "type": "ingredient"
     }
   ],
   "gochu-when-did-chili-arrive": [
@@ -18770,11 +19129,49 @@
       "type": "article"
     }
   ],
+  "corn": [
+    {
+      "id": "jocheong",
+      "title": "조청",
+      "url": "/ko/ingredients/seasoning/jocheong",
+      "type": "ingredient"
+    },
+    {
+      "id": "cheongpomuk",
+      "title": "청포묵",
+      "url": "/ko/ingredients/seasoning/cheongpomuk",
+      "type": "ingredient"
+    },
+    {
+      "id": "cooking-oil",
+      "title": "식용유",
+      "url": "/ko/ingredients/seasoning/cooking-oil",
+      "type": "ingredient"
+    },
+    {
+      "id": "gondeure",
+      "title": "곤드레",
+      "url": "/ko/ingredients/main/gondeure",
+      "type": "ingredient"
+    }
+  ],
   "sorghum": [
     {
       "id": "jocheong",
       "title": "조청",
       "url": "/ko/ingredients/seasoning/jocheong",
+      "type": "ingredient"
+    },
+    {
+      "id": "starch",
+      "title": "녹말",
+      "url": "/ko/ingredients/seasoning/starch",
+      "type": "ingredient"
+    },
+    {
+      "id": "corn",
+      "title": "옥수수",
+      "url": "/ko/ingredients/main/corn",
       "type": "ingredient"
     }
   ],
@@ -18912,6 +19309,20 @@
       "type": "ingredient"
     }
   ],
+  "sseumbagwi": [
+    {
+      "id": "naengi",
+      "title": "냉이",
+      "url": "/ko/ingredients/main/naengi",
+      "type": "ingredient"
+    },
+    {
+      "id": "godeulppaegi",
+      "title": "고들빼기",
+      "url": "/ko/ingredients/main/godeulppaegi",
+      "type": "ingredient"
+    }
+  ],
   "goguma-julgi-muchim": [
     {
       "id": "goguma-julgi",
@@ -18971,6 +19382,14 @@
       "id": "olive-oil",
       "title": "올리브유",
       "url": "/ko/ingredients/seasoning/olive-oil",
+      "type": "ingredient"
+    }
+  ],
+  "chamnamul": [
+    {
+      "id": "coriander",
+      "title": "고수",
+      "url": "/ko/ingredients/seasoning/coriander",
       "type": "ingredient"
     }
   ]

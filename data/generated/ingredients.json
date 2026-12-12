@@ -20426,5 +20426,1397 @@
     "availableLocales": [
       "ko"
     ]
+  },
+  {
+    "id": "ing-166",
+    "slug": "sseumbagwi",
+    "section": "main",
+    "category": "채소류",
+    "subcategory": "",
+    "obangsaek": "",
+    "image_file": "",
+    "image_url": "",
+    "refs": [
+      "KBC-0095",
+      "KBC-0124"
+    ],
+    "is_published": true,
+    "modified_date": "2026-12-12",
+    "translations": {
+      "ko": {
+        "name": "씀바귀",
+        "alt_names": [
+          "씀배",
+          "고채(苦菜)",
+          "황과채(黃瓜菜)",
+          "쓴나물"
+        ],
+        "description": "씀바귀는 이름처럼 쓴맛이 강한 봄 들나물로, 뿌리째 캐어 데치거나 물에 우려 쓴맛을 줄인 뒤 고추장에 새콤하게 무쳐 봄철 입맛을 돋웁니다.",
+        "summary": "씀바귀는 봄철 전국의 야산과 논둑, 밭둑 어디서나 잘 자라는 국화과 나물입니다. 이름에서 느껴지듯 쓴맛이 강해, 뿌리째 캐어 데치거나 물에 담가 쓴맛을 살짝 뺀 뒤 반찬으로 먹습니다. 『동의보감』은 고들빼기와 함께 고채(苦菜)라 했고, 황과채, 산고매 같은 이름으로도 불렸습니다. 고들빼기와 생김새와 사는 곳이 비슷해 헷갈리기 쉬운데, 씀바귀 잎이 더 가늘고 뾰족하며 뿌리는 통통하고 잔뿌리가 많습니다.\r\n\r\n「농가월령가」 2월령은 '고들빼기 씀바귀요 소로장이 물쑥이라' 하여 봄 들나물로 꼽았습니다. 이용기의 『조선무쌍신식요리제법』(1924)은 씀바귀를 씻어 꼭 짠 뒤 썰어 소금, 기름, 고춧가루로 무치거나 고추장에 초와 기름을 쳐서 무친다고 했고, 숙주나물과 섞어 초나물을 만들어도 좋다고 했습니다. 냉잇국에 씀바귀가 섞이면 맛을 버린다 하여 좋은 자리를 한 사람이 망칠 때 '냉이에 씀바귀 섞이듯 한다'는 말도 생겼습니다.\r\n\r\n씀바귀의 쓴맛은 봄철 떨어진 입맛을 깨우는 맛으로 사랑받았습니다. 오늘날에는 씀바귀 초고추장무침, 씀바귀김치로 즐겨 먹습니다.",
+        "prep_method": "손질: 뿌리째 캔 씀바귀의 누런 잎을 떼고 뿌리의 흙과 잔털을 칼로 긁어 낸 뒤 여러 번 씻습니다.\r\n쓴맛 줄이기: 끓는 소금물에 살짝 데쳐 찬물에 반나절에서 하루 담가 두고, 중간에 물을 갈아 줍니다. 쓴맛을 얼마나 남길지는 담그는 시간으로 조절합니다.\r\n무침: 물기를 꼭 짜서 고추장, 식초, 다진 마늘, 참기름으로 새콤하게 무칩니다.\r\n숙주나물과 섞어 무치면 쓴맛이 순해집니다.",
+        "storage_method": "씻지 않은 채 신문지에 싸서 냉장하고 2~3일 안에 씁니다.\r\n데쳐서 물에 우린 뒤 물기를 짜 냉동할 수 있습니다.",
+        "season": "제철: 3~4월",
+        "keywords": [
+          "씀바귀",
+          "씀바귀나물",
+          "씀바귀무침",
+          "씀바귀 쓴맛 빼기",
+          "씀바귀 고들빼기 차이",
+          "쓴나물",
+          "봄나물",
+          "sseumbagwi",
+          "Korean bitter greens",
+          "ixeris"
+        ]
+      },
+      "en": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ja": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "zh": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "es": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ar": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ru": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "fr": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "ing-167",
+    "slug": "godeulppaegi",
+    "section": "main",
+    "category": "채소류",
+    "subcategory": "",
+    "obangsaek": "",
+    "image_file": "",
+    "image_url": "",
+    "refs": [
+      "KBC-0124",
+      "KBC-0095"
+    ],
+    "is_published": true,
+    "modified_date": "2026-12-12",
+    "translations": {
+      "ko": {
+        "name": "고들빼기",
+        "alt_names": [
+          "고들빼기 뿌리",
+          "고채(苦菜)",
+          "씬나물"
+        ],
+        "description": "고들빼기는 쌉쌀한 맛의 들나물로, 뿌리째 담그는 고들빼기김치가 대표 음식이며 예전에는 김장철에 담가 설까지 먹던 김장김치였습니다.",
+        "summary": "고들빼기는 우리나라 야산에 널리 자라는 국화과 나물로, 약용이나 식용으로 써 왔습니다. 「농가월령가」 2월령에 씀바귀와 함께 봄 들나물로 나오고, 씀바귀와 함께 『동의보감』의 고채(苦菜)에 속합니다. 씀바귀보다 잎이 넓고, 뿌리는 하나로 가늘고 깁니다.\r\n\r\n고들빼기는 대개 고들빼기김치, 고들빼기무침, 고들빼기장아찌로 먹습니다. 특히 고들빼기김치는 쌉쌀한 맛이 특징인 겨울 김장김치로, 예전에는 김장철에 담가 음력 설까지 먹었습니다. 쓴맛을 우려낸 고들빼기에 고춧가루, 젓갈, 마늘, 생강, 파, 밤 따위를 넣어 버무리고, 엉키지 않도록 몇 가닥씩 타래를 만들어 항아리에 담습니다. 고들빼기김치의 역사는 고춧가루가 널리 쓰인 시기와 무관하지 않을 것으로 봅니다.\r\n\r\n오늘날에는 고들빼기를 재배해 계절에 관계없이 김치를 담그고, 몇몇 지역에서는 특산물로 길러 고들빼기김치를 담가 팝니다. 잘 익은 고들빼기김치의 쌉싸름한 맛은 기름진 고기 요리와 잘 어울립니다.",
+        "prep_method": "손질: 뿌리째 다듬어 누런 잎을 떼고 뿌리의 흙을 칼로 긁어 낸 뒤 깨끗이 씻습니다.\r\n쓴맛 우리기: 연한 소금물에 3~7일 담가 두고 하루에 한두 번 물을 갈아 쓴맛을 우립니다. 쓴맛이 조금 남아 있어야 고들빼기 맛이 납니다.\r\n김치는 몇 가닥씩 모아 타래를 지어 담으면 꺼내 먹기 편합니다.\r\n잘 익으려면 2~3주가 걸리니 넉넉히 기다립니다.",
+        "storage_method": "생고들빼기는 냉장하고 빨리 손질합니다.\r\n고들빼기김치는 서늘한 곳에서 익힌 뒤 냉장 보관하면 오래 먹을 수 있습니다.",
+        "season": "제철: 봄(3~4월) · 가을(10~11월, 김장용)",
+        "keywords": [
+          "고들빼기",
+          "고들빼기김치",
+          "고들빼기 쓴맛 빼기",
+          "고들빼기 손질",
+          "고들빼기무침",
+          "godeulppaegi",
+          "Korean lettuce root kimchi",
+          "bitter root kimchi"
+        ]
+      },
+      "en": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ja": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "zh": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "es": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ar": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ru": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "fr": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "ing-168",
+    "slug": "chamnamul",
+    "section": "main",
+    "category": "채소류",
+    "subcategory": "",
+    "obangsaek": "",
+    "image_file": "",
+    "image_url": "",
+    "refs": [
+      "KBC-0095"
+    ],
+    "is_published": true,
+    "modified_date": "2026-12-12",
+    "translations": {
+      "ko": {
+        "name": "참나물",
+        "alt_names": [
+          "노루참나물",
+          "가는참나물",
+          "산참나물"
+        ],
+        "description": "참나물은 산나물 가운데 가장 맛있다고 해서 '참' 자가 붙은 향긋한 나물로, 데쳐 무치거나 생으로 무치고 쌈·전으로도 먹습니다.",
+        "summary": "참나물은 산나물 가운데서도 가장 맛있다고 하는 나물로, 이름의 '참' 자가 그것을 말해 줍니다. 참나물 무리에는 참나물, 노루참나물, 가는참나물 등이 있고, 비슷한 것으로 파드득나물(삼엽채)이 있습니다. 시장에서 흔히 보는 재배 참나물 가운데에는 파드득나물인 것도 많습니다. 음력 3~4월에 거두며, 야산에서 깊은 산까지 고루 자라지만 깊은 산에서 자란 것일수록 더 맛있다고 합니다.\r\n\r\n참나물은 어린잎이 날 때 줄기째 뜯어 먹습니다. 삶거나 쪄서 무치고, 국이나 죽에 넣고, 쌈으로 먹고, 밥에 넣기도 합니다. 경북 봉화에서는 메밀가루 반죽에 참나물을 섞어 기름에 지지는 참나물전을 만듭니다. 봄의 제철 나물이지만 말려서 겨울까지 먹는 묵나물이기도 합니다.\r\n\r\n참나물은 미나리와 셀러리를 닮은 상큼한 향이 있어, 데치지 않고 생으로 겉절이처럼 무쳐도 맛있습니다.",
+        "prep_method": "생으로 무칠 때는 줄기 아래 질긴 부분을 자르고 먹기 좋게 썰어 간장, 식초, 고춧가루, 참기름으로 가볍게 버무립니다.\r\n데칠 때는 끓는 소금물에 10~20초만 데쳐 찬물에 헹굽니다. 오래 데치면 향이 날아갑니다.\r\n숨이 쉽게 죽으니 먹기 직전에 무칩니다.",
+        "storage_method": "물을 살짝 뿌려 신문지에 싸서 냉장하고 2~3일 안에 씁니다.",
+        "season": "제철: 4~5월(재배품 연중)",
+        "keywords": [
+          "참나물",
+          "참나물무침",
+          "참나물 겉절이",
+          "참나물 데치기",
+          "파드득나물",
+          "참나물전",
+          "chamnamul",
+          "Korean wild parsley",
+          "pimpinella greens"
+        ]
+      },
+      "en": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ja": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "zh": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "es": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ar": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ru": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "fr": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "ing-169",
+    "slug": "gondeure",
+    "section": "main",
+    "category": "채소류",
+    "subcategory": "",
+    "obangsaek": "",
+    "image_file": "",
+    "image_url": "",
+    "refs": [
+      "KBC-0095",
+      "KBC-0124",
+      "KBC-0145"
+    ],
+    "is_published": true,
+    "modified_date": "2026-12-12",
+    "translations": {
+      "ko": {
+        "name": "곤드레",
+        "alt_names": [
+          "고려엉겅퀴",
+          "곤드레나물",
+          "도깨비엉겅퀴"
+        ],
+        "description": "곤드레는 강원도 정선의 대표 산나물로, 데쳐 말린 묵나물을 들기름에 버무려 밥에 얹어 짓는 곤드레밥으로 널리 알려졌습니다.",
+        "summary": "곤드레는 고려엉겅퀴의 어린잎으로, 강원도 산간에서 즐겨 먹는 산나물입니다. 논이 아주 적었던 강원도 정선에서는 1970년대까지 나물에 메밀이나 옥수수를 더해 끓인 죽이 일상식이었는데, 여러 산나물 가운데 곤드레를 가장 귀하게 여겼다고 합니다. 정선아리랑에도 곤드레가 입에 맞으면 흉년에도 봄을 살아 낸다는 가사가 있어, 곤드레가 배고픈 봄을 넘기게 해 준 나물이었음을 보여 줍니다.\r\n\r\n곤드레는 털이 많고 억센 취나물에 비해 연하고 부드러워, 씹는 맛이 야들야들하고 목으로 매끄럽게 넘어갑니다. 밥에 섞어 지으면 양이 풍성해지고 특유의 향이 밥맛을 돋웁니다. 곤드레밥은 데친 곤드레를 썰어 들기름과 소금으로 양념하고, 불린 쌀로 밥을 짓다가 뜸 들기 직전에 얹거나 처음부터 솥 밑에 깔고 짓습니다. 양념간장을 곁들여 비벼 먹습니다.\r\n\r\n곤드레는 5~6월에 거두어 데쳐서 말려 두고 일 년 내내 묵나물로 씁니다. 지금은 정선과 평창 일대에서 재배도 합니다.",
+        "prep_method": "말린 곤드레는 물에 반나절 불린 뒤 30분쯤 삶고 그대로 식혀 부드럽게 합니다. 찬물에 헹궈 물기를 짭니다.\r\n곤드레밥: 손질한 곤드레를 들기름, 국간장(또는 소금)으로 밑간해 불린 쌀 위에 얹어 밥을 짓습니다.\r\n곤드레나물볶음은 들기름에 볶다가 육수를 조금 붓고 뜸을 들이면 부드럽습니다.",
+        "storage_method": "말린 곤드레는 밀봉해 습기 없는 곳에 둡니다.\r\n삶은 곤드레는 한 번 먹을 만큼씩 물기를 짜서 냉동합니다.",
+        "season": "제철: 5~6월\r\n말린 것: 연중",
+        "keywords": [
+          "곤드레",
+          "곤드레밥",
+          "곤드레나물",
+          "정선 곤드레",
+          "곤드레 불리기",
+          "곤드레 삶는 법",
+          "gondeure",
+          "Korean thistle",
+          "gondeure rice"
+        ]
+      },
+      "en": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ja": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "zh": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "es": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ar": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ru": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "fr": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "ing-170",
+    "slug": "wonchuri",
+    "section": "main",
+    "category": "채소류",
+    "subcategory": "",
+    "obangsaek": "",
+    "image_file": "",
+    "image_url": "",
+    "refs": [
+      "KBC-0095"
+    ],
+    "is_published": true,
+    "modified_date": "2026-12-12",
+    "translations": {
+      "ko": {
+        "name": "원추리",
+        "alt_names": [
+          "넘나물",
+          "황화채(黃花菜)",
+          "훤초(萱草)"
+        ],
+        "description": "원추리는 봄에 돋는 어린순을 데쳐 무치거나 된장국에 넣어 먹는 나물로, 넘나물이라고도 하며 여름 꽃도 데쳐 먹었습니다.",
+        "summary": "원추리는 야산과 깊은 산을 가리지 않고 무리 지어 자라는 여러해살이풀로, 넘나물이라고도 합니다. 민간에서는 구황 때 훌륭한 먹을거리였고, 3~5월에 연한 뿌리와 줄기, 잎을 뜯어 무치거나 된장국에 넣어 먹었습니다. 허균은 『도문대작』에서 황화채(黃花菜)라 불렀습니다.\r\n\r\n원추리 조리법은 크게 두 가지입니다. 하나는 봄에 연한 싹을 뜯어 무치는 것이고, 다른 하나는 6~7월에 피는 꽃을 따서 무치는 것입니다. 서유구의 『임원경제지』는 봄 원추리 싹을 끓는 물에 데쳐 식초와 간장에 버무린다고 했고, 『고사신서』, 『농정회요』 등은 꽃이 피면 꽃술을 떼고 데쳐 식초에 버무려 먹는다고 했습니다.\r\n\r\n원추리는 새콤달콤하게 무친 원추리나물이 가장 흔하고, 된장국에 넣으면 부드럽고 달큼한 맛이 납니다.",
+        "prep_method": "원추리에는 콜히친이라는 성분이 있어 날로 먹으면 배탈이 날 수 있습니다. 반드시 끓는 물에 충분히 데쳐 찬물에 2시간 넘게 우린 뒤 먹습니다.\r\n어린순(10~15cm)일 때 먹고, 크게 자란 것은 먹지 않습니다.\r\n무침: 데쳐 우린 원추리를 초고추장이나 된장, 식초로 무칩니다.",
+        "storage_method": "생원추리는 바로 데쳐 우린 뒤 물기를 짜 냉장하거나 냉동합니다.",
+        "season": "제철: 3~5월(순) · 6~7월(꽃)",
+        "keywords": [
+          "원추리",
+          "넘나물",
+          "원추리나물",
+          "원추리 독성",
+          "원추리 데치기",
+          "원추리된장국",
+          "wonchuri",
+          "daylily shoots",
+          "Korean daylily greens"
+        ]
+      },
+      "en": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ja": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "zh": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "es": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ar": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ru": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "fr": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "ing-171",
+    "slug": "soybean-flour",
+    "section": "seasoning",
+    "category": "가공식재료",
+    "subcategory": "",
+    "obangsaek": "",
+    "image_file": "",
+    "image_url": "",
+    "refs": [
+      "KBC-0124"
+    ],
+    "is_published": true,
+    "modified_date": "2026-12-12",
+    "translations": {
+      "ko": {
+        "name": "콩가루",
+        "alt_names": [
+          "콩고물",
+          "볶은콩가루",
+          "날콩가루"
+        ],
+        "description": "콩가루는 콩을 볶거나 날로 곱게 빻은 가루로, 인절미와 경단의 고물, 쑥국·냉이국의 구수한 맛, 안동 건진국수 반죽에 씁니다.",
+        "summary": "콩가루는 콩을 곱게 빻은 가루로, 볶아서 빻은 볶은콩가루와 날로 빻은 날콩가루가 있습니다. 볶은콩가루는 노랗고 고소해 떡에 묻히는 고물로, 날콩가루는 국과 국수에 씁니다.\r\n\r\n콩고물은 떡을 만들 때 가장 자주 쓰는 고물 가운데 하나입니다. 인절미, 경단, 단자에 묻혀 고소한 맛을 더하고 떡이 서로 달라붙지 않게 합니다. 국에서는 냉이, 쑥, 시래기 같은 나물에 날콩가루를 버무려 끓는 국물에 넣으면 콩가루가 몽글몽글 엉기면서 구수하고 부드러운 국이 됩니다. 경북 안동의 건진국수는 밀가루에 날콩가루를 섞어 반죽해 얇게 밀어 가늘게 썬 국수로, 콩가루 덕분에 고소한 맛이 납니다.\r\n\r\n콩가루는 콩의 단백질을 손쉽게 더할 수 있는 재료여서, 미숫가루와 함께 여름철 음료로도 즐겨 먹었습니다.",
+        "prep_method": "고물: 볶은콩가루에 소금을 아주 조금 섞어 떡에 묻힙니다.\r\n콩가루국: 나물을 씻어 물기가 있을 때 날콩가루를 고루 묻혀, 끓는 국물에 넣고 저으지 말고 한소끔 끓입니다. 미리 저으면 국물이 탁해집니다.\r\n국수 반죽에는 밀가루에 날콩가루를 10~20% 섞습니다.",
+        "storage_method": "기름이 있어 쉽게 산패하니 밀봉해 냉장 또는 냉동합니다.\r\n볶은콩가루는 습기를 먹으면 뭉치니 건조한 곳에 둡니다.",
+        "season": "제철: 연중",
+        "keywords": [
+          "콩가루",
+          "콩고물",
+          "볶은콩가루",
+          "날콩가루",
+          "인절미 콩고물",
+          "콩가루 쑥국",
+          "건진국수",
+          "soybean flour",
+          "kongaru",
+          "injeolmi powder"
+        ]
+      },
+      "en": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ja": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "zh": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "es": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ar": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ru": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "fr": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "ing-172",
+    "slug": "starch",
+    "section": "seasoning",
+    "category": "가공식재료",
+    "subcategory": "",
+    "obangsaek": "",
+    "image_file": "",
+    "image_url": "",
+    "refs": [
+      "KBC-0124"
+    ],
+    "is_published": true,
+    "modified_date": "2026-12-12",
+    "translations": {
+      "ko": {
+        "name": "녹말",
+        "alt_names": [
+          "전분",
+          "녹말가루",
+          "감자전분",
+          "고구마전분",
+          "녹두녹말"
+        ],
+        "description": "녹말은 녹두·감자·고구마 따위를 갈아 가라앉힌 앙금을 말린 가루로, 묵과 국수, 튀김옷, 국물을 걸쭉하게 하는 데 씁니다.",
+        "summary": "녹말은 녹두, 감자, 고구마, 수수, 도토리, 연근 같은 재료를 갈아 가라앉힌 앙금을 말린 가루입니다. 중국 『제민요술』에 녹두녹말로 국수를 만드는 법이 있고, 우리나라에서도 같은 무렵 삼국시대에 국수를 만들 때 녹말을 썼을 것으로 봅니다. 조선 성종 때 명나라 사신 동월은 『조선부』에서 다식을 녹두가루로 만든다고 적었습니다.\r\n\r\n녹말 만드는 법은 재료마다 조금씩 달라도 과정은 같습니다. 불린 재료를 갈아 체에 밭쳐 주머니에 넣고 맑은 물이 나올 때까지 주물러 짜고, 앙금을 가라앉히며 윗물을 여러 번 갈아 빛깔을 깨끗하게 한 뒤 말립니다. 이렇게 얻은 녹말은 국수, 묵, 단자, 과편, 화채에 쓰였고, 감자녹말은 떡과 옹심이, 튀김옷에 씁니다. 녹말은 풀로도 썼습니다.\r\n\r\n오늘날 부엌에서는 감자전분과 고구마전분을 주로 씁니다. 튀김옷과 부침에 섞으면 바삭해지고, 물에 풀어 국물에 넣으면 걸쭉해집니다. 청포묵은 녹두녹말, 도토리묵은 도토리녹말, 당면은 고구마녹말로 만듭니다.",
+        "prep_method": "물녹말: 녹말과 물을 1:1~2로 섞어 두었다가, 쓰기 직전에 다시 저어 끓는 국물에 조금씩 부으며 젓습니다.\r\n튀김옷이나 전 반죽에 밀가루와 녹말을 섞으면 더 바삭합니다.\r\n고기에 녹말을 얇게 묻혀 익히면 육즙이 덜 빠지고 부드럽습니다.",
+        "storage_method": "습기를 먹지 않도록 밀봉해 서늘하고 건조한 곳에 둡니다.",
+        "season": "제철: 연중",
+        "keywords": [
+          "녹말",
+          "전분",
+          "감자전분",
+          "고구마전분",
+          "녹두녹말",
+          "물녹말",
+          "녹말 만드는 법",
+          "starch",
+          "potato starch",
+          "nokmal"
+        ]
+      },
+      "en": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ja": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "zh": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "es": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ar": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ru": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "fr": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "ing-173",
+    "slug": "mideodeok",
+    "section": "main",
+    "category": "어패류",
+    "subcategory": "연체류·기타",
+    "obangsaek": "",
+    "image_file": "",
+    "image_url": "",
+    "refs": [
+      "KBC-0124"
+    ],
+    "is_published": true,
+    "modified_date": "2026-12-12",
+    "translations": {
+      "ko": {
+        "name": "미더덕",
+        "alt_names": [
+          "오만디",
+          "오만둥이",
+          "참미더덕"
+        ],
+        "description": "미더덕은 '물에 사는 더덕'이라는 이름의 남해 해산물로, 터뜨리면 향긋한 바다 물이 나와 아귀찜·된장찌개·해물탕에 넣으면 국물 맛이 살아납니다.",
+        "summary": "미더덕은 남해안 바닷속 바위나 어망, 밧줄 따위에 붙어 사는 동물입니다. '미'는 물의 옛말로, 물에 사는 더덕처럼 생겼다 하여 미더덕이라 했습니다. 경상도에서는 오만디라고도 하며, 미더덕과에는 미더덕, 주름미더덕, 오만둥이 등이 있습니다. 지금 주산지는 경남 창원 마산합포구의 진동만입니다.\r\n\r\n미더덕은 선박이나 양식 시설에 달라붙어 자라는 탓에 오랫동안 어민들에게 미움을 받았고, 양식 허가도 늦게 났습니다. 정약전의 『자산어보』에는 음충, 속어로 오만둥이라 하여 꼬리가 긴 것과 호두를 닮은 것 두 종류가 있다고 했습니다. 진동만 주민들은 미더덕을 참미더덕, 몸을 붙이고 자라는 오만둥이를 배미더덕이라 부릅니다.\r\n\r\n미더덕은 씹으면 안에 든 바닷물이 터지면서 향긋하고 시원한 맛이 퍼집니다. 그래서 아귀찜, 해물탕, 된장찌개, 미더덕덮밥에 넣어 국물 맛을 냅니다. 봄철에 살이 가장 차오릅니다.",
+        "prep_method": "손질: 껍질이 단단한 겉면을 칼로 살짝 갈라 주거나 이쑤시개로 구멍을 내면 뜨거운 물이 튀지 않습니다.\r\n흐르는 물에 가볍게 씻어 이물질을 뺍니다. 너무 오래 씻으면 속의 향긋한 물이 빠집니다.\r\n찌개나 찜에는 마지막 단계에 넣어 한소끔만 끓입니다.\r\n먹을 때 뜨거운 물이 튈 수 있으니 조심해서 깨뭅니다.",
+        "storage_method": "생미더덕은 냉장하고 1~2일 안에 씁니다.\r\n손질해 한 번 쓸 만큼씩 냉동해 두면 찌개에 바로 넣을 수 있습니다.",
+        "season": "제철: 3~5월",
+        "keywords": [
+          "미더덕",
+          "오만둥이",
+          "미더덕 손질",
+          "미더덕 된장찌개",
+          "아귀찜 미더덕",
+          "미더덕 터짐",
+          "진동 미더덕",
+          "mideodeok",
+          "sea squirt",
+          "warty sea squirt Korean"
+        ]
+      },
+      "en": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ja": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "zh": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "es": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ar": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ru": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "fr": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "ing-174",
+    "slug": "eel",
+    "section": "main",
+    "category": "어패류",
+    "subcategory": "어류",
+    "obangsaek": "",
+    "image_file": "",
+    "image_url": "",
+    "refs": [
+      "KBC-0087"
+    ],
+    "is_published": true,
+    "modified_date": "2026-12-12",
+    "translations": {
+      "ko": {
+        "name": "장어",
+        "alt_names": [
+          "뱀장어",
+          "민물장어",
+          "갯장어",
+          "붕장어",
+          "아나고",
+          "하모"
+        ],
+        "description": "장어는 뱀장어·갯장어·붕장어를 두루 이르는 말로, 양념을 발라 굽는 장어구이와 장어탕으로 즐기며 여름철 보양식으로 꼽힙니다.",
+        "summary": "장어는 뱀장어, 갯장어, 붕장어 같은 뱀장어목 물고기를 두루 이르는 말입니다. 이 가운데 강에서 자라 바다로 나가 알을 낳는 것은 뱀장어뿐이어서 민물장어라고 합니다. 다 자란 뱀장어는 반년에 걸쳐 태평양 깊은 바다까지 아무것도 먹지 않고 가서 알을 낳고 생을 마칩니다. 부화한 새끼는 댓잎 모양의 '댓잎뱀장어'로 다시 1년 동안 강으로 돌아오고, 강어귀에서 '실뱀장어'가 됩니다.\r\n\r\n오늘날 먹는 민물장어는 대부분 강어귀에서 잡은 실뱀장어를 양만장에서 기른 것입니다. 실뱀장어가 많이 잡히던 영산강, 금강, 만경강 하구는 막혀서, 지금은 신안의 섬들과 고흥, 보성, 영광 같은 해안에서 주로 잡습니다. 바다에 사는 붕장어는 흔히 아나고라 불러 회와 구이로 먹고, 갯장어는 여름 남해안의 별미로 데쳐 먹는 샤브샤브(유비끼)가 유명합니다.\r\n\r\n장어는 소금구이나 고추장·간장 양념구이, 장어탕, 장어죽으로 먹습니다. 기름지고 열량이 높아 예부터 여름철 기력을 북돋우는 보양식으로 여겼습니다.",
+        "prep_method": "장어 피에는 열에 약한 독성 성분이 있어 날로 먹지 않고 반드시 익혀 먹습니다.\r\n손질된 장어는 껍질의 점액을 굵은소금으로 문지르거나 끓는 물을 끼얹어 벗겨 내면 비린내가 줄어듭니다.\r\n양념구이는 애벌로 초벌구이를 해 기름을 빼고, 양념을 두세 번 덧발라 가며 타지 않게 굽습니다.\r\n생강채를 곁들이면 느끼함과 비린내를 잡아 줍니다.",
+        "storage_method": "손질한 장어는 냉장하고 그날 먹거나, 한 번 구울 만큼씩 나눠 냉동합니다.",
+        "season": "제철: 여름(6~8월), 자연산 뱀장어 가을",
+        "keywords": [
+          "장어",
+          "민물장어",
+          "장어구이",
+          "장어탕",
+          "붕장어",
+          "갯장어",
+          "실뱀장어",
+          "장어 손질",
+          "보양식",
+          "eel",
+          "jangeo",
+          "Korean grilled eel"
+        ]
+      },
+      "en": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ja": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "zh": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "es": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ar": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ru": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "fr": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "ing-175",
+    "slug": "duck",
+    "section": "main",
+    "category": "육류",
+    "subcategory": "",
+    "obangsaek": "",
+    "image_file": "",
+    "image_url": "",
+    "refs": [
+      "KBC-0087"
+    ],
+    "is_published": true,
+    "modified_date": "2026-12-12",
+    "translations": {
+      "ko": {
+        "name": "오리고기",
+        "alt_names": [
+          "오리",
+          "집오리",
+          "가압(家鴨)",
+          "훈제오리"
+        ],
+        "description": "오리고기는 기름지면서도 불포화지방산이 많은 고기로, 오리백숙·오리탕·오리주물럭·훈제오리로 즐기며 미나리·파와 잘 어울립니다.",
+        "summary": "오리는 가압(家鴨), 가부(家鳧)라고도 하며, 야생 청둥오리를 길들인 집오리입니다. 『오주연문장전산고』에 따르면 신라와 고려에도 오리가 있었다고 하니, 우리 조상들은 오래전부터 오리를 길렀습니다. 오리는 닭보다 빨리 자라고 살이 잘 오르며, 고기는 선홍빛에 탄력이 있습니다.\r\n\r\n오리고기에는 좋은 단백질이 많고, 지방에는 불포화지방산이 많이 들어 있습니다. 비타민 B군과 철분도 닭고기보다 풍부한 편입니다. 껍질째 먹으면 기름이 많아 소화가 잘 안 될 수 있어 껍질과 기름을 걷어 내고 조리하기도 합니다. 함께 조리하기 좋은 채소로 파와 미나리가 꼽힙니다.\r\n\r\n한식에서는 오리를 통째로 삶은 오리백숙과 오리탕, 들깨를 넣은 오리탕, 고추장 양념에 볶은 오리주물럭, 진흙을 바르고 구운 오리진흙구이, 훈제오리로 즐깁니다. 오리탕에 미나리를 듬뿍 넣는 것은 오리 기름의 느끼함을 잡아 주기 때문입니다.",
+        "prep_method": "손질: 통오리는 꽁지 쪽 기름샘을 잘라 내고, 겉의 남은 털을 불에 그슬려 없앱니다.\r\n기름 빼기: 통오리를 끓는 물에 한 번 데쳐 기름과 누린내를 빼거나, 백숙을 끓이며 위에 뜨는 기름을 자주 걷어 냅니다.\r\n주물럭은 기름이 많이 나오니 팬에 기름을 두르지 않고 볶다가 나온 기름을 따라 냅니다.\r\n미나리, 대파, 부추 같은 향채를 넉넉히 곁들입니다.",
+        "storage_method": "생오리는 냉장하고 1~2일 안에 조리하거나 냉동합니다.\r\n훈제오리는 포장에 적힌 기간 안에 먹고, 한 번 데우거나 구워 먹습니다.",
+        "season": "제철: 겨울(지방이 오르는 때), 사육 오리는 연중",
+        "keywords": [
+          "오리고기",
+          "오리백숙",
+          "오리탕",
+          "오리주물럭",
+          "훈제오리",
+          "오리 기름 빼기",
+          "오리 미나리",
+          "duck",
+          "ori-gogi",
+          "Korean duck soup"
+        ]
+      },
+      "en": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ja": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "zh": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "es": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ar": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ru": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "fr": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "ing-176",
+    "slug": "corn",
+    "section": "main",
+    "category": "곡류",
+    "subcategory": "",
+    "obangsaek": "",
+    "image_file": "",
+    "image_url": "",
+    "refs": [
+      "KBC-0087"
+    ],
+    "is_published": true,
+    "modified_date": "2026-12-12",
+    "translations": {
+      "ko": {
+        "name": "옥수수",
+        "alt_names": [
+          "강냉이",
+          "강내미",
+          "옥시기",
+          "찰옥수수",
+          "옥촉서(玉蜀黍)"
+        ],
+        "description": "옥수수는 16세기 무렵 들어온 곡물로, 강원도의 대표 작물이며 쪄 먹는 찰옥수수와 옥수수밥·옥수수범벅·강냉이차로 먹어 왔습니다.",
+        "summary": "옥수수는 벼, 밀과 함께 세계 3대 곡물 가운데 하나로, 남아메리카 안데스 저지대나 멕시코가 원산지로 추정됩니다. 1492년 콜럼버스를 통해 스페인에 전해진 뒤 16세기 초 아프리카와 아시아로 퍼졌고, 우리나라에는 16세기에 중국을 거쳐 들어온 것으로 봅니다. 『증보산림경제』(1766)에 다섯 품종이 처음 기록되었는데, 기름진 땅에서 잘 자라며 쪄 먹거나 죽을 쑤어 먹기 좋다고 했습니다.\r\n\r\n옥수수라는 이름은 중국어 '위수수(玉蜀黍)'의 발음에서 왔다는 설과, 옥처럼 박힌 알갱이가 수수를 닮아서라는 설이 있습니다. 지방에 따라 강냉이, 강내미, 옥시기 등으로 부릅니다. 강원도가 가장 많이 재배하는 곳으로, 산이 많아 논이 적은 강원 산간에서는 옥수수가 쌀을 대신하는 곡식이었습니다. 1970년대까지 산간에서는 곡식용 메옥수수를 길렀고, 1980년대부터 간식용 찰옥수수와 단옥수수가 늘었습니다.\r\n\r\n옥수수는 쪄 먹는 것이 가장 흔하고, 옥수수밥, 옥수수범벅, 옥수수엿, 강냉이차(옥수수차), 올챙이국수로도 먹습니다. 옥수수수염을 달인 수염차도 즐겨 마십니다.",
+        "prep_method": "고르는 법: 껍질이 초록으로 싱싱하고 수염이 갈색으로 촉촉하며, 알이 끝까지 꽉 찬 것을 고릅니다.\r\n찌기: 속껍질 한두 겹을 남기고 찜기나 냄비에 30~40분 찝니다. 소금을 조금 넣으면 단맛이 살아납니다. 설탕은 넣지 않아도 충분히 답니다.\r\n옥수수는 따고 나면 단맛이 빠르게 줄어드니 산 날 바로 익힙니다.",
+        "storage_method": "바로 먹지 않을 옥수수는 쪄서 식힌 뒤 하나씩 랩으로 싸서 냉동합니다.\r\n알만 떼어 냉동해 두면 밥이나 볶음에 넣기 좋습니다.",
+        "season": "제철: 7~8월",
+        "keywords": [
+          "옥수수",
+          "찰옥수수",
+          "강냉이",
+          "옥수수 찌는 법",
+          "옥수수 보관",
+          "옥수수밥",
+          "옥수수차",
+          "강원도 옥수수",
+          "corn",
+          "oksusu",
+          "Korean steamed corn"
+        ]
+      },
+      "en": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ja": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "zh": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "es": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ar": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ru": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "fr": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "ing-177",
+    "slug": "coriander",
+    "section": "seasoning",
+    "category": "향신채·향신료",
+    "subcategory": "",
+    "obangsaek": "",
+    "image_file": "",
+    "image_url": "",
+    "refs": [
+      "KBC-0124"
+    ],
+    "is_published": true,
+    "modified_date": "2026-12-12",
+    "translations": {
+      "ko": {
+        "name": "고수",
+        "alt_names": [
+          "향채(香菜)",
+          "고수풀",
+          "빈대풀",
+          "호유(胡荽)"
+        ],
+        "description": "고수는 강하고 독특한 향의 잎채소로 호불호가 크게 갈리지만, 우리나라에서도 일부 지방과 사찰에서 김치·겉절이·쌈으로 먹어 왔습니다.",
+        "summary": "고수는 미나릿과 식물로, 참나물을 닮았지만 줄기가 가늘고 잎이 잘게 찢어진 모양이며 강하고 독특한 향을 냅니다. 원산지는 지중해 동부로 알려져 있고, 오늘날 유럽, 인도, 중국, 동남아시아, 남북미까지 고기 음식의 누린내를 없애거나 샐러드와 국수 맛을 북돋는 향신 채소로 널리 씁니다. 빈대 냄새가 난다 하여 '빈대풀'이라 부를 만큼 호불호가 크게 갈리지만, 익숙해지면 고소하다며 나물 가운데 최고로 치는 사람도 있습니다.\r\n\r\n『세종실록지리지』에는 경상도 토산물 목록에 고수가 올라 있지만 약재로 다뤘을 뿐 반찬으로 조리한 기록은 없습니다. 같은 무렵의 『향약집성방』은 고수의 뿌리와 잎이 맵고 따뜻해 소화를 돕는다고 했고, 씨앗은 호유자라 하여 약재로 썼습니다.\r\n\r\n우리나라에서는 일부 지방과 사찰에서 고수로 김치와 겉절이를 담그고 쌈으로 먹어 왔습니다. 요즘은 동남아 음식이 늘면서 고수를 찾는 사람이 많아졌고, 고수겉절이처럼 한식 양념과 어울리는 요리도 즐깁니다.",
+        "prep_method": "손질: 뿌리 쪽 흙을 씻어 내고 잎과 줄기를 먹기 좋게 자릅니다. 뿌리도 향이 진해 국물 요리에 넣을 수 있습니다.\r\n향이 날아가기 쉬우니 익히는 요리에는 마지막에 넣습니다.\r\n고수겉절이: 간장, 고춧가루, 식초, 참기름으로 가볍게 버무려 바로 먹습니다.",
+        "storage_method": "물을 조금 담은 컵에 꽂아 비닐을 씌워 냉장하거나, 젖은 키친타월에 싸서 냉장하고 3~5일 안에 씁니다.",
+        "season": "제철: 봄(3~5월) · 가을(9~11월)",
+        "keywords": [
+          "고수",
+          "향채",
+          "고수겉절이",
+          "고수김치",
+          "빈대풀",
+          "고수 보관",
+          "coriander",
+          "cilantro",
+          "gosu",
+          "Korean cilantro kimchi"
+        ]
+      },
+      "en": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ja": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "zh": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "es": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ar": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "ru": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      },
+      "fr": {
+        "name": "",
+        "alt_names": [],
+        "description": "",
+        "summary": "",
+        "prep_method": "",
+        "storage_method": "",
+        "season": "",
+        "keywords": []
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
   }
 ]
