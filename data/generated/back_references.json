@@ -3057,6 +3057,12 @@
       "title": "엿기름",
       "url": "/ko/ingredients/seasoning/yeotgireum",
       "type": "ingredient"
+    },
+    {
+      "id": "olive-oil",
+      "title": "올리브유",
+      "url": "/ko/ingredients/seasoning/olive-oil",
+      "type": "ingredient"
     }
   ],
   "anchovy": [
@@ -5819,6 +5825,12 @@
       "id": "cooking-oil",
       "title": "식용유",
       "url": "/ko/ingredients/seasoning/cooking-oil",
+      "type": "ingredient"
+    },
+    {
+      "id": "olive-oil",
+      "title": "올리브유",
+      "url": "/ko/ingredients/seasoning/olive-oil",
       "type": "ingredient"
     }
   ],
@@ -11019,6 +11031,12 @@
       "title": "식용유",
       "url": "/ko/ingredients/seasoning/cooking-oil",
       "type": "ingredient"
+    },
+    {
+      "id": "olive-oil",
+      "title": "올리브유",
+      "url": "/ko/ingredients/seasoning/olive-oil",
+      "type": "ingredient"
     }
   ],
   "salted-shrimp": [
@@ -12815,6 +12833,12 @@
       "id": "perilla-seed",
       "title": "들깨",
       "url": "/ko/ingredients/seasoning/perilla-seed",
+      "type": "ingredient"
+    },
+    {
+      "id": "cooking-oil",
+      "title": "식용유",
+      "url": "/ko/ingredients/seasoning/cooking-oil",
       "type": "ingredient"
     }
   ],
@@ -18498,6 +18522,12 @@
       "title": "달걀",
       "url": "/ko/ingredients/main/egg",
       "type": "ingredient"
+    },
+    {
+      "id": "olive-oil",
+      "title": "올리브유",
+      "url": "/ko/ingredients/seasoning/olive-oil",
+      "type": "ingredient"
     }
   ],
   "gyeranjjim": [
@@ -18905,6 +18935,22 @@
       "id": "sea-cucumber",
       "title": "해삼",
       "url": "/ko/ingredients/main/sea-cucumber",
+      "type": "ingredient"
+    }
+  ],
+  "olive-oil": [
+    {
+      "id": "cooking-oil",
+      "title": "식용유",
+      "url": "/ko/ingredients/seasoning/cooking-oil",
+      "type": "ingredient"
+    }
+  ],
+  "beoseot-bokkeum": [
+    {
+      "id": "olive-oil",
+      "title": "올리브유",
+      "url": "/ko/ingredients/seasoning/olive-oil",
       "type": "ingredient"
     }
   ]
