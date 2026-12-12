@@ -67,7 +67,7 @@
           "[소금](/ko/ingredients/seasoning/salt) 1/2작은술",
           "[대파](/ko/ingredients/seasoning/green-onion) 1/4대",
           "[당근](/ko/ingredients/main/carrot) 30g",
-          "식용유 1작은술"
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) 1작은술"
         ],
         "instructions": [
           {
@@ -222,7 +222,7 @@
         "yield_description": "4인분 (밑반찬 4~5회 분량)",
         "ingredients": [
           "잔[멸치](/ko/ingredients/main/anchovy)(세멸·자멸) 100g",
-          "식용유 1큰술",
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) 1큰술",
           "[다진 마늘](/ko/ingredients/seasoning/garlic) 1작은술",
           "[진간장](/ko/ingredients/seasoning/ganjang) 1작은술",
           "물 1큰술",
@@ -379,7 +379,7 @@
         "ingredients": [
           "[두부](/ko/ingredients/main/tofu) 1모(450g)",
           "[소금](/ko/ingredients/seasoning/salt) 1/3작은술",
-          "식용유 2큰술",
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) 2큰술",
           "[진간장](/ko/ingredients/seasoning/ganjang) 2큰술",
           "물 1/2컵",
           "[고춧가루](/ko/ingredients/seasoning/chili-powder) 1작은술",
@@ -534,7 +534,7 @@
         "ingredients": [
           "진미채 150g",
           "생수 3큰술",
-          "식용유 1큰술",
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) 1큰술",
           "[고춧가루](/ko/ingredients/seasoning/chili-powder) 1작은술",
           "[다진 마늘](/ko/ingredients/seasoning/garlic) 1작은술",
           "[고추장](/ko/ingredients/seasoning/gochujang) 1½큰술",
@@ -900,7 +900,7 @@
           "[감자](/ko/ingredients/main/potato)(중) 2개(약 300g)",
           "[양파](/ko/ingredients/main/onion) ¼개",
           "[당근](/ko/ingredients/main/carrot) 30g",
-          "식용유 1½큰술",
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) 1½큰술",
           "[소금](/ko/ingredients/seasoning/salt) ⅓작은술",
           "[후춧가루](/ko/ingredients/seasoning/black-pepper) 약간",
           "[통깨](/ko/ingredients/garnish/whole-sesame) ½작은술"
@@ -1052,7 +1052,7 @@
           "[당근](/ko/ingredients/main/carrot) 30g",
           "[풋고추](/ko/ingredients/seasoning/green-chili-pepper) 1개",
           "[홍고추](/ko/ingredients/seasoning/red-chili-pepper) ½개",
-          "식용유 1큰술",
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) 1큰술",
           "[다진 마늘](/ko/ingredients/seasoning/garlic) 1작은술",
           "다진 [파](/ko/ingredients/seasoning/green-onion) 1큰술",
           "[진간장](/ko/ingredients/seasoning/ganjang) 1큰술",
@@ -1277,7 +1277,7 @@
           "[새우젓](/ko/ingredients/seasoning/salted-shrimp) 2작은술",
           "[다진 마늘](/ko/ingredients/seasoning/garlic) 1작은술",
           "다진 [파](/ko/ingredients/seasoning/green-onion) 1큰술",
-          "식용유 1작은술",
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) 1작은술",
           "[들기름](/ko/ingredients/seasoning/perilla-oil) 1작은술",
           "[통깨](/ko/ingredients/garnish/whole-sesame) ½작은술"
         ],
@@ -1499,7 +1499,7 @@
           "국물용 [멸치](/ko/ingredients/main/anchovy) 8마리",
           "[다진 마늘](/ko/ingredients/seasoning/garlic) 1작은술",
           "[들기름](/ko/ingredients/seasoning/perilla-oil) 1큰술",
-          "식용유 1큰술",
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) 1큰술",
           "물 ¼컵",
           "[통깨](/ko/ingredients/garnish/whole-sesame) ½작은술"
         ],
@@ -1806,7 +1806,7 @@
           "[피망](/ko/ingredients/main/bell-pepper) ½개",
           "빨강 [파프리카](/ko/ingredients/main/bell-pepper) ½개",
           "[마늘](/ko/ingredients/seasoning/garlic) 3쪽",
-          "식용유 1큰술",
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) 1큰술",
           "토마토케첩 1½큰술",
           "물 1큰술",
           "[후춧가루](/ko/ingredients/seasoning/black-pepper) 약간"
@@ -2175,7 +2175,7 @@
           "[염장 미역줄기](/ko/ingredients/main/miyeok-julgi) 200g",
           "[당근](/ko/ingredients/main/carrot) 40g",
           "[양파](/ko/ingredients/main/onion) ¼개",
-          "식용유 1큰술",
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) 1큰술",
           "[다진 마늘](/ko/ingredients/seasoning/garlic) 1작은술",
           "[멸치](/ko/ingredients/main/anchovy) [다시마](/ko/ingredients/main/dashima) 육수 3큰술",
           "[국간장](/ko/ingredients/seasoning/ganjang) ½작은술",
@@ -2632,7 +2632,7 @@
         "yield_description": "4인분 (전분 빼기 30분 포함)",
         "ingredients": [
           "[감자](/ko/ingredients/main/potato) 400g(중간 크기 3개)",
-          "식용유 1큰술",
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) 1큰술",
           "[진간장](/ko/ingredients/seasoning/ganjang) 1½큰술",
           "물 1컵",
           "[다진 마늘](/ko/ingredients/seasoning/garlic) 1작은술",
@@ -2796,7 +2796,7 @@
           "[꽈리고추](/ko/ingredients/seasoning/green-chili-pepper) 200g",
           "[멸치](/ko/ingredients/main/anchovy)(소멸) 50g",
           "[마늘](/ko/ingredients/seasoning/garlic) 5쪽",
-          "식용유 1½큰술",
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) 1½큰술",
           "[진간장](/ko/ingredients/seasoning/ganjang) 1큰술",
           "물 2큰술",
           "[조청](/ko/ingredients/seasoning/jocheong) 1큰술",
@@ -2947,7 +2947,7 @@
         "ingredients": [
           "[마늘종](/ko/ingredients/main/garlic-scape) 200g",
           "[홍고추](/ko/ingredients/seasoning/red-chili-pepper) ½개",
-          "식용유 1큰술",
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) 1큰술",
           "[진간장](/ko/ingredients/seasoning/ganjang) 1큰술",
           "물 2큰술",
           "[참기름](/ko/ingredients/seasoning/sesame-oil) ½작은술",
@@ -3537,7 +3537,7 @@
           "[양파](/ko/ingredients/main/onion) ¼개",
           "[쪽파](/ko/ingredients/seasoning/scallion) 2대",
           "[다진 마늘](/ko/ingredients/seasoning/garlic) 1작은술",
-          "식용유 1큰술",
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) 1큰술",
           "[국간장](/ko/ingredients/seasoning/ganjang) 1작은술",
           "[소금](/ko/ingredients/seasoning/salt) 1꼬집",
           "[후춧가루](/ko/ingredients/seasoning/black-pepper) 약간",
@@ -3834,7 +3834,7 @@
           "[당근](/ko/ingredients/main/carrot) 60g",
           "[양파](/ko/ingredients/main/onion) 1개",
           "[달걀](/ko/ingredients/main/egg) 1개",
-          "식용유 2큰술",
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) 2큰술",
           "[다진 마늘](/ko/ingredients/seasoning/garlic) 2작은술",
           "[진간장](/ko/ingredients/seasoning/ganjang) 2½큰술",
           "[조청](/ko/ingredients/seasoning/jocheong) 1큰술",
@@ -4003,7 +4003,7 @@
           "[달걀](/ko/ingredients/main/egg) 1개",
           "찬물 1컵",
           "김칫국물 3큰술",
-          "식용유 4큰술"
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) 4큰술"
         ],
         "instructions": [
           {
@@ -4379,7 +4379,7 @@
           "[우엉](/ko/ingredients/main/burdock-root) 300g",
           "물(담금용) 4컵",
           "[식초](/ko/ingredients/seasoning/vinegar) 1큰술",
-          "식용유 1큰술",
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) 1큰술",
           "[진간장](/ko/ingredients/seasoning/ganjang) 2큰술",
           "물 1컵",
           "[조청](/ko/ingredients/seasoning/jocheong) 1큰술",
@@ -4535,7 +4535,7 @@
         "ingredients": [
           "[연근](/ko/ingredients/main/lotus-root) 300g",
           "[식초](/ko/ingredients/seasoning/vinegar) 1큰술",
-          "식용유 ½큰술",
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) ½큰술",
           "물 2컵",
           "[진간장](/ko/ingredients/seasoning/ganjang) 2큰술",
           "[조청](/ko/ingredients/seasoning/jocheong) 1½큰술",
@@ -5062,7 +5062,7 @@
         "ingredients": [
           "[청경채](/ko/ingredients/main/bok-choy) 4포기(약 300g)",
           "[마늘](/ko/ingredients/seasoning/garlic) 3쪽",
-          "식용유 1큰술",
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) 1큰술",
           "[국간장](/ko/ingredients/seasoning/ganjang) 1작은술",
           "[소금](/ko/ingredients/seasoning/salt) 1꼬집",
           "[후춧가루](/ko/ingredients/seasoning/black-pepper) 약간",
@@ -6121,7 +6121,7 @@
           "[소금](/ko/ingredients/seasoning/salt) 1/2작은술",
           "[대파](/ko/ingredients/seasoning/green-onion) 1대",
           "[달걀](/ko/ingredients/main/egg) 2개",
-          "식용유 1작은술",
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) 1작은술",
           "구운 [김](/ko/ingredients/main/gim) 1장",
           "[후춧가루](/ko/ingredients/seasoning/black-pepper) 또는 [산초](/ko/ingredients/seasoning/sancho)가루 1/4작은술"
         ],
@@ -6261,7 +6261,7 @@
           "움파산적(겨울)"
         ],
         "description": "소고기 산적은 양념한 쇠고기와 쪽파를 꼬치에 번갈아 꿰어 옷을 입히지 않고 구운 적(炙)으로, 설·추석 차례상과 잔칫상에 오르는 대표 명절 음식입니다.",
-        "summary": "[소고기](/ko/ingredients/main/beef) 산적은 양념한 [쇠고기](/ko/ingredients/main/beef)를 [쪽파](/ko/ingredients/seasoning/scallion)와 번갈아 꼬치에 꿰어 구운 음식입니다. 쇠고기와 파로 만든다 하여 파산적이라고도 부르며, 고기와 채소를 한 꼬치에 꿰어 맛과 영양을 함께 맞추는 한식의 특징이 잘 드러납니다.\r\n\r\n꼬치에 꿰어 굽거나 지지는 음식을 통틀어 적(炙)이라 하는데, 그 가운데 날재료를 양념해 꿰고 옷을 입히지 않고 굽는 것이 산적입니다. 꿴 재료에 [밀가루](/ko/ingredients/seasoning/wheat-flour)와 달걀옷을 입혀 지지면 누름적, 미리 익힌 재료를 색 맞춰 꿰면 궁중의 화양적이 됩니다. 명절에 흔히 만드는 햄·맛살 꼬치전은 누름적에 가까운 요즘 음식입니다. '산적(算炙)'이라는 이름은 꼬치에 꿴 모양이 셈할 때 쓰던 산가지를 이어 놓은 것 같다는 데서 왔다고 합니다.\r\n\r\n양념한 고기를 꼬챙이에 꿰어 굽는 방식은 조선시대의 설야멱으로 이어졌습니다. 눈 오는 밤에 찾는 고기구이라는 뜻의 설야멱은 고기를 굽다가 찬물에 잠깐 담갔다 다시 굽기를 되풀이해 겉은 타지 않고 속까지 연하게 익혔다고 합니다. 제사상에 적을 고일 때는 맨 아래에 생선적, 그 위에 고기적, 맨 위에 닭적을 올렸고, 2022년 성균관이 발표한 차례상 간소화 표준안에도 구이(적)는 기본 음식으로 들어 있습니다.\r\n\r\n산적은 철마다 재료가 바뀝니다. 봄에는 두릅, 가을에는 [송이](/ko/ingredients/main/matsutake-mushroom)를 끼우고, 겨울에는 달고 연한 [움파](/ko/ingredients/seasoning/green-onion)로, 정월에는 [흰떡](/ko/ingredients/main/garaetteok)을 끼운 떡산적으로 즐겼습니다. 겨울의 움파산적은 [떡국](/ko/banchan/tteokguk) 위에 얹는 고명으로도 쓰였습니다. 파는 굽는 동안 단맛이 올라와 [간장](/ko/ingredients/seasoning/ganjang) 양념한 고기와 잘 어울리며, 우둔처럼 기름기 적은 부위에 잔칼집을 넣으면 씹는 맛이 한결 부드러워집니다.",
+        "summary": "[소고기](/ko/ingredients/main/beef) 산적은 양념한 [쇠고기](/ko/ingredients/main/beef)를 [쪽파](/ko/ingredients/seasoning/scallion)와 번갈아 꼬치에 꿰어 구운 음식입니다. 쇠고기와 파로 만든다 하여 파산적이라고도 부르며, 고기와 채소를 한 꼬치에 꿰어 맛과 영양을 함께 맞추는 한식의 특징이 잘 드러납니다.\r\n\r\n꼬치에 꿰어 굽거나 지지는 음식을 통틀어 적(炙)이라 하는데, 그 가운데 날재료를 양념해 꿰고 옷을 입히지 않고 굽는 것이 산적입니다. 꿴 재료에 [밀가루](/ko/ingredients/seasoning/wheat-flour)와 달걀옷을 입혀 지지면 누름적, 미리 익힌 재료를 색 맞춰 꿰면 궁중의 화양적이 됩니다. 명절에 흔히 만드는 햄·맛살 꼬치전은 누름적에 가까운 요즘 음식입니다. '산적(算炙)'이라는 이름은 꼬치에 꿴 모양이 셈할 때 쓰던 산가지를 이어 놓은 것 같다는 데서 왔다고 합니다.\r\n\r\n양념한 고기를 꼬챙이에 꿰어 굽는 방식은 조선시대의 설야멱으로 이어졌습니다. 눈 오는 밤에 찾는 고기구이라는 뜻의 설야멱은 고기를 굽다가 찬물에 잠깐 담갔다 다시 굽기를 되풀이해 겉은 타지 않고 속까지 연하게 익혔다고 합니다. 제사상에 적을 고일 때는 맨 아래에 생선적, 그 위에 고기적, 맨 위에 닭적을 올렸고, 2022년 성균관이 발표한 차례상 간소화 표준안에도 구이(적)는 기본 음식으로 들어 있습니다.\r\n\r\n산적은 철마다 재료가 바뀝니다. 봄에는 [두릅](/ko/ingredients/main/dureup), 가을에는 [송이](/ko/ingredients/main/matsutake-mushroom)를 끼우고, 겨울에는 달고 연한 [움파](/ko/ingredients/seasoning/green-onion)로, 정월에는 [흰떡](/ko/ingredients/main/garaetteok)을 끼운 떡산적으로 즐겼습니다. 겨울의 움파산적은 [떡국](/ko/banchan/tteokguk) 위에 얹는 고명으로도 쓰였습니다. 파는 굽는 동안 단맛이 올라와 [간장](/ko/ingredients/seasoning/ganjang) 양념한 고기와 잘 어울리며, 우둔처럼 기름기 적은 부위에 잔칼집을 넣으면 씹는 맛이 한결 부드러워집니다.",
         "modified_recipe": [
           "육적: 쪽파 없이 고기만 넓적하게 저며 양념해 굽습니다. 차례상의 고기적으로 많이 올립니다.",
           "떡산적: 흰 가래떡을 고기와 같은 크기로 썰어 번갈아 꿰어 굽습니다. 굳은 떡은 살짝 데쳐 쓰며, 정월에 특히 즐겼습니다.",
@@ -6282,7 +6282,7 @@
           "[깨소금](/ko/ingredients/seasoning/sesame-seed) 1작은술",
           "[후춧가루](/ko/ingredients/seasoning/black-pepper) 1/4작은술",
           "[소금](/ko/ingredients/seasoning/salt) 1/4작은술",
-          "식용유 1큰술",
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) 1큰술",
           "[잣가루](/ko/ingredients/garnish/pine-nut) 1큰술",
           "대나무 꼬치(10cm) 8개"
         ],
@@ -6422,7 +6422,7 @@
           "[배](/ko/ingredients/main/korean-pear) 1/4개",
           "[당근](/ko/ingredients/main/carrot) 1/4개",
           "[달걀](/ko/ingredients/main/egg) 2개",
-          "식용유 1작은술",
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) 1작은술",
           "[소금](/ko/ingredients/seasoning/salt) 1작은술",
           "[식초](/ko/ingredients/seasoning/vinegar) 4큰술",
           "[설탕](/ko/ingredients/seasoning/sugar) 2큰술",
@@ -6876,7 +6876,7 @@
           "[소금](/ko/ingredients/seasoning/salt) 1/2작은술",
           "[설탕](/ko/ingredients/seasoning/sugar) 1작은술",
           "[통깨](/ko/ingredients/garnish/whole-sesame) 1큰술",
-          "식용유 3컵"
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) 3컵"
         ],
         "instructions": [
           {
@@ -7187,7 +7187,7 @@
           "[마늘](/ko/ingredients/seasoning/garlic) 1통",
           "[생강](/ko/ingredients/seasoning/ginger) 1톨(30g)",
           "[배](/ko/ingredients/main/korean-pear) 1개(넣지 않아도 됩니다)",
-          "불린 청각 20g"
+          "불린 [청각](/ko/ingredients/main/cheonggak) 20g"
         ],
         "instructions": [
           {
@@ -8804,7 +8804,7 @@
         "ingredients": [
           "[마늘종](/ko/ingredients/main/garlic-scape) 150g",
           "마른 [새우](/ko/ingredients/main/shrimp) 30g",
-          "식용유 1큰술",
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) 1큰술",
           "[진간장](/ko/ingredients/seasoning/ganjang) 2작은술",
           "물 2큰술",
           "[다진 마늘](/ko/ingredients/seasoning/garlic) ½작은술",
@@ -8946,7 +8946,7 @@
           "[호두](/ko/ingredients/garnish/walnut) 30g",
           "아몬드 30g",
           "호박씨 20g",
-          "식용유 1작은술",
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) 1작은술",
           "[다진 마늘](/ko/ingredients/seasoning/garlic) 1작은술",
           "[진간장](/ko/ingredients/seasoning/ganjang) 1작은술",
           "물 1큰술",
@@ -9952,7 +9952,7 @@
           "[고추장](/ko/ingredients/seasoning/gochujang) 3큰술",
           "[고춧가루](/ko/ingredients/seasoning/chili-powder) 1큰술",
           "[식초](/ko/ingredients/seasoning/vinegar) 3큰술",
-          "간 사과(또는 [배](/ko/ingredients/main/korean-pear)) 4큰술",
+          "간 [사과](/ko/ingredients/main/apple)(또는 [배](/ko/ingredients/main/korean-pear)) 4큰술",
           "간 [양파](/ko/ingredients/main/onion) 2큰술",
           "[진간장](/ko/ingredients/seasoning/ganjang) 1작은술",
           "[다진 마늘](/ko/ingredients/seasoning/garlic) 1작은술",

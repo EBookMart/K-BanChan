@@ -1596,6 +1596,18 @@
       "type": "ingredient"
     },
     {
+      "id": "dureup",
+      "title": "두릅",
+      "url": "/ko/ingredients/main/dureup",
+      "type": "ingredient"
+    },
+    {
+      "id": "dolnamul",
+      "title": "돌나물",
+      "url": "/ko/ingredients/main/dolnamul",
+      "type": "ingredient"
+    },
+    {
       "id": "collection-1",
       "title": "동지 상차림: 팥죽과 동치미로 맞는 가장 긴 밤",
       "url": "/ko/hot/dongji",
@@ -2846,10 +2858,205 @@
       "type": "ingredient"
     },
     {
+      "id": "apple",
+      "title": "사과",
+      "url": "/ko/ingredients/main/apple",
+      "type": "ingredient"
+    },
+    {
+      "id": "maesil",
+      "title": "매실",
+      "url": "/ko/ingredients/main/maesil",
+      "type": "ingredient"
+    },
+    {
       "id": "collection-1",
       "title": "동지 상차림: 팥죽과 동치미로 맞는 가장 긴 밤",
       "url": "/ko/hot/dongji",
       "type": "article"
+    }
+  ],
+  "cooking-oil": [
+    {
+      "id": "gyeran-mari",
+      "title": "계란말이",
+      "url": "/ko/banchan/gyeran-mari",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "myeolchi-bokkeum",
+      "title": "멸치볶음",
+      "url": "/ko/banchan/myeolchi-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "dubu-jorim",
+      "title": "두부조림",
+      "url": "/ko/banchan/dubu-jorim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "jinmichae-muchim",
+      "title": "진미채무침",
+      "url": "/ko/banchan/jinmichae-muchim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "gamjachae-bokkeum",
+      "title": "감자채볶음",
+      "url": "/ko/banchan/gamjachae-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "eomuk-bokkeum",
+      "title": "어묵볶음",
+      "url": "/ko/banchan/eomuk-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "aehobak-bokkeum",
+      "title": "애호박볶음",
+      "url": "/ko/banchan/aehobak-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "kimchi-bokkeum",
+      "title": "김치볶음",
+      "url": "/ko/banchan/kimchi-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "sosiji-yachae-bokkeum",
+      "title": "소시지야채볶음",
+      "url": "/ko/banchan/sosiji-yachae-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "miyeokjulgi-bokkeum",
+      "title": "미역줄기볶음",
+      "url": "/ko/banchan/miyeokjulgi-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "gamja-jorim",
+      "title": "감자조림",
+      "url": "/ko/banchan/gamja-jorim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "kkwarigochu-myeolchi-bokkeum",
+      "title": "꽈리고추멸치볶음",
+      "url": "/ko/banchan/kkwarigochu-myeolchi-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "maneuljong-bokkeum",
+      "title": "마늘종볶음",
+      "url": "/ko/banchan/maneuljong-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "beoseot-bokkeum",
+      "title": "버섯볶음",
+      "url": "/ko/banchan/beoseot-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "japchae",
+      "title": "잡채",
+      "url": "/ko/banchan/japchae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "kimchijeon",
+      "title": "김치전",
+      "url": "/ko/banchan/kimchijeon",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "ueong-jorim",
+      "title": "우엉조림",
+      "url": "/ko/banchan/ueong-jorim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "yeongeun-jorim",
+      "title": "연근조림",
+      "url": "/ko/banchan/yeongeun-jorim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "cheonggyeongchae-bokkeum",
+      "title": "청경채볶음",
+      "url": "/ko/banchan/cheonggyeongchae-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "tteokguk",
+      "title": "떡국",
+      "url": "/ko/banchan/tteokguk",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "sanjeok",
+      "title": "소고기 산적",
+      "url": "/ko/banchan/sanjeok",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "haepari-naengchae",
+      "title": "해파리냉채",
+      "url": "/ko/banchan/haepari-naengchae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "gim-bugak",
+      "title": "김부각",
+      "url": "/ko/banchan/gim-bugak",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "mareunsaeu-maneuljong-bokkeum",
+      "title": "마른새우마늘종볶음",
+      "url": "/ko/banchan/mareunsaeu-maneuljong-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "myeolchi-gyeongwaryu-bokkeum",
+      "title": "멸치견과류볶음",
+      "url": "/ko/banchan/myeolchi-gyeongwaryu-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "yeotgireum",
+      "title": "엿기름",
+      "url": "/ko/ingredients/seasoning/yeotgireum",
+      "type": "ingredient"
     }
   ],
   "anchovy": [
@@ -4868,6 +5075,24 @@
       "title": "미역줄기",
       "url": "/ko/ingredients/main/miyeok-julgi",
       "type": "ingredient"
+    },
+    {
+      "id": "ginseng",
+      "title": "인삼",
+      "url": "/ko/ingredients/main/ginseng",
+      "type": "ingredient"
+    },
+    {
+      "id": "dolnamul",
+      "title": "돌나물",
+      "url": "/ko/ingredients/main/dolnamul",
+      "type": "ingredient"
+    },
+    {
+      "id": "cheonggak",
+      "title": "청각",
+      "url": "/ko/ingredients/main/cheonggak",
+      "type": "ingredient"
     }
   ],
   "jocheong": [
@@ -5588,6 +5813,12 @@
       "id": "king-oyster-mushroom",
       "title": "새송이버섯",
       "url": "/ko/ingredients/main/king-oyster-mushroom",
+      "type": "ingredient"
+    },
+    {
+      "id": "cooking-oil",
+      "title": "식용유",
+      "url": "/ko/ingredients/seasoning/cooking-oil",
       "type": "ingredient"
     }
   ],
@@ -7576,6 +7807,12 @@
       "title": "취나물",
       "url": "/ko/ingredients/main/chwinamul",
       "type": "ingredient"
+    },
+    {
+      "id": "cheonggak",
+      "title": "청각",
+      "url": "/ko/ingredients/main/cheonggak",
+      "type": "ingredient"
     }
   ],
   "myeolchi-bokkeum": [
@@ -8705,6 +8942,30 @@
       "id": "dallae",
       "title": "달래",
       "url": "/ko/ingredients/main/dallae",
+      "type": "ingredient"
+    },
+    {
+      "id": "apple",
+      "title": "사과",
+      "url": "/ko/ingredients/main/apple",
+      "type": "ingredient"
+    },
+    {
+      "id": "persimmon",
+      "title": "감",
+      "url": "/ko/ingredients/main/persimmon",
+      "type": "ingredient"
+    },
+    {
+      "id": "maesil",
+      "title": "매실",
+      "url": "/ko/ingredients/main/maesil",
+      "type": "ingredient"
+    },
+    {
+      "id": "sea-cucumber",
+      "title": "해삼",
+      "url": "/ko/ingredients/main/sea-cucumber",
       "type": "ingredient"
     }
   ],
@@ -10476,6 +10737,12 @@
       "title": "도토리묵",
       "url": "/ko/ingredients/seasoning/dotorimuk",
       "type": "ingredient"
+    },
+    {
+      "id": "sea-cucumber",
+      "title": "해삼",
+      "url": "/ko/ingredients/main/sea-cucumber",
+      "type": "ingredient"
     }
   ],
   "squash": [
@@ -10745,6 +11012,12 @@
       "id": "perilla-seed",
       "title": "들깨",
       "url": "/ko/ingredients/seasoning/perilla-seed",
+      "type": "ingredient"
+    },
+    {
+      "id": "cooking-oil",
+      "title": "식용유",
+      "url": "/ko/ingredients/seasoning/cooking-oil",
       "type": "ingredient"
     }
   ],
@@ -12349,6 +12622,12 @@
       "title": "시래기",
       "url": "/ko/ingredients/main/siraegi",
       "type": "ingredient"
+    },
+    {
+      "id": "ginseng",
+      "title": "인삼",
+      "url": "/ko/ingredients/main/ginseng",
+      "type": "ingredient"
     }
   ],
   "sesame-seed": [
@@ -12994,6 +13273,12 @@
       "id": "miyeok-julgi",
       "title": "미역줄기",
       "url": "/ko/ingredients/main/miyeok-julgi",
+      "type": "ingredient"
+    },
+    {
+      "id": "cheonggak",
+      "title": "청각",
+      "url": "/ko/ingredients/main/cheonggak",
       "type": "ingredient"
     }
   ],
@@ -14170,6 +14455,12 @@
       "title": "열무",
       "url": "/ko/ingredients/main/young-radish",
       "type": "ingredient"
+    },
+    {
+      "id": "sea-cucumber",
+      "title": "해삼",
+      "url": "/ko/ingredients/main/sea-cucumber",
+      "type": "ingredient"
     }
   ],
   "wheat-flour": [
@@ -14385,6 +14676,12 @@
       "id": "dangmyeon",
       "title": "당면",
       "url": "/ko/ingredients/main/dangmyeon",
+      "type": "ingredient"
+    },
+    {
+      "id": "dolnamul",
+      "title": "돌나물",
+      "url": "/ko/ingredients/main/dolnamul",
       "type": "ingredient"
     }
   ],
@@ -14823,6 +15120,18 @@
       "title": "머위",
       "url": "/ko/ingredients/main/meowi",
       "type": "ingredient"
+    },
+    {
+      "id": "cheonggak",
+      "title": "청각",
+      "url": "/ko/ingredients/main/cheonggak",
+      "type": "ingredient"
+    },
+    {
+      "id": "sea-cucumber",
+      "title": "해삼",
+      "url": "/ko/ingredients/main/sea-cucumber",
+      "type": "ingredient"
     }
   ],
   "soybean": [
@@ -15036,6 +15345,12 @@
       "title": "우엉",
       "url": "/ko/ingredients/main/burdock-root",
       "type": "ingredient"
+    },
+    {
+      "id": "ginseng",
+      "title": "인삼",
+      "url": "/ko/ingredients/main/ginseng",
+      "type": "ingredient"
     }
   ],
   "chwinamul": [
@@ -15158,6 +15473,12 @@
       "title": "도토리묵",
       "url": "/ko/ingredients/seasoning/dotorimuk",
       "type": "ingredient"
+    },
+    {
+      "id": "sea-cucumber",
+      "title": "해삼",
+      "url": "/ko/ingredients/main/sea-cucumber",
+      "type": "ingredient"
     }
   ],
   "non-glutinous-rice-flour": [
@@ -15246,6 +15567,21 @@
       "id": "red-chili-pepper",
       "title": "홍고추",
       "url": "/ko/ingredients/seasoning/red-chili-pepper",
+      "type": "ingredient"
+    }
+  ],
+  "dureup": [
+    {
+      "id": "sanjeok",
+      "title": "소고기 산적",
+      "url": "/ko/banchan/sanjeok",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "ginseng",
+      "title": "인삼",
+      "url": "/ko/ingredients/main/ginseng",
       "type": "ingredient"
     }
   ],
@@ -15755,6 +16091,12 @@
       "type": "ingredient"
     },
     {
+      "id": "ginseng",
+      "title": "인삼",
+      "url": "/ko/ingredients/main/ginseng",
+      "type": "ingredient"
+    },
+    {
       "id": "collection-1",
       "title": "동지 상차림: 팥죽과 동치미로 맞는 가장 긴 밤",
       "url": "/ko/hot/dongji",
@@ -15910,6 +16252,15 @@
       "title": "유자",
       "url": "/ko/ingredients/main/yuja",
       "type": "ingredient"
+    }
+  ],
+  "cheonggak": [
+    {
+      "id": "dongchimi",
+      "title": "동치미",
+      "url": "/ko/banchan/dongchimi",
+      "type": "dish",
+      "dishCategory": "banchan"
     }
   ],
   "hairtail": [
@@ -16197,6 +16548,18 @@
       "id": "wood-ear-mushroom",
       "title": "목이버섯",
       "url": "/ko/ingredients/main/wood-ear-mushroom",
+      "type": "ingredient"
+    },
+    {
+      "id": "apple",
+      "title": "사과",
+      "url": "/ko/ingredients/main/apple",
+      "type": "ingredient"
+    },
+    {
+      "id": "ginseng",
+      "title": "인삼",
+      "url": "/ko/ingredients/main/ginseng",
       "type": "ingredient"
     },
     {
@@ -16615,6 +16978,15 @@
       "type": "ingredient"
     }
   ],
+  "apple": [
+    {
+      "id": "bibim-guksu",
+      "title": "비빔국수",
+      "url": "/ko/staple/bibim-guksu",
+      "type": "dish",
+      "dishCategory": "main_dish"
+    }
+  ],
   "oyster": [
     {
       "id": "songpyeon",
@@ -16745,12 +17117,6 @@
       "id": "green-pea",
       "title": "완두",
       "url": "/ko/ingredients/main/green-pea",
-      "type": "ingredient"
-    },
-    {
-      "id": "carrot",
-      "title": "당근",
-      "url": "/ko/ingredients/main/carrot",
       "type": "ingredient"
     },
     {
@@ -17141,6 +17507,12 @@
       "title": "냉면은 하나가 아니다: 평양·함흥·해주·진주의 냉면",
       "url": "/ko/story/naengmyeon-four-cities",
       "type": "story"
+    },
+    {
+      "id": "ginseng",
+      "title": "인삼",
+      "url": "/ko/ingredients/main/ginseng",
+      "type": "ingredient"
     }
   ],
   "gamja-jorim": [
@@ -17542,6 +17914,12 @@
       "id": "mustard-greens",
       "title": "갓",
       "url": "/ko/ingredients/main/mustard-greens",
+      "type": "ingredient"
+    },
+    {
+      "id": "cheonggak",
+      "title": "청각",
+      "url": "/ko/ingredients/main/cheonggak",
       "type": "ingredient"
     }
   ],
@@ -17998,6 +18376,14 @@
       "type": "ingredient"
     }
   ],
+  "dolnamul": [
+    {
+      "id": "water-dropwort",
+      "title": "미나리",
+      "url": "/ko/ingredients/main/water-dropwort",
+      "type": "ingredient"
+    }
+  ],
   "dallae": [
     {
       "id": "garlic-chives",
@@ -18063,6 +18449,32 @@
       "id": "mustard",
       "title": "겨자",
       "url": "/ko/ingredients/seasoning/mustard",
+      "type": "ingredient"
+    },
+    {
+      "id": "mussel",
+      "title": "홍합",
+      "url": "/ko/ingredients/main/mussel",
+      "type": "ingredient"
+    },
+    {
+      "id": "sea-cucumber",
+      "title": "해삼",
+      "url": "/ko/ingredients/main/sea-cucumber",
+      "type": "ingredient"
+    }
+  ],
+  "sea-cucumber": [
+    {
+      "id": "carrot",
+      "title": "당근",
+      "url": "/ko/ingredients/main/carrot",
+      "type": "ingredient"
+    },
+    {
+      "id": "cheonggukjang",
+      "title": "청국장",
+      "url": "/ko/ingredients/seasoning/cheonggukjang",
       "type": "ingredient"
     },
     {
@@ -18186,6 +18598,12 @@
       "title": "미역",
       "url": "/ko/ingredients/main/miyeok",
       "type": "ingredient"
+    },
+    {
+      "id": "sea-cucumber",
+      "title": "해삼",
+      "url": "/ko/ingredients/main/sea-cucumber",
+      "type": "ingredient"
     }
   ],
   "maesaengi": [
@@ -18200,6 +18618,12 @@
       "title": "감태",
       "url": "/ko/ingredients/main/gamtae",
       "type": "ingredient"
+    },
+    {
+      "id": "cheonggak",
+      "title": "청각",
+      "url": "/ko/ingredients/main/cheonggak",
+      "type": "ingredient"
     }
   ],
   "gamtae": [
@@ -18213,6 +18637,14 @@
       "id": "maesaengi",
       "title": "매생이",
       "url": "/ko/ingredients/main/maesaengi",
+      "type": "ingredient"
+    }
+  ],
+  "maesil": [
+    {
+      "id": "vinegar",
+      "title": "식초",
+      "url": "/ko/ingredients/seasoning/vinegar",
       "type": "ingredient"
     }
   ],
@@ -18276,6 +18708,12 @@
       "type": "ingredient"
     },
     {
+      "id": "persimmon",
+      "title": "감",
+      "url": "/ko/ingredients/main/persimmon",
+      "type": "ingredient"
+    },
+    {
       "id": "collection-1",
       "title": "동지 상차림: 팥죽과 동치미로 맞는 가장 긴 밤",
       "url": "/ko/hot/dongji",
@@ -18317,6 +18755,12 @@
       "id": "agar",
       "title": "한천",
       "url": "/ko/ingredients/seasoning/agar",
+      "type": "ingredient"
+    },
+    {
+      "id": "cheonggak",
+      "title": "청각",
+      "url": "/ko/ingredients/main/cheonggak",
       "type": "ingredient"
     }
   ],
@@ -18453,6 +18897,14 @@
       "id": "eomuk",
       "title": "어묵",
       "url": "/ko/ingredients/main/eomuk",
+      "type": "ingredient"
+    }
+  ],
+  "ginseng": [
+    {
+      "id": "sea-cucumber",
+      "title": "해삼",
+      "url": "/ko/ingredients/main/sea-cucumber",
       "type": "ingredient"
     }
   ]
