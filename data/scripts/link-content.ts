@@ -121,6 +121,11 @@ Object.values(philosophyConcepts).forEach((concept: any) => {
 const KO_CULINARY_ALIASES: Record<string, string[]> = {
   radish: ['무말랭이'],
   pollack: ['북어채'],
+  'red-chili-pepper': ['고추'],
+};
+
+const KO_LINK_EXCLUDED_TERMS: Record<string, Set<string>> = {
+  'razor-clam': new Set(['맛']),
 };
 
 ingredientsData.forEach((ing: any) => {
@@ -144,6 +149,7 @@ ingredientsData.forEach((ing: any) => {
     }
 
     terms.forEach((term) => {
+      if (lang === 'ko' && KO_LINK_EXCLUDED_TERMS[ing.slug]?.has(term)) return;
       const entry: DictEntry = {
         term,
         url: targetUrl,
@@ -248,6 +254,14 @@ function applyLinks(
             const isCountOrModifier = /(?:한|두|세|네|다섯|여섯|일곱|여덟|아홉|열|스무|서른|마흔|쉰|예순|일흔|여든|아흔|여러|몇|이|그|저|무슨|어떤|모든|각|온갖|별|수십|수백|나누어|함께|\d+)\s+$/.test(beforeText);
             const isVerbConjugation = /^(?:며|고|게|지|면|서|려|던|니|자)/.test(afterText);
             if (isCountOrModifier || isVerbConjugation) {
+              continue;
+            }
+          }
+
+          // 한국어 '고추'(red-chili-pepper) 링크 전용 별칭: 복합어(고추가루, 고추기름, 고추장, 고추냉이 등) 오탐 방지
+          if (locale === 'ko' && entry.targetId === 'red-chili-pepper' && m[2] === '고추') {
+            const isCompound = /^(?:장|가루|기름|냉이|부각|장아찌|잎|씨|모종)/.test(afterText);
+            if (isCompound) {
               continue;
             }
           }

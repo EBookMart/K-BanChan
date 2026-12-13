@@ -2510,13 +2510,6 @@
       "dishCategory": "banchan"
     },
     {
-      "id": "gochu-jangajji",
-      "title": "고추장아찌",
-      "url": "/ko/banchan/gochu-jangajji",
-      "type": "dish",
-      "dishCategory": "banchan"
-    },
-    {
       "id": "maneul-jangajji",
       "title": "마늘장아찌",
       "url": "/ko/banchan/maneul-jangajji",
@@ -2527,13 +2520,6 @@
       "id": "sangchu-geotjeori",
       "title": "상추겉절이",
       "url": "/ko/banchan/sangchu-geotjeori",
-      "type": "dish",
-      "dishCategory": "banchan"
-    },
-    {
-      "id": "dotorimuk-muchim",
-      "title": "도토리묵무침",
-      "url": "/ko/banchan/dotorimuk-muchim",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -2571,13 +2557,6 @@
       "url": "/ko/staple/patjuk",
       "type": "dish",
       "dishCategory": "main_dish"
-    },
-    {
-      "id": "baechu-kimchi",
-      "title": "배추김치",
-      "url": "/ko/banchan/baechu-kimchi",
-      "type": "dish",
-      "dishCategory": "banchan"
     },
     {
       "id": "kkakdugi",
@@ -11505,6 +11484,20 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "yangpa-jangajji",
+      "title": "양파장아찌",
+      "url": "/ko/banchan/yangpa-jangajji",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "gochu-jangajji",
+      "title": "고추장아찌",
+      "url": "/ko/banchan/gochu-jangajji",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "dotorimuk-muchim",
       "title": "도토리묵무침",
       "url": "/ko/banchan/dotorimuk-muchim",
@@ -11515,6 +11508,27 @@
       "id": "dongchimi",
       "title": "동치미",
       "url": "/ko/banchan/dongchimi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "baechu-kimchi",
+      "title": "배추김치",
+      "url": "/ko/banchan/baechu-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "kkakdugi",
+      "title": "깍두기",
+      "url": "/ko/banchan/kkakdugi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "chonggak-kimchi",
+      "title": "총각김치",
+      "url": "/ko/banchan/chonggak-kimchi",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -11554,6 +11568,20 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "gochu-bugak",
+      "title": "고추부각",
+      "url": "/ko/banchan/gochu-bugak",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "jasaek-goguma-bugak",
+      "title": "자색고구마부각",
+      "url": "/ko/banchan/jasaek-goguma-bugak",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "hobakgoji-namul",
       "title": "호박고지나물",
       "url": "/ko/banchan/hobakgoji-namul",
@@ -11564,6 +11592,13 @@
       "id": "parae-muchim",
       "title": "파래무침",
       "url": "/ko/banchan/parae-muchim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "oi-sobagi",
+      "title": "오이소박이",
+      "url": "/ko/banchan/oi-sobagi",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -11580,6 +11615,13 @@
       "url": "/ko/banchan/dongtae-jjigae",
       "type": "dish",
       "dishCategory": "banchan"
+    },
+    {
+      "id": "kimchi-bokkeumbap",
+      "title": "김치볶음밥",
+      "url": "/ko/staple/kimchi-bokkeumbap",
+      "type": "dish",
+      "dishCategory": "main_dish"
     },
     {
       "id": "obangsaek",
@@ -11780,15 +11822,69 @@
       "type": "story"
     },
     {
+      "id": "radish",
+      "title": "무",
+      "url": "/ko/ingredients/main/radish",
+      "type": "ingredient"
+    },
+    {
+      "id": "anchovy",
+      "title": "멸치",
+      "url": "/ko/ingredients/main/anchovy",
+      "type": "ingredient"
+    },
+    {
+      "id": "green-chili-pepper",
+      "title": "풋고추",
+      "url": "/ko/ingredients/seasoning/green-chili-pepper",
+      "type": "ingredient"
+    },
+    {
+      "id": "sancho",
+      "title": "산초",
+      "url": "/ko/ingredients/seasoning/sancho",
+      "type": "ingredient"
+    },
+    {
+      "id": "ginger",
+      "title": "생강",
+      "url": "/ko/ingredients/seasoning/ginger",
+      "type": "ingredient"
+    },
+    {
+      "id": "scallion",
+      "title": "실파",
+      "url": "/ko/ingredients/seasoning/scallion",
+      "type": "ingredient"
+    },
+    {
       "id": "chili-powder",
       "title": "고춧가루",
       "url": "/ko/ingredients/seasoning/chili-powder",
       "type": "ingredient"
     },
     {
+      "id": "black-pepper",
+      "title": "후춧가루",
+      "url": "/ko/ingredients/seasoning/black-pepper",
+      "type": "ingredient"
+    },
+    {
       "id": "shredded-red-chili",
       "title": "실고추",
       "url": "/ko/ingredients/garnish/shredded-red-chili",
+      "type": "ingredient"
+    },
+    {
+      "id": "egg-yolk-jidan",
+      "title": "계란 노른자 지단",
+      "url": "/ko/ingredients/garnish/egg-yolk-jidan",
+      "type": "ingredient"
+    },
+    {
+      "id": "dolnamul",
+      "title": "돌나물",
+      "url": "/ko/ingredients/main/dolnamul",
       "type": "ingredient"
     }
   ],
@@ -19447,12 +19543,6 @@
       "id": "shredded-red-chili",
       "title": "실고추",
       "url": "/ko/ingredients/garnish/shredded-red-chili",
-      "type": "ingredient"
-    },
-    {
-      "id": "egg-yolk-jidan",
-      "title": "계란 노른자 지단",
-      "url": "/ko/ingredients/garnish/egg-yolk-jidan",
       "type": "ingredient"
     },
     {
