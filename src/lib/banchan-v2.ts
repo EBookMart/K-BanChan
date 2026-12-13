@@ -1,5 +1,5 @@
 import banchanData from "../../data/generated/banchan_linked.json";
-import foodTypesData from "../../data/generated/food_types.json";
+import foodTypesData from "../../data/generated/food_types_linked.json";
 import foodGroupsData from "../../data/generated/food_groups.json";
 import sectionsData from "../../data/generated/sections.json";
 import type { Banchan, FoodType, FoodGroup, SectionInfo, Locale } from "../types/banchan-v2";
@@ -282,17 +282,20 @@ export function getFoodGroupInfo(groupCode: string, locale: Locale): { label: st
   };
 }
 
-export function getFoodTypeInfo(typeCode: string, locale: Locale): { label: string, nameRoman: string, criteria: string, examples: string } {
+export function getFoodTypeInfo(typeCode: string, locale: Locale): { label: string, nameRoman: string, criteria: string, examples: string, description: string, metaDescription: string } {
   const t = foodTypes.find(x => x.id === typeCode);
-  if (!t) return { label: typeCode, nameRoman: '', criteria: '', examples: '' };
+  if (!t) return { label: typeCode, nameRoman: '', criteria: '', examples: '', description: '', metaDescription: '' };
   
-  const trans = t.translations?.[locale] || t.translations?.['en'] || {};
-  const label = t.translations?.[locale]?.label || t.type_name || typeCode;
+  const trans = t.translations?.[locale];
+  const fallbackTrans = t.translations?.['en'];
+  const label = trans?.label || t.type_name || typeCode;
   return {
     label,
     nameRoman: t.name_roman || '',
-    criteria: trans.criteria || '',
-    examples: trans.examples || ''
+    criteria: trans?.criteria || fallbackTrans?.criteria || '',
+    examples: trans?.examples || fallbackTrans?.examples || '',
+    description: trans?.description || '',
+    metaDescription: trans?.meta_description || ''
   };
 }
 

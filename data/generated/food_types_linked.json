@@ -1,0 +1,3906 @@
+[
+  {
+    "id": "A1",
+    "group_name": "A 국물찬류",
+    "type_name": "국",
+    "name_roman": "Guk",
+    "translations": {
+      "ko": {
+        "label": "국",
+        "criteria": "국물의 비중이 크고 일상 반상에서 밥에 곁들이는 비교적 묽은 음식. 맑은국, 토장국, 냉국 등을 포함한다.",
+        "examples": "미역국, 콩나물국, 아욱국, 오이냉국",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "A2",
+    "group_name": "A 국물찬류",
+    "type_name": "탕·곰탕",
+    "name_roman": "Tang·Gomtang",
+    "translations": {
+      "ko": {
+        "label": "탕·곰탕",
+        "criteria": "육류·어패류·뼈·내장 등을 충분히 끓여 맛을 우려낸 음식. 관습적 명칭을 우선하되 장시간 추출 여부를 속성으로 기록한다.",
+        "examples": "갈비탕, 설렁탕, 곰탕, 삼계탕, 추어탕",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "A3",
+    "group_name": "A 국물찬류",
+    "type_name": "찌개",
+    "name_roman": "Jjigae",
+    "translations": {
+      "ko": {
+        "label": "찌개",
+        "criteria": "국보다 국물이 적고 간이 진하며 건더기와 양념의 맛이 중심인 국물찬. 주방에서 완성하여 제공하는 것이 일반적이다.",
+        "examples": "된장찌개, 김치찌개, 순두부찌개",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "A4",
+    "group_name": "A 국물찬류",
+    "type_name": "전골",
+    "name_roman": "Jeongol",
+    "translations": {
+      "ko": {
+        "label": "전골",
+        "criteria": "여러 재료를 냄비나 전골틀에 배열하고 식탁에서 끓이며 공동으로 덜어 먹는 음식. 제공 방식이 핵심 기준이다.",
+        "examples": "불고기전골, 버섯전골, 곱창전골, 신선로",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "B1",
+    "group_name": "B 습열 조리찬",
+    "type_name": "찜",
+    "name_roman": "Jjim",
+    "translations": {
+      "ko": {
+        "label": "찜",
+        "criteria": "수증기 또는 양념 국물로 익히는 음식. 증기찜과 양념국물찜을 구분한다.",
+        "examples": "달걀찜, 생선찜, 갈비찜, 닭찜",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "B2",
+    "group_name": "B 습열 조리찬",
+    "type_name": "선",
+    "name_roman": "Seon",
+    "translations": {
+      "ko": {
+        "label": "선",
+        "criteria": "채소·생선 등에 소를 넣거나 성형한 뒤 찌거나 익힌 전통 찬품. 구조적 특징이 핵심이다.",
+        "examples": "오이선, 호박선, 가지선, 어선",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "B3",
+    "group_name": "B 습열 조리찬",
+    "type_name": "조림",
+    "name_roman": "Jorim",
+    "translations": {
+      "ko": {
+        "label": "조림",
+        "criteria": "소량의 양념 국물을 졸여 재료에 맛을 스며들게 하는 음식.",
+        "examples": "고등어조림, 감자조림, 두부조림, 장조림",
+        "description": "조림은 적은 양의 양념 국물에 재료를 넣고 약한 불에서 오래 졸여 맛을 속까지 스미게 하는 음식입니다. 궁중에서는 '조리니'라고 불렀습니다. 이성우에 따르면 1700년대까지의 조리서에는 '조림'이라는 이름이 보이지 않는데, 요리 이름이 아직 세분되지 않았기 때문입니다. 이름은 19세기 말 『시의전서』의 장조림법에서 처음 나타나며, [쇠고기](/ko/ingredients/main/beef)를 큼직하게 잘라 [진간장](/ko/ingredients/seasoning/ganjang)에 바짝 졸이면 오래 두어도 변하지 않는다고 하였습니다. 1795년 『원행을묘정리의궤』의 수라상에도 장조림으로 보이는 음식들이 올라 있습니다.\n\n조림은 반상에 가장 흔히 오르는 반찬이고, 그중 생선조림은 한국을 대표하는 반찬입니다. 조선시대 조리서에는 붕어·[민어](/ko/ingredients/main/croaker)·[도미](/ko/ingredients/main/sea-bream)·[준치](/ko/ingredients/main/chinese-herring)·[조기](/ko/ingredients/main/yellow-croaker)·[고등어](/ko/ingredients/main/mackerel)·[갈치](/ko/ingredients/main/hairtail) 등 여러 생선 조림이 실렸고, 단백질이 귀하던 서민 밥상에서 큰 몫을 했습니다. 방신영의 『우리나라 음식 만드는 법』(1952)은 14가지 조림을 소개하면서, 어느 생선이든 같은 법으로 만든다고 하였습니다.\n\n조림의 간은 주로 [간장](/ko/ingredients/seasoning/ganjang)으로 합니다. 다만 고등어나 꽁치처럼 비린내가 강한 등푸른생선에는 [고추장](/ko/ingredients/seasoning/gochujang)이나 [고춧가루](/ko/ingredients/seasoning/chili-powder)를 섞고, 냄비 바닥에 무를 깔아 생선이 눋지 않게 하면서 무에도 맛이 배게 합니다. [생강](/ko/ingredients/seasoning/ginger)을 얇게 저며 넣으면 비린내와 기름기가 덜해집니다. 국물을 끼얹어 가며 졸여야 위아래에 고루 간이 들고, 생선은 자주 뒤적이면 부서지므로 그대로 둡니다. 감자·[두부](/ko/ingredients/main/tofu)·[연근](/ko/ingredients/main/lotus-root)·[우엉](/ko/ingredients/main/burdock-root)·콩·메추리알처럼 오래 두고 먹는 밑반찬 조림은 국물이 거의 없어질 때까지 졸여 저장성을 높입니다. 조림 국물에 녹말을 풀어 윤기 나게 엉기게 하면 '초(炒)'라 하여 따로 구분합니다.",
+        "meta_description": "간장이나 고추장 양념 국물을 바특하게 졸여 맛을 재료 속까지 스미게 하는 한국의 조림. 장조림에서 시작된 이름의 역사와 생선조림, 밑반찬 조림의 공통 조리법을 소개합니다."
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "B4",
+    "group_name": "B 습열 조리찬",
+    "type_name": "초",
+    "name_roman": "Cho",
+    "translations": {
+      "ko": {
+        "label": "초",
+        "criteria": "간장·당·식초 또는 전분 등을 사용해 윤기와 농도를 내는 전통 조림형 찬품.",
+        "examples": "홍합초, 전복초, 연근초",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "C1",
+    "group_name": "C 건열·유지 조리찬",
+    "type_name": "구이",
+    "name_roman": "Gui",
+    "translations": {
+      "ko": {
+        "label": "구이",
+        "criteria": "직화, 석쇠, 팬, 오븐 등의 건열로 익히는 음식.",
+        "examples": "불고기, 갈비구이, 생선구이, 더덕구이",
+        "description": "구이는 재료를 불에 직접 쬐거나 달군 판 위에서 익히는 음식으로, 사람이 가장 먼저 익힌 조리법이라 할 수 있습니다. 이성우는 처음에는 고기를 꼬챙이에 꿰어 불에 쬐었고(炙, 적), 이어 달군 돌 위에 굽다가(燔, 번), 쇠가 흔해지면서 번철 같은 철판에 굽게 되었다고 설명합니다. 꼬챙이 대신 석쇠를 쓰는 방식은 조선 후기에 퍼져, 『임원십육지』는 이제 철망을 쓰니 꼬챙이가 필요 없어졌다고 적었습니다. 1795년 『원행을묘정리의궤』의 수라상은 구이를 '적'과 '구이'로 나누어 적었는데, 둘의 차이는 관습적인 것이었습니다. 지금은 꼬치에 꿰어 굽거나 지지는 것을 따로 '적'이라 하여 구이와 구분합니다.\n\n양념한 고기를 굽는 전통은 꽤 오래되었습니다. 중국 문헌 『수신기』는 북방의 '맥적'을 장과 [마늘](/ko/ingredients/seasoning/garlic)로 양념해 불에 직접 굽는다고 적었는데, 맥(貊)을 고구려로 보아 오늘날 불고기의 먼 조상으로 여기기도 합니다. 생선구이도 일상의 반찬이자 잔치와 제사 음식으로 두루 쓰였습니다. 봄에는 [조기](/ko/ingredients/main/yellow-croaker), 여름에는 [간고등어](/ko/ingredients/main/mackerel), 가을에는 [갈치](/ko/ingredients/main/hairtail), 겨울에는 청어를 즐겨 구웠고, 지금도 굴비구이와 고등어구이가 특히 사랑받습니다.\n\n한국 구이에는 공통된 요령이 있습니다. [소금](/ko/ingredients/seasoning/salt)만 뿌려 재료 맛을 살리는 소금구이와, [간장](/ko/ingredients/seasoning/ganjang)에 파·마늘·[참기름](/ko/ingredients/seasoning/sesame-oil) 등을 섞은 양념장을 발라 굽는 양념구이로 크게 나뉩니다. 양념구이는 『시의전서』에 적힌 대로 먼저 간장과 참기름을 섞은 유장을 발라 애벌로 굽고, 마지막에 양념장을 발라 잠깐만 더 굽습니다. 양념에 든 장과 당은 쉽게 타기 때문입니다. [더덕](/ko/ingredients/main/deodeok)이나 황태처럼 단단하거나 마른 재료는 두드리거나 불려 결을 부드럽게 한 뒤 굽습니다.",
+        "meta_description": "고기와 생선, 채소를 불에 직접 또는 달군 판 위에서 익히는 한국의 구이. 꼬챙이에 꿰어 굽던 적에서 석쇠와 팬으로 이어진 역사와, 유장 애벌구이 같은 공통 조리법을 소개합니다."
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "C2",
+    "group_name": "C 건열·유지 조리찬",
+    "type_name": "전·부침·지짐",
+    "name_roman": "Jeon·Buchim·Jijim",
+    "translations": {
+      "ko": {
+        "label": "전·부침·지짐",
+        "criteria": "재료에 가루·달걀옷을 입히거나 반죽하여 기름을 두른 팬에서 얇게 지진 음식.",
+        "examples": "동태전, 호박전, 파전, 녹두전",
+        "description": "전은 고기·생선·채소를 얇게 썰거나 다져 [밀가루](/ko/ingredients/seasoning/wheat-flour)와 달걀옷을 입히고, 기름 두른 번철에 지진 음식입니다. 전유화(煎油花), 전유어(煎油魚), 저냐, 간납이라고도 하는데, 지금은 전유어가 생선전만을 가리키지만 조선시대에는 전 전체를 부르는 말이었습니다. 1795년 『원행을묘정리의궤』에는 숭어·간·양·꿩·메추라기로 부친 '각색전유화'가 수라상과 잔칫상에 자주 오르고, 이를 [참기름](/ko/ingredients/seasoning/sesame-oil)으로 지졌다고 적혀 있습니다.\n\n조선시대에는 기름을 짜는 기술이 발달하지 못해 [콩기름](/ko/ingredients/seasoning/cooking-oil) 같은 기름을 넉넉히 얻을 수 없었습니다. 그래서 한국 음식은 기름에 튀기기보다 참기름으로 지지는 전과 불에 굽는 구이가 발달했고, 전은 그만큼 귀한 음식이었습니다. 집 안에 기름 냄새가 퍼지는 날은 명절, 잔칫날, 제삿날이었고, 제삿날에 기름 냄새가 나야 조상이 찾아온다는 말까지 있었습니다. 『시의전서』는 제사와 큰상에 전유어를 족편·[수육](/ko/banchan/suyuk-bossam)과 함께 담는 법을 적었습니다.\n\n전은 만드는 방식에 따라 두 갈래로 나뉩니다. 하나는 재료를 얇게 저미거나 다져 빚어 밀가루와 달걀옷을 차례로 입혀 지지는 방식으로, 생선전·육전·동그랑땡(완자전)·호박전이 여기에 듭니다. [표고](/ko/ingredients/main/shiitake-mushroom)나 [풋고추](/ko/ingredients/seasoning/green-chili-pepper) 안에 양념한 고기를 채워 지지기도 합니다. 다른 하나는 파·[부추](/ko/ingredients/main/garlic-chives) 같은 재료를 반죽에 섞어 얇고 넓게 부치는 방식으로, 부침개 또는 지짐개라고 부릅니다. 여름에는 갓 캔 [감자](/ko/ingredients/main/potato)를 갈아 감자전을, 겨울에는 불린 [녹두](/ko/ingredients/main/mung-bean)를 갈아 녹두전을 부쳤고, 강원도 메밀전과 부산 동래파전처럼 고장의 이름을 단 전도 많습니다.\n\n공통된 요령은 밑간을 하고, 밀가루를 얇게 묻혀 털어 낸 뒤 달걀옷을 입혀, 알맞게 달군 팬에서 앞뒤를 노릇하게 지지는 것입니다. 『규합총서』는 달걀물을 먼저 팬에 펴고 그 위에 생선을 올려 지지면 겉이 매끈하고 빛깔이 곱다고 하였습니다. 전은 대개 초간장을 곁들여 냅니다.",
+        "meta_description": "재료에 밀가루와 달걀옷을 입히거나 반죽해 기름 두른 팬에 지지는 한국의 전. 귀한 기름으로 부쳐 명절과 제사에 올리던 역사와, 생선전·부침개의 공통 조리법을 소개합니다."
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "C3",
+    "group_name": "C 건열·유지 조리찬",
+    "type_name": "적",
+    "name_roman": "Jeok",
+    "translations": {
+      "ko": {
+        "label": "적",
+        "criteria": "재료를 꼬치에 꿰거나 일정한 형태로 배열하여 굽거나 지진 음식.",
+        "examples": "산적, 누름적, 화양적",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "C4",
+    "group_name": "C 건열·유지 조리찬",
+    "type_name": "볶음",
+    "name_roman": "Bokkeum",
+    "translations": {
+      "ko": {
+        "label": "볶음",
+        "criteria": "적은 양의 기름으로 재료를 저으며 익히는 음식. 국물을 졸이는 과정이 중심이면 조림으로 본다.",
+        "examples": "멸치볶음, 제육볶음, 오징어볶음, 잡채",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "C5",
+    "group_name": "C 건열·유지 조리찬",
+    "type_name": "튀김·부각·튀각",
+    "name_roman": "Twigim·Bugak·Twigak",
+    "translations": {
+      "ko": {
+        "label": "튀김·부각·튀각",
+        "criteria": "많은 기름 속에서 익히거나, 건조·풀칠 전처리 후 바삭하게 튀겨 내는 음식. 일반 튀김, 부각, 튀각을 포함한다.",
+        "examples": "김부각, 다시마튀각, 고추부각, 새우튀김, 채소튀김",
+        "description": "기름이 귀했던 조선시대에는 기름에 튀기는 음식이 드물었습니다. 그 가운데서 한국 고유의 튀김으로 자리 잡은 것이 부각과 튀각입니다. 둘 다 수분이 적은 재료를 기름에 튀겨 바삭하게 만든다는 점은 같지만, 옷을 입히느냐에 따라 나뉩니다.\n\n부각은 제철에 많이 나는 채소나 해조류를 그대로, 또는 찹쌀풀이나 [밀가루](/ko/ingredients/seasoning/wheat-flour)를 발라 볕 좋은 날 바싹 말려 두었다가 기름에 튀긴 음식입니다. 일본 튀김처럼 밀가루와 달걀물을 입히거나 중국 튀김처럼 [녹말](/ko/ingredients/seasoning/starch)을 묻혀 바로 튀기지 않고, 마른 것을 튀긴다는 점이 다릅니다. 찹쌀풀 덕분에 튀기면 부풀어 오르며 바삭하고 고소해집니다. 1766년 『증보산림경제』에는 [찹쌀](/ko/ingredients/main/glutinous-rice) 반죽을 말려 기름에 지지면 부풀어 아삭해진다는 법이 있고, 19세기 『오주연문장전산고』에는 참죽 순에 찹쌀풀을 발라 말렸다가 튀겨 반찬과 술안주로 먹는다고 하였습니다. 재료가 넉넉할 때 만들어 두었다가 필요할 때 튀겨 귀한 손님상이나 주안상에 올렸고, 특히 사찰음식으로 발달하여 [들깨](/ko/ingredients/seasoning/perilla-seed) 꽃송이나 차조기 꽃송이로도 부각을 만듭니다. 김·고추·[깻잎](/ko/ingredients/main/perilla-leaf)·[다시마](/ko/ingredients/main/dashima)·[연근](/ko/ingredients/main/lotus-root)·[감자](/ko/ingredients/main/potato) 등으로 만듭니다.\n\n튀각은 옷을 입히지 않고 재료를 그대로 기름에 튀긴 것으로, 다시마·참죽잎·[호두](/ko/ingredients/garnish/walnut)가 대표적입니다. '튀각(투곽)'이라는 말은 1787년 『고사십이집』에 처음 나오는데, 다시마를 기름에 지진 것으로 채식 반찬이 된다고 하였습니다. 밥반찬인 자반의 범주에 들어 [다시마튀각](/ko/ingredients/main/dashima)을 다시마자반이라고도 부릅니다.\n\n공통 요령은 재료를 바싹 말리는 데서 시작합니다. 습한 날에는 잘 마르지 않고 쉬거나 곰팡이가 생기므로 화창한 날을 골라 말리고, 말린 재료는 습기가 들지 않게 밀폐해 보관합니다. 튀길 때는 기름 온도를 알맞게 맞춰 금방 건져 내야 타지 않고, 건진 뒤에는 기름을 충분히 빼야 눅눅해지지 않습니다. 새우튀김이나 채소튀김처럼 튀김옷을 입혀 튀기는 일반 튀김은 [식용유](/ko/ingredients/seasoning/cooking-oil)가 흔해진 오늘날 널리 먹게 된 갈래로, 이 유형에 함께 둡니다.",
+        "meta_description": "말린 채소나 해조류를 기름에 튀겨 바삭하게 먹는 한국의 부각과 튀각, 그리고 튀김. 찹쌀풀을 발라 볕에 말리는 부각의 역사와, 옷 없이 튀기는 튀각의 차이를 소개합니다."
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "D1",
+    "group_name": "D 나물·무침찬",
+    "type_name": "생채",
+    "name_roman": "Saengchae",
+    "translations": {
+      "ko": {
+        "label": "생채",
+        "criteria": "주재료를 가열하지 않거나 생재료의 조직감이 중심이 되도록 양념한 음식.",
+        "examples": "무생채, 오이생채, 봄동생채",
+        "description": "생채는 채소를 익히지 않고 날로 썰거나 찢어 양념에 무친 나물입니다. 나물을 넓게 보면 날로 무친 생채와 익혀 무친 숙채로 나뉘는데, 조선시대 조리서에 실린 나물은 대개 숙채이고 생채는 드뭅니다. 그때는 재배 채소보다 산나물과 들나물이 많았고, 재배 채소도 야생에 가까워 쓰고 떫은맛을 빼려고 데쳐 먹었기 때문으로 봅니다. 재배 채소가 부드러워지면서 무·[오이](/ko/ingredients/main/cucumber)·[도라지](/ko/ingredients/main/doraji)·[더덕](/ko/ingredients/main/deodeok)·[상추](/ko/ingredients/main/lettuce)·[봄동](/ko/ingredients/main/napa-cabbage) 같은 생채가 밥상에 흔히 오르게 되었습니다.\n\n생채는 채소의 아삭한 식감과 신선한 향을 살리는 것이 중심입니다. 무나 오이처럼 물기가 많은 채소는 [소금](/ko/ingredients/seasoning/salt)에 살짝 절여 물기를 뺀 뒤 무치고, 도라지나 더덕처럼 쓴맛이 있는 뿌리는 물에 담가 쓴맛을 우려냅니다. 양념은 소금이나 [간장](/ko/ingredients/seasoning/ganjang)에 [고춧가루](/ko/ingredients/seasoning/chili-powder)·파·[마늘](/ko/ingredients/seasoning/garlic)·깨를 쓰고, [식초](/ko/ingredients/seasoning/vinegar)를 더해 새콤하게 맛을 내는 경우가 많습니다. 숙채와 달리 시간이 지나면 물이 생기고 숨이 죽으므로 먹기 직전에 무치는 것이 좋습니다. [배추](/ko/ingredients/main/napa-cabbage)를 살짝 절여 바로 무쳐 먹는 겉절이는 생채에 가까운 김치로 볼 수 있습니다.",
+        "meta_description": "채소를 익히지 않고 날로 썰어 양념에 무치는 한국의 생채. 무생채·오이생채·겉절이처럼 아삭한 식감과 새콤한 맛을 살리는 생채의 특징과 공통 조리법을 소개합니다."
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "D2",
+    "group_name": "D 나물·무침찬",
+    "type_name": "숙채",
+    "name_roman": "Sukchae",
+    "translations": {
+      "ko": {
+        "label": "숙채",
+        "criteria": "데치기·삶기·찌기·볶기 등으로 가열한 채소·산채를 조미한 음식.",
+        "examples": "시금치나물, 숙주나물, 가지나물",
+        "description": "숙채는 채소를 데치거나 삶거나 볶아서 양념한 나물로, 한국인의 상차림에서 빠지지 않는 음식입니다. 좁은 뜻의 '나물'은 바로 이 숙채를 가리킵니다. 중세국어에서 '나물'은 본래 먹을 수 있는 식물을 뜻했는데, 여기에 밥과 함께 먹는 반찬이라는 뜻이 더해졌습니다. 고려 말의 외국어 학습서 『노걸대』에는 연근·[오이](/ko/ingredients/main/cucumber)·가지·무·[시금치](/ko/ingredients/main/spinach) 같은 재배 채소를 일컫는 말로 이 말이 보입니다.\n\n조선 사람들은 나물을 곡식만큼 중히 여겼습니다. 『산림경제』는 곡식이 잘되지 못한 것을 기(飢), 채소가 잘되지 못한 것을 근(饉)이라 한다며, 오곡 다음으로 채소가 중요하다고 강조했습니다. 서유구의 『임원경제지』는 128종의 나물을 정리했고, 1924년 『조선무쌍신식요리제법』은 나물을 무·[배추](/ko/ingredients/main/napa-cabbage)·[콩나물](/ko/ingredients/main/soybean-sprouts) 같은 '집나물'과 [원추리](/ko/ingredients/main/wonchuri)·냉이·비름 같은 '들나물'로 나누었습니다. 조선시대 조리서의 나물이 대개 숙채인 것은 산나물과 들나물이 많아 쓰고 떫은맛을 데쳐서 빼야 했기 때문입니다.\n\n숙채의 공통 요령은 데치기에서 갈립니다. 넉넉한 끓는 물(채소의 약 5배)에 [소금](/ko/ingredients/seasoning/salt)을 조금 넣고 짧게 데친 뒤 찬물에 헹궈 물기를 짜야 빛깔과 식감이 살고, 영양 손실도 줄어듭니다. 양념은 [국간장](/ko/ingredients/seasoning/ganjang)이나 소금으로 간하고 파·[마늘](/ko/ingredients/seasoning/garlic)·[참기름](/ko/ingredients/seasoning/sesame-oil)·[들기름](/ko/ingredients/seasoning/perilla-oil)·[깨소금](/ko/ingredients/seasoning/sesame-seed)을 쓰며, 들깨즙이나 [잣가루](/ko/ingredients/garnish/pine-nut)를 쓰기도 합니다. [식초](/ko/ingredients/seasoning/vinegar)는 드물게 쓰지만 [숙주나물](/ko/ingredients/main/mung-bean-sprouts)이나 [씀바귀](/ko/ingredients/main/sseumbagwi)나물에는 새콤하게 넣기도 합니다. 손끝으로 조물조물 무쳐야 양념이 고루 배고 나물이 뭉개지지 않습니다. 익혀 먹으니 소화가 잘되고 쓴맛과 떫은맛이 빠지며 부드러워서, 밥상·잔칫상·제사상 등 모든 상차림에 오릅니다.",
+        "meta_description": "채소와 산나물을 데치거나 삶아 양념에 무치는 한국의 숙채. 식용식물을 뜻하던 '나물'의 어원과 조선시대 나물 기록, 데치기와 무치기의 공통 조리법을 소개합니다."
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "D3",
+    "group_name": "D 나물·무침찬",
+    "type_name": "나물볶음",
+    "name_roman": "Namulbokkeum",
+    "translations": {
+      "ko": {
+        "label": "나물볶음",
+        "criteria": "음식군은 나물이지만 주조리법이 볶음인 음식.",
+        "examples": "고사리나물, 도라지나물, 취나물볶음",
+        "description": "나물볶음은 음식의 갈래로는 나물이지만 마지막 조리를 기름에 볶아 마무리하는 음식입니다. 데치거나 불린 나물에 [국간장](/ko/ingredients/seasoning/ganjang)·파·[마늘](/ko/ingredients/seasoning/garlic)로 양념해 두었다가, [들기름](/ko/ingredients/seasoning/perilla-oil)이나 [참기름](/ko/ingredients/seasoning/sesame-oil)을 두른 팬에서 볶고 물이나 육수를 조금 부어 뚜껑을 덮어 부드럽게 익힙니다. 1924년 『조선무쌍신식요리제법』은 32가지 나물을 '나물 볶는 법'으로 묶어 실었을 만큼, 볶는 나물은 오래된 조리법입니다.\n\n나물볶음은 특히 말려 두었던 묵나물에 잘 맞습니다. [고사리](/ko/ingredients/main/gosari)·고비·취·[호박고지](/ko/ingredients/main/squash)·무청 시래기처럼 제철에 말려 둔 나물은 물에 불리고 삶아 질긴 기운을 뺀 뒤 볶으면 부드러워지고 고소한 맛이 납니다. 『한식문화사전』에 따르면 조선 후기 한양에서는 왕십리가 고비·고사리·두릅처럼 말려 먹는 산나물의 집산지로 이름났고, 지방의 산나물과 묵나물 상당수가 왕십리를 거쳐 도성에서 소비되었습니다. 정월 대보름에 지난해 말려 둔 나물을 삶아 무치거나 볶아 먹는 '묵은나물(진채)'도 이 갈래입니다. 『동국세시기』는 이날 박고지·버섯·[시래기](/ko/ingredients/main/siraegi) 같은 묵은 나물을 반드시 먹는다 하였고, 『경도잡지』는 그러면 여름에 더위를 먹지 않는다고 적었습니다. 볶을 때는 센 불에서 짧게 볶기보다, 약간의 물을 부어 뜸 들이듯 익혀야 마른 나물이 질기지 않습니다.",
+        "meta_description": "데친 나물이나 불린 묵나물을 양념해 기름에 볶아 내는 한국의 나물볶음. 왕십리가 묵나물의 집산지였던 역사와 고사리·도라지 등을 볶는 공통 조리법을 소개합니다."
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "D4",
+    "group_name": "D 나물·무침찬",
+    "type_name": "비나물 무침",
+    "name_roman": "Muchim",
+    "translations": {
+      "ko": {
+        "label": "비나물 무침",
+        "criteria": "묵·육류·어패류·건어물 등 채소 이외의 재료를 양념해 버무린 음식.",
+        "examples": "도토리묵무침, 오징어무침, 북어채무침",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "E1",
+    "group_name": "E 생식·냉제찬",
+    "type_name": "생회",
+    "name_roman": "Saenghoe",
+    "translations": {
+      "ko": {
+        "label": "생회",
+        "criteria": "날생선·육류·패류 등을 썰어 양념장과 곁들이거나 양념한 음식.",
+        "examples": "생선회, 육회, 굴회",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "E2",
+    "group_name": "E 생식·냉제찬",
+    "type_name": "숙회·강회",
+    "name_roman": "Sukhoe·Ganghoe",
+    "translations": {
+      "ko": {
+        "label": "숙회·강회",
+        "criteria": "재료를 데치거나 삶아 식힌 뒤 초장 등에 곁들이는 음식.",
+        "examples": "오징어숙회, 문어숙회, 미나리강회",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "E3",
+    "group_name": "E 생식·냉제찬",
+    "type_name": "냉채",
+    "name_roman": "Naengchae",
+    "translations": {
+      "ko": {
+        "label": "냉채",
+        "criteria": "차게 준비한 복합 재료를 겨자·초·간장 계열 소스에 버무리거나 곁들인 음식.",
+        "examples": "해파리냉채, 족발냉채",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "F1",
+    "group_name": "F 성형·응고찬",
+    "type_name": "수육·편육",
+    "name_roman": "Suyuk·Pyeonyuk",
+    "translations": {
+      "ko": {
+        "label": "수육·편육",
+        "criteria": "고기나 내장을 삶고, 필요하면 압착·냉각하여 썰어 내는 음식.",
+        "examples": "보쌈 수육, 편육",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "F2",
+    "group_name": "F 성형·응고찬",
+    "type_name": "족편",
+    "name_roman": "Jokpyeon",
+    "translations": {
+      "ko": {
+        "label": "족편",
+        "criteria": "뼈·껍질 등을 오래 고아 젤라틴 성분을 굳힌 음식.",
+        "examples": "소족편, 돼지족편",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "F3",
+    "group_name": "F 성형·응고찬",
+    "type_name": "순대",
+    "name_roman": "Sundae",
+    "translations": {
+      "ko": {
+        "label": "순대",
+        "criteria": "식용 막에 곡물·채소·선지·고기 등을 충전하여 삶거나 찐 음식.",
+        "examples": "토종순대, 아바이순대",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "F4",
+    "group_name": "F 성형·응고찬",
+    "type_name": "묵·두부",
+    "name_roman": "Muk·Dubu",
+    "translations": {
+      "ko": {
+        "label": "묵·두부",
+        "criteria": "전분이나 단백질을 응고하여 만든 식품을 중심으로 한 찬. 후속 조리법을 별도 기록한다.",
+        "examples": "도토리묵, 청포묵, 두부부침, 두부조림",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "G1",
+    "group_name": "G 발효·절임찬",
+    "type_name": "김치",
+    "name_roman": "Kimchi",
+    "translations": {
+      "ko": {
+        "label": "김치",
+        "criteria": "염장·양념·발효와 숙성을 포함하는 독립 음식군. 겉절이와 물김치를 하위 유형으로 둔다.",
+        "examples": "배추김치, 깍두기, 오이소박이, 동치미",
+        "description": "김치는 [배추](/ko/ingredients/main/napa-cabbage)·무·[오이](/ko/ingredients/main/cucumber)·파 같은 채소를 [소금](/ko/ingredients/seasoning/salt)에 절여 물기를 뺀 뒤, 파·[마늘](/ko/ingredients/seasoning/garlic)·[생강](/ko/ingredients/seasoning/ginger)·고추·젓갈 등의 양념에 버무려 숙성시킨 음식입니다. 겨울 동안 채소를 저장해 먹으려는 데서 시작되었습니다. 채소 절임은 여러 지역에서 나타나지만, 한반도에서는 일찍이 독자적인 발효 기술을 정착시켰습니다. 국물까지 먹는 국물형 김치가 고려시대에 자리 잡았고, 조선시대에는 소금에 한 번 절인 뒤 양념을 더해 다시 발효시키는 양념형 김치로 발전했습니다. 이는 세계에서 유례를 찾기 어려운 형태입니다.\n\n고추가 들어오기 전에는 마늘·생강·[산초](/ko/ingredients/seasoning/sancho) 같은 향신료와 젓갈로 김치를 담갔습니다. 고추가 김치 양념에 쓰였다는 기록은 1600년대 문인들의 글에서 보이고, 조리서에는 1700년대부터 나타납니다. 1766년 『증보산림경제』의 오이소박이에는 [고춧가루](/ko/ingredients/seasoning/chili-powder)가 들어갑니다. 19세기에는 배추와 여러 채소, 젓갈, 해물, 고추가 어우러진 섞박지형 김치가 유행했습니다. 20세기 전후에 속이 차는 조선배추와 개성배추가 재배되면서 잎 사이에 소를 채우는 [통배추김치](/ko/banchan/baechu-kimchi)와 보쌈김치가 생겨났습니다.\n\n김치의 종류는 200가지가 넘는다는 보고가 있지만, 분류 방식과 재료에 따라 계속 늘어납니다. 크게는 양념에 버무린 김치, 국물을 부어 담그는 물김치([동치미](/ko/banchan/dongchimi)·[백김치](/ko/banchan/baek-kimchi)·나박김치), 담가서 바로 먹는 겉절이로 나뉩니다. 지역마다 맛도 다릅니다. 추운 북쪽은 간이 슴슴하고 국물이 넉넉하며, 따뜻한 남쪽은 쉽게 시지 않도록 간과 양념이 진하고 되직합니다. 서해안은 [새우젓](/ko/ingredients/seasoning/salted-shrimp)·조기젓을, 전라도와 남해안은 멸치젓·갈치젓을 즐겨 쓰고, 젓갈이 발달하지 않은 동해안은 [명태](/ko/ingredients/main/pollack)나 [가자미](/ko/ingredients/main/flounder)를 김치에 넣었습니다.\n\n담그는 법은 달라도 공통 원리는 같습니다. 주재료를 소금에 고루 절여 숨을 죽이고 깨끗이 헹궈 물기를 뺀 뒤, 양념을 버무리고, 알맞은 온도에서 익힙니다. 잘 익은 김치는 젖산균이 풍부하고, 갓 담근 김치부터 푹 익은 묵은지까지 익은 정도에 따라 반찬이자 찌개·전·볶음밥의 재료로 쓰입니다.",
+        "meta_description": "채소를 소금에 절여 양념에 버무리고 발효시킨 김치. 고려의 국물김치에서 조선의 양념김치, 고추와 결구배추가 만든 통배추김치까지의 역사와, 지역마다 다른 김치를 소개합니다."
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "G2",
+    "group_name": "G 발효·절임찬",
+    "type_name": "장아찌·절임",
+    "name_roman": "Jangajji·Jeorim",
+    "translations": {
+      "ko": {
+        "label": "장아찌·절임",
+        "criteria": "간장·된장·고추장·소금·식초 등에 담가 저장한 음식.",
+        "examples": "마늘장아찌, 깻잎장아찌, 오이지",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "G3",
+    "group_name": "G 발효·절임찬",
+    "type_name": "젓갈",
+    "name_roman": "Jeotgal",
+    "translations": {
+      "ko": {
+        "label": "젓갈",
+        "criteria": "생선·패류·알·내장 등을 소금에 절여 발효·숙성한 음식.",
+        "examples": "새우젓, 명란젓, 창난젓",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "G4",
+    "group_name": "G 발효·절임찬",
+    "type_name": "식해",
+    "name_roman": "Sikhae",
+    "translations": {
+      "ko": {
+        "label": "식해",
+        "criteria": "생선과 곡물·엿기름 등을 함께 발효시킨 음식.",
+        "examples": "가자미식해, 명태식해",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "H1",
+    "group_name": "H 건조·상비찬",
+    "type_name": "자반",
+    "name_roman": "Jaban",
+    "translations": {
+      "ko": {
+        "label": "자반",
+        "criteria": "생선·해조류 등을 염장·건조하거나 양념하여 저장성을 높인 음식.",
+        "examples": "김자반, 생선자반",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "H2",
+    "group_name": "H 건조·상비찬",
+    "type_name": "포",
+    "name_roman": "Po",
+    "translations": {
+      "ko": {
+        "label": "포",
+        "criteria": "육류·생선을 얇게 떠 양념하고 말린 음식.",
+        "examples": "육포, 어포",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "H3",
+    "group_name": "H 건조·상비찬",
+    "type_name": "마른반찬",
+    "name_roman": "Mareunbanchan",
+    "translations": {
+      "ko": {
+        "label": "마른반찬",
+        "criteria": "저수분·상비성이라는 운용상 범주. 실제 주조리법은 볶음·조림·무침으로 별도 기록한다.",
+        "examples": "멸치볶음, 콩자반, 오징어채무침",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "R1",
+    "group_name": "밥",
+    "type_name": "곡물밥",
+    "name_roman": "Gongmulbap",
+    "translations": {
+      "ko": {
+        "label": "곡물밥",
+        "criteria": "쌀에 보리·조·수수·콩·팥 등 잡곡을 섞어 지은 밥",
+        "examples": "보리밥, 오곡밥, 콩밥, 팥밥",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "Grain & Mixed Rice",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "雑穀ご飯",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "杂粮饭",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "Arroz con cereales",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "أرز بالحبوب",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "Рис со злаками",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "Riz aux céréales",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "R2",
+    "group_name": "밥",
+    "type_name": "채소밥",
+    "name_roman": "Chaesobap",
+    "translations": {
+      "ko": {
+        "label": "채소밥",
+        "criteria": "나물·무·콩나물 등 채소를 쌀과 함께 안쳐 지은 밥",
+        "examples": "콩나물밥, 무밥, 곤드레밥, 시래기밥",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "Vegetable Rice",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "野菜ご飯",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "蔬菜饭",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "Arroz con verduras",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "أرز بالخضروات",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "Рис с овощами",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "Riz aux légumes",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "R3",
+    "group_name": "밥",
+    "type_name": "해산물밥",
+    "name_roman": "Haesanmulbap",
+    "translations": {
+      "ko": {
+        "label": "해산물밥",
+        "criteria": "굴·전복·홍합 등 해산물을 넣어 지은 밥",
+        "examples": "굴밥, 전복밥, 홍합밥",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "Seafood Rice",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "海鮮ご飯",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "海鲜饭",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "Arroz con mariscos",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "أرز بالمأكولات البحرية",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "Рис с морепродуктами",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "Riz aux fruits de mer",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "R4",
+    "group_name": "밥",
+    "type_name": "견과·영양밥",
+    "name_roman": "Gyeongwa·Yeongyangbap",
+    "translations": {
+      "ko": {
+        "label": "견과·영양밥",
+        "criteria": "밤·대추·은행·인삼·약재 등을 곁들여 지은 영양밥",
+        "examples": "영양돌솥밥, 약밥(식사용), 밤밥",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "Nut & Nutritious Rice",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "ナッツ・栄養ご飯",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "坚果药膳饭",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "Arroz nutritivo con frutos secos",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "أرز مغذٍ بالمكسرات",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "Питательный рис с орехами",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "Riz nutritif aux noix",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "R5",
+    "group_name": "밥",
+    "type_name": "비빔밥",
+    "name_roman": "Bibimbap",
+    "translations": {
+      "ko": {
+        "label": "비빔밥",
+        "criteria": "밥 위에 나물·고기·고명을 얹고 장에 비벼 먹는 밥",
+        "examples": "전주비빔밥, 돌솥비빔밥, 산채비빔밥, 멍게비빔밥",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "Bibimbap (Mixed Rice)",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "ビビンバ",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "拌饭（Bibimbap）",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "Bibimbap (Arroz mezclado)",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "بيبيمباب (أرز مخلوط)",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "Пибимпап (смешанный рис)",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "Bibimbap (Riz mélangé)",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "R6",
+    "group_name": "밥",
+    "type_name": "탕반(국밥)",
+    "name_roman": "Tangban (Gukbap)",
+    "translations": {
+      "ko": {
+        "label": "탕반(국밥)",
+        "criteria": "국물·탕에 밥을 말아 함께 내는 한 그릇 밥",
+        "examples": "콩나물국밥, 돼지국밥, 소머리국밥, 장국밥",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "Gukbap (Rice in Broth)",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "クッパ（汁かけ飯）",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "汤饭（Gukbap）",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "Gukbap (Arroz en caldo)",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "غوكباب (أرز في المرق)",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "Кукпап (рис в бульоне)",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "Gukbap (Riz en bouillon)",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "R7",
+    "group_name": "밥",
+    "type_name": "볶음밥·덮밥",
+    "name_roman": "Bokkeumbap·Deopbap",
+    "translations": {
+      "ko": {
+        "label": "볶음밥·덮밥",
+        "criteria": "기름에 볶거나 밥 위에 익힌 반찬·소스를 얹은 밥",
+        "examples": "김치볶음밥, 오징어덮밥, 제육덮밥",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "Fried & Topped Rice",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "チャーハン・丼物",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "炒饭·盖饭",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "Arroz frito y con cobertura",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "أرز مقلي ومغطى",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "Жареный рис и рис с топпингом",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "Riz sauté et garni",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "J1",
+    "group_name": "죽",
+    "type_name": "죽",
+    "name_roman": "Juk",
+    "translations": {
+      "ko": {
+        "label": "죽",
+        "criteria": "곡물이나 부재료를 물과 함께 오래 끓여 걸쭉하게 만든 음식",
+        "examples": "팥죽, 호박죽, 전복죽, 잣죽, 흑임자죽, 깨죽",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "Juk (Rice Porridge)",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "お粥",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "粥",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "Gachas (Juk)",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "عصيدة (جوك)",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "Каша (чук)",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "Bouillie (Juk)",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "J2",
+    "group_name": "죽",
+    "type_name": "응이",
+    "name_roman": "Eungi",
+    "translations": {
+      "ko": {
+        "label": "응이",
+        "criteria": "곡물·뿌리 녹말이나 갈분·율무 등을 물에 풀어 쑨 걸쭉한 죽",
+        "examples": "율무응이, 갈분응이, 찹쌀응이",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "Eungi (Starch Gruel)",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "ウンイ（澱粉粥）",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "淀粉糊粥（Eungi）",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "Gachas de almidón (Eungi)",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "عصيدة النشا (إيونغي)",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "Крахмальная каша (ынги)",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "Bouillie d'amidon (Eungi)",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "J3",
+    "group_name": "죽",
+    "type_name": "미음",
+    "name_roman": "Mieum",
+    "translations": {
+      "ko": {
+        "label": "미음",
+        "criteria": "쌀·곡물을 푹 끓여 체에 거르거나 알갱이를 최소화한 묽은 죽",
+        "examples": "쌀미음, 좁쌀미음, 대추미음",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "Mieum (Thin Rice Gruel)",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "ミウム（重湯）",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "米汤（Mieum）",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "Caldo de arroz (Mieum)",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "حساء الأرز الخفيف (ميوم)",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "Жидкий рисовый отвар (миым)",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "Bouillie fluide de riz (Mieum)",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "M1",
+    "group_name": "면",
+    "type_name": "국수(온면)",
+    "name_roman": "Guksu (Onmyeon)",
+    "translations": {
+      "ko": {
+        "label": "국수(온면)",
+        "criteria": "따뜻한 육수나 장국에 삶은 면을 말아 내는 면 요리",
+        "examples": "칼국수, 잔치국수, 장국수, 팥칼국수",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "Hot Broth Noodles (Onmyeon)",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "温麺・ククス",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "热汤面（温面）",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "Fideos en caldo caliente",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "معكرونة بمرق ساخن",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "Лапша в горячем бульоне",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "Nouilles en bouillon chaud",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "M2",
+    "group_name": "면",
+    "type_name": "냉면·냉국수",
+    "name_roman": "Naengmyeon·Naengguksu",
+    "translations": {
+      "ko": {
+        "label": "냉면·냉국수",
+        "criteria": "차가운 육수나 동치미·콩국에 말아 내는 면 요리",
+        "examples": "평양냉면, 함흥냉면, 콩국수, 초계국수, 막국수",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "Chilled Noodles (Naengmyeon)",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "冷麺・冷たい麺",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "冷面·凉面",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "Fideos fríos (Naengmyeon)",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "معكرونة باردة (نينغميون)",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "Холодная лапша (нэнмён)",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "Nouilles froides (Naengmyeon)",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "M3",
+    "group_name": "면",
+    "type_name": "비빔면",
+    "name_roman": "Bibimmyeon",
+    "translations": {
+      "ko": {
+        "label": "비빔면",
+        "criteria": "삶은 면에 양념장(고추장·간장 등)을 넣어 비벼 먹는 면 요리",
+        "examples": "비빔국수, 비빔냉면, 골뱅이소면, 쟁반국수",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "Mixed Noodles (Bibim-myeon)",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "ビビン麺",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "拌面",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "Fideos picantes mezclados",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "معكرونة حارة مخلوطة",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "Острая лапша с соусом",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "Nouilles épicées mélangées",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "M4",
+    "group_name": "면",
+    "type_name": "수제비",
+    "name_roman": "Sujebi",
+    "translations": {
+      "ko": {
+        "label": "수제비",
+        "criteria": "반죽을 손으로 떼어 끓는 육수에 익혀 먹는 밀가루 국 요리",
+        "examples": "감자수제비, 들깨수제비, 바지락수제비",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "Sujebi (Hand-torn Dough Soup)",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "すいとん（スジェビ）",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "面片汤（Sujebi）",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "Sujebi (Sopa de masa rasgada)",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "سوجيبي (حساء العجين المقطع)",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "Суджеби (суп с рваным тестом)",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "Sujebi (Soupe de pâte déchirée)",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "T1",
+    "group_name": "떡",
+    "type_name": "찌는 떡",
+    "name_roman": "Jjin-tteok",
+    "translations": {
+      "ko": {
+        "label": "찌는 떡",
+        "criteria": "",
+        "examples": "백설기, 시루떡, 송편, 증편",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "T2",
+    "group_name": "떡",
+    "type_name": "치는 떡",
+    "name_roman": "Chin-tteok",
+    "translations": {
+      "ko": {
+        "label": "치는 떡",
+        "criteria": "",
+        "examples": "인절미, 절편, 가래떡",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "T3",
+    "group_name": "떡",
+    "type_name": "지지는 떡",
+    "name_roman": "Jijin-tteok",
+    "translations": {
+      "ko": {
+        "label": "지지는 떡",
+        "criteria": "",
+        "examples": "화전, 부꾸미, 주악",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "T4",
+    "group_name": "떡",
+    "type_name": "삶는 떡",
+    "name_roman": "Salmeun-tteok",
+    "translations": {
+      "ko": {
+        "label": "삶는 떡",
+        "criteria": "",
+        "examples": "경단, 단자",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "K1",
+    "group_name": "한과(과정류)",
+    "type_name": "유밀과",
+    "name_roman": "Yumilgwa",
+    "translations": {
+      "ko": {
+        "label": "유밀과",
+        "criteria": "",
+        "examples": "약과, 산자, 강정",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "K2",
+    "group_name": "한과(과정류)",
+    "type_name": "다식",
+    "name_roman": "Dasik",
+    "translations": {
+      "ko": {
+        "label": "다식",
+        "criteria": "",
+        "examples": "송화다식, 흑임자다식, 쌀다식",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "K3",
+    "group_name": "한과(과정류)",
+    "type_name": "정과",
+    "name_roman": "Jeonggwa",
+    "translations": {
+      "ko": {
+        "label": "정과",
+        "criteria": "",
+        "examples": "인삼정과, 도라지정과, 연근정과",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "K4",
+    "group_name": "한과(과정류)",
+    "type_name": "과편",
+    "name_roman": "Gwapyeon",
+    "translations": {
+      "ko": {
+        "label": "과편",
+        "criteria": "",
+        "examples": "살구과편, 모과과편, 오미자과편",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "K5",
+    "group_name": "한과(과정류)",
+    "type_name": "숙실과",
+    "name_roman": "Suksilgwa",
+    "translations": {
+      "ko": {
+        "label": "숙실과",
+        "criteria": "",
+        "examples": "밤초, 대추초, 율란, 조란",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "K6",
+    "group_name": "한과(과정류)",
+    "type_name": "엿강정",
+    "name_roman": "Yeotgangjeong",
+    "translations": {
+      "ko": {
+        "label": "엿강정",
+        "criteria": "",
+        "examples": "깨강정, 땅콩강정, 호두강정",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "W1",
+    "group_name": "음청류",
+    "type_name": "차",
+    "name_roman": "Cha",
+    "translations": {
+      "ko": {
+        "label": "차",
+        "criteria": "",
+        "examples": "유자차, 생강차, 대추차, 오미자차",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "W2",
+    "group_name": "음청류",
+    "type_name": "화채",
+    "name_roman": "Hwachae",
+    "translations": {
+      "ko": {
+        "label": "화채",
+        "criteria": "",
+        "examples": "오미자화채, 수박화채, 진달래화채",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "W3",
+    "group_name": "음청류",
+    "type_name": "식혜",
+    "name_roman": "Sikhye",
+    "translations": {
+      "ko": {
+        "label": "식혜",
+        "criteria": "",
+        "examples": "단술, 안동식혜, 호박식혜",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "W4",
+    "group_name": "음청류",
+    "type_name": "수정과",
+    "name_roman": "Sujeonggwa",
+    "translations": {
+      "ko": {
+        "label": "수정과",
+        "criteria": "",
+        "examples": "곶감수정과",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "W5",
+    "group_name": "음청류",
+    "type_name": "수단",
+    "name_roman": "Sudan",
+    "translations": {
+      "ko": {
+        "label": "수단",
+        "criteria": "",
+        "examples": "원소병, 보리수단",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
+    "id": "W6",
+    "group_name": "음청류",
+    "type_name": "미숫가루",
+    "name_roman": "Misutgaru",
+    "translations": {
+      "ko": {
+        "label": "미숫가루",
+        "criteria": "",
+        "examples": "오곡미숫가루, 율무미숫가루",
+        "description": "",
+        "meta_description": ""
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  }
+]

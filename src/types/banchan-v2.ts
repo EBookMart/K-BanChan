@@ -13,7 +13,7 @@ export interface FoodType {
   group_name: string;
   type_name: string;
   name_roman?: string;
-  translations: Record<string, { label?: string; criteria: string; examples: string; }>;
+  translations: Record<string, { label?: string; criteria: string; examples: string; description?: string; meta_description?: string; }>;
 }
 
 export interface FoodGroup {

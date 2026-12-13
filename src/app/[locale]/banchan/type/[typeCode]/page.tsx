@@ -14,6 +14,7 @@ import BanchanCard from "@/components/BanchanCard";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { ArrowLeft, ArrowUpCircle, Utensils } from "lucide-react";
+import SimpleMarkdown from "@/components/SimpleMarkdown";
 import { getCollectionPageSchema } from "@/lib/schema/collectionPage";
 import { getUkscTypeTerm } from "@/lib/schema/uksc";
 import { SITE_URL } from "@/lib/site";
@@ -43,7 +44,7 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params: { locale, typeCode } }: Props): Promise<Metadata> {
   const typedLocale = locale as Locale;
-  const { label, nameRoman, criteria, examples } = getFoodTypeInfo(typeCode, typedLocale);
+  const { label, nameRoman, criteria, examples, metaDescription } = getFoodTypeInfo(typeCode, typedLocale);
   const exists = getAllFoodTypes().some((t) => t.id === typeCode);
   if (!exists || !label) {
     return { title: "Not Found" };
@@ -51,7 +52,7 @@ export async function generateMetadata({ params: { locale, typeCode } }: Props):
 
   const roman = nameRoman ? ` (${nameRoman})` : "";
   const title = `${label}${roman} | 한식 반찬 | K-BanChan`;
-  const description = criteria || `${label} 종류의 한식 반찬들입니다. 대표적으로 ${examples} 등이 있습니다.`;
+  const description = metaDescription || criteria || `${label} 종류의 한식 반찬들입니다. 대표적으로 ${examples} 등이 있습니다.`;
   const banchans = getBanchanByFoodType(typeCode, typedLocale);
   const isEmpty = banchans.length === 0;
   
@@ -80,7 +81,7 @@ export default async function BanchanTypePage({ params: { locale, typeCode } }: 
   const typedLocale = locale as Locale;
   const t = await getTranslations("banchan");
   
-  const { label, criteria, examples } = getFoodTypeInfo(typeCode, typedLocale);
+  const { label, criteria, examples, description } = getFoodTypeInfo(typeCode, typedLocale);
   const exists = getAllFoodTypes().some((t) => t.id === typeCode);
   if (!exists || !label) {
     notFound();
@@ -143,6 +144,13 @@ export default async function BanchanTypePage({ params: { locale, typeCode } }: 
             <h1 className="text-3xl md:text-5xl font-black text-white tracking-tight mb-6">
               {label}
             </h1>
+
+            {/* 세부유형 설명 본문 (원고 등록 시 문단 유지 렌더링) */}
+            {description && (
+              <div className="bg-slate-900/40 border border-slate-800/80 rounded-2xl p-6 md:p-8 mb-6 max-w-4xl text-base leading-relaxed">
+                <SimpleMarkdown text={description} />
+              </div>
+            )}
             
             {/* 판정 기준 & 대표 음식 (다국어 지원 시만 표시) */}
             {(criteria || examples) && (

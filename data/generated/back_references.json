@@ -7713,180 +7713,6 @@
       "type": "ingredient"
     }
   ],
-  "eggplant": [
-    {
-      "id": "dubu-jorim",
-      "title": "두부조림",
-      "url": "/ko/banchan/dubu-jorim",
-      "type": "dish",
-      "dishCategory": "banchan"
-    },
-    {
-      "id": "gaji-namul",
-      "title": "가지나물",
-      "url": "/ko/banchan/gaji-namul",
-      "type": "dish",
-      "dishCategory": "banchan"
-    },
-    {
-      "id": "myeolchi-gyeongwaryu-bokkeum",
-      "title": "멸치견과류볶음",
-      "url": "/ko/banchan/myeolchi-gyeongwaryu-bokkeum",
-      "type": "dish",
-      "dishCategory": "banchan"
-    },
-    {
-      "id": "songpyeon",
-      "title": "송편",
-      "url": "/ko/dessert/songpyeon",
-      "type": "dish",
-      "dishCategory": "dessert"
-    },
-    {
-      "id": "yukmi",
-      "title": "육미 (六味)와 손맛",
-      "url": "/ko/articles/yukmi",
-      "type": "article"
-    },
-    {
-      "id": "obangsaek",
-      "title": "시각적 조화: 오방색 (五方色)과 오행",
-      "url": "/ko/articles/obangsaek",
-      "type": "article"
-    },
-    {
-      "id": "nanum",
-      "title": "나눔(Sharing)과 공동체",
-      "url": "/ko/articles/nanum",
-      "type": "article"
-    },
-    {
-      "id": "barley",
-      "title": "보리",
-      "url": "/ko/ingredients/main/barley",
-      "type": "ingredient"
-    },
-    {
-      "id": "wheat",
-      "title": "밀",
-      "url": "/ko/ingredients/main/wheat",
-      "type": "ingredient"
-    },
-    {
-      "id": "squash",
-      "title": "호박",
-      "url": "/ko/ingredients/main/squash",
-      "type": "ingredient"
-    },
-    {
-      "id": "cucumber",
-      "title": "오이",
-      "url": "/ko/ingredients/main/cucumber",
-      "type": "ingredient"
-    },
-    {
-      "id": "carrot",
-      "title": "당근",
-      "url": "/ko/ingredients/main/carrot",
-      "type": "ingredient"
-    },
-    {
-      "id": "soybean-sprouts",
-      "title": "콩나물",
-      "url": "/ko/ingredients/main/soybean-sprouts",
-      "type": "ingredient"
-    },
-    {
-      "id": "omija",
-      "title": "오미자",
-      "url": "/ko/ingredients/main/omija",
-      "type": "ingredient"
-    },
-    {
-      "id": "chicken",
-      "title": "닭고기",
-      "url": "/ko/ingredients/main/chicken",
-      "type": "ingredient"
-    },
-    {
-      "id": "flounder",
-      "title": "가자미",
-      "url": "/ko/ingredients/main/flounder",
-      "type": "ingredient"
-    },
-    {
-      "id": "gim",
-      "title": "김",
-      "url": "/ko/ingredients/main/gim",
-      "type": "ingredient"
-    },
-    {
-      "id": "tot",
-      "title": "톳",
-      "url": "/ko/ingredients/main/tot",
-      "type": "ingredient"
-    },
-    {
-      "id": "maesaengi",
-      "title": "매생이",
-      "url": "/ko/ingredients/main/maesaengi",
-      "type": "ingredient"
-    },
-    {
-      "id": "garlic",
-      "title": "마늘",
-      "url": "/ko/ingredients/seasoning/garlic",
-      "type": "ingredient"
-    },
-    {
-      "id": "perilla-oil",
-      "title": "들기름",
-      "url": "/ko/ingredients/seasoning/perilla-oil",
-      "type": "ingredient"
-    },
-    {
-      "id": "buckwheat",
-      "title": "메밀",
-      "url": "/ko/ingredients/main/buckwheat",
-      "type": "ingredient"
-    },
-    {
-      "id": "potato",
-      "title": "감자",
-      "url": "/ko/ingredients/main/potato",
-      "type": "ingredient"
-    },
-    {
-      "id": "sweet-potato",
-      "title": "고구마",
-      "url": "/ko/ingredients/main/sweet-potato",
-      "type": "ingredient"
-    },
-    {
-      "id": "bell-pepper",
-      "title": "피망·파프리카",
-      "url": "/ko/ingredients/main/bell-pepper",
-      "type": "ingredient"
-    },
-    {
-      "id": "siraegi",
-      "title": "시래기",
-      "url": "/ko/ingredients/main/siraegi",
-      "type": "ingredient"
-    },
-    {
-      "id": "chwinamul",
-      "title": "취나물",
-      "url": "/ko/ingredients/main/chwinamul",
-      "type": "ingredient"
-    },
-    {
-      "id": "cheonggak",
-      "title": "청각",
-      "url": "/ko/ingredients/main/cheonggak",
-      "type": "ingredient"
-    }
-  ],
   "myeolchi-bokkeum": [
     {
       "id": "jinmichae-muchim",
@@ -11338,6 +11164,63 @@
       "id": "anchovy-fish-sauce",
       "title": "멸치액젓",
       "url": "/ko/ingredients/seasoning/anchovy-fish-sauce",
+      "type": "ingredient"
+    }
+  ],
+  "eggplant": [
+    {
+      "id": "gaji-namul",
+      "title": "가지나물",
+      "url": "/ko/banchan/gaji-namul",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "squash",
+      "title": "호박",
+      "url": "/ko/ingredients/main/squash",
+      "type": "ingredient"
+    },
+    {
+      "id": "cucumber",
+      "title": "오이",
+      "url": "/ko/ingredients/main/cucumber",
+      "type": "ingredient"
+    },
+    {
+      "id": "gim",
+      "title": "김",
+      "url": "/ko/ingredients/main/gim",
+      "type": "ingredient"
+    },
+    {
+      "id": "tot",
+      "title": "톳",
+      "url": "/ko/ingredients/main/tot",
+      "type": "ingredient"
+    },
+    {
+      "id": "maesaengi",
+      "title": "매생이",
+      "url": "/ko/ingredients/main/maesaengi",
+      "type": "ingredient"
+    },
+    {
+      "id": "garlic",
+      "title": "마늘",
+      "url": "/ko/ingredients/seasoning/garlic",
+      "type": "ingredient"
+    },
+    {
+      "id": "chwinamul",
+      "title": "취나물",
+      "url": "/ko/ingredients/main/chwinamul",
+      "type": "ingredient"
+    },
+    {
+      "id": "cheonggak",
+      "title": "청각",
+      "url": "/ko/ingredients/main/cheonggak",
       "type": "ingredient"
     }
   ],
@@ -17504,6 +17387,12 @@
       "id": "green-pea",
       "title": "완두",
       "url": "/ko/ingredients/main/green-pea",
+      "type": "ingredient"
+    },
+    {
+      "id": "carrot",
+      "title": "당근",
+      "url": "/ko/ingredients/main/carrot",
       "type": "ingredient"
     },
     {

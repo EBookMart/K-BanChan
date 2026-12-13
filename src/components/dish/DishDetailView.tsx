@@ -7,6 +7,7 @@ import {
   LocalizedBanchan,
   STAPLE_CODE_TO_SLUG,
   getFoodTypeLabel,
+  getFoodTypeInfo,
   getFoodGroupLabel,
   getVerifiedImageUrl,
   getRelatedBanchan,
@@ -56,6 +57,10 @@ export default async function DishDetailView({ dish, locale }: DishDetailViewPro
   const groupCode = typeCode ? typeCode.substring(0, 1) : "";
   const groupLabel = groupCode ? getFoodGroupLabel(groupCode, typedLocale) : "";
   const typeLabel = typeCode ? getFoodTypeLabel(typeCode, typedLocale) : "";
+  const typeInfo = typeCode ? getFoodTypeInfo(typeCode, typedLocale) : null;
+  const typeFirstPara = typeInfo?.description
+    ? typeInfo.description.split(/\n\n+/)[0].trim()
+    : "";
 
   const groupHref = isStaple
     ? `/staple/${STAPLE_CODE_TO_SLUG[groupCode] || "rice"}`
@@ -359,6 +364,25 @@ export default async function DishDetailView({ dish, locale }: DishDetailViewPro
                       </p>
                     )}
                   </Link>
+                </div>
+              )}
+
+              {typeFirstPara && typeHref && (
+                <div className="border border-emerald-500/30 bg-emerald-950/10 rounded-2xl p-5 shadow-lg">
+                  <div className="flex items-center justify-between gap-2 mb-2">
+                    <span className="text-xs font-bold text-emerald-400 uppercase tracking-wider">
+                      {typeLabel}
+                    </span>
+                    <Link
+                      href={typeHref}
+                      className="text-xs font-bold text-emerald-400 hover:text-emerald-300 transition-colors whitespace-nowrap"
+                    >
+                      더 보기 →
+                    </Link>
+                  </div>
+                  <div className="text-sm text-slate-300 leading-relaxed font-light">
+                    <SimpleMarkdown text={typeFirstPara} />
+                  </div>
                 </div>
               )}
 

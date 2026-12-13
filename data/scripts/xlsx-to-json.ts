@@ -98,7 +98,9 @@ const outFoodTypes = foodTypesSheet.map(row => {
     translations[lang] = {
       label: row['name_' + lang] || (lang === 'ko' ? row.type_name : '') || '',
       criteria: row['criteria_' + lang] || '',
-      examples: row['examples_' + lang] || ''
+      examples: row['examples_' + lang] || '',
+      description: row['description_' + lang] || '',
+      meta_description: row['meta_description_' + lang] || ''
     };
   });
   return {
@@ -401,7 +403,7 @@ export interface FoodType {
   group_name: string;
   type_name: string;
   name_roman?: string;
-  translations: Record<string, { label?: string; criteria: string; examples: string; }>;
+  translations: Record<string, { label?: string; criteria: string; examples: string; description?: string; meta_description?: string; }>;
 }
 
 export interface FoodGroup {

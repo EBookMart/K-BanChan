@@ -232,16 +232,29 @@ function applyLinks(
       ? `(?=[^a-zA-Z0-9가-힣]|$|은|는|이|가|을|를|과|와|의|로|으로|에|에서|도|만)`
       : `(?=[^a-zA-Z0-9가-힣]|$|은|는|이|가|을|를|과|와|의|로|으로|에|에서|에게|도|만|까지|마저|조차|부터|이나|나|다|라는|라고|면|서|며|고|채)`;
 
-    const termRegex = new RegExp(`${prefix}(${escapedTerm})${suffix}`, 'i');
+    const termRegex = new RegExp(`${prefix}(${escapedTerm})${suffix}`, 'ig');
 
     let matchedThisTerm = false;
     for (let i = 0; i < parts.length; i++) {
       if (parts[i].linkable && !matchedThisTerm) {
-        const m = termRegex.exec(parts[i].text);
-        if (m) {
-          const before = parts[i].text.substring(0, m.index) + m[1];
+        termRegex.lastIndex = 0;
+        let m: RegExpExecArray | null;
+        while ((m = termRegex.exec(parts[i].text)) !== null) {
+          const beforeText = parts[i].text.substring(0, m.index) + m[1];
+          const afterText = parts[i].text.substring(m.index + m[0].length);
+
+          // 한국어 '가지'(eggplant) 동음이의어 오탐 방지: 수량사/관형어 뒤 또는 동사 '가지다' 활용형 제외
+          if (locale === 'ko' && entry.targetId === 'eggplant') {
+            const isCountOrModifier = /(?:한|두|세|네|다섯|여섯|일곱|여덟|아홉|열|스무|서른|마흔|쉰|예순|일흔|여든|아흔|여러|몇|이|그|저|무슨|어떤|모든|각|온갖|별|수십|수백|나누어|함께|\d+)\s+$/.test(beforeText);
+            const isVerbConjugation = /^(?:며|고|게|지|면|서|려|던|니|자)/.test(afterText);
+            if (isCountOrModifier || isVerbConjugation) {
+              continue;
+            }
+          }
+
+          const before = beforeText;
           const link = `[${m[2]}](${entry.url})`;
-          const after = parts[i].text.substring(m.index + m[0].length);
+          const after = afterText;
 
           matchedThisTerm = true;
           linkedTermsCount++;
@@ -255,6 +268,7 @@ function applyLinks(
           if (after) subParts.push({ text: after, linkable: true });
           parts.splice(i, 1, ...subParts);
           i += subParts.length - 1;
+          break;
         }
       }
     }
@@ -622,6 +636,41 @@ if (fs.existsSync(collectionsFile)) {
     }
   }
   fs.writeFileSync(path.join(GENERATED_DIR, 'collections_linked.json'), JSON.stringify(linkedCollections, null, 2));
+}
+
+// 7. Process Food Types (description auto-linking -> food_types_linked.json)
+const foodTypesFile = path.join(GENERATED_DIR, 'food_types.json');
+if (fs.existsSync(foodTypesFile)) {
+  const rawFoodTypes = JSON.parse(fs.readFileSync(foodTypesFile, 'utf8'));
+  const linkedFoodTypes = rawFoodTypes.map((ft: any) => {
+    const nextTranslations: Record<string, any> = {};
+    for (const lang of Object.keys(ft.translations || {})) {
+      const tr = ft.translations[lang];
+      if (!tr) continue;
+      if (tr.description) {
+        const ftSource: LinkSourceInfo = {
+          id: ft.id,
+          title: tr.label || ft.type_name || ft.id,
+          url: buildLocaleUrl(lang, `/banchan/type/${ft.id}`),
+          type: 'article',
+        };
+        // 세부유형 본문에서는 '가지'(eggplant) 자동 링크를 차단한다 ('두 가지', '여러 가지' 등 오탐 방지)
+        const ftDict = (dict[lang] || []).filter((e) => e.targetId !== 'eggplant');
+        nextTranslations[lang] = {
+          ...tr,
+          description: applyLinks(tr.description, lang, ftSource, ftDict, {
+            maxLinks: 15,
+            allowCulinaryPrefix: false,
+            skipBackRef: true,
+          }),
+        };
+      } else {
+        nextTranslations[lang] = tr;
+      }
+    }
+    return { ...ft, translations: nextTranslations };
+  });
+  fs.writeFileSync(path.join(GENERATED_DIR, 'food_types_linked.json'), JSON.stringify(linkedFoodTypes, null, 2));
 }
 
 fs.writeFileSync(path.join(GENERATED_DIR, 'back_references.json'), JSON.stringify(backRefs, null, 2));

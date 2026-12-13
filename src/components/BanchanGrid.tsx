@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { FoodGroup, FoodType, Locale } from "@/types/banchan-v2";
 import BanchanCard from "./BanchanCard";
+import SimpleMarkdown from "./SimpleMarkdown";
 import { getFoodTypeLabel, LocalizedBanchan } from "@/lib/banchan-v2";
 
 interface BanchanGridProps {
@@ -37,6 +38,11 @@ export default function BanchanGrid({
   const activeTypes = selectedGroup !== "all" 
     ? foodTypes.filter((t: FoodType) => t.id.startsWith(selectedGroup))
     : [];
+
+  const selectedTypeObj = selectedType !== "all"
+    ? foodTypes.find((t: FoodType) => t.id === selectedType)
+    : undefined;
+  const selectedTypeDescription = selectedTypeObj?.translations?.[locale]?.description || "";
 
   // 검색 및 계층 필터링 로직
   const filteredBanchan = initialBanchan.filter((item: LocalizedBanchan) => {
@@ -152,6 +158,13 @@ export default function BanchanGrid({
             <span>{locale === "ko" ? "이 분류 자세히 보기" : "View Details"}</span>
             <span className="text-[10px]">→</span>
           </a>
+        </div>
+      )}
+
+      {/* 선택된 세부유형 설명 본문 */}
+      {selectedType !== "all" && selectedTypeDescription && (
+        <div className="max-w-4xl mx-auto bg-slate-900/40 border border-slate-800/80 rounded-2xl p-5 md:p-6 text-sm leading-relaxed">
+          <SimpleMarkdown text={selectedTypeDescription} />
         </div>
       )}
 
