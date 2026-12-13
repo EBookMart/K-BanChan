@@ -2432,6 +2432,70 @@
     }
   },
   {
+    "id": "R8",
+    "group_name": "밥",
+    "type_name": "김밥·주먹밥",
+    "name_roman": "Gimbap & Rice Balls",
+    "translations": {
+      "ko": {
+        "label": "김밥·주먹밥",
+        "criteria": "김이나 잎에 밥을 싸거나 밥을 뭉쳐 만든 밥 요리",
+        "examples": "김밥, 충무김밥, 주먹밥",
+        "description": "김밥·주먹밥은 밥을 김이나 잎에 싸거나 손으로 뭉쳐 들고 먹기 좋게 만든 밥 요리입니다. 조선시대에는 구운 김에 밥을 싸 먹는 '김쌈'이 있었고, 정월 대보름에는 곰취나 김으로 밥을 싸서 온 식구가 둘러앉아 먹었습니다. '김밥'이라는 이름은 1930년대 신문에 나타나며, 1949년에는 기차 안에서 김밥을 팔았다는 기사가 있습니다. 참기름과 소금으로 간한 밥에 익힌 나물과 지단을 넣는 한국 김밥은 소풍 도시락과 바쁜 날의 한 끼로 자리 잡았고, 통영의 충무김밥처럼 고장의 이름을 단 김밥도 생겼습니다.",
+        "meta_description": "김이나 잎에 밥을 싸거나 뭉쳐 만든 한국의 김밥·주먹밥. 조선의 김쌈과 대보름 복쌈에서 오늘의 김밥과 충무김밥까지 이어진 역사를 소개합니다."
+      },
+      "en": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ja": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "zh": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "es": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ar": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "ru": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      },
+      "fr": {
+        "label": "",
+        "criteria": "",
+        "examples": "",
+        "description": "",
+        "meta_description": ""
+      }
+    }
+  },
+  {
     "id": "J1",
     "group_name": "죽",
     "type_name": "죽",
