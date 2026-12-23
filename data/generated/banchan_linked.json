@@ -651,12 +651,12 @@
     "refs": [],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-08",
+    "modified_date": "2026-12-23",
     "spicy_level": 0,
     "translations": {
       "ko": {
         "name": "소고기장조림",
-        "description": "기력 회복 보양 반찬. 꽈리고추나 마늘종을 함께 넣는 레시피가 인기.",
+        "description": "소고기장조림은 삶은 우둔살을 간장 양념에 조려 결대로 찢어 먹는 밑반찬으로, 메추리알을 함께 넣으면 더 푸짐합니다.",
         "ingredients": [
           "[소고기](/ko/ingredients/main/beef) 우둔살 300g, [메추리알](/ko/ingredients/main/quail-egg)",
           "[간장](/ko/ingredients/seasoning/ganjang) 1/2컵, [설탕](/ko/ingredients/seasoning/sugar) 2T, 육수"
@@ -795,12 +795,12 @@
     "refs": [],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-14",
+    "modified_date": "2026-12-23",
     "spicy_level": 0,
     "translations": {
       "ko": {
         "name": "시금치나물",
-        "description": "데치는 시간이 맛을 결정함. 뿌리 부분 세척법이 기사로 자주 다뤄짐.",
+        "description": "시금치나물은 살짝 데친 시금치를 참기름과 마늘로 담백하게 무친 나물로, 비빔밥과 잡채, 김밥에도 두루 쓰입니다.",
         "ingredients": [
           "[시금치](/ko/ingredients/main/spinach) 1단",
           "[소금](/ko/ingredients/seasoning/salt) 1/2t, 다진 [파](/ko/ingredients/seasoning/green-onion)/[마늘](/ko/ingredients/seasoning/garlic), [참기름](/ko/ingredients/seasoning/sesame-oil)"
@@ -1167,12 +1167,12 @@
     "refs": [],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-07",
+    "modified_date": "2026-12-23",
     "spicy_level": 0,
     "translations": {
       "ko": {
         "name": "오이무침",
-        "description": "여름철 입맛 돋우는 최고 반찬. 소금에 절여 물기를 꽉 짜는 것이 비결.",
+        "description": "오이무침은 오이와 양파를 고춧가루와 식초로 새콤매콤하게 무친 반찬으로, 먹기 직전에 무쳐야 아삭합니다.",
         "ingredients": [
           "[오이](/ko/ingredients/main/cucumber) 1개, [양파](/ko/ingredients/main/onion) 1/2개",
           "[고춧가루](/ko/ingredients/seasoning/chili-powder) 1T, [간장](/ko/ingredients/seasoning/ganjang) 1T, [식초](/ko/ingredients/seasoning/vinegar) 1T, [설탕](/ko/ingredients/seasoning/sugar)"
@@ -2072,12 +2072,12 @@
     "refs": [],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-07",
+    "modified_date": "2026-12-23",
     "spicy_level": 0,
     "translations": {
       "ko": {
         "name": "깻잎장아찌",
-        "description": "깻잎 향 성분이 심신 안정에 도움. 정성이 강조되는 블로그 단골 소재.",
+        "description": "깻잎장아찌는 깻잎에 간장 양념을 한 장씩 발라 재운 밑반찬으로, 향긋하고 짭조름해 따뜻한 밥을 싸 먹기 좋습니다.",
         "ingredients": [
           "[깻잎](/ko/ingredients/main/perilla-leaf) 30장",
           "[간장](/ko/ingredients/seasoning/ganjang) 5T, [고춧가루](/ko/ingredients/seasoning/chili-powder) 1T"
@@ -3212,12 +3212,12 @@
     "refs": [],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-07",
+    "modified_date": "2026-12-23",
     "spicy_level": 0,
     "translations": {
       "ko": {
         "name": "파김치",
-        "description": "쪽파 비타민 성분이 피로 회복에 좋음. 하얀 부분 선절임이 비결.",
+        "description": "파김치는 쪽파를 멸치액젓과 고춧가루 양념에 버무린 김치로, 하얀 부분을 먼저 절여야 간이 고르게 뱁니다.",
         "ingredients": [
           "[쪽파](/ko/ingredients/seasoning/scallion) 1단",
           "[멸치액젓](/ko/ingredients/seasoning/anchovy-fish-sauce) 1/2컵, 찹쌀풀 1/2컵"
@@ -3284,12 +3284,12 @@
     "refs": [],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-07",
+    "modified_date": "2026-12-23",
     "spicy_level": 0,
     "translations": {
       "ko": {
         "name": "배추겉절이",
-        "description": "즉석 요리의 대명사. 칼칼한 맛을 살려 캠핑 요리로 추천됨.",
+        "description": "배추겉절이는 배추를 고춧가루와 액젓에 바로 버무려 익히지 않고 먹는 김치로, 아삭하고 싱싱한 맛이 좋습니다.",
         "ingredients": [
           "[배추](/ko/ingredients/main/napa-cabbage) 1/2포기",
           "[고춧가루](/ko/ingredients/seasoning/chili-powder) 3T, 액젓 1T"
@@ -3356,12 +3356,12 @@
     "refs": [],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-07",
+    "modified_date": "2026-12-23",
     "spicy_level": 0,
     "translations": {
       "ko": {
         "name": "양파장아찌",
-        "description": "고기 요리 파트너. 간장/식초/설탕 1:1:1 공식이 널리 공유됨.",
+        "description": "양파장아찌는 양파에 끓인 간장 식초물을 부어 하루쯤 재운 반찬으로, 새콤달콤하고 아삭해 고기에 곁들이기 좋습니다.",
         "ingredients": [
           "[양파](/ko/ingredients/main/onion) 2개, [고추](/ko/ingredients/seasoning/red-chili-pepper)/[마늘](/ko/ingredients/seasoning/garlic)",
           "[간장](/ko/ingredients/seasoning/ganjang), [식초](/ko/ingredients/seasoning/vinegar), [설탕](/ko/ingredients/seasoning/sugar) (1:1:1 비율)"
@@ -3428,12 +3428,12 @@
     "refs": [],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-07",
+    "modified_date": "2026-12-23",
     "spicy_level": 0,
     "translations": {
       "ko": {
         "name": "꼬막무침",
-        "description": "원기 회복에 좋은 아미노산 풍부. 해감법과 양념 비율이 핵심.",
+        "description": "꼬막무침은 삶은 꼬막에 간장과 고춧가루, 부추로 만든 양념을 얹은 겨울 반찬으로, 쫄깃한 살에 바다 향이 배어 있습니다.",
         "ingredients": [
           "삶은 [꼬막](/ko/ingredients/main/cockle) 300g, [부추](/ko/ingredients/main/garlic-chives)",
           "[간장](/ko/ingredients/seasoning/ganjang) 2T, [고춧가루](/ko/ingredients/seasoning/chili-powder) 1T"
@@ -4270,12 +4270,12 @@
     "refs": [],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-07",
+    "modified_date": "2026-12-23",
     "spicy_level": 0,
     "translations": {
       "ko": {
         "name": "단무지무침",
-        "description": "라면/김밥과 최고의 궁합. 물기를 확실히 짜는 것이 식감의 포인트.",
+        "description": "단무지무침은 단무지를 꼭 짜서 고춧가루와 참기름에 무친 간단한 반찬으로, 라면이나 김밥에 곁들이기 좋습니다.",
         "ingredients": [
           "단무지 150g, [대파](/ko/ingredients/seasoning/green-onion) 약간",
           "[고춧가루](/ko/ingredients/seasoning/chili-powder) 1t, [마늘](/ko/ingredients/seasoning/garlic), [설탕](/ko/ingredients/seasoning/sugar), [참기름](/ko/ingredients/seasoning/sesame-oil)"
@@ -4654,12 +4654,12 @@
     "refs": [],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-07",
+    "modified_date": "2026-12-23",
     "spicy_level": 0,
     "translations": {
       "ko": {
         "name": "북어포무침",
-        "description": "고단백 저지방 다이어트 반찬. 마요네즈 선버무림이 최고 비법.",
+        "description": "북어포무침은 촉촉하게 적신 북어채를 고추장 양념에 무친 밑반찬으로, 마요네즈에 먼저 버무리면 한결 부드럽습니다.",
         "ingredients": [
           "[북어채](/ko/ingredients/main/pollack) 50g",
           "[고추장](/ko/ingredients/seasoning/gochujang) 2T, [간장](/ko/ingredients/seasoning/ganjang), [설탕](/ko/ingredients/seasoning/sugar), 마요네즈"
@@ -5244,12 +5244,12 @@
     "refs": [],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-08",
+    "modified_date": "2026-12-23",
     "spicy_level": 0,
     "translations": {
       "ko": {
         "name": "더덕구이",
-        "description": "산에서 나는 고기. 면역력에 좋은 사포닌 성분이 풍부함.",
+        "description": "더덕구이는 더덕을 두드려 편 뒤 초벌로 굽고 고추장 양념을 발라 다시 구운 반찬으로, 쌉싸름한 향과 쫄깃한 식감이 좋습니다.",
         "ingredients": [
           "[더덕](/ko/ingredients/main/deodeok) 200g",
           "[참기름](/ko/ingredients/seasoning/sesame-oil), [간장](/ko/ingredients/seasoning/ganjang), [고추장](/ko/ingredients/seasoning/gochujang) 양념"
@@ -5468,12 +5468,12 @@
     "refs": [],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-07",
+    "modified_date": "2026-12-23",
     "spicy_level": 0,
     "translations": {
       "ko": {
         "name": "취나물무침",
-        "description": "춘곤증 예방 뉴스 단골 소재. 된장과 무쳐 구수한 맛을 살림.",
+        "description": "취나물무침은 부드럽게 데친 취나물을 된장과 들기름에 구수하게 무친 나물로, 쌉쌀한 봄 산나물의 향을 즐깁니다.",
         "ingredients": [
           "[취나물](/ko/ingredients/main/chwinamul) 200g",
           "[된장](/ko/ingredients/seasoning/doenjang) 1T, [마늘](/ko/ingredients/seasoning/garlic), [들기름](/ko/ingredients/seasoning/perilla-oil)"
@@ -5540,12 +5540,12 @@
     "refs": [],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-08",
+    "modified_date": "2026-12-23",
     "spicy_level": 0,
     "translations": {
       "ko": {
         "name": "마늘장아찌",
-        "description": "살균 효과와 혈압 조절 기사가 많음. 녹변 현상 방지법이 핵심 질문.",
+        "description": "마늘장아찌는 아린 맛을 뺀 통마늘을 간장 식초물에 2주 이상 재운 저장 반찬으로, 매운맛이 순해지고 아삭합니다.",
         "ingredients": [
           "[통마늘](/ko/ingredients/seasoning/garlic) 20알",
           "[간장](/ko/ingredients/seasoning/ganjang) 1/2컵, [식초](/ko/ingredients/seasoning/vinegar), [설탕](/ko/ingredients/seasoning/sugar)"
@@ -5612,12 +5612,12 @@
     "refs": [],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-07",
+    "modified_date": "2026-12-23",
     "spicy_level": 0,
     "translations": {
       "ko": {
         "name": "상추겉절이",
-        "description": "비타민 보충 최고. 샐러드 형태의 현대적 레시피가 블로그 트렌드.",
+        "description": "상추겉절이는 상추를 먹기 직전에 간장과 고춧가루, 식초로 가볍게 버무린 즉석 반찬으로, 고기구이에 잘 어울립니다.",
         "ingredients": [
           "[상추](/ko/ingredients/main/lettuce) 100g, [양파](/ko/ingredients/main/onion) 1/4개",
           "[간장](/ko/ingredients/seasoning/ganjang) 2T, [고춧가루](/ko/ingredients/seasoning/chili-powder), [설탕](/ko/ingredients/seasoning/sugar), [식초](/ko/ingredients/seasoning/vinegar)"
@@ -5839,12 +5839,12 @@
     "refs": [],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-07",
+    "modified_date": "2026-12-23",
     "spicy_level": 0,
     "translations": {
       "ko": {
         "name": "미나리나물",
-        "description": "해독 작용과 간 건강 기사가 많음. 짧은 데침 타이밍이 승부처.",
+        "description": "미나리나물은 짧게 데친 미나리를 소금과 참기름으로 무친 나물로, 아삭한 줄기와 산뜻한 향이 살아 있습니다.",
         "ingredients": [
           "[미나리](/ko/ingredients/main/water-dropwort) 150g",
           "[소금](/ko/ingredients/seasoning/salt) 1/2t, [마늘](/ko/ingredients/seasoning/garlic), [참기름](/ko/ingredients/seasoning/sesame-oil)"
@@ -17902,7 +17902,7 @@
           "가리탕",
           "갈비국"
         ],
-        "description": "갈비탕은 쇠갈비를 무와 함께 오래 끓여 맑게 우려낸 국물 음식으로, 결혼식 하객상과 보양 한 끼로 사랑받아 왔습니다.",
+        "description": "갈비탕은 쇠갈비를 무와 함께 오래 끓여 맑게 우려낸 국물 음식으로, 결혼식 하객상과 든든한 한 끼로 사랑받아 왔습니다.",
         "summary": "갈비탕은 쇠갈비를 토막 내어 무와 함께 푹 끓인 맑은 탕입니다. 기름을 걷어 낸 국물은 깔끔하면서 깊고, 살은 뼈에서 쉽게 떨어질 만큼 부드럽습니다. 밥을 말고 [깍두기](/ko/banchan/kkakdugi)를 얹으면 든든한 한 끼가 됩니다.\n\n옛 이름은 '가리탕'입니다. '가리'는 갈비의 옛말입니다. [갈비찜](/ko/banchan/galbijjim)이 일찍부터 궁중 상차림에 오른 것과 달리, 갈비탕은 19세기 말 이후의 궁중 잔치 기록에서 보입니다. 1957년 『이조궁정요리통고』는 갈비를 무와 함께 끓이다가, 연해지면 건져 [간장](/ko/ingredients/seasoning/ganjang) 양념에 주무른 뒤 다시 국물에 넣어 끓이라고 했습니다.\n\n식당에서는 갈비구이가 술안주였다면 갈비탕은 식사였습니다. 한 그릇으로 배부르고 많은 손님에게 한꺼번에 내기 좋아, 결혼식 피로연의 단골 음식이 되었습니다. 탕 속의 [당면](/ko/ingredients/main/dangmyeon)에도 사연이 있습니다. 쌀이 모자라던 1960년대에 정부가 혼식과 분식을 장려하면서 탕에 면을 섞어 팔게 했는데, 그 흔적이 지금까지 남은 것으로 봅니다.\n\n맑은 국물의 비결은 핏물 빼기와 첫 물 버리기입니다. 서두르지 않고 약한 불에 오래 끓이면 다른 조미료가 필요 없습니다.\n\n잘 익은 깍두기나 [섞박지](/ko/banchan/seokbakji)가 가장 좋은 짝입니다. 고기는 [겨자](/ko/ingredients/seasoning/mustard)를 푼 간장에 찍어 먹고, 밥은 처음부터 말지 말고 국물 맛을 먼저 본 뒤에 마세요. 넉넉히 끓여 한 번 먹을 만큼씩 얼려 두면 편합니다.",
         "modified_recipe": [
           "우거지갈비탕: 된장에 무친 우거지를 넣어 끓이는 전라남도식입니다.",
