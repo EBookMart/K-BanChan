@@ -6586,12 +6586,6 @@
       "dishCategory": "banchan"
     },
     {
-      "id": "obangsaek",
-      "title": "五方色 (五方色): 视觉和谐 - 五行",
-      "url": "/zh/articles/obangsaek",
-      "type": "article"
-    },
-    {
       "id": "yalpak-sseolgi",
       "title": "얄팍썰기(편썰기)",
       "url": "/ko/cooking-methods/cutting/yalpak-sseolgi",
@@ -12084,12 +12078,6 @@
       "dishCategory": "main_dish"
     },
     {
-      "id": "obangsaek",
-      "title": "五方色 (五方色): 視覚的調和 - 五行",
-      "url": "/ja/articles/obangsaek",
-      "type": "article"
-    },
-    {
       "id": "story-14",
       "title": "무한 진화하는 김밥: 어머니의 말린 두부 김밥에서 아보카도 황태채 김밥까지",
       "url": "/ko/story/gimbap-infinite-evolution",
@@ -13530,18 +13518,6 @@
       "url": "/ko/banchan/yangnyeom-gejang",
       "type": "dish",
       "dishCategory": "banchan"
-    },
-    {
-      "id": "obangsaek",
-      "title": "五方色 (五方色): 視覚的調和 - 五行",
-      "url": "/ja/articles/obangsaek",
-      "type": "article"
-    },
-    {
-      "id": "obangsaek",
-      "title": "五方色 (五方色): 视觉和谐 - 五行",
-      "url": "/zh/articles/obangsaek",
-      "type": "article"
     },
     {
       "id": "danmat-jorimjang",
@@ -15889,18 +15865,6 @@
       "url": "/ko/banchan/seokbakji",
       "type": "dish",
       "dishCategory": "banchan"
-    },
-    {
-      "id": "obangsaek",
-      "title": "五方色 (五方色): 視覚的調和 - 五行",
-      "url": "/ja/articles/obangsaek",
-      "type": "article"
-    },
-    {
-      "id": "obangsaek",
-      "title": "五方色 (五方色): 视觉和谐 - 五行",
-      "url": "/zh/articles/obangsaek",
-      "type": "article"
     },
     {
       "id": "bandal-sseolgi",
