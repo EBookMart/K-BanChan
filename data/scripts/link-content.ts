@@ -274,7 +274,7 @@ function applyLinks(
 
           // 한국어 '가지'(eggplant) 동음이의어 오탐 방지: 수량사/관형어 뒤 또는 동사 '가지다' 활용형 제외
           if (locale === 'ko' && entry.targetId === 'eggplant') {
-            const isCountOrModifier = /(?:한|두|세|네|다섯|여섯|일곱|여덟|아홉|열|스무|서른|마흔|쉰|예순|일흔|여든|아흔|여러|몇|이|그|저|무슨|어떤|모든|각|온갖|별|수십|수백|나누어|함께|\d+)\s+$/.test(beforeText);
+            const isCountOrModifier = /(?:한|두|세|네|다섯|여섯|일곱|여덟|아홉|열|스무|서른|마흔|쉰|예순|일흔|여든|아흔|백|천|만|여러|몇|이|그|저|무슨|어떤|모든|각|온갖|별|수십|수백|나누어|함께|\d+)\s+$/.test(beforeText);
             const isVerbConjugation = /^(?:며|고|게|지|면|서|려|던|니|자)/.test(afterText);
             if (isCountOrModifier || isVerbConjugation) {
               continue;

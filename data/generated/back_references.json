@@ -16709,13 +16709,6 @@
       "dishCategory": "banchan"
     },
     {
-      "id": "maneul-jangajji",
-      "title": "마늘장아찌",
-      "url": "/ko/banchan/maneul-jangajji",
-      "type": "dish",
-      "dishCategory": "banchan"
-    },
-    {
       "id": "seokbakji",
       "title": "섞박지",
       "url": "/ko/banchan/seokbakji",
@@ -16750,12 +16743,6 @@
       "id": "maesaengi",
       "title": "매생이",
       "url": "/ko/ingredients/main/maesaengi",
-      "type": "ingredient"
-    },
-    {
-      "id": "garlic",
-      "title": "마늘",
-      "url": "/ko/ingredients/seasoning/garlic",
       "type": "ingredient"
     },
     {
