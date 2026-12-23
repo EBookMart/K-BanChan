@@ -9597,80 +9597,64 @@
       ]
     },
     {
-      "id": "KCM-SAU-016",
-      "slug": "chogochujang",
+      "id": "KCM-SAU-020",
+      "slug": "dallae-jang",
       "section": "sauces",
       "group": "dipping",
       "order": 16,
       "related_ingredients": [
-        "gochujang",
-        "vinegar",
-        "sugar"
+        "dallae",
+        "ganjang",
+        "chili-powder",
+        "sesame-oil"
       ],
       "related_methods": [
-        "chomuchim-yangnyeom"
+        "yangnyeom-ganjang"
       ],
       "image_file": "",
       "image_url": "",
       "refs": [
-        "KBC-0001",
-        "KBC-0002",
-        "KBC-0027",
-        "KBC-0031",
-        "KBC-0034",
-        "KBC-0036",
-        "KBC-0037",
-        "KBC-0043",
-        "KBC-0044",
-        "KBC-0045",
-        "KBC-0047",
-        "KBC-0052",
-        "KBC-0068",
-        "KBC-0075",
-        "KBC-0087",
-        "KBC-0092",
-        "KBC-0094",
         "KBC-0124",
-        "KBC-0130",
-        "KBC-0138"
+        "KBC-0095"
       ],
-      "refs_inherited": true,
-      "web_refs": [
-        {
-          "title": "초고추장 고추장2:식초2:설탕1(만개의레시피)",
-          "url": "https://www.10000recipe.com/recipe/6954263"
-        }
-      ],
+      "refs_inherited": false,
+      "web_refs": [],
       "is_published": true,
       "modified_date": "2026-12-05",
       "translations": {
         "ko": {
-          "name": "초고추장",
+          "name": "달래장",
           "aka": [
-            "Chogochujang",
-            "Vinegared red pepper paste"
+            "Dallae-jang",
+            "달래간장",
+            "달래양념장",
+            "Wild chive soy sauce"
           ],
-          "description": "고추장 2 : 식초 2 : 설탕 1을 기본으로 하는 새콤달콤한 양념장으로, 회·물미역·생굴·데친 채소에 곁들입니다.",
-          "method": [],
+          "description": "봄나물 달래를 송송 썰어 진간장, 고춧가루, 참기름에 섞은 향긋한 양념장입니다. 콩나물밥이나 무밥에 비비고, 구운 김과 두부부침에 곁들입니다.",
+          "method": [
+            "달래는 알뿌리의 겉껍질을 벗기고 뿌리 쪽의 흙과 검은 부분을 떼어 냅니다.",
+            "물에 담가 살살 흔들어 여러 번 씻고 물기를 털어 냅니다.",
+            "굵은 알뿌리는 칼등으로 살짝 누르고 줄기는 2cm 길이로 썹니다. 풋고추는 송송 썹니다.",
+            "진간장, 물, 고춧가루, 참기름, 통깨, 식초를 먼저 섞은 뒤 먹기 직전에 달래와 풋고추를 넣습니다."
+          ],
           "ingredients_amount": [
-            "고추장 2 (취향에 따라 1:1:1)",
-            "식초 2",
-            "설탕 1",
-            "다진 마늘 약간",
-            "깨 약간"
+            "달래 60g(1줌), 풋고추 1개, 진간장 4큰술, 물 2큰술, 고춧가루 1큰술, 참기름 1큰술, 통깨 1큰술, 식초 1작은술 (약 1컵, 4인분)"
           ],
-          "spec": "고추장 2 : 식초 2 : 설탕 1 (취향에 따라 1:1:1)",
+          "spec": "",
           "target": "",
-          "uses": "회·물미역·생굴·데친 브로콜리·쪽파강회",
-          "tips": [],
-          "body": ""
+          "uses": "콩나물밥, 무밥, 구운 김, 두부부침, 도토리묵, 잔치국수",
+          "tips": [
+            "달래는 먹기 직전에 넣으세요. 오래 두면 숨이 죽고 향이 날아갑니다.",
+            "물을 조금 섞으면 덜 짜고 달래 향이 살아납니다.",
+            "먹을 만큼만 만들어 하루 이틀 안에 드세요.",
+            "간장 대신 된장 2큰술에 물과 참기름을 섞으면 달래된장이 됩니다.",
+            "달래가 없으면 차이브(chives)와 마늘 조금으로 비슷한 향을 낼 수 있습니다."
+          ],
+          "body": "달래는 이른 봄 들과 밭두렁에서 나는 봄나물입니다. 달랑달랑 매달린 동그란 알뿌리에서 이름이 왔다고 하며, 매운 향의 바탕은 마늘과 같은 알리신입니다. 한방에서는 '작은 마늘'이라는 뜻의 '소산(小蒜)'이라 불렀습니다.\n\n먹어 온 역사도 깁니다. 6세기 중국의 농서 『제민요술』에 달래를 소금과 식초에 절이는 법이 나오고, 우리 옛 조리서에도 달래장아찌가 자주 보입니다. 단군신화의 마늘이 오늘날의 마늘이 아니라 달래였을 것이라는 풀이도 있습니다."
         },
         "en": {
           "name": "",
-          "aka": [
-            "Chogochujang",
-            "Vinegared red pepper paste"
-          ],
+          "aka": [],
           "description": "",
           "method": [],
           "ingredients_amount": [],
@@ -9908,18 +9892,18 @@
       ]
     },
     {
-      "id": "KCM-SAU-017",
-      "slug": "gyeojajang",
+      "id": "KCM-SAU-016",
+      "slug": "chogochujang",
       "section": "sauces",
       "group": "dipping",
       "order": 17,
       "related_ingredients": [
-        "mustard",
+        "gochujang",
         "vinegar",
         "sugar"
       ],
       "related_methods": [
-        "choganjang"
+        "chomuchim-yangnyeom"
       ],
       "image_file": "",
       "image_url": "",
@@ -9946,37 +9930,41 @@
         "KBC-0138"
       ],
       "refs_inherited": true,
-      "web_refs": [],
+      "web_refs": [
+        {
+          "title": "초고추장 고추장2:식초2:설탕1(만개의레시피)",
+          "url": "https://www.10000recipe.com/recipe/6954263"
+        }
+      ],
       "is_published": true,
       "modified_date": "2026-12-05",
       "translations": {
         "ko": {
-          "name": "겨자장",
+          "name": "초고추장",
           "aka": [
-            "Gyeojajang",
-            "Fermented Korean mustard sauce"
+            "Chogochujang",
+            "Vinegared red pepper paste"
           ],
-          "description": "겨자가루를 따뜻한 물로 10~15분 발효시킨 뒤 식초·설탕·간장으로 맛을 내는 양념장으로, 겨자채·해파리냉채·편육에 씁니다.",
+          "description": "고추장 2 : 식초 2 : 설탕 1을 기본으로 하는 새콤달콤한 양념장으로, 회·물미역·생굴·데친 채소에 곁들입니다.",
           "method": [],
           "ingredients_amount": [
-            "발효시킨 겨자 1큰술",
-            "식초 1큰술",
-            "설탕 1큰술",
-            "간장 1/2작은술",
-            "소금 약간",
-            "물 1큰술"
+            "고추장 2 (취향에 따라 1:1:1)",
+            "식초 2",
+            "설탕 1",
+            "다진 마늘 약간",
+            "깨 약간"
           ],
-          "spec": "",
+          "spec": "고추장 2 : 식초 2 : 설탕 1 (취향에 따라 1:1:1)",
           "target": "",
-          "uses": "겨자채·해파리냉채·편육·족발",
+          "uses": "회·물미역·생굴·데친 브로콜리·쪽파강회",
           "tips": [],
-          "body": "**겨자 발효법**: 겨자가루에 따뜻한 물(40℃ 안팎)을 넣어 되직하게 개고, 그릇을 뒤집어 따뜻한 냄비 뚜껑 위에 10~15분 둡니다. 매운 향이 올라오고 색이 진해지면 나머지 재료를 넣고 멍울 없이 풉니다. 바쁜 때는 튜브 연겨자를 써도 됩니다."
+          "body": ""
         },
         "en": {
           "name": "",
           "aka": [
-            "Gyeojajang",
-            "Fermented Korean mustard sauce"
+            "Chogochujang",
+            "Vinegared red pepper paste"
           ],
           "description": "",
           "method": [],
@@ -10213,18 +10201,18 @@
       ]
     },
     {
-      "id": "KCM-SAU-018",
-      "slug": "ssamjang",
+      "id": "KCM-SAU-017",
+      "slug": "gyeojajang",
       "section": "sauces",
       "group": "dipping",
       "order": 18,
       "related_ingredients": [
-        "doenjang",
-        "gochujang"
+        "mustard",
+        "vinegar",
+        "sugar"
       ],
       "related_methods": [
-        "yakgochujang",
-        "doenjang-namul-yangnyeom"
+        "choganjang"
       ],
       "image_file": "",
       "image_url": "",
@@ -10256,35 +10244,32 @@
       "modified_date": "2026-12-05",
       "translations": {
         "ko": {
-          "name": "쌈장",
+          "name": "겨자장",
           "aka": [
-            "Ssamjang",
-            "Savory dipping paste for wraps"
+            "Gyeojajang",
+            "Fermented Korean mustard sauce"
           ],
-          "description": "된장 2큰술, 고추장 1큰술에 마늘·파·참기름·깨를 더한 양념장으로, 상추쌈·배추쌈·고기 구이에 곁들입니다.",
+          "description": "겨자가루를 따뜻한 물로 10~15분 발효시킨 뒤 식초·설탕·간장으로 맛을 내는 양념장으로, 겨자채·해파리냉채·편육에 씁니다.",
           "method": [],
           "ingredients_amount": [
-            "된장 2큰술",
-            "고추장 1큰술",
-            "다진 마늘 1/2큰술",
-            "다진 파 1큰술",
-            "참기름 1큰술",
-            "깨 1큰술",
-            "(선택) 다진 소고기",
-            "(선택) 표고",
-            "(선택) 풋고추"
+            "발효시킨 겨자 1큰술",
+            "식초 1큰술",
+            "설탕 1큰술",
+            "간장 1/2작은술",
+            "소금 약간",
+            "물 1큰술"
           ],
           "spec": "",
           "target": "",
-          "uses": "상추쌈·배추쌈·고기 구이",
+          "uses": "겨자채·해파리냉채·편육·족발",
           "tips": [],
-          "body": ""
+          "body": "**겨자 발효법**: 겨자가루에 따뜻한 물(40℃ 안팎)을 넣어 되직하게 개고, 그릇을 뒤집어 따뜻한 냄비 뚜껑 위에 10~15분 둡니다. 매운 향이 올라오고 색이 진해지면 나머지 재료를 넣고 멍울 없이 풉니다. 바쁜 때는 튜브 연겨자를 써도 됩니다."
         },
         "en": {
           "name": "",
           "aka": [
-            "Ssamjang",
-            "Savory dipping paste for wraps"
+            "Gyeojajang",
+            "Fermented Korean mustard sauce"
           ],
           "description": "",
           "method": [],
@@ -10521,20 +10506,18 @@
       ]
     },
     {
-      "id": "KCM-SAU-019",
-      "slug": "yakgochujang",
+      "id": "KCM-SAU-018",
+      "slug": "ssamjang",
       "section": "sauces",
       "group": "dipping",
       "order": 19,
       "related_ingredients": [
-        "gochujang",
-        "beef",
-        "honey",
-        "pine-nut"
+        "doenjang",
+        "gochujang"
       ],
       "related_methods": [
-        "ssamjang",
-        "gogi-mitgan"
+        "yakgochujang",
+        "doenjang-namul-yangnyeom"
       ],
       "image_file": "",
       "image_url": "",
@@ -10566,32 +10549,35 @@
       "modified_date": "2026-12-05",
       "translations": {
         "ko": {
-          "name": "약고추장",
+          "name": "쌈장",
           "aka": [
-            "Yakgochujang",
-            "Stir-fried beef & honey red pepper paste"
+            "Ssamjang",
+            "Savory dipping paste for wraps"
           ],
-          "description": "양념한 다진 소고기를 볶아 고추장·물과 약불에서 조린 뒤 꿀·참기름·잣을 더한 고추장으로, 비빔밥과 쌈에 씁니다.",
+          "description": "된장 2큰술, 고추장 1큰술에 마늘·파·참기름·깨를 더한 양념장으로, 상추쌈·배추쌈·고기 구이에 곁들입니다.",
           "method": [],
           "ingredients_amount": [
-            "다진 소고기 50g(간장·설탕·참기름으로 밑간)",
-            "고추장 1/2컵",
-            "물 3큰술",
-            "꿀 1큰술",
+            "된장 2큰술",
+            "고추장 1큰술",
+            "다진 마늘 1/2큰술",
+            "다진 파 1큰술",
             "참기름 1큰술",
-            "잣"
+            "깨 1큰술",
+            "(선택) 다진 소고기",
+            "(선택) 표고",
+            "(선택) 풋고추"
           ],
           "spec": "",
           "target": "",
-          "uses": "비빔밥·쌈·도시락 반찬",
+          "uses": "상추쌈·배추쌈·고기 구이",
           "tips": [],
-          "body": "**약고추장 만드는 법**: 양념한 소고기를 볶아 식힌 뒤 고추장·물과 함께 약불에서 나무주걱으로 저으며 조립니다. 색이 진해지고 윤이 나면 꿀·참기름을 넣고 조금 더 조려 잣을 섞습니다."
+          "body": ""
         },
         "en": {
           "name": "",
           "aka": [
-            "Yakgochujang",
-            "Stir-fried beef & honey red pepper paste"
+            "Ssamjang",
+            "Savory dipping paste for wraps"
           ],
           "description": "",
           "method": [],
@@ -10740,6 +10726,165 @@
           "aka": [
             "Kaljip neoki",
             "Scoring / Slitting"
+          ],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "ja": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "zh": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "es": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "fr": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "ar": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        },
+        "ru": {
+          "name": "",
+          "aka": [],
+          "description": "",
+          "method": [],
+          "ingredients_amount": [],
+          "spec": "",
+          "target": "",
+          "uses": "",
+          "tips": [],
+          "body": ""
+        }
+      },
+      "availableBodyLocales": [
+        "ko"
+      ]
+    },
+    {
+      "id": "KCM-SAU-019",
+      "slug": "yakgochujang",
+      "section": "sauces",
+      "group": "dipping",
+      "order": 20,
+      "related_ingredients": [
+        "gochujang",
+        "beef",
+        "honey",
+        "pine-nut"
+      ],
+      "related_methods": [
+        "ssamjang",
+        "gogi-mitgan"
+      ],
+      "image_file": "",
+      "image_url": "",
+      "refs": [
+        "KBC-0001",
+        "KBC-0002",
+        "KBC-0027",
+        "KBC-0031",
+        "KBC-0034",
+        "KBC-0036",
+        "KBC-0037",
+        "KBC-0043",
+        "KBC-0044",
+        "KBC-0045",
+        "KBC-0047",
+        "KBC-0052",
+        "KBC-0068",
+        "KBC-0075",
+        "KBC-0087",
+        "KBC-0092",
+        "KBC-0094",
+        "KBC-0124",
+        "KBC-0130",
+        "KBC-0138"
+      ],
+      "refs_inherited": true,
+      "web_refs": [],
+      "is_published": true,
+      "modified_date": "2026-12-05",
+      "translations": {
+        "ko": {
+          "name": "약고추장",
+          "aka": [
+            "Yakgochujang",
+            "Stir-fried beef & honey red pepper paste"
+          ],
+          "description": "양념한 다진 소고기를 볶아 고추장·물과 약불에서 조린 뒤 꿀·참기름·잣을 더한 고추장으로, 비빔밥과 쌈에 씁니다.",
+          "method": [],
+          "ingredients_amount": [
+            "다진 소고기 50g(간장·설탕·참기름으로 밑간)",
+            "고추장 1/2컵",
+            "물 3큰술",
+            "꿀 1큰술",
+            "참기름 1큰술",
+            "잣"
+          ],
+          "spec": "",
+          "target": "",
+          "uses": "비빔밥·쌈·도시락 반찬",
+          "tips": [],
+          "body": "**약고추장 만드는 법**: 양념한 소고기를 볶아 식힌 뒤 고추장·물과 함께 약불에서 나무주걱으로 저으며 조립니다. 색이 진해지고 윤이 나면 꿀·참기름을 넣고 조금 더 조려 잣을 섞습니다."
+        },
+        "en": {
+          "name": "",
+          "aka": [
+            "Yakgochujang",
+            "Stir-fried beef & honey red pepper paste"
           ],
           "description": "",
           "method": [],
