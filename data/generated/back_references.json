@@ -22018,40 +22018,6 @@
       "type": "ingredient"
     }
   ],
-  "yakgwa": [
-    {
-      "id": "deodeok-gui",
-      "title": "더덕구이",
-      "url": "/ko/banchan/deodeok-gui",
-      "type": "dish",
-      "dishCategory": "banchan"
-    },
-    {
-      "id": "yakbap",
-      "title": "약밥",
-      "url": "/ko/dessert/yakbap",
-      "type": "dish",
-      "dishCategory": "dessert"
-    },
-    {
-      "id": "cinnamon",
-      "title": "계피",
-      "url": "/ko/ingredients/seasoning/cinnamon",
-      "type": "ingredient"
-    },
-    {
-      "id": "honey",
-      "title": "꿀",
-      "url": "/ko/ingredients/seasoning/honey",
-      "type": "ingredient"
-    },
-    {
-      "id": "black-pepper",
-      "title": "후춧가루",
-      "url": "/ko/ingredients/seasoning/black-pepper",
-      "type": "ingredient"
-    }
-  ],
   "doenjang-jjigae": [
     {
       "id": "chwinamul-muchim",
@@ -25377,6 +25343,33 @@
       "id": "walnut",
       "title": "호두",
       "url": "/ko/ingredients/garnish/walnut",
+      "type": "ingredient"
+    }
+  ],
+  "yakgwa": [
+    {
+      "id": "yakbap",
+      "title": "약밥",
+      "url": "/ko/dessert/yakbap",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "cinnamon",
+      "title": "계피",
+      "url": "/ko/ingredients/seasoning/cinnamon",
+      "type": "ingredient"
+    },
+    {
+      "id": "honey",
+      "title": "꿀",
+      "url": "/ko/ingredients/seasoning/honey",
+      "type": "ingredient"
+    },
+    {
+      "id": "black-pepper",
+      "title": "후춧가루",
+      "url": "/ko/ingredients/seasoning/black-pepper",
       "type": "ingredient"
     }
   ],

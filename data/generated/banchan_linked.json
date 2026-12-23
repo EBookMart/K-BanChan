@@ -1545,7 +1545,7 @@
     ],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-14",
+    "modified_date": "2026-12-23",
     "total_time": "PT25M",
     "spicy_level": 0,
     "is_vegetarian": false,
@@ -1559,7 +1559,7 @@
           "호박나물",
           "호박볶음"
         ],
-        "description": "애호박볶음은 반달 모양으로 썬 애호박을 소금에 살짝 절였다가 새우젓으로 간해 볶은 여름 반찬으로, 부드럽고 달큰하며 소화가 잘됩니다.",
+        "description": "애호박볶음은 반달 모양으로 썬 애호박을 소금에 살짝 절였다가 새우젓으로 간해 볶은 여름 반찬으로, 부드럽고 달큰한 맛이 좋습니다.",
         "summary": "애호박볶음은 어린 [호박](/ko/ingredients/main/squash)을 반달이나 눈썹 모양으로 썰어 [소금](/ko/ingredients/seasoning/salt)에 살짝 절였다가, [새우젓](/ko/ingredients/seasoning/salted-shrimp)과 [마늘](/ko/ingredients/seasoning/garlic), 파로 간해 기름에 볶은 반찬입니다. [애호박](/ko/ingredients/main/squash)나물이라고도 하며, 연한 초록빛과 달큰하고 부드러운 맛이 있어 여름 밥상에 자주 오릅니다.\n\n애호박은 덜 자란 어린 호박을 말합니다. 19세기 『규합총서』에는 주먹만 한 어리고 연한 호박을 반달 모양으로 썰어 고기와 함께 볶는 법이 나오고, 1924년 『조선무쌍신식요리제법』에는 속 없는 애호박을 둥글게 썰어 오래 묵은 새우젓국에 다진 고기와 파, [풋고추](/ko/ingredients/seasoning/green-chili-pepper)를 넣고 뭉그러지지 않게 볶는다고 적혀 있습니다. [새우젓](/ko/banchan/saeujeot)으로 간하는 애호박볶음의 전통이 백 년 넘게 이어져 온 셈입니다. 여름에 흔한 애호박을 썰어 말려 두었다가 겨울에 불려 나물로 볶는 [호박고지](/ko/ingredients/main/squash) 나물도 오래된 저장 음식입니다.\n\n애호박은 비타민 A와 C가 풍부하고 소화 흡수가 잘되어, 예부터 환자나 아이의 음식으로 좋다고 했습니다. 애호박은 수분이 많고 맛이 싱거운 채소라, 썰어서 소금에 살짝 절여 두면 볶을 때 물이 덜 생기고 간도 고르게 뱁니다. K-BanChan의 레시피는 절이는 소금을 줄이고 새우젓으로만 간을 맞췄으며, [들기름](/ko/ingredients/seasoning/perilla-oil)을 조금 넣어 고소한 맛을 더했습니다.",
         "modified_recipe": [
           "고기 애호박볶음: 다진 쇠고기나 돼지고기 50g을 간장 조금과 마늘로 밑간해 먼저 볶다가 애호박을 넣습니다. 『규합총서』의 옛 방식입니다.",
@@ -6312,7 +6312,7 @@
           "사삼적"
         ],
         "description": "더덕구이는 두드려 편 더덕을 애벌로 구운 뒤 고추장 양념을 발라 다시 구운 반찬으로, 쌉쌀한 향과 쫄깃한 결이 좋습니다.",
-        "summary": "더덕구이는 껍질을 벗긴 [더덕](/ko/ingredients/main/deodeok)을 두드려 펴고, 기름장을 발라 한 번 구운 뒤 [고추장](/ko/ingredients/seasoning/gochujang) 양념을 발라 다시 구운 반찬입니다. 쌉쌀한 산 향기에 매콤달콤한 양념이 겹치고, 결대로 찢어지는 식감이 고기를 닮았습니다. 그래서 더덕을 '산에서 나는 고기'라고 부릅니다.\n\n더덕은 고려 사람들의 일상 반찬이었습니다. 송나라 사신 서긍은 『고려도경』에, 관에서 날마다 내놓는 나물에 더덕이 있는데 크고 살이 부드러워 맛있다고 적었습니다. 중국에서는 주로 약재로 쓰는 뿌리를 이 땅에서는 굽고 무치고 장아찌로 담가 먹었으니, [약과](/ko/dessert/yakgwa) 음식의 뿌리가 같다는 [약식동원](/ko/articles/yaksik-dongwon)의 좋은 보기입니다.\n\n두 번 굽는 방법은 『시의전서』의 '사삼적(沙蔘炙)'에도 보입니다. [참기름](/ko/ingredients/seasoning/sesame-oil)과 [간장](/ko/ingredients/seasoning/ganjang)을 섞은 유장을 먼저 발라 굽고, 이어서 [고춧가루](/ko/ingredients/seasoning/chili-powder)와 꿀이 든 양념을 발라 태우지 않게 구웠습니다. 유장은 속까지 간을 들이고, 두드린 더덕이 양념을 지나치게 빨아들여 짜지는 것도 막아 줍니다.\n\n고추장 양념은 쉽게 탑니다. K-BanChan은 유장으로 속을 다 익힌 다음 양념을 발라 약불에서 짧게 굽습니다. 단맛은 [배즙](/ko/ingredients/main/korean-pear)을 쓰고 [설탕](/ko/ingredients/seasoning/sugar)은 조금만 더했습니다.\n\n채식 손님상에서 고기구이를 대신할 만한 귀한 반찬입니다. 흰밥이나 막걸리와도 잘 맞습니다.",
+        "summary": "더덕구이는 껍질을 벗긴 [더덕](/ko/ingredients/main/deodeok)을 두드려 펴고, 기름장을 발라 한 번 구운 뒤 [고추장](/ko/ingredients/seasoning/gochujang) 양념을 발라 다시 구운 반찬입니다. 쌉쌀한 산 향기에 매콤달콤한 양념이 겹치고, 결대로 찢어지는 식감이 고기를 닮았습니다. 그래서 더덕을 '산에서 나는 고기'라고 부릅니다.\n\n더덕은 고려 사람들의 일상 반찬이었습니다. 송나라 사신 서긍은 『고려도경』에, 관에서 날마다 내놓는 나물에 더덕이 있는데 크고 살이 부드러워 맛있다고 적었습니다. 중국에서는 주로 약재로 쓰는 뿌리를 이 땅에서는 굽고 무치고 장아찌로 담가 먹었으니, 약이 곧 음식이라는 [약식동원](/ko/articles/yaksik-dongwon)의 좋은 보기입니다.\n\n두 번 굽는 방법은 『시의전서』의 '사삼적(沙蔘炙)'에도 보입니다. [참기름](/ko/ingredients/seasoning/sesame-oil)과 [간장](/ko/ingredients/seasoning/ganjang)을 섞은 유장을 먼저 발라 굽고, 이어서 [고춧가루](/ko/ingredients/seasoning/chili-powder)와 꿀이 든 양념을 발라 태우지 않게 구웠습니다. 유장은 속까지 간을 들이고, 두드린 더덕이 양념을 지나치게 빨아들여 짜지는 것도 막아 줍니다.\n\n고추장 양념은 쉽게 탑니다. K-BanChan은 유장으로 속을 다 익힌 다음 양념을 발라 약불에서 짧게 굽습니다. 단맛은 [배즙](/ko/ingredients/main/korean-pear)을 쓰고 [설탕](/ko/ingredients/seasoning/sugar)은 조금만 더했습니다.\n\n채식 손님상에서 고기구이를 대신할 만한 귀한 반찬입니다. 흰밥이나 막걸리와도 잘 맞습니다.",
         "modified_recipe": [
           "간장더덕구이: 고추장과 고춧가루를 빼고 진간장 1½큰술과 배즙으로 양념하면 맵지 않습니다.",
           "더덕산적: 양념한 소고기와 더덕을 꼬치에 번갈아 꿰어 굽습니다(채식이 아닙니다).",
