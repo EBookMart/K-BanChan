@@ -48,7 +48,8 @@ export default async function DishDetailView({ dish, locale }: DishDetailViewPro
   const isDessert = dish.course === "dessert";
   const baseHref = isStaple ? "/staple" : isDessert ? "/dessert" : "/banchan";
   const displayName = dish.name;
-  const spicyString = dish.spicy_level && dish.spicy_level > 0 ? "🌶️".repeat(dish.spicy_level) : "";
+  const showSpicy = !isDessert && typeof dish.spicy_level === "number";
+  const spicyString = showSpicy && dish.spicy_level && dish.spicy_level > 0 ? "🌶️".repeat(dish.spicy_level) : "";
   const imageUrl = getVerifiedImageUrl(dish);
   const imageAlt = displayName;
   const storyText = (dish.summary || "").trim() || (dish.description || "").trim();
@@ -196,7 +197,7 @@ export default async function DishDetailView({ dish, locale }: DishDetailViewPro
             halalPossible={dish.is_halal_possible || false}
             halalLabel={t("detail.halal_possible")}
             halalTooltip={t("detail.halal_tooltip")}
-            spicyLevel={dish.spicy_level || 0}
+            spicyLevel={showSpicy ? dish.spicy_level : undefined}
             spicyLabel={t("detail.spicy")}
             spicyString={spicyString}
             locale={locale}

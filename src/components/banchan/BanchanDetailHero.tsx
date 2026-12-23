@@ -17,7 +17,7 @@ interface Props {
   halalPossible?: boolean;
   halalLabel?: string;
   halalTooltip?: string;
-  spicyLevel: number;
+  spicyLevel?: number;
   spicyLabel: string;
   spicyString: string;
   locale: string;
@@ -48,6 +48,7 @@ export default function BanchanDetailHero({
   halalPossible,
   halalLabel,
   halalTooltip,
+  spicyLevel,
   spicyLabel,
   spicyString,
   viewsWeekly,
@@ -145,23 +146,25 @@ export default function BanchanDetailHero({
 
         {/* 매운맛 & 비건 메모 & 조회수 정보 요약 패널 */}
         <div className="grid grid-cols-2 gap-4 py-4 px-5 rounded-2xl bg-slate-900/60 border border-slate-800/80 backdrop-blur-sm">
-          <div>
-            <span className="text-[10px] text-slate-400 uppercase tracking-wider block mb-1 font-bold">
-              {spicyLabel}
-            </span>
-            <span className="text-sm font-semibold text-slate-200">
-              {spicyString ? (
-                <span className="text-red-500 flex items-center gap-1">
-                  <Flame className="w-4 h-4 text-red-500 fill-red-500" />
-                  {spicyString}
-                </span>
-              ) : (
-                <span className="text-slate-500 text-xs">Mild</span>
-              )}
-            </span>
-          </div>
+          {typeof spicyLevel === "number" && (
+            <div>
+              <span className="text-[10px] text-slate-400 uppercase tracking-wider block mb-1 font-bold">
+                {spicyLabel}
+              </span>
+              <span className="text-sm font-semibold text-slate-200">
+                {spicyString ? (
+                  <span className="text-red-500 flex items-center gap-1">
+                    <Flame className="w-4 h-4 text-red-500 fill-red-500" />
+                    {spicyString}
+                  </span>
+                ) : (
+                  <span className="text-slate-500 text-xs">Mild</span>
+                )}
+              </span>
+            </div>
+          )}
 
-          <div>
+          <div className={typeof spicyLevel === "number" ? "" : "col-span-2"}>
             <span className="text-[10px] text-slate-400 uppercase tracking-wider block mb-1 font-bold">
               Popularity
             </span>
