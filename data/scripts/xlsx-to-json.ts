@@ -216,12 +216,16 @@ const outBanchan = metaSheet.map((row: any) => {
 
   const course = row.course ? String(row.course).trim() : 'banchan';
 
+  const alsoInRaw = row.also_in ? String(row.also_in).trim() : '';
+  const also_in = alsoInRaw ? alsoInRaw.split(/[,;\s]+/).map((s: string) => s.trim()).filter(Boolean) : undefined;
+
   const item: any = {
     id,
     course,
     slug: row.slug ? String(row.slug).trim() : '',
     uksc_code: row.uksc_code,
     food_type: row.food_type,
+    ...(also_in && also_in.length > 0 ? { also_in } : {}),
     main_cooking_method: row.main_cooking_method,
     pre_cooking_method: row.pre_cooking_method,
     meal_function: row.meal_function,
@@ -316,6 +320,7 @@ const outBanchan = metaSheet.map((row: any) => {
     slug: item.slug,
     uksc_code: item.uksc_code,
     food_type: item.food_type,
+    ...(item.also_in ? { also_in: item.also_in } : {}),
     main_cooking_method: item.main_cooking_method,
     pre_cooking_method: item.pre_cooking_method,
     meal_function: item.meal_function,
@@ -450,6 +455,7 @@ export interface Banchan {
   slug: string;
   uksc_code: string;
   food_type: string;
+  also_in?: string[];
   main_cooking_method?: string;
   pre_cooking_method?: string;
   meal_function?: string;

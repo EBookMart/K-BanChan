@@ -5890,6 +5890,9 @@
     "slug": "suyuk-bossam",
     "uksc_code": "UKSC-F1-001",
     "food_type": "F1",
+    "also_in": [
+      "S1"
+    ],
     "main_cooking_method": "M12",
     "pre_cooking_method": "",
     "meal_function": "",
@@ -5921,7 +5924,7 @@
     ],
     "is_published": true,
     "published_date": "2026-12-05",
-    "modified_date": "2026-12-14",
+    "modified_date": "2026-12-23",
     "total_time": "PT2H",
     "is_vegetarian": false,
     "is_halal_possible": false,
@@ -13275,6 +13278,9 @@
     "slug": "gimbap",
     "uksc_code": "UKSC-R8-001",
     "food_type": "R8",
+    "also_in": [
+      "S2"
+    ],
     "main_cooking_method": "M03",
     "pre_cooking_method": "",
     "meal_function": "주식",

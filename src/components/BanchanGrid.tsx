@@ -9,6 +9,7 @@ import { getFoodTypeLabel, LocalizedBanchan } from "@/lib/banchan-v2";
 
 interface BanchanGridProps {
   initialBanchan: LocalizedBanchan[];
+  crossDishes?: LocalizedBanchan[];
   locale: string;
   foodGroups: FoodGroup[];
   foodTypes: FoodType[];
@@ -17,6 +18,7 @@ interface BanchanGridProps {
 
 export default function BanchanGrid({
   initialBanchan,
+  crossDishes = [],
   locale,
   foodGroups,
   foodTypes,
@@ -44,15 +46,21 @@ export default function BanchanGrid({
     : undefined;
   const selectedTypeDescription = selectedTypeObj?.translations?.[locale]?.description || "";
 
-  // 검색 및 계층 필터링 로직
-  const filteredBanchan = initialBanchan.filter((item: LocalizedBanchan) => {
-    // 1. 그룹 필터링 (food_type의 첫 글자가 그룹 ID)
-    if (selectedGroup !== "all" && !item.food_type.startsWith(selectedGroup)) {
+  const matchesGroup = (item: LocalizedBanchan, gId: string) =>
+    item.food_type.startsWith(gId) || Boolean(item.also_in?.some(c => c.startsWith(gId)));
+  const matchesType = (item: LocalizedBanchan, tId: string) =>
+    item.food_type === tId || Boolean(item.also_in?.includes(tId));
+
+  // 검색 및 계층 필터링 로직 (전체 탭에서는 반찬만, 특정 그룹/유형 선택 시 교차 분류 요리 포함)
+  const pool = selectedGroup === "all" ? initialBanchan : [...initialBanchan, ...crossDishes];
+  const filteredBanchan = pool.filter((item: LocalizedBanchan) => {
+    // 1. 그룹 필터링
+    if (selectedGroup !== "all" && !matchesGroup(item, selectedGroup)) {
       return false;
     }
 
     // 2. 세부유형 필터링
-    if (selectedType !== "all" && item.food_type !== selectedType) {
+    if (selectedType !== "all" && !matchesType(item, selectedType)) {
       return false;
     }
 
@@ -89,8 +97,8 @@ export default function BanchanGrid({
           
           {foodGroups.map((group: FoodGroup) => {
             const isActive = selectedGroup === group.id;
-            // 해당 찬품군에 속한 반찬 수 계산
-            const count = initialBanchan.filter((b: LocalizedBanchan) => b.food_type.startsWith(group.id)).length;
+            // 해당 찬품군에 속한 반찬 수 계산 (교차 분류 포함)
+            const count = [...initialBanchan, ...crossDishes].filter((b: LocalizedBanchan) => matchesGroup(b, group.id)).length;
             const isDisabled = count === 0;
             if (isDisabled) return null; // 빈 탭 숨김 처리 (모바일 UX 개선)
 

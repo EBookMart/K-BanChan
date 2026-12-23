@@ -14,10 +14,12 @@ import type { Locale } from "@/types/banchan-v2";
 import BanchanCard from "@/components/BanchanCard";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import { ArrowLeft, ChefHat } from "lucide-react";
+import { ArrowLeft, BookOpen, ChefHat } from "lucide-react";
 import { getCollectionPageSchema } from "@/lib/schema/collectionPage";
 import { getUkscGroupTerm } from "@/lib/schema/uksc";
 import { SITE_URL } from "@/lib/site";
+import { getStoryBySlug } from "@/lib/stories";
+import SimpleMarkdown from "@/components/SimpleMarkdown";
 
 interface Props {
   params: {
@@ -87,6 +89,12 @@ export default async function BanchanGroupPage({ params: { locale, groupCode } }
 
   const banchans = getBanchanByFoodGroup(groupCode, typedLocale);
   const typesInGroup = getAllFoodTypes().filter(t => t.id.startsWith(groupCode));
+  const groupStories =
+    groupCode === "S"
+      ? ["ssam-a-meal-in-your-palm", "gimbap-infinite-evolution"]
+          .map((slug) => getStoryBySlug(slug, typedLocale))
+          .filter((s): s is NonNullable<typeof s> => Boolean(s))
+      : [];
 
   // 빈 찬품군 처리
   if (banchans.length === 0) {
@@ -142,9 +150,34 @@ export default async function BanchanGroupPage({ params: { locale, groupCode } }
               {label}
             </h1>
             {description && (
-              <p className="text-slate-300 text-base md:text-lg max-w-3xl leading-relaxed font-light mb-8">
-                {description}
-              </p>
+              <div className="text-slate-300 text-base md:text-lg max-w-3xl leading-relaxed font-light mb-8">
+                <SimpleMarkdown text={description} />
+              </div>
+            )}
+
+            {groupStories.length > 0 && (
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-4xl mb-8">
+                {groupStories.map((st) => (
+                  <Link
+                    key={st.slug}
+                    href={`/story/${st.slug}`}
+                    className="group border border-indigo-500/30 bg-indigo-950/20 hover:border-indigo-400/50 rounded-2xl p-5 transition-colors"
+                  >
+                    <div className="flex items-center gap-2 text-xs font-bold text-indigo-300 uppercase tracking-wider mb-1.5">
+                      <BookOpen className="w-3.5 h-3.5" />
+                      <span>관련 이야기</span>
+                    </div>
+                    <h3 className="text-base font-bold text-white group-hover:text-indigo-300 transition-colors mb-1">
+                      {st.title}
+                    </h3>
+                    {st.description && (
+                      <p className="text-xs text-slate-400 line-clamp-2 leading-relaxed">
+                        {st.description}
+                      </p>
+                    )}
+                  </Link>
+                ))}
+              </div>
             )}
             
             {/* 하위 세부유형 칩 */}

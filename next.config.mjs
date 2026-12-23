@@ -69,6 +69,12 @@ const nextConfig = {
         destination: '/:locale/banchan/type/C5',
         statusCode: 301,
       },
+      // F3(순대) -> S4(순대) 301 영구 리다이렉트
+      {
+        source: `/${allLocalePattern}/banchan/type/F3`,
+        destination: '/:locale/banchan/type/S4',
+        statusCode: 301,
+      },
       ...BANCHAN_SLUG_REDIRECTS.flatMap(([oldSlug, newSlug]) => [
         // (1) 한국어 옛 주소 -> 새 주소 (영구 308)
         {

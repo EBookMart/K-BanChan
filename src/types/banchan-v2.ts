@@ -60,6 +60,7 @@ export interface Banchan {
   slug: string;
   uksc_code: string;
   food_type: string;
+  also_in?: string[];
   main_cooking_method?: string;
   pre_cooking_method?: string;
   meal_function?: string;

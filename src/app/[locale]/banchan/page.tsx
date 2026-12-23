@@ -123,6 +123,7 @@ export default async function BanchanListPage({ params: { locale } }: Props) {
           <Suspense fallback={<div className="h-20" />}>
             <BanchanGrid
               initialBanchan={allBanchan}
+              crossDishes={[...allStaples, ...allDesserts].filter(d => d.also_in && d.also_in.length > 0)}
               locale={locale}
               foodGroups={foodGroups}
               foodTypes={foodTypes}

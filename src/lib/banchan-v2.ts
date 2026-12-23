@@ -104,17 +104,26 @@ export function getBanchanBySlug(slug: string, locale: Locale, includeDrafts: bo
   return item ? localizeBanchan(item, locale) : undefined;
 }
 
-// Get banchan by a specific food type (e.g. A1)
+// Get banchan by a specific food type (e.g. A1, S1) - includes cross-classified items via also_in
 export function getBanchanByFoodType(typeCode: string, locale: Locale, includeDrafts: boolean = false): LocalizedBanchan[] {
   return banchans
-    .filter(b => isBanchanCourse(b) && b.food_type === typeCode && isAvailableInLocale(b, locale, includeDrafts))
+    .filter(
+      b =>
+        isAvailableInLocale(b, locale, includeDrafts) &&
+        ((isBanchanCourse(b) && b.food_type === typeCode) || Boolean(b.also_in?.includes(typeCode)))
+    )
     .map(b => localizeBanchan(b, locale));
 }
 
-// Get banchan by a specific food group (e.g. A)
+// Get banchan by a specific food group (e.g. A, S) - includes cross-classified items via also_in
 export function getBanchanByFoodGroup(groupCode: string, locale: Locale, includeDrafts: boolean = false): LocalizedBanchan[] {
   return banchans
-    .filter(b => isBanchanCourse(b) && b.food_type && b.food_type.startsWith(groupCode) && isAvailableInLocale(b, locale, includeDrafts))
+    .filter(
+      b =>
+        isAvailableInLocale(b, locale, includeDrafts) &&
+        ((isBanchanCourse(b) && b.food_type && b.food_type.startsWith(groupCode)) ||
+          Boolean(b.also_in?.some(c => c.startsWith(groupCode))))
+    )
     .map(b => localizeBanchan(b, locale));
 }
 
@@ -205,16 +214,16 @@ export function getRelatedDesserts(item: LocalizedBanchan, locale: Locale, limit
   return [...sameType, ...sameGroup].slice(0, limit);
 }
 
-// Get the list of banchan food groups (A~H only)
+// Get the list of banchan food groups (A~H, S)
 export function getFoodGroups(locale: Locale): FoodGroup[] {
   return foodGroups.filter(
-    g => /^[A-H]$/.test(g.id) && g.translations && g.translations[locale] && g.translations[locale].description !== ""
+    g => /^[A-HS]$/.test(g.id) && g.translations && g.translations[locale] && g.translations[locale].description !== ""
   );
 }
 
-// Get the list of banchan food types (A~H only)
+// Get the list of banchan food types (A~H, S)
 export function getFoodTypes(locale: Locale, groupCode?: string): FoodType[] {
-  let types = foodTypes.filter(t => /^[A-H]/.test(t.id) && t.translations && t.translations[locale]);
+  let types = foodTypes.filter(t => /^[A-HS]/.test(t.id) && t.translations && t.translations[locale]);
   if (groupCode) {
     types = types.filter(t => t.id.startsWith(groupCode));
   }
@@ -300,11 +309,11 @@ export function getFoodTypeInfo(typeCode: string, locale: Locale): { label: stri
 }
 
 export function getAllFoodGroups(): FoodGroup[] {
-  return foodGroups.filter(g => /^[A-H]$/.test(g.id));
+  return foodGroups.filter(g => /^[A-HS]$/.test(g.id));
 }
 
 export function getAllFoodTypes(): FoodType[] {
-  return foodTypes.filter(t => /^[A-H]/.test(t.id));
+  return foodTypes.filter(t => /^[A-HS]/.test(t.id));
 }
 
 export function getAllUkscFoodGroups(): FoodGroup[] {
