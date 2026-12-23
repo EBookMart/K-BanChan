@@ -248,10 +248,18 @@ export default async function ArticleDetailPage({ params: { locale, slug } }: Pr
               </div>
             )}
 
-            {/* 메타데이터 (저자, 인용 - 현재는 빈 채로 노출) */}
-            <div className="mt-8 flex gap-4 text-xs text-slate-500">
-              <span className="hidden">TBD: Contributors / Citations</span>
-            </div>
+            {/* 참고문헌 값이 있을 때만 표시 */}
+            {((art.citations && art.citations.length > 0) ||
+              (art.contributors && art.contributors.length > 0)) && (
+              <div className="mt-8 flex flex-wrap justify-center gap-4 text-xs text-slate-400">
+                {art.contributors && art.contributors.length > 0 && (
+                  <span>Contributors: {art.contributors.join(", ")}</span>
+                )}
+                {art.citations && art.citations.length > 0 && (
+                  <span>Citations: {art.citations.join("; ")}</span>
+                )}
+              </div>
+            )}
 
           </div>
         </section>

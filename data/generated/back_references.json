@@ -925,6 +925,12 @@
       "dishCategory": "main_dish"
     },
     {
+      "id": "obangsaek",
+      "title": "Obangsaek (五方色): Visual Harmony & The Five Elements",
+      "url": "/en/articles/obangsaek",
+      "type": "article"
+    },
+    {
       "id": "dalgyal-jidan",
       "title": "달걀지단(황백지단)",
       "url": "/ko/cooking-methods/garnish-prep/dalgyal-jidan",
@@ -13527,12 +13533,6 @@
     },
     {
       "id": "obangsaek",
-      "title": "시각적 조화: 오방색 (五方色)과 오행",
-      "url": "/ko/articles/obangsaek",
-      "type": "article"
-    },
-    {
-      "id": "obangsaek",
       "title": "五方色 (五方色): 視覚的調和 - 五行",
       "url": "/ja/articles/obangsaek",
       "type": "article"
@@ -19610,6 +19610,12 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "gim",
+      "title": "김",
+      "url": "/ko/ingredients/main/gim",
+      "type": "ingredient"
+    },
+    {
       "id": "whole-sesame",
       "title": "통깨",
       "url": "/ko/ingredients/garnish/whole-sesame",
@@ -25609,14 +25615,6 @@
       "type": "ingredient"
     }
   ],
-  "dolnamul": [
-    {
-      "id": "water-dropwort",
-      "title": "미나리",
-      "url": "/ko/ingredients/main/water-dropwort",
-      "type": "ingredient"
-    }
-  ],
   "buchu-jeon": [
     {
       "id": "garlic-chives",
@@ -25922,14 +25920,6 @@
       "id": "nakji",
       "title": "낙지",
       "url": "/ko/ingredients/main/nakji",
-      "type": "ingredient"
-    }
-  ],
-  "wheat": [
-    {
-      "id": "wheat-flour",
-      "title": "밀가루",
-      "url": "/ko/ingredients/seasoning/wheat-flour",
       "type": "ingredient"
     }
   ],

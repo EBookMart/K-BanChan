@@ -133,7 +133,20 @@ const KO_LINK_EXCLUDED_TERMS: Record<string, Set<string>> = {
   'razor-clam': new Set(['맛']),
   'oyster': new Set(['꿀']),
   'green-onion': new Set(['실파']),
+  'wheat': new Set(['진말(眞末)']),
+  'bok-choy': new Set(['숭채(菘菜)']),
+  'dolnamul': new Set(['돌미나리']),
+  'green-laver': new Set(['파래김']),
+  'whole-sesame': new Set(['깨']),
+  'egg-yolk-jidan': new Set(['황백지단(黃白)', '황백지단']),
+  'egg-white-jidan': new Set(['황백지단(黃白)', '황백지단']),
+  'sseumbagwi': new Set(['고채(苦菜)', '고채']),
+  'godeulppaegi': new Set(['고채(苦菜)', '고채']),
 };
+
+const KO_EXCLUDED_SINGLE_CHAR_ALIASES = new Set([
+  '솔', '졸', '외', '알', '짐', '톨', '섭', '심', '삼', '돔', '취'
+]);
 
 ingredientsData.forEach((ing: any) => {
   if (ing.is_published !== true) return;
@@ -159,6 +172,7 @@ ingredientsData.forEach((ing: any) => {
 
     terms.forEach((term) => {
       if (lang === 'ko' && KO_LINK_EXCLUDED_TERMS[ing.slug]?.has(term)) return;
+      if (lang === 'ko' && term !== trans.name && KO_EXCLUDED_SINGLE_CHAR_ALIASES.has(term)) return;
       const entry: DictEntry = {
         term,
         url: targetUrl,
