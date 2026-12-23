@@ -18462,5 +18462,631 @@
     "availableLocales": [
       "ko"
     ]
+  },
+  {
+    "id": "banchan-147",
+    "course": "banchan",
+    "slug": "ssambap",
+    "uksc_code": "UKSC-S1-001",
+    "food_type": "S1",
+    "main_cooking_method": "M03",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
+    "image_file": "",
+    "image_url": "",
+    "has_image": false,
+    "image_source": "",
+    "image_credit": "",
+    "image_license": "",
+    "image_source_url": "",
+    "related_story": "ssam-a-meal-in-your-palm",
+    "refs": [
+      "KBC-0094",
+      "KBC-0087",
+      "KBC-0049"
+    ],
+    "is_published": false,
+    "published_date": "",
+    "modified_date": "2026-12-23",
+    "total_time": "PT40M",
+    "is_vegetarian": false,
+    "is_vegan": false,
+    "is_halal_possible": true,
+    "is_gluten_free": false,
+    "translations": {
+      "ko": {
+        "name": "쌈밥",
+        "alt_names": [
+          "모둠쌈밥",
+          "상추쌈밥",
+          "채소쌈밥"
+        ],
+        "description": "쌈밥은 상추와 깻잎, 데친 호박잎 같은 넓은 잎에 밥과 쌈장, 반찬을 얹어 한입에 싸 먹는 음식으로, 채소를 넉넉히 즐기는 밥상입니다.",
+        "summary": "쌈밥은 여러 채소 잎에 밥과 쌈장, 고기나 생선을 얹어 싸 먹는 밥상입니다. 차고 아삭한 잎 속에서 따뜻한 밥과 구수한 장이 만나고, 잎을 바꿀 때마다 향이 달라집니다.\n\n쌈을 싸 먹은 역사는 길지만 '쌈밥'이라는 이름은 생각보다 젊습니다. 1930년 신문에 처음 보이는 '쌈밥'은 뜻밖에도 일본의 김초밥을 우리말로 옮긴 것이었습니다. 1960년대부터 [불고기](/ko/banchan/bulgogi)를 [상추](/ko/ingredients/main/lettuce)에 싸 먹는 일이 유행했지만, 그때도 쌈밥이라 하지 않고 '쌈을 싸 먹는다'고 했습니다. 1990년대에 쌈밥 전문점이 생기면서 지금의 뜻으로 굳었습니다.\n\n쌈에는 복을 비는 마음도 담겼습니다. 밥을 싸 먹는 일을 복을 싸 먹는 것으로 여겨, 정월 대보름에는 김이나 나물 잎에 밥을 싼 '복쌈'을 먹었습니다. 가운데 놓인 푸짐한 잎을 여럿이 나누어 싸 먹는 모습 자체가 넉넉하고 정겨운 풍경입니다.\n\n잎은 날로 먹는 것과 익혀 먹는 것을 섞으면 좋습니다. 상추와 [깻잎](/ko/ingredients/main/perilla-leaf), 배추속대는 날로, 호박잎과 [양배추](/ko/ingredients/main/cabbage), 취는 찌거나 데쳐 냅니다. K-BanChan의 레시피는 쌈장에 [두부](/ko/ingredients/main/tofu)를 으깨 넣어 짠맛을 줄였습니다.\n\n[된장찌개](/ko/banchan/doenjang-jjigae)와 물김치를 곁들이면 상차림이 끝납니다. 각자 손으로 싸 먹으니 아이들도 채소를 즐겁게 먹습니다. 남은 잎은 다음 날 겉절이나 비빔밥에 넣으면 알뜰합니다.",
+        "modified_recipe": [
+          "미리 싼 쌈밥: 찐 양배추나 취에 밥과 쌈장을 넣고 돌돌 말면 도시락이 됩니다.",
+          "우렁쌈밥: 데친 우렁이를 넣어 자작하게 끓인 쌈장을 곁들입니다.",
+          "생선쌈밥: 고등어조림이나 구운 생선을 고기 대신 얹습니다.",
+          "채식 쌈밥: 고기 대신 구운 버섯과 두부를 냅니다.",
+          "해외에서 만들기: 버터헤드 상추(butter lettuce), 케일, 로메인을 쓰고, 쌈장은 한국 마트에서 ssamjang으로 찾으세요."
+        ],
+        "yield_description": "3인분",
+        "ingredients": [
+          "[상추](/ko/ingredients/main/lettuce) 20장",
+          "[깻잎](/ko/ingredients/main/perilla-leaf) 10장",
+          "배추속대 8장",
+          "호박잎 또는 양배추잎 8장",
+          "따뜻한 밥 3공기(600g)",
+          "[쇠고기](/ko/ingredients/main/beef)(불고기용) 200g",
+          "[풋고추](/ko/ingredients/seasoning/green-chili-pepper) 2개",
+          "[마늘](/ko/ingredients/seasoning/garlic) 5쪽",
+          "고기 양념: [진간장](/ko/ingredients/seasoning/ganjang) 1½큰술, [배즙](/ko/ingredients/main/korean-pear) 2큰술, [다진 마늘](/ko/ingredients/seasoning/garlic) 1작은술, [참기름](/ko/ingredients/seasoning/sesame-oil) 1작은술, [후춧가루](/ko/ingredients/seasoning/black-pepper) 약간",
+          "쌈장: [된장](/ko/ingredients/seasoning/doenjang) 3큰술, [고추장](/ko/ingredients/seasoning/gochujang) 1큰술, 으깬 [두부](/ko/ingredients/main/tofu) 3큰술, 다진 [파](/ko/ingredients/seasoning/green-onion) 1큰술, [다진 마늘](/ko/ingredients/seasoning/garlic) 1작은술, [참기름](/ko/ingredients/seasoning/sesame-oil) 1큰술, [통깨](/ko/ingredients/garnish/whole-sesame) 1작은술"
+        ],
+        "instructions": [
+          {
+            "name": "잎 씻기",
+            "text": "상추와 깻잎, 배추속대는 흐르는 물에 한 장씩 씻어 물기를 뺍니다.",
+            "duration": "PT420S"
+          },
+          {
+            "name": "잎 찌기",
+            "text": "호박잎은 줄기의 껍질을 벗기고, 양배추는 굵은 심을 저며 김 오른 찜기에서 5분 찌고 식힙니다.",
+            "duration": "PT600S"
+          },
+          {
+            "name": "고기 재우기",
+            "text": "쇠고기를 고기 양념에 15분 재웁니다.",
+            "duration": "PT900S"
+          },
+          {
+            "name": "쌈장 만들기",
+            "text": "쌈장 재료를 고루 섞습니다.",
+            "duration": "PT180S"
+          },
+          {
+            "name": "고기 굽기",
+            "text": "달군 팬에서 쇠고기를 속까지 익도록 볶습니다.",
+            "duration": "PT300S"
+          },
+          {
+            "name": "차리기",
+            "text": "잎과 밥, 고기, 쌈장, 썬 풋고추와 마늘을 한 상에 내고 각자 싸 먹습니다.",
+            "duration": "PT180S"
+          }
+        ],
+        "tips": [
+          "날로 먹는 잎은 흐르는 물에 한 장씩 앞뒤로 씻으세요.",
+          "씻은 잎의 물기를 잘 빼야 쌈장이 묽어지지 않습니다.",
+          "상추에 깻잎을 한 장 겹치면 향이 훨씬 좋아집니다.",
+          "한입에 들어갈 만큼만 싸세요. 큰 쌈은 목에 걸리기 쉽습니다.",
+          "호박잎 줄기는 꺾어서 실 같은 껍질을 벗겨야 부드럽습니다."
+        ],
+        "keywords": [
+          "쌈밥",
+          "쌈밥 만드는 법",
+          "쌈장 만들기",
+          "상추쌈",
+          "호박잎쌈",
+          "쌈채소",
+          "ssambap",
+          "Korean lettuce wraps",
+          "ssam rice"
+        ]
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "banchan-148",
+    "course": "banchan",
+    "slug": "dasima-ssam",
+    "uksc_code": "UKSC-S2-001",
+    "food_type": "S2",
+    "main_cooking_method": "M11",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
+    "image_file": "",
+    "image_url": "",
+    "has_image": false,
+    "image_source": "",
+    "image_credit": "",
+    "image_license": "",
+    "image_source_url": "",
+    "related_story": "",
+    "refs": [
+      "KBC-0094",
+      "KBC-0087",
+      "KBC-0049"
+    ],
+    "is_published": false,
+    "published_date": "",
+    "modified_date": "2026-12-23",
+    "total_time": "PT35M",
+    "is_vegetarian": false,
+    "is_vegan": false,
+    "is_halal_possible": true,
+    "is_gluten_free": true,
+    "translations": {
+      "ko": {
+        "name": "다시마쌈",
+        "alt_names": [
+          "쌈다시마",
+          "다시마쌈밥"
+        ],
+        "description": "다시마쌈은 소금기를 뺀 다시마에 밥과 멸치젓 양념이나 초고추장을 얹어 싸 먹는 바다 쌈으로, 쫄깃하고 시원한 맛이 납니다.",
+        "summary": "다시마쌈은 소금기를 우려낸 쌈다시마에 밥을 올리고 멸치젓 양념이나 초고추장을 얹어 싸 먹는 음식입니다. 매끈하고 쫄깃한 [다시마](/ko/ingredients/main/dashima)가 톡 끊어지며 바다의 시원한 맛이 퍼집니다.\n\n한국 사람은 땅에서 나는 잎뿐 아니라 바다에서 나는 잎으로도 쌈을 쌉니다. 김과 [미역](/ko/ingredients/main/miyeok), 쇠미역, 다시마가 모두 쌈이 됩니다. 『한국음식대관』은 싸는 재료에 따라 쌈을 채소, 해조류, 밀전병, [달걀](/ko/ingredients/main/egg), 고기 등으로 나누고, 날다시마에 멸치젓을 얹어 밥을 싸 먹는 '날다시마쌈'을 따로 적었습니다.\n\n어울리는 장도 채소쌈과 다릅니다. [상추](/ko/ingredients/main/lettuce)에는 [된장](/ko/ingredients/seasoning/doenjang)으로 만든 쌈장이 좋지만, 다시마와 미역에는 멸치젓을 달여 거른 [멸장](/ko/ingredients/seasoning/anchovy-fish-sauce)이나 초고추장이 제격입니다. 짭짤하고 새콤한 양념이 바다 향을 살려 주기 때문입니다.\n\n시장에서 파는 쌈다시마는 대개 [소금](/ko/ingredients/seasoning/salt)에 절인 염장 다시마입니다. 물에 담가 짠맛을 빼는 시간이 맛을 좌우합니다. 너무 오래 담그면 물러지고, 짧으면 짭니다. 입맛이 없는 여름날에 차게 내면 좋고, [돼지고기 수육](/ko/banchan/suyuk-bossam)이나 생선회와 함께 싸도 잘 어울립니다.\n\n채소쌈과 다시마쌈을 한 바구니에 함께 담으면 땅과 바다의 맛을 번갈아 즐길 수 있습니다. 밥을 조금만 넣고 [오이](/ko/ingredients/main/cucumber)나 [고추](/ko/ingredients/seasoning/red-chili-pepper)를 더하면 한결 가볍습니다. 국은 맑은 콩나물국이나 조개탕이 어울립니다.",
+        "modified_recipe": [
+          "초고추장 다시마쌈: 고추장 2큰술에 식초와 배즙을 섞어 곁들입니다(고추장에 밀이 들었는지 확인하세요).",
+          "다시마 지단말이: 데친 다시마와 달걀지단을 겹쳐 말아 한입 크기로 썰고 초간장을 곁들입니다.",
+          "비건 다시마쌈: 멸치액젓 대신 된장 쌈장을 얹습니다.",
+          "수육 다시마쌈: 삶은 돼지고기와 김치를 함께 쌉니다.",
+          "해외에서 만들기: 염장 다시마는 salted kelp 또는 ssam dasima로 찾습니다. 국물용 마른 다시마는 질겨서 맞지 않습니다."
+        ],
+        "yield_description": "3인분",
+        "ingredients": [
+          "염장 쌈다시마 250g",
+          "따뜻한 밥 3공기(600g)",
+          "[오이](/ko/ingredients/main/cucumber) ½개",
+          "[풋고추](/ko/ingredients/seasoning/green-chili-pepper) 2개",
+          "[마늘](/ko/ingredients/seasoning/garlic) 4쪽",
+          "멸치젓 양념: [멸치액젓](/ko/ingredients/seasoning/anchovy-fish-sauce) 2큰술, 물 1큰술, [고춧가루](/ko/ingredients/seasoning/chili-powder) 1큰술, 다진 [파](/ko/ingredients/seasoning/green-onion) 1큰술, [다진 마늘](/ko/ingredients/seasoning/garlic) 1작은술, [참기름](/ko/ingredients/seasoning/sesame-oil) 1작은술, [통깨](/ko/ingredients/garnish/whole-sesame) 1작은술"
+        ],
+        "instructions": [
+          {
+            "name": "소금 씻기",
+            "text": "쌈다시마는 겉에 묻은 소금을 흐르는 물에 씻어 냅니다.",
+            "duration": "PT120S"
+          },
+          {
+            "name": "짠맛 빼기",
+            "text": "찬물에 20~30분 담그고 중간에 물을 두 번 갈아 줍니다. 조금 잘라 맛을 보아 간간한 정도면 건집니다.",
+            "duration": "PT1500S"
+          },
+          {
+            "name": "데치기",
+            "text": "끓는 물에 10초만 넣었다가 찬물에 헹궈 물기를 닦습니다.",
+            "duration": "PT90S"
+          },
+          {
+            "name": "썰기",
+            "text": "다시마는 사방 10cm로 자르고, 오이는 채 썰고, 풋고추와 마늘은 얇게 썹니다.",
+            "duration": "PT300S"
+          },
+          {
+            "name": "양념 섞기",
+            "text": "멸치젓 양념 재료를 섞습니다.",
+            "duration": "PT120S"
+          },
+          {
+            "name": "싸 먹기",
+            "text": "다시마에 밥을 조금 놓고 양념과 오이, 고추, 마늘을 얹어 쌉니다.",
+            "duration": "PT60S"
+          }
+        ],
+        "tips": [
+          "다시마마다 짠 정도가 다릅니다. 시간보다 맛을 보고 건지세요.",
+          "데치는 시간은 10초면 됩니다. 오래 데치면 끈적하고 물러집니다.",
+          "물기를 닦아야 밥이 미끄러지지 않습니다.",
+          "다시마에는 요오드가 많습니다. 갑상샘 질환이 있는 분은 먹기 전에 의사와 상의하세요.",
+          "남은 다시마는 물기를 빼고 냉장해 이틀 안에 드세요."
+        ],
+        "keywords": [
+          "다시마쌈",
+          "쌈다시마",
+          "다시마쌈 먹는 법",
+          "염장다시마 짠맛 빼기",
+          "다시마쌈 양념",
+          "해초쌈",
+          "dasima-ssam",
+          "kelp wraps",
+          "Korean seaweed wraps"
+        ]
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "banchan-149",
+    "course": "banchan",
+    "slug": "mandu",
+    "uksc_code": "UKSC-S3-001",
+    "food_type": "S3",
+    "main_cooking_method": "M21",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
+    "image_file": "",
+    "image_url": "",
+    "has_image": false,
+    "image_source": "",
+    "image_credit": "",
+    "image_license": "",
+    "image_source_url": "",
+    "related_story": "",
+    "refs": [
+      "KBC-0124",
+      "KBC-0036",
+      "KBC-0145"
+    ],
+    "is_published": false,
+    "published_date": "",
+    "modified_date": "2026-12-23",
+    "total_time": "PT1H20M",
+    "is_vegetarian": false,
+    "is_vegan": false,
+    "is_halal_possible": false,
+    "is_gluten_free": false,
+    "translations": {
+      "ko": {
+        "name": "만두",
+        "alt_names": [
+          "고기만두",
+          "김치만두",
+          "찐만두",
+          "손만두"
+        ],
+        "description": "만두는 얇은 밀가루 피에 고기와 두부, 숙주, 김치를 버무린 소를 넣고 빚어 찌거나 굽거나 삶아 먹는 음식입니다.",
+        "summary": "만두는 얇게 민 피에 소를 넣고 빚어 익힌 음식입니다. 고기와 [두부](/ko/ingredients/main/tofu), [숙주](/ko/ingredients/main/mung-bean-sprouts), 김치가 한데 어우러진 소를 피가 감싸 육즙이 빠져나가지 않습니다. 찌면 촉촉하고, 구우면 바삭하고, 국에 넣으면 든든한 만둣국이 됩니다.\n\n만두는 고려시대에 중국에서 들어왔습니다. 고려가요 〈쌍화점〉의 '쌍화'도 만두의 한 갈래입니다. 다만 조선의 만두는 중국과 달랐습니다. 밀이 귀해 [메밀가루](/ko/ingredients/main/buckwheat)로 피를 빚는 일이 많았고, 17세기 『음식디미방』의 만두는 무르게 삶은 무와 꿩고기를 볶아 소로 넣었습니다. 생선 살을 얇게 저며 피로 쓴 어만두, 석류처럼 둥글게 빚어 맑은 장국에 띄운 석류탕은 왕실 잔치에 오르던 고급 음식이었습니다.\n\n설날에 만두를 먹는 풍습도 있습니다. 17세기에는 설 차례상에 만둣국을 올리는 집이 많았고, 이후 서울에서는 [떡국](/ko/banchan/tteokguk)이 그 자리를 차지했습니다. 평안도와 황해도 사람들은 줄곧 설에 만두를 빚었으며, 광복 뒤 남쪽으로 내려오면서 그 맛을 널리 퍼뜨렸습니다.\n\n온 가족이 둘러앉아 빚으면 모양도 저마다 다릅니다. 소의 물기를 꼭 짜는 것이 터지지 않는 만두의 첫째 비결입니다.\n\n갓 찐 만두는 초간장에 찍고, 남은 만두는 다음 날 구워 먹습니다. 새콤한 [동치미](/ko/banchan/dongchimi)나 나박김치를 곁들이면 고기의 기름진 맛이 가벼워집니다. 한 번에 넉넉히 빚어 얼려 두면 바쁜 날 든든한 한 끼가 됩니다.",
+        "modified_recipe": [
+          "군만두: 기름 두른 팬에 바닥을 노릇하게 굽고, 물 3큰술을 넣어 뚜껑을 덮고 속까지 익힙니다.",
+          "만둣국: 사골이나 멸치 국물에 넣어 떠오른 뒤 2~3분 더 끓입니다.",
+          "채소만두: 고기 대신 표고버섯과 당면, 애호박을 넣습니다.",
+          "메밀만두: 메밀가루와 녹말을 섞어 익반죽한 피로 빚으면 옛 조선식에 가깝습니다.",
+          "해외에서 만들기: 만두피는 dumpling 또는 gyoza wrapper를 쓰고, 숙주 대신 양배추를 절여 짜서 넣습니다."
+        ],
+        "yield_description": "약 40개(4인분)",
+        "ingredients": [
+          "만두피 40장",
+          "[돼지고기](/ko/ingredients/main/pork) 다짐육 350g",
+          "[두부](/ko/ingredients/main/tofu) 200g",
+          "[숙주](/ko/ingredients/main/mung-bean-sprouts) 200g",
+          "익은 배추김치 150g",
+          "[부추](/ko/ingredients/main/garlic-chives) 50g",
+          "소 양념: [국간장](/ko/ingredients/seasoning/ganjang) 1큰술, 다진 [파](/ko/ingredients/seasoning/green-onion) 3큰술, [다진 마늘](/ko/ingredients/seasoning/garlic) 1큰술, 다진 [생강](/ko/ingredients/seasoning/ginger) 1작은술, [참기름](/ko/ingredients/seasoning/sesame-oil) 1큰술, [소금](/ko/ingredients/seasoning/salt) ½작은술, [후춧가루](/ko/ingredients/seasoning/black-pepper) 약간",
+          "초간장: [진간장](/ko/ingredients/seasoning/ganjang) 2큰술, [식초](/ko/ingredients/seasoning/vinegar) 1큰술, 물 1큰술"
+        ],
+        "instructions": [
+          {
+            "name": "물기 짜기",
+            "text": "두부는 면포에 싸서 꼭 짜고, 숙주는 데쳐 송송 썰어 짭니다. 김치는 소를 털고 잘게 썰어 짭니다.",
+            "duration": "PT900S"
+          },
+          {
+            "name": "소 버무리기",
+            "text": "돼지고기에 소 양념을 먼저 넣어 끈기가 나게 치댄 뒤 두부, 숙주, 김치, 송송 썬 부추를 섞습니다.",
+            "duration": "PT480S"
+          },
+          {
+            "name": "간 보기",
+            "text": "소를 조금 떼어 팬에 익혀 맛을 보고 간을 맞춥니다.",
+            "duration": "PT120S"
+          },
+          {
+            "name": "빚기",
+            "text": "만두피 가장자리에 물을 바르고 소를 한 숟가락 넣어 반으로 접은 뒤 양 끝을 맞붙입니다.",
+            "duration": "PT2400S"
+          },
+          {
+            "name": "찌기",
+            "text": "김이 오른 찜기에 젖은 면포를 깔고 서로 닿지 않게 올려 센 불에서 12분 찝니다.",
+            "duration": "PT720S"
+          },
+          {
+            "name": "내기",
+            "text": "초간장을 곁들여 뜨거울 때 냅니다.",
+            "duration": "PT60S"
+          }
+        ],
+        "tips": [
+          "두부와 숙주, 김치의 물기를 꼭 짜야 피가 젖어 터지지 않습니다.",
+          "날고기가 든 소는 맛보지 말고 꼭 익혀서 간을 보세요.",
+          "속까지 완전히 익혀야 합니다. 하나를 갈라 고기에 붉은빛이 없는지 확인하세요.",
+          "빚은 만두는 쟁반에 밀가루를 뿌리고 띄엄띄엄 놓으세요. 서로 붙지 않습니다.",
+          "남기려면 쟁반째 얼린 뒤 봉지에 옮겨 담으세요. 해동하지 말고 바로 찌면 됩니다."
+        ],
+        "keywords": [
+          "만두",
+          "만두 만드는 법",
+          "김치만두",
+          "고기만두",
+          "손만두",
+          "만두소",
+          "설날 만두",
+          "mandu",
+          "Korean dumplings",
+          "kimchi mandu"
+        ]
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "banchan-150",
+    "course": "banchan",
+    "slug": "sundae",
+    "uksc_code": "UKSC-S4-001",
+    "food_type": "S4",
+    "main_cooking_method": "M21",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
+    "image_file": "",
+    "image_url": "",
+    "has_image": false,
+    "image_source": "",
+    "image_credit": "",
+    "image_license": "",
+    "image_source_url": "",
+    "related_story": "",
+    "refs": [
+      "KBC-0087"
+    ],
+    "is_published": false,
+    "published_date": "",
+    "modified_date": "2026-12-23",
+    "total_time": "PT2H40M",
+    "is_vegetarian": false,
+    "is_vegan": false,
+    "is_halal_possible": false,
+    "is_gluten_free": true,
+    "translations": {
+      "ko": {
+        "name": "순대",
+        "alt_names": [
+          "피순대",
+          "찹쌀순대",
+          "돗수애"
+        ],
+        "description": "순대는 돼지 창자에 찹쌀과 채소, 두부, 선지를 버무려 채우고 삶거나 찐 음식으로, 잔치 음식에서 국민 분식이 되었습니다.",
+        "summary": "순대는 깨끗이 씻은 돼지 창자에 [찹쌀](/ko/ingredients/main/glutinous-rice)과 채소, 두부, 선지를 채워 삶거나 찐 음식입니다. 쫀득한 찹쌀과 구수한 선지가 어우러지고, 소금이나 [새우젓](/ko/ingredients/seasoning/salted-shrimp), 쌈장에 찍어 먹습니다.\n\n창자에 소를 채운 음식은 세계 곳곳에 있습니다. 한국에서는 17세기 말 『주방문』이 소의 대창에 선지와 [밀가루](/ko/ingredients/seasoning/wheat-flour), 양념을 넣어 삶는 법을 적었고, 『증보산림경제』와 『규합총서』에는 쇠창자에 [쇠고기](/ko/ingredients/main/beef)와 꿩고기, [닭고기](/ko/ingredients/main/chicken)를 다져 넣어 찌는 음식이 나옵니다. '순대'라는 이름은 19세기 말 『시의전서』에 처음 보입니다. 돼지 창자에 숙주와 [미나리](/ko/ingredients/main/water-dropwort), [배추김치](/ko/banchan/baechu-kimchi), 두부, 돼지 피를 넣어 삶는다고 했으니 지금의 순대와 거의 같습니다.\n\n예전에는 명절이나 잔치에 돼지를 잡는 날에나 먹던 귀한 음식이었습니다. 함경도와 평안도, 제주도에서 특히 즐겼고, 제주에서는 '돗수애'라고 부릅니다. 지금은 당면을 많이 넣은 순대가 [떡볶이](/ko/banchan/tteokbokki)와 짝을 이루어 길거리 간식으로 사랑받습니다.\n\n창자를 껍질 삼아 여러 재료를 싼다는 점에서 K-BanChan은 순대를 쌈의 갈래에 넣었습니다. 손질에 정성이 들지만, 집에서 만든 순대는 채소가 넉넉해 맛이 담백합니다.\n\n갓 삶아 김이 날 때 가장 맛있습니다. 고장과 집마다 소금, [새우젓](/ko/banchan/saeujeot), 막장, 간장처럼 찍어 먹는 것이 다릅니다. 깻잎과 [상추](/ko/ingredients/main/lettuce)에 싸서 새우젓을 얹어도 좋습니다.",
+        "modified_recipe": [
+          "선지 없는 찹쌀순대: 선지를 빼고 두부와 채소를 늘리면 색이 연하고 맛이 순합니다.",
+          "오징어순대: 오징어 몸통에 찹쌀과 채소, 다진 다리를 채워 찌는 강원도 음식입니다.",
+          "순대볶음: 썬 순대를 양배추, 깻잎과 함께 매콤하게 볶습니다.",
+          "순댓국: 사골 국물에 순대와 부추, 들깻가루를 넣어 끓입니다.",
+          "해외에서 만들기: 소시지용 천연 케이싱(hog casing)을 쓰면 손질이 쉽습니다. 선지를 구하기 어려우면 빼고 만드세요."
+        ],
+        "yield_description": "6인분",
+        "ingredients": [
+          "돼지 소창(손질된 것) 500g",
+          "[찹쌀](/ko/ingredients/main/glutinous-rice) 1컵(180g)",
+          "[돼지고기](/ko/ingredients/main/pork) 다짐육 200g",
+          "선지(식용) 200g",
+          "[두부](/ko/ingredients/main/tofu) 150g",
+          "[숙주](/ko/ingredients/main/mung-bean-sprouts) 150g",
+          "[부추](/ko/ingredients/main/garlic-chives) 60g",
+          "[대파](/ko/ingredients/seasoning/green-onion) 1대",
+          "[다진 마늘](/ko/ingredients/seasoning/garlic) 1½큰술",
+          "다진 [생강](/ko/ingredients/seasoning/ginger) 1작은술",
+          "[소금](/ko/ingredients/seasoning/salt) 2작은술",
+          "[후춧가루](/ko/ingredients/seasoning/black-pepper) 1작은술",
+          "[참기름](/ko/ingredients/seasoning/sesame-oil) 1큰술",
+          "손질용: [굵은소금](/ko/ingredients/seasoning/salt) 3큰술, [식초](/ko/ingredients/seasoning/vinegar) 2큰술",
+          "삶는 물: 물 3L, [대파](/ko/ingredients/seasoning/green-onion) 1대, [생강](/ko/ingredients/seasoning/ginger) 1톨, [된장](/ko/ingredients/seasoning/doenjang) 1큰술"
+        ],
+        "instructions": [
+          {
+            "name": "창자 씻기",
+            "text": "소창은 굵은소금과 식초로 주물러 씻고, 뒤집어 기름을 떼어 낸 뒤 맑은 물이 나올 때까지 헹굽니다.",
+            "duration": "PT1800S"
+          },
+          {
+            "name": "찹쌀 찌기",
+            "text": "4시간 불린 찹쌀을 찜기에서 25분 쪄서 식힙니다.",
+            "duration": "PT1500S"
+          },
+          {
+            "name": "소 준비",
+            "text": "숙주는 데쳐 송송 썰어 짜고, 두부는 물기를 짜서 으깹니다. 부추와 대파는 잘게 썹니다.",
+            "duration": "PT600S"
+          },
+          {
+            "name": "버무리기",
+            "text": "찹쌀과 다짐육, 채소, 두부, 양념을 섞고 마지막에 곱게 푼 선지를 넣어 섞습니다.",
+            "duration": "PT480S"
+          },
+          {
+            "name": "채우기",
+            "text": "소금과 후춧가루, 다진 마늘로 간한 소를 깔때기로 소창에 70%만 넣고, 양 끝을 실로 묶습니다.",
+            "duration": "PT1800S"
+          },
+          {
+            "name": "삶기",
+            "text": "물에 된장과 대파, 생강을 넣고 80~90℃로 데워 순대를 넣습니다. 떠오르면 이쑤시개로 군데군데 찌르며 40분쯤 삶습니다.",
+            "duration": "PT2700S"
+          },
+          {
+            "name": "썰기",
+            "text": "건져 한 김 식힌 뒤 1.5cm 두께로 썹니다.",
+            "duration": "PT600S"
+          }
+        ],
+        "tips": [
+          "소는 70%만 채우세요. 찹쌀이 불어나 가득 채우면 터집니다.",
+          "팔팔 끓는 물에 넣으면 껍질이 터집니다. 80~90℃를 지키고, 중간에 찔러 공기를 빼세요.",
+          "속까지 완전히 익어야 합니다. 찔렀을 때 붉은 물이 나오지 않고, 온도계가 있으면 중심이 75℃를 넘는지 확인하세요.",
+          "선지는 정육점이나 시장에서 당일 나온 식용을 사서 바로 쓰고, 차게 보관하세요.",
+          "날고기와 선지를 만진 도마와 손은 바로 비누로 씻으세요."
+        ],
+        "keywords": [
+          "순대",
+          "순대 만드는 법",
+          "찹쌀순대",
+          "피순대",
+          "수제 순대",
+          "오징어순대",
+          "sundae",
+          "Korean blood sausage",
+          "soondae"
+        ]
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "banchan-151",
+    "course": "banchan",
+    "slug": "gujeolpan",
+    "uksc_code": "UKSC-S5-001",
+    "food_type": "S5",
+    "main_cooking_method": "M41",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
+    "image_file": "",
+    "image_url": "",
+    "has_image": false,
+    "image_source": "",
+    "image_credit": "",
+    "image_license": "",
+    "image_source_url": "",
+    "related_story": "",
+    "refs": [
+      "KBC-0124",
+      "KBC-0094",
+      "KBC-0145",
+      "KBC-0036"
+    ],
+    "is_published": false,
+    "published_date": "",
+    "modified_date": "2026-12-23",
+    "total_time": "PT1H35M",
+    "is_vegetarian": false,
+    "is_vegan": false,
+    "is_halal_possible": true,
+    "is_gluten_free": false,
+    "translations": {
+      "ko": {
+        "name": "구절판",
+        "alt_names": [
+          "밀쌈",
+          "진구절판",
+          "궁중구절판"
+        ],
+        "description": "구절판은 가운데 밀전병을 두고 여덟 가지 재료를 색색으로 둘러 담아 싸 먹는 음식으로, 오방색을 갖춘 한식의 대표 손님상입니다.",
+        "summary": "구절판은 얇은 밀전병에 고기와 버섯, 채소, [달걀지단](/ko/ingredients/main/egg)을 골라 얹어 싸 먹는 음식입니다. 여덟 재료가 가운데 전병을 꽃잎처럼 둘러싸고, [겨자장](/ko/ingredients/seasoning/mustard)이나 초간장을 찍으면 맛이 또렷해집니다.\n\n구절판은 원래 그릇의 이름입니다. 팔각 나무 그릇에 작은 틀을 넣어 아홉 칸으로 나누고, 옻칠과 자개로 꾸몄습니다. 예부터 아홉은 가득 찬 수이자 운이 좋은 수로 여겼습니다. 여기에 전병과 찬을 담으면 진구절판, 육포와 어란 같은 마른안주를 담으면 건구절판이 됩니다.\n\n흔히 궁중음식으로 소개하지만, 조선 궁중의 잔치 기록에는 구절판이 나오지 않습니다. 음식으로 문헌에 보이는 것은 1900년대 이후입니다. 중국의 춘병(春餠)에서 영향을 받았으리라는 짐작도 있습니다. 다만 밀전병에 소를 싸 먹는 '밀쌈'은 유월 유두의 음식으로 더 일찍 즐겼습니다. 『한국음식대관』도 구절판을 쌈의 하나로 꼽습니다.\n\n재료에는 정해진 틀이 없습니다. 노랑과 하양, 초록, 빨강, 검정이 고루 들어가게 제철 재료를 고르면 됩니다. 저마다 취향대로 싸 먹으니, 채식하는 손님과 고기를 즐기는 손님이 한 상에 앉기에도 좋습니다.\n\n차게 먹는 음식이라 손님이 오기 전에 모두 준비해 둘 수 있습니다. 전병만 젖은 면포로 덮어 마르지 않게 하세요. 뒤이어 따뜻한 국물 음식을 내면 상차림의 흐름이 자연스럽습니다.",
+        "modified_recipe": [
+          "밀쌈말이: 전병에 재료를 넣고 미리 말아 한입 크기로 썹니다.",
+          "무쌈 구절판: 밀전병 대신 새콤하게 절인 얇은 무로 쌉니다. 글루텐이 걱정될 때도 좋습니다.",
+          "채식 구절판: 고기와 새우 대신 두부, 우엉, 파프리카를 담습니다.",
+          "해외에서 만들기: 구절판 그릇이 없으면 큰 접시에 둥글게 담으세요. 전병은 얇은 크레이프로 대신할 수 있습니다."
+        ],
+        "yield_description": "4인분",
+        "ingredients": [
+          "[쇠고기](/ko/ingredients/main/beef)([우둔](/ko/ingredients/main/beef)) 150g",
+          "마른 [표고버섯](/ko/ingredients/main/shiitake-mushroom) 5개",
+          "[오이](/ko/ingredients/main/cucumber) 1개",
+          "[당근](/ko/ingredients/main/carrot) ½개",
+          "[숙주](/ko/ingredients/main/mung-bean-sprouts) 150g",
+          "새우살 100g",
+          "[달걀](/ko/ingredients/main/egg) 3개",
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) 2큰술",
+          "[참기름](/ko/ingredients/seasoning/sesame-oil) 1작은술",
+          "[소금](/ko/ingredients/seasoning/salt) 약간",
+          "고기 양념: [진간장](/ko/ingredients/seasoning/ganjang) 1½큰술, [배즙](/ko/ingredients/main/korean-pear) 1큰술, [다진 마늘](/ko/ingredients/seasoning/garlic) 1작은술, [참기름](/ko/ingredients/seasoning/sesame-oil) 1작은술, [후춧가루](/ko/ingredients/seasoning/black-pepper) 약간",
+          "밀전병: [밀가루](/ko/ingredients/seasoning/wheat-flour) 1컵, 물 1¼컵, [소금](/ko/ingredients/seasoning/salt) ½작은술",
+          "[겨자장](/ko/ingredients/seasoning/mustard): 갠 [겨자](/ko/ingredients/seasoning/mustard) 1작은술, [식초](/ko/ingredients/seasoning/vinegar) 2큰술, [진간장](/ko/ingredients/seasoning/ganjang) 1큰술, [배즙](/ko/ingredients/main/korean-pear) 1큰술"
+        ],
+        "instructions": [
+          {
+            "name": "전병 반죽하기",
+            "text": "밀가루와 소금에 물을 조금씩 부어 풀고 체에 내려 30분 둡니다.",
+            "duration": "PT1800S"
+          },
+          {
+            "name": "재료 썰기",
+            "text": "쇠고기와 불린 표고버섯, 당근은 5cm 길이로 곱게 채 썰고, 오이는 껍질 쪽만 돌려 깎아 채 썹니다.",
+            "duration": "PT900S"
+          },
+          {
+            "name": "고기와 버섯 볶기",
+            "text": "팬에 식용유를 두르고, 쇠고기와 표고버섯을 고기 양념에 나누어 무쳐 따로 볶습니다.",
+            "duration": "PT420S"
+          },
+          {
+            "name": "채소 볶기",
+            "text": "오이는 소금에 잠깐 절여 짜고, 당근과 함께 연한 색부터 따로 살짝 볶아 펼쳐 식힙니다.",
+            "duration": "PT420S"
+          },
+          {
+            "name": "숙주와 새우 데치기",
+            "text": "숙주는 데쳐 소금과 참기름에 무치고, 새우는 속까지 익도록 데쳐 반으로 저밉니다.",
+            "duration": "PT360S"
+          },
+          {
+            "name": "지단 부치기",
+            "text": "달걀은 흰자와 노른자를 나누어 부쳐 5cm 길이로 채 썹니다.",
+            "duration": "PT420S"
+          },
+          {
+            "name": "전병 부치기",
+            "text": "약불에서 기름을 닦아 내듯 바르고, 반죽을 1큰술씩 떠서 지름 8cm로 얇게 부칩니다.",
+            "duration": "PT900S"
+          },
+          {
+            "name": "담기",
+            "text": "가운데 전병을 놓고 같은 색이 마주 보게 여덟 가지를 둘러 담아 겨자장을 곁들입니다.",
+            "duration": "PT420S"
+          }
+        ],
+        "tips": [
+          "전병은 약불에서 부쳐야 하얗고 부드럽습니다. 윗면이 마르면 뒤집어 잠깐만 익히세요.",
+          "반죽을 체에 내려 쉬게 하면 전병이 찢어지지 않습니다.",
+          "흰 재료부터 볶고 고기를 마지막에 볶으면 팬을 자주 씻지 않아도 됩니다.",
+          "모든 재료의 길이와 굵기를 맞추어야 담았을 때 가지런합니다.",
+          "전병 사이에 잣가루를 조금 뿌리면 서로 붙지 않습니다."
+        ],
+        "keywords": [
+          "구절판",
+          "구절판 만드는 법",
+          "밀쌈",
+          "밀전병",
+          "오방색 음식",
+          "손님 초대 요리",
+          "gujeolpan",
+          "platter of nine delicacies",
+          "Korean crepe wraps"
+        ]
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
   }
 ]
