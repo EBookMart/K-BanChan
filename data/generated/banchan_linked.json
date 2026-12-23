@@ -1260,7 +1260,7 @@
           "호박볶음"
         ],
         "description": "애호박볶음은 반달 모양으로 썬 애호박을 소금에 살짝 절였다가 새우젓으로 간해 볶은 여름 반찬으로, 부드럽고 달큰하며 소화가 잘됩니다.",
-        "summary": "애호박볶음은 어린 [호박](/ko/ingredients/main/squash)을 반달이나 눈썹 모양으로 썰어 [소금](/ko/ingredients/seasoning/salt)에 살짝 절였다가, [새우젓](/ko/ingredients/seasoning/salted-shrimp)과 [마늘](/ko/ingredients/seasoning/garlic), 파로 간해 기름에 볶은 반찬입니다. [애호박](/ko/ingredients/main/squash)나물이라고도 하며, 연한 초록빛과 달큰하고 부드러운 맛이 있어 여름 밥상에 자주 오릅니다.\n\n애호박은 덜 자란 어린 호박을 말합니다. 19세기 『규합총서』에는 주먹만 한 어리고 연한 호박을 반달 모양으로 썰어 고기와 함께 볶는 법이 나오고, 1924년 『조선무쌍신식요리제법』에는 속 없는 애호박을 둥글게 썰어 오래 묵은 새우젓국에 다진 고기와 파, [풋고추](/ko/ingredients/seasoning/green-chili-pepper)를 넣고 뭉그러지지 않게 볶는다고 적혀 있습니다. 새우젓으로 간하는 애호박볶음의 전통이 백 년 넘게 이어져 온 셈입니다. 여름에 흔한 애호박을 썰어 말려 두었다가 겨울에 불려 나물로 볶는 [호박고지](/ko/ingredients/main/squash) 나물도 오래된 저장 음식입니다.\n\n애호박은 비타민 A와 C가 풍부하고 소화 흡수가 잘되어, 예부터 환자나 아이의 음식으로 좋다고 했습니다. 애호박은 수분이 많고 맛이 싱거운 채소라, 썰어서 소금에 살짝 절여 두면 볶을 때 물이 덜 생기고 간도 고르게 뱁니다. K-BanChan의 레시피는 절이는 소금을 줄이고 새우젓으로만 간을 맞췄으며, [들기름](/ko/ingredients/seasoning/perilla-oil)을 조금 넣어 고소한 맛을 더했습니다.",
+        "summary": "애호박볶음은 어린 [호박](/ko/ingredients/main/squash)을 반달이나 눈썹 모양으로 썰어 [소금](/ko/ingredients/seasoning/salt)에 살짝 절였다가, [새우젓](/ko/ingredients/seasoning/salted-shrimp)과 [마늘](/ko/ingredients/seasoning/garlic), 파로 간해 기름에 볶은 반찬입니다. [애호박](/ko/ingredients/main/squash)나물이라고도 하며, 연한 초록빛과 달큰하고 부드러운 맛이 있어 여름 밥상에 자주 오릅니다.\n\n애호박은 덜 자란 어린 호박을 말합니다. 19세기 『규합총서』에는 주먹만 한 어리고 연한 호박을 반달 모양으로 썰어 고기와 함께 볶는 법이 나오고, 1924년 『조선무쌍신식요리제법』에는 속 없는 애호박을 둥글게 썰어 오래 묵은 새우젓국에 다진 고기와 파, [풋고추](/ko/ingredients/seasoning/green-chili-pepper)를 넣고 뭉그러지지 않게 볶는다고 적혀 있습니다. [새우젓](/ko/banchan/saeujeot)으로 간하는 애호박볶음의 전통이 백 년 넘게 이어져 온 셈입니다. 여름에 흔한 애호박을 썰어 말려 두었다가 겨울에 불려 나물로 볶는 [호박고지](/ko/ingredients/main/squash) 나물도 오래된 저장 음식입니다.\n\n애호박은 비타민 A와 C가 풍부하고 소화 흡수가 잘되어, 예부터 환자나 아이의 음식으로 좋다고 했습니다. 애호박은 수분이 많고 맛이 싱거운 채소라, 썰어서 소금에 살짝 절여 두면 볶을 때 물이 덜 생기고 간도 고르게 뱁니다. K-BanChan의 레시피는 절이는 소금을 줄이고 새우젓으로만 간을 맞췄으며, [들기름](/ko/ingredients/seasoning/perilla-oil)을 조금 넣어 고소한 맛을 더했습니다.",
         "modified_recipe": [
           "고기 애호박볶음: 다진 쇠고기나 돼지고기 50g을 간장 조금과 마늘로 밑간해 먼저 볶다가 애호박을 넣습니다. 『규합총서』의 옛 방식입니다.",
           "새우 애호박볶음: 마른 새우 15g이나 새우가루 1큰술을 함께 넣으면 감칠맛이 깊어집니다.",
@@ -4145,7 +4145,7 @@
           "뚝배기 계란찜"
         ],
         "description": "계란찜은 달걀을 물이나 육수와 함께 곱게 풀어 새우젓으로 간한 뒤 김을 올려 쪄 낸 반찬으로, 푸딩처럼 부드러워 아이와 어르신이 함께 먹기 좋습니다.",
-        "summary": "계란찜은 [달걀](/ko/ingredients/main/egg)을 따뜻한 물과 함께 곱게 풀어 [새우젓](/ko/ingredients/seasoning/salted-shrimp)으로 간하고, 김을 올려 천천히 익힌 반찬입니다. 달걀찜, 알찜이라고도 하며 다진 고기를 넣어 찐 것은 알찌개라고도 불렀습니다. 숟가락으로 떠먹을 만큼 부드러워 아이와 어르신, 입맛 없는 날의 밥상에 두루 어울립니다.\n\n'찜'은 뜨거운 김으로 익힌 음식을 말합니다. 옛 한옥 부엌에서는 가마솥에 밥을 지으며 그 열과 김으로 달걀찜, 생선찜을 함께 쪄 냈고, 불을 땐 뒤 남은 숯불 위에 달걀찜 그릇을 넣은 밥솥을 올려 뜸을 들이기도 했습니다. 17세기 『주방문』에도 달걀을 밥 위에 얹어 찌는 알찜이 나오며, 조선시대 요리서들은 이를 '밥솥찜'의 한 갈래로 다뤘습니다. 조선시대까지 달걀은 귀한 식재료였지만, 지금은 가장 흔히 상에 오르는 반찬 가운데 하나가 되었습니다.\n\n계란찜이 부드러운 것은 달걀 단백질이 70℃ 안팎에서 천천히 굳으며 물을 머금기 때문입니다. 센 불에서 급하게 익히면 속에 구멍이 숭숭 생기고 질겨지며, 너무 오래 찌면 색이 탁해집니다. [소금](/ko/ingredients/seasoning/salt)이나 새우젓은 간을 맞출 뿐 아니라 달걀이 고르게 굳도록 도와주므로, 조금만 넣어도 충분합니다.\n\n달걀은 필수아미노산이 풍부하고 비타민 A·D·E가 들어 있는 식품입니다. [설탕](/ko/ingredients/seasoning/sugar)이나 맛술 없이 새우젓과 참치액젓 조금으로 간한 계란찜은 담백하고 개운해 국물 요리처럼 밥과 함께 떠먹기 좋습니다. 계란찜은 흔히 뚝배기에 담아 익히고 그대로 상에 냅니다. 흙으로 빚은 뚝배기는 열을 오래 머금어, 불을 끈 뒤에도 남은 열로 속까지 부드럽게 익히고 상에 올린 뒤에도 쉽게 식지 않습니다. 뚝배기에 직접 끓여 수북하게 부풀린 폭탄계란찜은 고깃집의 단골 곁들이 음식이기도 합니다.",
+        "summary": "계란찜은 [달걀](/ko/ingredients/main/egg)을 따뜻한 물과 함께 곱게 풀어 [새우젓](/ko/ingredients/seasoning/salted-shrimp)으로 간하고, 김을 올려 천천히 익힌 반찬입니다. 달걀찜, 알찜이라고도 하며 다진 고기를 넣어 찐 것은 알찌개라고도 불렀습니다. 숟가락으로 떠먹을 만큼 부드러워 아이와 어르신, 입맛 없는 날의 밥상에 두루 어울립니다.\n\n'찜'은 뜨거운 김으로 익힌 음식을 말합니다. 옛 한옥 부엌에서는 가마솥에 밥을 지으며 그 열과 김으로 달걀찜, 생선찜을 함께 쪄 냈고, 불을 땐 뒤 남은 숯불 위에 달걀찜 그릇을 넣은 밥솥을 올려 뜸을 들이기도 했습니다. 17세기 『주방문』에도 달걀을 밥 위에 얹어 찌는 알찜이 나오며, 조선시대 요리서들은 이를 '밥솥찜'의 한 갈래로 다뤘습니다. 조선시대까지 달걀은 귀한 식재료였지만, 지금은 가장 흔히 상에 오르는 반찬 가운데 하나가 되었습니다.\n\n계란찜이 부드러운 것은 달걀 단백질이 70℃ 안팎에서 천천히 굳으며 물을 머금기 때문입니다. 센 불에서 급하게 익히면 속에 구멍이 숭숭 생기고 질겨지며, 너무 오래 찌면 색이 탁해집니다. [소금](/ko/ingredients/seasoning/salt)이나 [새우젓](/ko/banchan/saeujeot)은 간을 맞출 뿐 아니라 달걀이 고르게 굳도록 도와주므로, 조금만 넣어도 충분합니다.\n\n달걀은 필수아미노산이 풍부하고 비타민 A·D·E가 들어 있는 식품입니다. [설탕](/ko/ingredients/seasoning/sugar)이나 맛술 없이 새우젓과 참치액젓 조금으로 간한 계란찜은 담백하고 개운해 국물 요리처럼 밥과 함께 떠먹기 좋습니다. 계란찜은 흔히 뚝배기에 담아 익히고 그대로 상에 냅니다. 흙으로 빚은 뚝배기는 열을 오래 머금어, 불을 끈 뒤에도 남은 열로 속까지 부드럽게 익히고 상에 올린 뒤에도 쉽게 식지 않습니다. 뚝배기에 직접 끓여 수북하게 부풀린 폭탄계란찜은 고깃집의 단골 곁들이 음식이기도 합니다.",
         "modified_recipe": [
           "뚝배기 폭탄계란찜: 뚝배기 용량의 1/3만큼 물을 끓이고, 나머지 2/3를 달걀물(달걀 6개 + 새우젓 국물 2큰술)로 준비합니다. 끓는 물에 달걀물 2/3를 붓고 중불에서 바닥을 긁으며 몽글해질 때까지 젓고, 남은 달걀물과 대파를 올린 뒤 뚜껑을 덮어 가장 약한 불에서 2분 익힙니다.",
           "밥솥 계란찜: 밥물이 끓어 잦아들 무렵 달걀물 그릇을 밥 위에 올리고 뚜껑을 덮어 뜸 들이는 동안 함께 익힙니다. 가마솥 시절의 알찜 방식입니다.",
@@ -5937,7 +5937,7 @@
           "돔베고기(제주)"
         ],
         "description": "돼지고기 수육은 삼겹살이나 앞다리살 덩어리를 된장과 향신 채소를 넣은 물에 통째로 삶아 썰어 먹는 음식으로, 절인 배추나 김장김치에 싸 먹으면 보쌈(bossam)이 됩니다.",
-        "summary": "[돼지고기](/ko/ingredients/main/pork) 수육은 돼지고기 덩어리를 향신 채소와 함께 통째로 삶아 썰어 먹는 음식입니다. 고기를 삶아 물기를 뺀 것을 숙육 또는 수육이라 하고, 이것을 눌러 굳혀 얇게 저민 것을 편육이라 부릅니다. 삶은 고기를 절인 배춧잎이나 김치에 싸서 먹는 방식이 바로 보쌈입니다.\n\n편육은 1865년 고종의 의정부 행차를 기록한 의궤에서 독립된 음식 이름으로 처음 보이는 것으로 알려져 있으며, 수라상과 잔칫상, [국수](/ko/ingredients/main/noodles)를 차리는 면상에 오르던 귀한 고기 음식이었습니다. 1924년 이용기는 좋은 맛이 국물로 다 빠진다며 편육을 낮게 평가하기도 했지만, 서울과 남부에서는 [새우젓](/ko/ingredients/seasoning/salted-shrimp)에, 이북에서는 [소금](/ko/ingredients/seasoning/salt)에 찍어 먹으며 즐겼습니다. 보쌈 전문점은 1980년대 후반부터 크게 늘었고, 제주에서는 도마에 올려 썰어 내는 돔베고기로 사랑받습니다.\n\n수육 맛의 비밀은 익히는 방식에 있습니다. 끓는 물에 고기를 넣으면 겉면 단백질이 빨리 굳어 맛 성분이 덜 빠지고, 오래 삶는 동안 질긴 결체조직이 젤라틴으로 바뀌어 부드러워집니다. 지방이 국물로 빠져나가 맛이 담백해지는 것도 삶는 조리법의 장점입니다. 새우젓을 곁들이는 데에도 까닭이 있습니다. 발효 중에 생긴 단백질·지방 분해 효소가 기름진 고기의 소화를 도와, 맛과 소화를 함께 헤아린 음식 궁합으로 꼽힙니다.\n\n김장날 갓 버무린 김치 속에 따끈한 수육 한 점을 싸서 일손을 보탠 이웃과 나누는 풍경은 지금도 한국의 겨울을 대표합니다. 돼지고기에는 비타민 B1이 [쇠고기](/ko/ingredients/main/beef)의 약 10배 들어 있어 고된 김장 뒤의 한 끼로도 제격입니다. 안전하게 즐기려면 고기 중심부가 75℃ 이상에서 1분 이상 익었는지 확인하는 것이 좋습니다.",
+        "summary": "[돼지고기](/ko/ingredients/main/pork) 수육은 돼지고기 덩어리를 향신 채소와 함께 통째로 삶아 썰어 먹는 음식입니다. 고기를 삶아 물기를 뺀 것을 숙육 또는 수육이라 하고, 이것을 눌러 굳혀 얇게 저민 것을 편육이라 부릅니다. 삶은 고기를 절인 배춧잎이나 김치에 싸서 먹는 방식이 바로 보쌈입니다.\n\n편육은 1865년 고종의 의정부 행차를 기록한 의궤에서 독립된 음식 이름으로 처음 보이는 것으로 알려져 있으며, 수라상과 잔칫상, [국수](/ko/ingredients/main/noodles)를 차리는 면상에 오르던 귀한 고기 음식이었습니다. 1924년 이용기는 좋은 맛이 국물로 다 빠진다며 편육을 낮게 평가하기도 했지만, 서울과 남부에서는 [새우젓](/ko/ingredients/seasoning/salted-shrimp)에, 이북에서는 [소금](/ko/ingredients/seasoning/salt)에 찍어 먹으며 즐겼습니다. 보쌈 전문점은 1980년대 후반부터 크게 늘었고, 제주에서는 도마에 올려 썰어 내는 돔베고기로 사랑받습니다.\n\n수육 맛의 비밀은 익히는 방식에 있습니다. 끓는 물에 고기를 넣으면 겉면 단백질이 빨리 굳어 맛 성분이 덜 빠지고, 오래 삶는 동안 질긴 결체조직이 젤라틴으로 바뀌어 부드러워집니다. 지방이 국물로 빠져나가 맛이 담백해지는 것도 삶는 조리법의 장점입니다. [새우젓](/ko/banchan/saeujeot)을 곁들이는 데에도 까닭이 있습니다. 발효 중에 생긴 단백질·지방 분해 효소가 기름진 고기의 소화를 도와, 맛과 소화를 함께 헤아린 음식 궁합으로 꼽힙니다.\n\n김장날 갓 버무린 김치 속에 따끈한 수육 한 점을 싸서 일손을 보탠 이웃과 나누는 풍경은 지금도 한국의 겨울을 대표합니다. 돼지고기에는 비타민 B1이 [쇠고기](/ko/ingredients/main/beef)의 약 10배 들어 있어 고된 김장 뒤의 한 끼로도 제격입니다. 안전하게 즐기려면 고기 중심부가 75℃ 이상에서 1분 이상 익었는지 확인하는 것이 좋습니다.",
         "modified_recipe": [
           "무수분 수육: 냄비 바닥에 양파와 채 썬 무를 두툼하게 깔고 고기를 올린 뒤 뚜껑을 덮어 약불에서 익힙니다. 채소에서 나온 수분으로 익어 육즙이 진합니다.",
           "굴무생채 보쌈: 김장철에는 생굴, 무채, 미나리, 배를 고춧가루와 액젓으로 버무린 매콤한 생채를 곁들여 절인 배추에 싸 먹습니다.",
@@ -7491,7 +7491,7 @@
           "깍둑김치"
         ],
         "description": "깍두기는 무를 네모나게 깍둑 썰어 소금에 절인 뒤 고춧가루와 새우젓, 마늘, 파로 버무려 익힌 김치로, 아삭한 식감과 시원한 국물이 국밥과 특히 잘 어울립니다.",
-        "summary": "깍두기는 무를 2~3cm 크기의 네모난 조각으로 썰어 [소금](/ko/ingredients/seasoning/salt)에 살짝 절인 뒤, [고춧가루](/ko/ingredients/seasoning/chili-powder)로 먼저 붉게 물들이고 [새우젓](/ko/ingredients/seasoning/salted-shrimp), [마늘](/ko/ingredients/seasoning/garlic), [생강](/ko/ingredients/seasoning/ginger), 파 등으로 버무려 익힌 김치입니다. 재료를 네모나게 써는 '깍둑썰기'라는 말도 깍두기 모양으로 썬다는 뜻에서 나왔습니다.\n\n무를 젓갈에 버무려 담그는 김치의 기록은 18세기 『소문사설』까지 올라갑니다. 끓여 거른 새우젓에 조각낸 무와 고춧가루를 넣어 버무리는 방식입니다. 깍두기라는 이름은 1700년대 판소리 『춘향가』에 '깍대기'로 처음 보이고, 1800년대 말 『시의전서』에는 새우젓과 고춧가루, 파, 마늘로 양념한 '젓무'가 나옵니다. 19세기 이전에는 젓갈이 귀한 식재료라 젓갈을 넣은 깍두기는 주로 양반가에서 먹었고, 20세기 초까지는 [배추](/ko/ingredients/main/napa-cabbage)를 섞어 담그는 일도 많았습니다. 반가에서는 깍두기에 고춧가루 알갱이가 묻어 있는 모습을 정갈하지 않게 여겨, [고추](/ko/ingredients/seasoning/red-chili-pepper)를 물에 풀어 우려낸 붉은 물로 무를 물들였다는 이야기도 전합니다. 요즘은 그렇게 하면 고춧가루 대신 색소를 쓴 것으로 오해받을 수 있어 거의 볼 수 없게 되었습니다. 그 뒤 깍두기는 무만 있으면 철마다 손쉽게 담글 수 있는 김치가 되어, 지금은 국밥집과 설렁탕집의 단짝이 되었습니다.\n\n깍두기에는 먹는 사람을 헤아린 갈래가 많습니다. 임신부는 아기가 반듯하게 자라기를 바라며 반듯하게 썬 정(正)깍두기를 먹었고, 1930년대 조리서에는 이가 약한 노인을 위해 무를 삶아 담그는 숙깍두기가, 신문에는 젓국을 넣지 않는 절집의 소깍둑이가 소개되었습니다. 계절에 따라서도 담그는 법이 달라, 겨울에는 크고 두껍게, 봄에는 얇게 썰고, 여름에는 새우젓 없이 소금으로만 간해 담백하게 담갔습니다.\n\n가을 무는 단단하고 단맛이 있어 [설탕](/ko/ingredients/seasoning/sugar)을 넣지 않아도 시원한 맛이 납니다. K-BanChan의 레시피는 설탕 대신 [배즙](/ko/ingredients/main/korean-pear)을 조금 넣고, 새우젓은 표준 레시피보다 줄여 짜지 않게 했습니다.",
+        "summary": "깍두기는 무를 2~3cm 크기의 네모난 조각으로 썰어 [소금](/ko/ingredients/seasoning/salt)에 살짝 절인 뒤, [고춧가루](/ko/ingredients/seasoning/chili-powder)로 먼저 붉게 물들이고 [새우젓](/ko/ingredients/seasoning/salted-shrimp), [마늘](/ko/ingredients/seasoning/garlic), [생강](/ko/ingredients/seasoning/ginger), 파 등으로 버무려 익힌 김치입니다. 재료를 네모나게 써는 '깍둑썰기'라는 말도 깍두기 모양으로 썬다는 뜻에서 나왔습니다.\n\n무를 젓갈에 버무려 담그는 김치의 기록은 18세기 『소문사설』까지 올라갑니다. 끓여 거른 [새우젓](/ko/banchan/saeujeot)에 조각낸 무와 고춧가루를 넣어 버무리는 방식입니다. 깍두기라는 이름은 1700년대 판소리 『춘향가』에 '깍대기'로 처음 보이고, 1800년대 말 『시의전서』에는 새우젓과 고춧가루, 파, 마늘로 양념한 '젓무'가 나옵니다. 19세기 이전에는 젓갈이 귀한 식재료라 젓갈을 넣은 깍두기는 주로 양반가에서 먹었고, 20세기 초까지는 [배추](/ko/ingredients/main/napa-cabbage)를 섞어 담그는 일도 많았습니다. 반가에서는 깍두기에 고춧가루 알갱이가 묻어 있는 모습을 정갈하지 않게 여겨, [고추](/ko/ingredients/seasoning/red-chili-pepper)를 물에 풀어 우려낸 붉은 물로 무를 물들였다는 이야기도 전합니다. 요즘은 그렇게 하면 고춧가루 대신 색소를 쓴 것으로 오해받을 수 있어 거의 볼 수 없게 되었습니다. 그 뒤 깍두기는 무만 있으면 철마다 손쉽게 담글 수 있는 김치가 되어, 지금은 국밥집과 설렁탕집의 단짝이 되었습니다.\n\n깍두기에는 먹는 사람을 헤아린 갈래가 많습니다. 임신부는 아기가 반듯하게 자라기를 바라며 반듯하게 썬 정(正)깍두기를 먹었고, 1930년대 조리서에는 이가 약한 노인을 위해 무를 삶아 담그는 숙깍두기가, 신문에는 젓국을 넣지 않는 절집의 소깍둑이가 소개되었습니다. 계절에 따라서도 담그는 법이 달라, 겨울에는 크고 두껍게, 봄에는 얇게 썰고, 여름에는 새우젓 없이 소금으로만 간해 담백하게 담갔습니다.\n\n가을 무는 단단하고 단맛이 있어 [설탕](/ko/ingredients/seasoning/sugar)을 넣지 않아도 시원한 맛이 납니다. K-BanChan의 레시피는 설탕 대신 [배즙](/ko/ingredients/main/korean-pear)을 조금 넣고, 새우젓은 표준 레시피보다 줄여 짜지 않게 했습니다.",
         "modified_recipe": [
           "굴깍두기: 생굴 150g을 소금물에 살살 씻어 물기를 뺀 뒤 양념을 버무리고 마지막에 넣습니다. 1920~30년대 조리서에 소개된 깍두기입니다.",
           "서거리깍두기: 강원도 향토 깍두기로, 소금에 절인 명태 아가미(서거리)를 고춧가루에 버무린 뒤 찹쌀풀 양념, 깍둑 썬 무와 함께 섞어 익힙니다.",
@@ -8055,12 +8055,12 @@
     "storage_principle": "",
     "serving_style": "",
     "meal_role": "",
-    "image_file": "",
-    "image_url": "",
-    "has_image": false,
-    "image_source": "",
+    "image_file": "saeujeot.webp",
+    "image_url": "/images/banchan/saeujeot.webp",
+    "has_image": true,
+    "image_source": "own",
     "image_credit": "",
-    "image_license": "",
+    "image_license": "K-BanChan Original",
     "image_source_url": "",
     "rank": 65,
     "related_story": "",
@@ -8075,9 +8075,9 @@
       "KBC-0030",
       "KBC-0038"
     ],
-    "is_published": false,
-    "published_date": "",
-    "modified_date": "2026-12-14",
+    "is_published": true,
+    "published_date": "2026-12-23",
+    "modified_date": "2026-12-23",
     "total_time": "PT30M",
     "spicy_level": 0,
     "is_vegetarian": false,
@@ -8191,12 +8191,12 @@
     "storage_principle": "",
     "serving_style": "",
     "meal_role": "",
-    "image_file": "",
-    "image_url": "",
-    "has_image": false,
-    "image_source": "",
+    "image_file": "myeongnanjeot.webp",
+    "image_url": "/images/banchan/myeongnanjeot.webp",
+    "has_image": true,
+    "image_source": "own",
     "image_credit": "",
-    "image_license": "",
+    "image_license": "K-BanChan Original",
     "image_source_url": "",
     "rank": 66,
     "related_story": "",
@@ -8210,9 +8210,9 @@
       "KBC-0037",
       "KBC-0043"
     ],
-    "is_published": false,
-    "published_date": "",
-    "modified_date": "2026-12-14",
+    "is_published": true,
+    "published_date": "2026-12-23",
+    "modified_date": "2026-12-23",
     "total_time": "PT1H",
     "spicy_level": 0,
     "is_vegetarian": false,
@@ -8229,7 +8229,7 @@
           "백명란"
         ],
         "description": "명란젓은 명태의 알집을 소금과 고춧가루, 마늘로 삭힌 젓갈로, 톡톡 터지는 알과 짭조름한 감칠맛 덕분에 따뜻한 밥과 참기름만 있어도 훌륭한 반찬이 됩니다.",
-        "summary": "명란젓은 [명태](/ko/ingredients/main/pollack)의 알을 알집째 [소금](/ko/ingredients/seasoning/salt)에 절인 뒤 [고춧가루](/ko/ingredients/seasoning/chili-powder)와 [마늘](/ko/ingredients/seasoning/garlic)을 발라 삭힌 젓갈입니다. 알이 톡톡 터지는 식감에 짭조름하면서 고소한 감칠맛이 있어, 따뜻한 밥에 [참기름](/ko/ingredients/seasoning/sesame-oil)을 살짝 둘러 얹기만 해도 맛있는 반찬이 됩니다.\n\n명태가 많이 잡히던 함경도와 강원도에서는 명태를 덕장에 말리기 전에 꺼낸 알로 명란젓을, 창자로 창난젓을, 아가미로 서거리젓을 담갔습니다. 19세기 초 이규경의 『오주연문장전산고』에도 명태 알로 담근 젓갈을 명란이라 부른다는 기록이 있습니다. 알집이 연해 날이 따뜻하면 쉽게 상하므로 예전에는 겨울에만 남쪽으로 실어 날랐고, 집에서는 동지 전에 담가야 맛있다고 했습니다. 일제강점기에는 조선의 특산물로 일본에서 큰 인기를 끌어 대량으로 건너갔는데, 오늘날 일본 후쿠오카의 이름난 '멘타이코'도 부산에서 건너간 명란에서 비롯된 것으로 봅니다.\n\n명란은 단백질과 비타민 E가 풍부하고, 다른 젓갈보다 오메가3 계열 지방산의 비율이 높습니다. 염도도 7~10%로 다른 젓갈보다 낮은 편이지만, 그만큼 상하기 쉬워 냉장 보관이 필수입니다. 시판 명란 가운데는 붉은 색소를 넣은 것이 많으니, 색소를 넣지 않은 저염 백명란을 고르면 좋습니다. 그대로 썰어 먹는 것 말고도 명란젓찌개, 명란 [계란찜](/ko/banchan/gyeranjjim), [명란젓무침](/ko/banchan/myeongranjeot-muchim) 등으로 두루 쓰입니다.",
+        "summary": "명란젓은 [명태](/ko/ingredients/main/pollack)의 알을 알집째 [소금](/ko/ingredients/seasoning/salt)에 절인 뒤 [고춧가루](/ko/ingredients/seasoning/chili-powder)와 [마늘](/ko/ingredients/seasoning/garlic)을 발라 삭힌 젓갈입니다. 알이 톡톡 터지는 식감에 짭조름하면서 고소한 감칠맛이 있어, 따뜻한 밥에 [참기름](/ko/ingredients/seasoning/sesame-oil)을 살짝 둘러 얹기만 해도 맛있는 반찬이 됩니다.\n\n명태가 많이 잡히던 함경도와 강원도에서는 명태를 덕장에 말리기 전에 꺼낸 알로 명란젓을, 창자로 [창난젓](/ko/banchan/changnanjeot)을, 아가미로 서거리젓을 담갔습니다. 19세기 초 이규경의 『오주연문장전산고』에도 명태 알로 담근 젓갈을 명란이라 부른다는 기록이 있습니다. 알집이 연해 날이 따뜻하면 쉽게 상하므로 예전에는 겨울에만 남쪽으로 실어 날랐고, 집에서는 동지 전에 담가야 맛있다고 했습니다. 일제강점기에는 조선의 특산물로 일본에서 큰 인기를 끌어 대량으로 건너갔는데, 오늘날 일본 후쿠오카의 이름난 '멘타이코'도 부산에서 건너간 명란에서 비롯된 것으로 봅니다.\n\n명란은 단백질과 비타민 E가 풍부하고, 다른 젓갈보다 오메가3 계열 지방산의 비율이 높습니다. 염도도 7~10%로 다른 젓갈보다 낮은 편이지만, 그만큼 상하기 쉬워 냉장 보관이 필수입니다. 시판 명란 가운데는 붉은 색소를 넣은 것이 많으니, 색소를 넣지 않은 저염 백명란을 고르면 좋습니다. 그대로 썰어 먹는 것 말고도 명란젓찌개, 명란 [계란찜](/ko/banchan/gyeranjjim), [명란젓무침](/ko/banchan/myeongranjeot-muchim) 등으로 두루 쓰입니다.",
         "modified_recipe": [
           "명란 밥: 명란젓을 한입 크기로 썰어 따뜻한 밥에 얹고 참기름을 몇 방울, 송송 썬 쪽파와 김 가루를 뿌립니다.",
           "명란 계란찜: 속만 긁어낸 명란젓 1쌍을 달걀 3개, 다시마 육수 1컵과 섞어 찝니다. 명란에 간이 있으니 소금은 아주 조금만 넣습니다.",
@@ -8326,12 +8326,12 @@
     "storage_principle": "",
     "serving_style": "",
     "meal_role": "",
-    "image_file": "",
-    "image_url": "",
-    "has_image": false,
-    "image_source": "",
+    "image_file": "ojingeojeot.webp",
+    "image_url": "/images/banchan/ojingeojeot.webp",
+    "has_image": true,
+    "image_source": "own",
     "image_credit": "",
-    "image_license": "",
+    "image_license": "K-BanChan Original",
     "image_source_url": "",
     "rank": 67,
     "related_story": "",
@@ -8345,9 +8345,9 @@
       "KBC-0093",
       "KBC-0038"
     ],
-    "is_published": false,
-    "published_date": "",
-    "modified_date": "2026-12-14",
+    "is_published": true,
+    "published_date": "2026-12-23",
+    "modified_date": "2026-12-23",
     "total_time": "PT6H40M",
     "spicy_level": 0,
     "is_vegetarian": false,
@@ -8467,12 +8467,12 @@
     "storage_principle": "",
     "serving_style": "",
     "meal_role": "",
-    "image_file": "",
-    "image_url": "",
-    "has_image": false,
-    "image_source": "",
+    "image_file": "eorigul-jeot.webp",
+    "image_url": "/images/banchan/eorigul-jeot.webp",
+    "has_image": true,
+    "image_source": "own",
     "image_credit": "",
-    "image_license": "",
+    "image_license": "K-BanChan Original",
     "image_source_url": "",
     "rank": 68,
     "related_story": "",
@@ -8487,9 +8487,9 @@
       "KBC-0030",
       "KBC-0043"
     ],
-    "is_published": false,
-    "published_date": "",
-    "modified_date": "2026-12-14",
+    "is_published": true,
+    "published_date": "2026-12-23",
+    "modified_date": "2026-12-23",
     "total_time": "PT1H30M",
     "spicy_level": 0,
     "is_vegetarian": false,
@@ -8621,12 +8621,12 @@
     "storage_principle": "",
     "serving_style": "",
     "meal_role": "",
-    "image_file": "",
-    "image_url": "",
-    "has_image": false,
-    "image_source": "",
+    "image_file": "changnanjeot.webp",
+    "image_url": "/images/banchan/changnanjeot.webp",
+    "has_image": true,
+    "image_source": "own",
     "image_credit": "",
-    "image_license": "",
+    "image_license": "K-BanChan Original",
     "image_source_url": "",
     "rank": 69,
     "related_story": "",
@@ -8640,9 +8640,9 @@
       "KBC-0030",
       "KBC-0038"
     ],
-    "is_published": false,
-    "published_date": "",
-    "modified_date": "2026-12-14",
+    "is_published": true,
+    "published_date": "2026-12-23",
+    "modified_date": "2026-12-23",
     "total_time": "PT40M",
     "spicy_level": 0,
     "is_vegetarian": false,
@@ -8658,7 +8658,7 @@
           "창젓"
         ],
         "description": "창난젓은 명태의 창자를 소금에 절여 삭힌 뒤 고춧가루와 마늘로 양념한 젓갈로, 꼬들꼬들 씹히는 식감과 진한 감칠맛이 있어 밥반찬과 깍두기 양념에 두루 쓰입니다.",
-        "summary": "창난젓은 [명태](/ko/ingredients/main/pollack)의 창자인 '창난'을 깨끗이 손질해 [소금](/ko/ingredients/seasoning/salt)에 절여 삭히고, [고춧가루](/ko/ingredients/seasoning/chili-powder)와 [마늘](/ko/ingredients/seasoning/garlic), [생강](/ko/ingredients/seasoning/ginger) 등으로 양념한 젓갈입니다. 꼬들꼬들하고 쫄깃하게 씹히는 식감과 진한 감칠맛이 특징이며, 표준어는 '창난젓'이지만 흔히 '창란젓'이라고도 부릅니다.\n\n명태는 버릴 것이 없는 생선이라 합니다. 동해안에서 명태를 덕장에 말리기 전에 손질하면서 나온 알로는 명란젓을, 창자로는 창난젓을, 아가미로는 서거리젓을 담갔습니다. 물고기의 창자로 젓갈을 담그는 방법은 6세기 중국의 농서 『제민요술』에도 나올 만큼 오래되었고, 여름에는 20일, 겨울에는 100일을 두어야 익는다고 했습니다. 강원도 강릉·주문진과 부산, 인천 등에서 많이 담갔으며, 강릉 창난젓은 특유의 향과 쫄깃한 식감, 붉은 회색빛으로 이름났습니다. 좋은 창난젓은 얼린 [동태](/ko/ingredients/main/pollack)가 아닌 싱싱한 [생태](/ko/ingredients/main/pollack)의 창자로 담그고, 사람 손으로 하나하나 손질한 것을 더 좋게 칩니다.\n\n창난젓은 단백질이 11% 남짓이고 지방은 적은 편이지만, 그 지방 가운데 DHA와 EPA 같은 오메가3 지방산의 비율이 다른 젓갈보다 높습니다. 숙성하는 동안 창자에 든 효소가 단백질을 분해해 독특한 감칠맛을 냅니다. 1957년 조리서에는 무를 채 썰어 절였다가 양념해 창난젓과 섞어 두었다 먹는 법이 실려 있는데, K-BanChan은 이 방법으로 시판 창난젓의 짠맛을 무로 덜어 냈습니다. 창난젓을 잘게 썰어 [깍두기](/ko/banchan/kkakdugi)에 넣으면 감칠맛이 깊어집니다.",
+        "summary": "창난젓은 [명태](/ko/ingredients/main/pollack)의 창자인 '창난'을 깨끗이 손질해 [소금](/ko/ingredients/seasoning/salt)에 절여 삭히고, [고춧가루](/ko/ingredients/seasoning/chili-powder)와 [마늘](/ko/ingredients/seasoning/garlic), [생강](/ko/ingredients/seasoning/ginger) 등으로 양념한 젓갈입니다. 꼬들꼬들하고 쫄깃하게 씹히는 식감과 진한 감칠맛이 특징이며, 표준어는 '창난젓'이지만 흔히 '창란젓'이라고도 부릅니다.\n\n명태는 버릴 것이 없는 생선이라 합니다. 동해안에서 명태를 덕장에 말리기 전에 손질하면서 나온 알로는 [명란젓](/ko/banchan/myeongnanjeot)을, 창자로는 창난젓을, 아가미로는 서거리젓을 담갔습니다. 물고기의 창자로 젓갈을 담그는 방법은 6세기 중국의 농서 『제민요술』에도 나올 만큼 오래되었고, 여름에는 20일, 겨울에는 100일을 두어야 익는다고 했습니다. 강원도 강릉·주문진과 부산, 인천 등에서 많이 담갔으며, 강릉 창난젓은 특유의 향과 쫄깃한 식감, 붉은 회색빛으로 이름났습니다. 좋은 창난젓은 얼린 [동태](/ko/ingredients/main/pollack)가 아닌 싱싱한 [생태](/ko/ingredients/main/pollack)의 창자로 담그고, 사람 손으로 하나하나 손질한 것을 더 좋게 칩니다.\n\n창난젓은 단백질이 11% 남짓이고 지방은 적은 편이지만, 그 지방 가운데 DHA와 EPA 같은 오메가3 지방산의 비율이 다른 젓갈보다 높습니다. 숙성하는 동안 창자에 든 효소가 단백질을 분해해 독특한 감칠맛을 냅니다. 1957년 조리서에는 무를 채 썰어 절였다가 양념해 창난젓과 섞어 두었다 먹는 법이 실려 있는데, K-BanChan은 이 방법으로 시판 창난젓의 짠맛을 무로 덜어 냈습니다. 창난젓을 잘게 썰어 [깍두기](/ko/banchan/kkakdugi)에 넣으면 감칠맛이 깊어집니다.",
         "modified_recipe": [
           "창난젓 깍두기: 깍두기를 담글 때 창난젓 ⅓컵을 잘게 썰어 함께 버무리면 국물 맛이 진하고 시원해집니다. 강원도에서 즐겨 담그는 방식입니다.",
           "창난젓 무침: 창난젓 100g에 송송 썬 풋고추, 다진 마늘, 참기름, 통깨를 넣어 무쳐 바로 냅니다.",
@@ -12938,7 +12938,7 @@
           "명태찌개"
         ],
         "description": "동태찌개는 얼린 명태인 동태를 무·두부·콩나물과 함께 고춧가루 양념으로 얼큰하게 끓인 찌개로, 시원한 국물이 겨울 밥상을 데워 줍니다.",
-        "summary": "동태찌개는 얼린 명태인 동태를 토막 내어 무·두부·[콩나물](/ko/ingredients/main/soybean-sprouts)·[애호박](/ko/ingredients/main/squash)과 함께 [고춧가루](/ko/ingredients/seasoning/chili-powder)와 된장 양념을 풀어 얼큰하게 끓인 찌개입니다. [명태](/ko/ingredients/main/pollack)의 담백한 살과 무에서 우러난 시원한 맛이 어우러져, 추운 겨울날 대표적인 국물 반찬입니다. 동태 대신 싱싱한 생태로 끓이면 생태찌개가 됩니다.\n\n명태는 버릴 것이 없는 생선입니다. 『한국 의식주 생활 사전』에 따르면 명태라는 이름은 1741년 『비변사등록』에 처음 나오고, 『송남잡지』는 함경도 명천의 태씨가 잡아 붙인 이름이라 전합니다. 명태는 생태, 얼린 동태, 말린 북어와 황태, 반쯤 말린 [코다리](/ko/ingredients/main/pollack)로 상태에 따라 이름이 달라지고, 알은 명란젓, 창자는 창난젓이 됩니다. 『한국음식 백과사전』은 동태찌개를 된장과 [고추장](/ko/ingredients/seasoning/gochujang)을 푼 물에 무와 동태를 넣어 끓이다가 마늘·생강·고춧가루·양파·두부를 넣고 소금으로 간하며, 서울·경기에서는 [쇠고기](/ko/ingredients/main/beef)를 볶아 낸 육수를 쓴다고 적었습니다. 먹기 직전에 [쑥갓](/ko/ingredients/main/crown-daisy)과 [붉은 고추](/ko/ingredients/seasoning/red-chili-pepper)를 얹습니다.\n\n동태는 해동하면서 비린내가 날 수 있으므로 쌀뜨물이나 찬물에 담가 핏물과 검은 막을 깨끗이 손질하는 것이 중요합니다. K-BanChan의 레시피는 멸치·[다시마](/ko/ingredients/main/dashima) 육수에 무를 먼저 끓여 시원한 맛을 내고, 된장을 조금 풀어 비린내를 잡았습니다. 사진처럼 콩나물과 곤이(이리)를 넣으면 더 푸짐합니다.",
+        "summary": "동태찌개는 얼린 명태인 동태를 토막 내어 무·두부·[콩나물](/ko/ingredients/main/soybean-sprouts)·[애호박](/ko/ingredients/main/squash)과 함께 [고춧가루](/ko/ingredients/seasoning/chili-powder)와 된장 양념을 풀어 얼큰하게 끓인 찌개입니다. 명태의 담백한 살과 무에서 우러난 시원한 맛이 어우러져, 추운 겨울날 대표적인 국물 반찬입니다. 동태 대신 싱싱한 생태로 끓이면 생태찌개가 됩니다.\n\n명태는 버릴 것이 없는 생선입니다. 『한국 의식주 생활 사전』에 따르면 명태라는 이름은 1741년 『비변사등록』에 처음 나오고, 『송남잡지』는 함경도 명천의 태씨가 잡아 붙인 이름이라 전합니다. 명태는 생태, 얼린 동태, 말린 북어와 황태, 반쯤 말린 [코다리](/ko/ingredients/main/pollack)로 상태에 따라 이름이 달라지고, 알은 [명란젓](/ko/banchan/myeongnanjeot), 창자는 [창난젓](/ko/banchan/changnanjeot)이 됩니다. 『한국음식 백과사전』은 동태찌개를 된장과 [고추장](/ko/ingredients/seasoning/gochujang)을 푼 물에 무와 동태를 넣어 끓이다가 마늘·생강·고춧가루·양파·두부를 넣고 소금으로 간하며, 서울·경기에서는 [쇠고기](/ko/ingredients/main/beef)를 볶아 낸 육수를 쓴다고 적었습니다. 먹기 직전에 쑥갓과 [붉은 고추](/ko/ingredients/seasoning/red-chili-pepper)를 얹습니다.\n\n동태는 해동하면서 비린내가 날 수 있으므로 쌀뜨물이나 찬물에 담가 핏물과 검은 막을 깨끗이 손질하는 것이 중요합니다. K-BanChan의 레시피는 멸치·[다시마](/ko/ingredients/main/dashima) 육수에 무를 먼저 끓여 시원한 맛을 내고, 된장을 조금 풀어 비린내를 잡았습니다. 사진처럼 콩나물과 곤이(이리)를 넣으면 더 푸짐합니다.",
         "modified_recipe": [
           "생태찌개: 냉동하지 않은 생태로 같은 방법으로 끓이면 살이 더 부드럽고 국물이 시원합니다.",
           "동태맑은탕: 고춧가루와 장을 빼고 소금·국간장으로만 간하면 맑고 담백한 탕이 됩니다.",
@@ -14631,6 +14631,113 @@
           "mung bean pancake",
           "Korean mung bean pancake",
           "bindae-tteok"
+        ]
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "banchan-115",
+    "course": "dessert",
+    "slug": "oranda",
+    "uksc_code": "UKSC-K6-001",
+    "food_type": "K6",
+    "main_cooking_method": "M44",
+    "pre_cooking_method": "",
+    "meal_function": "후식류",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
+    "image_file": "oranda.webp",
+    "image_url": "/images/banchan/oranda.webp",
+    "has_image": true,
+    "image_source": "own",
+    "image_credit": "",
+    "image_license": "K-BanChan Original",
+    "image_source_url": "",
+    "related_story": "",
+    "refs": [
+      "KBC-0087"
+    ],
+    "is_published": true,
+    "published_date": "2026-12-23",
+    "modified_date": "2026-12-23",
+    "total_time": "PT30M",
+    "is_vegetarian": true,
+    "is_halal_possible": true,
+    "is_gluten_free": false,
+    "translations": {
+      "ko": {
+        "name": "오란다",
+        "alt_names": [
+          "오란다강정",
+          "알알이강정"
+        ],
+        "description": "오란다는 동글동글하게 튀긴 밀가루 과자 알갱이를 조청에 버무려 굳힌 강정으로, 바삭하고 달콤한 추억의 간식입니다.",
+        "summary": "오란다는 작고 동그란 과자 알갱이를 [조청](/ko/ingredients/seasoning/jocheong)과 [설탕](/ko/ingredients/seasoning/sugar)을 끓인 엿물에 버무려 네모나게 굳힌 과자입니다. 씹으면 바삭 소리가 나고 엿물의 단맛이 은근하게 따라옵니다. 땅콩이나 호박씨를 섞으면 더 고소합니다.\n\n오래된 한과는 아닙니다. 그러나 만드는 방법은 전통 엿강정과 같습니다. 엿강정은 곡식이나 견과를 조청이나 엿물에 버무려 굳힌 과자인데, 오란다는 깨나 쌀 대신 [밀가루](/ko/ingredients/seasoning/wheat-flour)로 만든 알갱이를 씁니다. 시장과 과자점에서 팔던 단단한 과자였던 것이, 요즘은 조청을 써서 부드럽게 만드는 수제 간식으로 다시 사랑받고 있습니다.\n\n이름은 네덜란드를 뜻하는 일본말 '오란다'에서 왔다는 이야기가 널리 퍼져 있습니다. 다만 그렇게 부르게 된 까닭을 확인해 주는 자료는 아직 찾지 못했습니다.\n\n집에서 만들 때는 '오란다 알알이'나 '퍼핑콩'이라는 이름으로 파는 알갱이를 사서 씁니다. K-BanChan도 시판하는 알알이로 만들었습니다. 엿물을 덜 졸이면 끈적하고 많이 졸이면 이가 아플 만큼 단단해집니다. 엿물이 고루 끓어오른 뒤 1~2분에서 멈추는 것이 부드러운 오란다의 요령입니다.\n\n달콤한 과자라 우유나 쌉쌀한 녹차와 잘 어울립니다. 네모나게 썰어 하나씩 포장하면 아이 간식이나 답례품으로 쓰기 좋습니다.",
+        "modified_recipe": [
+          "검은깨 오란다: 볶은 검은깨 2큰술을 함께 버무립니다.",
+          "크랜베리 오란다: 말린 크랜베리를 넣으면 새콤한 맛이 더해집니다.",
+          "쌀 오란다: 밀 알갱이 대신 튀긴 현미를 씁니다.",
+          "해외에서 만들기: 알갱이를 구하기 어려우면 동그란 무가당 시리얼로, 조청은 현미시럽으로 대신합니다."
+        ],
+        "yield_description": "약 20조각",
+        "ingredients": [
+          "시판 오란다 알갱이(알알이, 퍼핑콩) 200g",
+          "볶은 땅콩 40g",
+          "호박씨 20g",
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) 1큰술",
+          "엿물: [조청](/ko/ingredients/seasoning/jocheong) 150g, [설탕](/ko/ingredients/seasoning/sugar) 2큰술, [소금](/ko/ingredients/seasoning/salt) 한 꼬집"
+        ],
+        "instructions": [
+          {
+            "name": "틀 준비",
+            "text": "네모난 틀에 유산지를 깔고 가장자리에 식용유를 바릅니다.",
+            "duration": "PT120S"
+          },
+          {
+            "name": "엿물 끓이기",
+            "text": "넓은 팬에 엿물 재료와 식용유를 넣고 중약불에서 전체가 보글보글 끓어오른 뒤 1~2분 더 끓입니다.",
+            "duration": "PT240S"
+          },
+          {
+            "name": "버무리기",
+            "text": "불을 약하게 줄이고 알갱이와 땅콩, 호박씨를 넣어 엿물이 실처럼 늘어질 때까지 섞습니다.",
+            "duration": "PT180S"
+          },
+          {
+            "name": "눌러 담기",
+            "text": "틀에 쏟아 유산지를 덮고 고르게 눌러 폅니다.",
+            "duration": "PT180S"
+          },
+          {
+            "name": "식혀 썰기",
+            "text": "따뜻한 기운이 남았을 때 틀에서 꺼내 네모나게 썰고 완전히 식힙니다.",
+            "duration": "PT900S"
+          }
+        ],
+        "tips": [
+          "엿물이 매우 뜨거우니 맨손으로 만지지 마세요. 누를 때는 유산지를 덮고 주걱을 쓰세요.",
+          "세게 누르면 알갱이가 부서지고 딱딱해집니다. 모양이 잡힐 만큼만 누르세요.",
+          "따뜻할 때 썰어야 단면이 깨끗합니다.",
+          "하나씩 포장하면 눅눅해지지 않고 서로 붙지 않습니다.",
+          "땅콩과 밀이 들어갑니다. 나누어 먹을 때 알레르기를 꼭 확인하세요."
+        ],
+        "keywords": [
+          "오란다",
+          "오란다 만들기",
+          "오란다강정",
+          "수제 오란다",
+          "부드러운 오란다",
+          "추억의 과자",
+          "oranda",
+          "Korean puffed snack bar",
+          "Korean crunchy sweets"
         ]
       }
     },
