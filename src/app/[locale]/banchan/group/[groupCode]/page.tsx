@@ -8,7 +8,8 @@ import {
   getFoodGroupInfo,
   getBanchanByFoodGroup,
   getAllFoodTypes,
-  getCountByFoodType
+  getCountByFoodType,
+  truncateAtSentenceBoundary
 } from "@/lib/banchan-v2";
 import type { Locale } from "@/types/banchan-v2";
 import BanchanCard from "@/components/BanchanCard";
@@ -46,31 +47,32 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params: { locale, groupCode } }: Props): Promise<Metadata> {
   const typedLocale = locale as Locale;
-  const { label, description } = getFoodGroupInfo(groupCode, typedLocale);
+  const { label, description, metaDescription } = getFoodGroupInfo(groupCode, typedLocale);
   const exists = getAllFoodGroups().some((g) => g.id === groupCode);
   if (!exists || !label) {
     return { title: "Not Found" };
   }
 
   const title = `${label} | 한식 반찬 분류 | K-BanChan`;
+  const metaDesc = metaDescription || truncateAtSentenceBoundary(description, 155) || title;
   const banchans = getBanchanByFoodGroup(groupCode, typedLocale);
   const isEmpty = banchans.length === 0;
   
   return {
     title,
-    description: description || title,
+    description: metaDesc,
     ...(isEmpty
       ? { robots: { index: false, follow: false } }
       : { alternates: { canonical: `${SITE_URL}/${locale}/banchan/group/${groupCode}` } }),
     openGraph: {
       title,
-      description: description || title,
+      description: metaDesc,
       images: [{ url: `${SITE_URL}/logos/kbanchan-logo.png`, width: 1200, height: 630 }],
     },
     twitter: {
       card: "summary_large_image",
       title,
-      description: description || title,
+      description: metaDesc,
       images: [`${SITE_URL}/logos/kbanchan-logo.png`],
     },
   };

@@ -131,6 +131,8 @@ const KO_CULINARY_ALIASES: Record<string, string[]> = {
 
 const KO_LINK_EXCLUDED_TERMS: Record<string, Set<string>> = {
   'razor-clam': new Set(['맛']),
+  'oyster': new Set(['꿀']),
+  'green-onion': new Set(['실파']),
 };
 
 ingredientsData.forEach((ing: any) => {

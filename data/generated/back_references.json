@@ -2711,12 +2711,6 @@
       "title": "메추리알",
       "url": "/ko/ingredients/main/quail-egg",
       "type": "ingredient"
-    },
-    {
-      "id": "burdock-root",
-      "title": "우엉",
-      "url": "/ko/ingredients/main/burdock-root",
-      "type": "ingredient"
     }
   ],
   "sugar": [
@@ -11702,6 +11696,13 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "eobok-jaengban",
+      "title": "어복쟁반",
+      "url": "/ko/banchan/eobok-jaengban",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "gul-jeon",
       "title": "굴전",
       "url": "/ko/banchan/gul-jeon",
@@ -11719,6 +11720,13 @@
       "id": "gat-kimchi",
       "title": "갓김치",
       "url": "/ko/banchan/gat-kimchi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "hwangtae-gui",
+      "title": "황태구이",
+      "url": "/ko/banchan/hwangtae-gui",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -11830,6 +11838,12 @@
       "id": "green-onion",
       "title": "대파",
       "url": "/ko/ingredients/seasoning/green-onion",
+      "type": "ingredient"
+    },
+    {
+      "id": "burdock-root",
+      "title": "우엉",
+      "url": "/ko/ingredients/main/burdock-root",
       "type": "ingredient"
     }
   ],
@@ -22171,13 +22185,6 @@
       "dishCategory": "banchan"
     },
     {
-      "id": "songpyeon",
-      "title": "송편",
-      "url": "/ko/dessert/songpyeon",
-      "type": "dish",
-      "dishCategory": "dessert"
-    },
-    {
       "id": "gul-jeon",
       "title": "굴전",
       "url": "/ko/banchan/gul-jeon",
@@ -22190,27 +22197,6 @@
       "url": "/ko/banchan/maesaengi-gulguk",
       "type": "dish",
       "dishCategory": "banchan"
-    },
-    {
-      "id": "yakgwa",
-      "title": "약과",
-      "url": "/ko/dessert/yakgwa",
-      "type": "dish",
-      "dishCategory": "dessert"
-    },
-    {
-      "id": "yakbap",
-      "title": "약밥",
-      "url": "/ko/dessert/yakbap",
-      "type": "dish",
-      "dishCategory": "dessert"
-    },
-    {
-      "id": "osaek-gyeongdan",
-      "title": "오색경단",
-      "url": "/ko/dessert/osaek-gyeongdan",
-      "type": "dish",
-      "dishCategory": "dessert"
     }
   ],
   "myeongnanjeot": [
@@ -22753,6 +22739,92 @@
       "url": "/ko/staple/bibim-guksu",
       "type": "dish",
       "dishCategory": "main_dish"
+    }
+  ],
+  "honey": [
+    {
+      "id": "songpyeon",
+      "title": "송편",
+      "url": "/ko/dessert/songpyeon",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "yakgwa",
+      "title": "약과",
+      "url": "/ko/dessert/yakgwa",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "yakbap",
+      "title": "약밥",
+      "url": "/ko/dessert/yakbap",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "osaek-gyeongdan",
+      "title": "오색경단",
+      "url": "/ko/dessert/osaek-gyeongdan",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "yakgochujang",
+      "title": "약고추장",
+      "url": "/ko/cooking-methods/sauces/yakgochujang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "yakgochujang",
+      "title": "Yakgochujang",
+      "url": "/en/cooking-methods/sauces/yakgochujang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "yakgochujang",
+      "title": "Yakgochujang",
+      "url": "/ja/cooking-methods/sauces/yakgochujang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "yakgochujang",
+      "title": "Yakgochujang",
+      "url": "/zh/cooking-methods/sauces/yakgochujang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "yakgochujang",
+      "title": "Yakgochujang",
+      "url": "/es/cooking-methods/sauces/yakgochujang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "yakgochujang",
+      "title": "Yakgochujang",
+      "url": "/ar/cooking-methods/sauces/yakgochujang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "yakgochujang",
+      "title": "Yakgochujang",
+      "url": "/ru/cooking-methods/sauces/yakgochujang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "yakgochujang",
+      "title": "Yakgochujang",
+      "url": "/fr/cooking-methods/sauces/yakgochujang",
+      "type": "cooking_method",
+      "section": "sauces"
     }
   ],
   "green-pea": [
@@ -25247,64 +25319,6 @@
       "title": "두부",
       "url": "/ko/ingredients/main/tofu",
       "type": "ingredient"
-    }
-  ],
-  "honey": [
-    {
-      "id": "yakgochujang",
-      "title": "약고추장",
-      "url": "/ko/cooking-methods/sauces/yakgochujang",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "yakgochujang",
-      "title": "Yakgochujang",
-      "url": "/en/cooking-methods/sauces/yakgochujang",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "yakgochujang",
-      "title": "Yakgochujang",
-      "url": "/ja/cooking-methods/sauces/yakgochujang",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "yakgochujang",
-      "title": "Yakgochujang",
-      "url": "/zh/cooking-methods/sauces/yakgochujang",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "yakgochujang",
-      "title": "Yakgochujang",
-      "url": "/es/cooking-methods/sauces/yakgochujang",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "yakgochujang",
-      "title": "Yakgochujang",
-      "url": "/ar/cooking-methods/sauces/yakgochujang",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "yakgochujang",
-      "title": "Yakgochujang",
-      "url": "/ru/cooking-methods/sauces/yakgochujang",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "yakgochujang",
-      "title": "Yakgochujang",
-      "url": "/fr/cooking-methods/sauces/yakgochujang",
-      "type": "cooking_method",
-      "section": "sauces"
     }
   ],
   "nanum": [

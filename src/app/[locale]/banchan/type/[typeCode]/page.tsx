@@ -7,7 +7,8 @@ import {
   getAllFoodTypes,
   getFoodTypeInfo,
   getFoodGroupInfo,
-  getBanchanByFoodType
+  getBanchanByFoodType,
+  truncateAtSentenceBoundary
 } from "@/lib/banchan-v2";
 import type { Locale } from "@/types/banchan-v2";
 import BanchanCard from "@/components/BanchanCard";
@@ -52,7 +53,8 @@ export async function generateMetadata({ params: { locale, typeCode } }: Props):
 
   const roman = nameRoman ? ` (${nameRoman})` : "";
   const title = `${label}${roman} | 한식 반찬 | K-BanChan`;
-  const description = metaDescription || criteria || `${label} 종류의 한식 반찬들입니다. 대표적으로 ${examples} 등이 있습니다.`;
+  const rawDesc = metaDescription || criteria || `${label} 종류의 한식 반찬들입니다. 대표적으로 ${examples} 등이 있습니다.`;
+  const description = truncateAtSentenceBoundary(rawDesc, 155);
   const banchans = getBanchanByFoodType(typeCode, typedLocale);
   const isEmpty = banchans.length === 0;
   

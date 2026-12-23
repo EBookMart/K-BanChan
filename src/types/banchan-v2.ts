@@ -19,7 +19,7 @@ export interface FoodType {
 export interface FoodGroup {
   id: string;
   group_name: string;
-  translations: Record<string, { label?: string; description: string; }>;
+  translations: Record<string, { label?: string; description: string; meta_description?: string; }>;
 }
 
 export interface CookingMethod {

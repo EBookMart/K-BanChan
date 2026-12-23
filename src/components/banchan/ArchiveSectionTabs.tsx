@@ -1,6 +1,8 @@
 import React from "react";
 import { Link } from "@/i18n/routing";
 import { ArrowRight, Cookie, Soup, Utensils } from "lucide-react";
+import { getFoodGroups } from "@/lib/banchan-v2";
+import type { Locale } from "@/types/banchan-v2";
 
 interface ArchiveSectionTabsProps {
   activeSection: "staple" | "banchan" | "dessert";
@@ -19,6 +21,8 @@ export default function ArchiveSectionTabs({
 }: ArchiveSectionTabsProps) {
   const isKo = locale === "ko";
   const countUnit = isKo ? "종" : "";
+  const banchanGroupCount =
+    getFoodGroups(locale as Locale).length || getFoodGroups("ko").length;
 
   const cards = [
     {
@@ -37,7 +41,9 @@ export default function ArchiveSectionTabs({
       id: "banchan" as const,
       href: "/banchan",
       title: isKo ? "반찬" : "Banchan",
-      subtitle: isKo ? "국물 · 조림 · 볶음 · 나물 · 김치 등 8개 묶음" : "8 Traditional Categories (A–H)",
+      subtitle: isKo
+        ? `국물 · 조림 · 볶음 · 나물 · 김치 등 ${banchanGroupCount}개 묶음`
+        : `${banchanGroupCount} Traditional Categories`,
       count: banchanCount,
       icon: Utensils,
       accentActive: "border-amber-500/60 bg-amber-950/25 shadow-lg shadow-amber-950/30",

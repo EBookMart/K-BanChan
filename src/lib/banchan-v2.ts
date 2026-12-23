@@ -279,15 +279,33 @@ export function getFoodTypeLabel(typeCode: string, locale: Locale): string {
   return t.translations?.[locale]?.label || t.type_name || typeCode;
 }
 
-export function getFoodGroupInfo(groupCode: string, locale: Locale): { label: string, description: string } {
+export function truncateAtSentenceBoundary(text: string, maxLen: number = 155): string {
+  const clean = (text || "").replace(/\s+/g, " ").trim();
+  if (!clean || clean.length <= maxLen) return clean;
+  const slice = clean.slice(0, maxLen);
+  const lastPeriod = Math.max(
+    slice.lastIndexOf(". "),
+    slice.lastIndexOf("."),
+    slice.lastIndexOf("!"),
+    slice.lastIndexOf("?")
+  );
+  if (lastPeriod >= Math.floor(maxLen * 0.4)) {
+    return slice.slice(0, lastPeriod + 1).trim();
+  }
+  const lastSpace = slice.lastIndexOf(" ");
+  return (lastSpace > 0 ? slice.slice(0, lastSpace) : slice).trim();
+}
+
+export function getFoodGroupInfo(groupCode: string, locale: Locale): { label: string, description: string, metaDescription: string } {
   const g = foodGroups.find(x => x.id === groupCode);
-  if (!g) return { label: groupCode, description: '' };
+  if (!g) return { label: groupCode, description: '', metaDescription: '' };
   
   const trans = g.translations?.[locale] || g.translations?.['en'] || {};
   const label = g.translations?.[locale]?.label || g.group_name || groupCode;
   return {
     label,
-    description: trans.description || ''
+    description: trans.description || '',
+    metaDescription: g.translations?.[locale]?.meta_description || ''
   };
 }
 
