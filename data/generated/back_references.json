@@ -702,6 +702,12 @@
       "section": "cutting"
     },
     {
+      "id": "story-14",
+      "title": "무한 진화하는 김밥: 어머니의 말린 두부 김밥에서 아보카도 황태채 김밥까지",
+      "url": "/ko/story/gimbap-infinite-evolution",
+      "type": "story"
+    },
+    {
       "id": "story-23",
       "title": "잡채와 참기름, 잔칫상의 단짝",
       "url": "/ko/story/japchae-and-sesame-oil",
@@ -1071,6 +1077,12 @@
       "url": "/fr/cooking-methods/garnish-prep/alssam",
       "type": "cooking_method",
       "section": "garnish-prep"
+    },
+    {
+      "id": "story-14",
+      "title": "무한 진화하는 김밥: 어머니의 말린 두부 김밥에서 아보카도 황태채 김밥까지",
+      "url": "/ko/story/gimbap-infinite-evolution",
+      "type": "story"
     },
     {
       "id": "story-17",
@@ -1618,6 +1630,18 @@
       "section": "garnish-prep"
     },
     {
+      "id": "story-6",
+      "title": "부대찌개의 탄생 비화: 전쟁이 남긴 재료로 끓인 한 냄비",
+      "url": "/ko/story/budaejjigae-birth",
+      "type": "story"
+    },
+    {
+      "id": "story-14",
+      "title": "무한 진화하는 김밥: 어머니의 말린 두부 김밥에서 아보카도 황태채 김밥까지",
+      "url": "/ko/story/gimbap-infinite-evolution",
+      "type": "story"
+    },
+    {
       "id": "story-17",
       "title": "바다가 키운 검은 반도체: 김 한 장에 담긴 600년의 과학과 역사",
       "url": "/ko/story/gim-sea-forest",
@@ -1855,6 +1879,12 @@
       "id": "gondeure",
       "title": "곤드레",
       "url": "/ko/ingredients/main/gondeure",
+      "type": "ingredient"
+    },
+    {
+      "id": "water",
+      "title": "물",
+      "url": "/ko/ingredients/main/water",
       "type": "ingredient"
     },
     {
@@ -2312,6 +2342,12 @@
       "url": "/fr/cooking-methods/sauces/yangnyeom-ganjang",
       "type": "cooking_method",
       "section": "sauces"
+    },
+    {
+      "id": "story-6",
+      "title": "부대찌개의 탄생 비화: 전쟁이 남긴 재료로 끓인 한 냄비",
+      "url": "/ko/story/budaejjigae-birth",
+      "type": "story"
     },
     {
       "id": "quail-egg",
@@ -5022,6 +5058,18 @@
       "section": "sauces"
     },
     {
+      "id": "story-6",
+      "title": "부대찌개의 탄생 비화: 전쟁이 남긴 재료로 끓인 한 냄비",
+      "url": "/ko/story/budaejjigae-birth",
+      "type": "story"
+    },
+    {
+      "id": "story-14",
+      "title": "무한 진화하는 김밥: 어머니의 말린 두부 김밥에서 아보카도 황태채 김밥까지",
+      "url": "/ko/story/gimbap-infinite-evolution",
+      "type": "story"
+    },
+    {
       "id": "story-23",
       "title": "잡채와 참기름, 잔칫상의 단짝",
       "url": "/ko/story/japchae-and-sesame-oil",
@@ -6655,6 +6703,12 @@
       "section": "sauces"
     },
     {
+      "id": "story-14",
+      "title": "무한 진화하는 김밥: 어머니의 말린 두부 김밥에서 아보카도 황태채 김밥까지",
+      "url": "/ko/story/gimbap-infinite-evolution",
+      "type": "story"
+    },
+    {
       "id": "story-16",
       "title": "된장찌개 100년: 기름진 조치에서 해물 된장찌개까지",
       "url": "/ko/story/doenjang-jjigae-100-years",
@@ -7724,6 +7778,12 @@
       "section": "sauces"
     },
     {
+      "id": "story-6",
+      "title": "부대찌개의 탄생 비화: 전쟁이 남긴 재료로 끓인 한 냄비",
+      "url": "/ko/story/budaejjigae-birth",
+      "type": "story"
+    },
+    {
       "id": "story-20",
       "title": "고추는 언제 왔을까: 한국 매운맛의 기원 논쟁",
       "url": "/ko/story/gochu-when-did-chili-arrive",
@@ -8582,6 +8642,12 @@
       "section": "stocks"
     },
     {
+      "id": "story-14",
+      "title": "무한 진화하는 김밥: 어머니의 말린 두부 김밥에서 아보카도 황태채 김밥까지",
+      "url": "/ko/story/gimbap-infinite-evolution",
+      "type": "story"
+    },
+    {
       "id": "story-16",
       "title": "된장찌개 100년: 기름진 조치에서 해물 된장찌개까지",
       "url": "/ko/story/doenjang-jjigae-100-years",
@@ -8747,6 +8813,18 @@
       "url": "/fr/cooking-methods/cutting/kkakduk-sseolgi",
       "type": "cooking_method",
       "section": "cutting"
+    },
+    {
+      "id": "story-6",
+      "title": "부대찌개의 탄생 비화: 전쟁이 남긴 재료로 끓인 한 냄비",
+      "url": "/ko/story/budaejjigae-birth",
+      "type": "story"
+    },
+    {
+      "id": "story-14",
+      "title": "무한 진화하는 김밥: 어머니의 말린 두부 김밥에서 아보카도 황태채 김밥까지",
+      "url": "/ko/story/gimbap-infinite-evolution",
+      "type": "story"
     },
     {
       "id": "story-24",
@@ -9413,6 +9491,12 @@
       "section": "sauces"
     },
     {
+      "id": "story-6",
+      "title": "부대찌개의 탄생 비화: 전쟁이 남긴 재료로 끓인 한 냄비",
+      "url": "/ko/story/budaejjigae-birth",
+      "type": "story"
+    },
+    {
       "id": "story-16",
       "title": "된장찌개 100년: 기름진 조치에서 해물 된장찌개까지",
       "url": "/ko/story/doenjang-jjigae-100-years",
@@ -10009,6 +10093,12 @@
       "section": "sauces"
     },
     {
+      "id": "story-14",
+      "title": "무한 진화하는 김밥: 어머니의 말린 두부 김밥에서 아보카도 황태채 김밥까지",
+      "url": "/ko/story/gimbap-infinite-evolution",
+      "type": "story"
+    },
+    {
       "id": "story-21",
       "title": "냉면은 하나가 아니다: 평양·함흥·해주·진주의 냉면",
       "url": "/ko/story/naengmyeon-four-cities",
@@ -10353,6 +10443,12 @@
       "dishCategory": "main_dish"
     },
     {
+      "id": "story-14",
+      "title": "무한 진화하는 김밥: 어머니의 말린 두부 김밥에서 아보카도 황태채 김밥까지",
+      "url": "/ko/story/gimbap-infinite-evolution",
+      "type": "story"
+    },
+    {
       "id": "story-19",
       "title": "손바닥 위의 밥상: 상추쌈 1,500년",
       "url": "/ko/story/ssam-a-meal-in-your-palm",
@@ -10437,6 +10533,12 @@
       "title": "五方色 (五方色): 視覚的調和 - 五行",
       "url": "/ja/articles/obangsaek",
       "type": "article"
+    },
+    {
+      "id": "story-14",
+      "title": "무한 진화하는 김밥: 어머니의 말린 두부 김밥에서 아보카도 황태채 김밥까지",
+      "url": "/ko/story/gimbap-infinite-evolution",
+      "type": "story"
     },
     {
       "id": "story-17",
@@ -10751,6 +10853,12 @@
       "url": "/ko/staple/kimchi-bokkeumbap",
       "type": "dish",
       "dishCategory": "main_dish"
+    },
+    {
+      "id": "story-6",
+      "title": "부대찌개의 탄생 비화: 전쟁이 남긴 재료로 끓인 한 냄비",
+      "url": "/ko/story/budaejjigae-birth",
+      "type": "story"
     },
     {
       "id": "quail-egg",
@@ -11195,6 +11303,12 @@
       "url": "/ko/staple/gimbap",
       "type": "dish",
       "dishCategory": "main_dish"
+    },
+    {
+      "id": "story-6",
+      "title": "부대찌개의 탄생 비화: 전쟁이 남긴 재료로 끓인 한 냄비",
+      "url": "/ko/story/budaejjigae-birth",
+      "type": "story"
     }
   ],
   "green-chili-pepper": [
@@ -12394,6 +12508,12 @@
       "section": "cutting"
     },
     {
+      "id": "story-14",
+      "title": "무한 진화하는 김밥: 어머니의 말린 두부 김밥에서 아보카도 황태채 김밥까지",
+      "url": "/ko/story/gimbap-infinite-evolution",
+      "type": "story"
+    },
+    {
       "id": "story-20",
       "title": "고추는 언제 왔을까: 한국 매운맛의 기원 논쟁",
       "url": "/ko/story/gochu-when-did-chili-arrive",
@@ -13113,6 +13233,12 @@
       "url": "/fr/cooking-methods/sauces/manneung-ganjang",
       "type": "cooking_method",
       "section": "sauces"
+    },
+    {
+      "id": "story-6",
+      "title": "부대찌개의 탄생 비화: 전쟁이 남긴 재료로 끓인 한 냄비",
+      "url": "/ko/story/budaejjigae-birth",
+      "type": "story"
     },
     {
       "id": "story-19",
@@ -15385,6 +15511,12 @@
       "title": "청각",
       "url": "/ko/ingredients/main/cheonggak",
       "type": "ingredient"
+    },
+    {
+      "id": "water",
+      "title": "물",
+      "url": "/ko/ingredients/main/water",
+      "type": "ingredient"
     }
   ],
   "doraji": [
@@ -16377,6 +16509,12 @@
       "section": "cutting"
     },
     {
+      "id": "story-14",
+      "title": "무한 진화하는 김밥: 어머니의 말린 두부 김밥에서 아보카도 황태채 김밥까지",
+      "url": "/ko/story/gimbap-infinite-evolution",
+      "type": "story"
+    },
+    {
       "id": "story-16",
       "title": "된장찌개 100년: 기름진 조치에서 해물 된장찌개까지",
       "url": "/ko/story/doenjang-jjigae-100-years",
@@ -16464,6 +16602,12 @@
       "url": "/fr/cooking-methods/garnish-prep/beoseot-gomyeong",
       "type": "cooking_method",
       "section": "garnish-prep"
+    },
+    {
+      "id": "story-6",
+      "title": "부대찌개의 탄생 비화: 전쟁이 남긴 재료로 끓인 한 냄비",
+      "url": "/ko/story/budaejjigae-birth",
+      "type": "story"
     },
     {
       "id": "shiitake-mushroom",
@@ -16964,6 +17108,12 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "story-6",
+      "title": "부대찌개의 탄생 비화: 전쟁이 남긴 재료로 끓인 한 냄비",
+      "url": "/ko/story/budaejjigae-birth",
+      "type": "story"
+    },
+    {
       "id": "sweet-potato",
       "title": "고구마",
       "url": "/ko/ingredients/main/sweet-potato",
@@ -16990,6 +17140,12 @@
       "url": "/ko/banchan/osaek-jeon",
       "type": "dish",
       "dishCategory": "banchan"
+    },
+    {
+      "id": "story-14",
+      "title": "무한 진화하는 김밥: 어머니의 말린 두부 김밥에서 아보카도 황태채 김밥까지",
+      "url": "/ko/story/gimbap-infinite-evolution",
+      "type": "story"
     }
   ],
   "maesil": [
@@ -17027,6 +17183,12 @@
       "url": "/ko/banchan/ueong-jorim",
       "type": "dish",
       "dishCategory": "banchan"
+    },
+    {
+      "id": "story-14",
+      "title": "무한 진화하는 김밥: 어머니의 말린 두부 김밥에서 아보카도 황태채 김밥까지",
+      "url": "/ko/story/gimbap-infinite-evolution",
+      "type": "story"
     },
     {
       "id": "whole-sesame",
@@ -17932,6 +18094,12 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "story-6",
+      "title": "부대찌개의 탄생 비화: 전쟁이 남긴 재료로 끓인 한 냄비",
+      "url": "/ko/story/budaejjigae-birth",
+      "type": "story"
+    },
+    {
       "id": "story-19",
       "title": "손바닥 위의 밥상: 상추쌈 1,500년",
       "url": "/ko/story/ssam-a-meal-in-your-palm",
@@ -17970,6 +18138,12 @@
       "url": "/ko/dessert/songpyeon",
       "type": "dish",
       "dishCategory": "dessert"
+    },
+    {
+      "id": "story-6",
+      "title": "부대찌개의 탄생 비화: 전쟁이 남긴 재료로 끓인 한 냄비",
+      "url": "/ko/story/budaejjigae-birth",
+      "type": "story"
     },
     {
       "id": "wheat-flour",
@@ -19573,6 +19747,12 @@
       "dishCategory": "main_dish"
     },
     {
+      "id": "story-6",
+      "title": "부대찌개의 탄생 비화: 전쟁이 남긴 재료로 끓인 한 냄비",
+      "url": "/ko/story/budaejjigae-birth",
+      "type": "story"
+    },
+    {
       "id": "carrot",
       "title": "당근",
       "url": "/ko/ingredients/main/carrot",
@@ -21052,6 +21232,14 @@
       "url": "/fr/cooking-methods/sauces/yakgochujang",
       "type": "cooking_method",
       "section": "sauces"
+    }
+  ],
+  "small-octopus": [
+    {
+      "id": "story-14",
+      "title": "무한 진화하는 김밥: 어머니의 말린 두부 김밥에서 아보카도 황태채 김밥까지",
+      "url": "/ko/story/gimbap-infinite-evolution",
+      "type": "story"
     }
   ],
   "gim-bugak": [

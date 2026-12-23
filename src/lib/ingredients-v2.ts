@@ -150,6 +150,10 @@ const CATEGORY_LABELS: Record<string, Record<Locale, string>> = {
     ko: "가공식재료", en: "Processed Ingredients", ja: "加工食材", zh: "加工食材",
     es: "Ingredientes procesados", fr: "Ingrédients transformés", ar: "المكونات المصنعة", ru: "Переработанные продукты"
   },
+  "물": {
+    ko: "물", en: "Water", ja: "", zh: "",
+    es: "", fr: "", ar: "", ru: ""
+  },
   "오방색 고명": {
     ko: "오방색 고명", en: "Obangsaek Garnishes", ja: "五方色飾り", zh: "五方色点缀",
     es: "Guarniciones Obangsaek", fr: "Garnitures Obangsaek", ar: "تزيين الألوان الخمسة", ru: "Украшения Обансэк"

@@ -229,81 +229,100 @@ export default function IngredientDetailPage({
         </header>
 
         {/* 본문 필드 그리드 */}
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-6">
-          {/* 좌측: 특징·역사·영양 (summary) */}
-          <section className="md:col-span-7 rounded-2xl border border-slate-800 bg-slate-900/40 p-6 space-y-3">
-            <h2 className="text-lg font-bold text-white flex items-center gap-2">
-              <BookOpen className="w-5 h-5 text-emerald-400" />
-              <span>{copy.summaryLabel}</span>
-            </h2>
-            {linkedSummary ? (
-              <div className="text-sm md:text-base leading-relaxed">
-                <SimpleMarkdown text={linkedSummary} />
-              </div>
-            ) : (
-              <p className="text-sm md:text-base text-slate-300 leading-relaxed">
-                {copy.preparingField}
-              </p>
-            )}
-          </section>
+        {(() => {
+          const hasRightCards = Boolean(
+            ingredient.prep_method || ingredient.storage_method || ingredient.season
+          );
+          return (
+            <div className="grid grid-cols-1 md:grid-cols-12 gap-6">
+              {/* 좌측: 특징·역사·영양 (summary) */}
+              <section
+                className={`${hasRightCards ? "md:col-span-7" : "md:col-span-12"} rounded-2xl border border-slate-800 bg-slate-900/40 p-6 space-y-3`}
+              >
+                <h2 className="text-lg font-bold text-white flex items-center gap-2">
+                  <BookOpen className="w-5 h-5 text-emerald-400" />
+                  <span>{copy.summaryLabel}</span>
+                </h2>
+                {linkedSummary ? (
+                  <div className="text-sm md:text-base leading-relaxed">
+                    <SimpleMarkdown text={linkedSummary} />
+                  </div>
+                ) : (
+                  <p className="text-sm md:text-base text-slate-300 leading-relaxed">
+                    {copy.preparingField}
+                  </p>
+                )}
+              </section>
 
-          {/* 우측: 손질법 / 보관법 / 제철 */}
-          <div className="md:col-span-5 space-y-4">
-            <section className="rounded-2xl border border-slate-800 bg-slate-900/40 p-5 space-y-2">
-              <h2 className="text-sm font-bold text-amber-300 flex items-center gap-2">
-                <Scissors className="w-4 h-4" />
-                <span>{copy.prepMethodLabel}</span>
-              </h2>
-              <p className="text-sm text-slate-300 leading-relaxed">
-                {ingredient.prep_method || copy.preparingField}
-              </p>
-            </section>
+              {/* 우측: 손질법 / 보관법 / 제철 (값이 있는 항목만 표시) */}
+              {hasRightCards && (
+                <div className="md:col-span-5 space-y-4">
+                  {ingredient.prep_method && (
+                    <section className="rounded-2xl border border-slate-800 bg-slate-900/40 p-5 space-y-2">
+                      <h2 className="text-sm font-bold text-amber-300 flex items-center gap-2">
+                        <Scissors className="w-4 h-4" />
+                        <span>{copy.prepMethodLabel}</span>
+                      </h2>
+                      <p className="text-sm text-slate-300 leading-relaxed">
+                        {ingredient.prep_method}
+                      </p>
+                    </section>
+                  )}
 
-            <section className="rounded-2xl border border-slate-800 bg-slate-900/40 p-5 space-y-2">
-              <h2 className="text-sm font-bold text-sky-300 flex items-center gap-2">
-                <Archive className="w-4 h-4" />
-                <span>{copy.storageMethodLabel}</span>
-              </h2>
-              <p className="text-sm text-slate-300 leading-relaxed">
-                {ingredient.storage_method || copy.preparingField}
-              </p>
-            </section>
+                  {ingredient.storage_method && (
+                    <section className="rounded-2xl border border-slate-800 bg-slate-900/40 p-5 space-y-2">
+                      <h2 className="text-sm font-bold text-sky-300 flex items-center gap-2">
+                        <Archive className="w-4 h-4" />
+                        <span>{copy.storageMethodLabel}</span>
+                      </h2>
+                      <p className="text-sm text-slate-300 leading-relaxed">
+                        {ingredient.storage_method}
+                      </p>
+                    </section>
+                  )}
 
-            <section className="rounded-2xl border border-slate-800 bg-slate-900/40 p-5 space-y-2">
-              <h2 className="text-sm font-bold text-emerald-300 flex items-center gap-2">
-                <Calendar className="w-4 h-4" />
-                <span>{copy.seasonLabel}</span>
-              </h2>
-              <p className="text-sm text-slate-300 leading-relaxed">
-                {ingredient.season || copy.preparingField}
-              </p>
-            </section>
-          </div>
-        </div>
+                  {ingredient.season && (
+                    <section className="rounded-2xl border border-slate-800 bg-slate-900/40 p-5 space-y-2">
+                      <h2 className="text-sm font-bold text-emerald-300 flex items-center gap-2">
+                        <Calendar className="w-4 h-4" />
+                        <span>{copy.seasonLabel}</span>
+                      </h2>
+                      <p className="text-sm text-slate-300 leading-relaxed">
+                        {ingredient.season}
+                      </p>
+                    </section>
+                  )}
+                </div>
+              )}
+            </div>
+          );
+        })()}
 
         {/* 이 재료로 만드는 요리 (반찬 등 향후 주식·후식 확장 대응) */}
-        <section className="rounded-2xl border border-slate-800 bg-slate-900/40 p-6 space-y-4">
-          <h2 className="text-lg font-bold text-white flex items-center gap-2">
-            <Utensils className="w-5 h-5 text-amber-400" />
-            <span>{copy.usedInDishesLabel}</span>
-          </h2>
-          {dishes.length > 0 ? (
-            <ul className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
-              {dishes.map((dish, idx) => (
-                <li key={idx}>
-                  <Link
-                    href={toInternalPath(dish.url)}
-                    className="block rounded-xl border border-slate-800 bg-slate-950/70 px-4 py-3 text-sm font-semibold text-emerald-300 hover:border-emerald-500/50 transition-colors"
-                  >
-                    {dish.title}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          ) : (
-            <p className="text-sm text-slate-400">{copy.usedInDishesEmpty}</p>
-          )}
-        </section>
+        {ingredient.slug !== "water" && (
+          <section className="rounded-2xl border border-slate-800 bg-slate-900/40 p-6 space-y-4">
+            <h2 className="text-lg font-bold text-white flex items-center gap-2">
+              <Utensils className="w-5 h-5 text-amber-400" />
+              <span>{copy.usedInDishesLabel}</span>
+            </h2>
+            {dishes.length > 0 ? (
+              <ul className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
+                {dishes.map((dish, idx) => (
+                  <li key={idx}>
+                    <Link
+                      href={toInternalPath(dish.url)}
+                      className="block rounded-xl border border-slate-800 bg-slate-950/70 px-4 py-3 text-sm font-semibold text-emerald-300 hover:border-emerald-500/50 transition-colors"
+                    >
+                      {dish.title}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            ) : (
+              <p className="text-sm text-slate-400">{copy.usedInDishesEmpty}</p>
+            )}
+          </section>
+        )}
 
         {/* 이 재료를 쓰는 기본 조리법 (역참조 자동 생성) */}
         {cookingMethods.length > 0 && (

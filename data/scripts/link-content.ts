@@ -130,6 +130,8 @@ const KO_LINK_EXCLUDED_TERMS: Record<string, Set<string>> = {
 
 ingredientsData.forEach((ing: any) => {
   if (ing.is_published !== true) return;
+  // '물'(water)은 name과 alt_names 모두 자동 링크 대상에서 제외
+  if (ing.slug === 'water') return;
   const avail = Array.isArray(ing.availableLocales) ? ing.availableLocales : [];
   locales.forEach((lang) => {
     if (!avail.includes(lang)) return;
