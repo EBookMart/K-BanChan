@@ -1392,26 +1392,98 @@
     "image_source_url": "",
     "rank": 10,
     "related_story": "",
-    "refs": [],
+    "refs": [
+      "KBC-0087",
+      "KBC-0094",
+      "KBC-0037"
+    ],
     "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-12-23",
+    "total_time": "PT20M",
     "spicy_level": 0,
+    "is_vegetarian": true,
+    "is_vegan": true,
+    "is_halal_possible": true,
+    "is_gluten_free": false,
     "translations": {
       "ko": {
         "name": "오이무침",
-        "description": "오이무침은 오이와 양파를 고춧가루와 식초로 새콤매콤하게 무친 반찬으로, 먹기 직전에 무쳐야 아삭합니다.",
+        "alt_names": [
+          "오이생채",
+          "매운 오이무침"
+        ],
+        "description": "오이무침은 살짝 절인 오이를 고춧가루와 식초로 새콤하고 매콤하게 무친 생채로, 여름 밥상에 잘 어울립니다.",
+        "summary": "오이무침은 어슷하게 썬 [오이](/ko/ingredients/main/cucumber)를 살짝 절여 [고춧가루](/ko/ingredients/seasoning/chili-powder), [식초](/ko/ingredients/seasoning/vinegar), [간장](/ko/ingredients/seasoning/ganjang)으로 무친 생채입니다. 새콤하고 매콤한 양념에 오이의 시원한 물기가 어우러집니다. 불을 쓰지 않아 더운 날 만들기 좋고, 20분이면 상에 올릴 수 있습니다.\n\n오이의 고향은 인도 서북부의 히말라야 기슭으로 알려져 있습니다. 우리나라에는 약 1,500년 전 중국을 거쳐 들어온 것으로 짐작하며, 『고려사』에 기르는 이야기가 나옵니다. 하룻밤 사이에도 눈에 띄게 자라, 무엇이든 부쩍 크는 모습을 '비 온 뒤에 외 굵듯 한다'고 했습니다. '외'는 오이의 옛말입니다.\n\n집집마다 무치는 법이 다릅니다. 고춧가루만으로 산뜻하게 무치기도 하고, [고추장](/ko/ingredients/seasoning/gochujang)과 식초를 섞어 진하게 무치기도 합니다. 볶은 [소고기](/ko/ingredients/main/beef)를 넣는 오이생채도 조리서에 전합니다.\n\n아삭함을 지키는 열쇠는 절이는 시간입니다. 절이지 않으면 상에 올리자마자 물이 생기고, 오래 절이면 쭈글쭈글하고 짜집니다. K-BanChan은 0.5cm로 도톰하게 썰어 10분만 절이고, 비틀어 짜지 않고 물기만 가볍게 눌러 뺍니다.\n\n[삼겹살](/ko/ingredients/main/pork)이나 생선구이처럼 기름진 음식에 곁들이면 입안이 개운해집니다. [비빔국수](/ko/staple/bibim-guksu)에 듬뿍 올려도 좋고, 밥에 얹어 고추장과 비벼도 맛있습니다.",
+        "modified_recipe": [
+          "고추장오이무침: 고춧가루를 ½큰술로 줄이고 고추장 1큰술을 넣으면 진한 맛이 납니다.",
+          "하얀 오이무침: 고춧가루와 간장을 빼고 소금, 식초, 참기름으로 무치면 아이도 먹습니다.",
+          "오이부추무침: 부추 한 줌을 3cm로 썰어 마지막에 가볍게 섞습니다.",
+          "오이도라지무침: 소금에 주물러 쓴맛을 뺀 도라지 100g을 함께 무칩니다.",
+          "글루텐 없이: 진간장 대신 소금 두 꼬집을 넣습니다.",
+          "해외에서 만들기: English cucumber나 Persian cucumber가 좋습니다. 껍질이 두꺼운 오이는 드문드문 벗기고 씨를 뺍니다."
+        ],
+        "yield_description": "4인분",
         "ingredients": [
-          "[오이](/ko/ingredients/main/cucumber) 1개, [양파](/ko/ingredients/main/onion) 1/2개",
-          "[고춧가루](/ko/ingredients/seasoning/chili-powder) 1T, [간장](/ko/ingredients/seasoning/ganjang) 1T, [식초](/ko/ingredients/seasoning/vinegar) 1T, [설탕](/ko/ingredients/seasoning/sugar)"
+          "[오이](/ko/ingredients/main/cucumber) 2개(400g)",
+          "[굵은소금](/ko/ingredients/seasoning/salt) ½큰술(절임용)",
+          "[양파](/ko/ingredients/main/onion) ¼개",
+          "[당근](/ko/ingredients/main/carrot) 30g",
+          "양념: [고춧가루](/ko/ingredients/seasoning/chili-powder) 1½큰술, [식초](/ko/ingredients/seasoning/vinegar) 1½큰술, [진간장](/ko/ingredients/seasoning/ganjang) ½큰술, [설탕](/ko/ingredients/seasoning/sugar) ½큰술, [다진 마늘](/ko/ingredients/seasoning/garlic) ½큰술",
+          "[참기름](/ko/ingredients/seasoning/sesame-oil) 1작은술",
+          "[통깨](/ko/ingredients/garnish/whole-sesame) ½큰술"
         ],
         "instructions": [
           {
-            "text": "오이 썰어 양념에 무치기"
+            "name": "오이 씻기",
+            "text": "오이는 굵은소금을 조금 덜어 겉을 문지른 뒤 물에 헹구고 양 끝을 잘라 냅니다.",
+            "duration": "PT120S"
+          },
+          {
+            "name": "썰기",
+            "text": "오이는 0.5cm 두께로 어슷하게 썹니다. 양파와 당근은 가늘게 채 썹니다.",
+            "duration": "PT240S"
+          },
+          {
+            "name": "절이기",
+            "text": "오이에 남은 굵은소금을 뿌려 10분 절입니다. 중간에 한 번 뒤집습니다.",
+            "duration": "PT600S"
+          },
+          {
+            "name": "물기 빼기",
+            "text": "체에 밭쳐 손바닥으로 가볍게 눌러 물기를 뺍니다. 물에 헹구지 않습니다.",
+            "duration": "PT60S"
+          },
+          {
+            "name": "무치기",
+            "text": "그릇에 양념을 섞고 오이, 양파, 당근을 넣어 버무립니다.",
+            "duration": "PT90S"
+          },
+          {
+            "name": "마무리",
+            "text": "참기름과 통깨를 넣고 한 번 더 섞어 바로 냅니다.",
+            "duration": "PT30S"
           }
         ],
         "tips": [
-          "먹기 직전에 무쳐야 아삭합니다."
+          "먹기 직전에 무치세요. 30분이 지나면 물이 생깁니다.",
+          "오이 꼭지 쪽은 쓴맛이 날 수 있으니 넉넉히 잘라 내세요.",
+          "씨가 많은 굵은 오이는 숟가락으로 씨를 긁어내고 쓰세요.",
+          "간은 무친 뒤에 보세요. 절인 오이에 이미 소금기가 있습니다.",
+          "고춧가루를 먼저 버무리고 식초를 나중에 넣으면 색이 더 곱게 듭니다.",
+          "남은 것은 그날 안에 드세요. 생긴 물은 비빔국수 양념에 쓰면 좋습니다."
+        ],
+        "keywords": [
+          "오이무침",
+          "오이무침 만드는 법",
+          "오이무침 양념",
+          "물 안 생기는 오이무침",
+          "오이생채",
+          "여름 반찬",
+          "oi-muchim",
+          "Korean cucumber salad",
+          "spicy cucumber salad",
+          "vegan banchan"
         ]
       },
       "en": {
@@ -2297,26 +2369,98 @@
     "image_source_url": "",
     "rank": 17,
     "related_story": "",
-    "refs": [],
+    "refs": [
+      "KBC-0087",
+      "KBC-0124",
+      "KBC-0145"
+    ],
     "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-12-23",
+    "total_time": "PT30M",
     "spicy_level": 0,
+    "is_vegetarian": true,
+    "is_vegan": true,
+    "is_halal_possible": true,
+    "is_gluten_free": false,
     "translations": {
       "ko": {
         "name": "깻잎장아찌",
-        "description": "깻잎장아찌는 깻잎에 간장 양념을 한 장씩 발라 재운 밑반찬으로, 향긋하고 짭조름해 따뜻한 밥을 싸 먹기 좋습니다.",
+        "alt_names": [
+          "깻잎지",
+          "간장깻잎장아찌",
+          "유잎지"
+        ],
+        "description": "깻잎장아찌는 깻잎을 한 장씩 간장 양념에 재운 저장 반찬으로, 향긋하고 짭조름해 따뜻한 밥을 싸 먹기 좋습니다.",
+        "summary": "깻잎장아찌는 [깻잎](/ko/ingredients/main/perilla-leaf) 사이사이에 [간장](/ko/ingredients/seasoning/ganjang) 양념을 발라 재운 저장 반찬입니다. 뜨거운 밥 위에 한 장 얹어 감싸 먹으면 깻잎의 짙은 향과 짭조름한 양념이 한꺼번에 퍼집니다. 반찬이 마땅치 않은 날에도 이것 하나면 밥 한 그릇을 비울 수 있습니다.\n\n깻잎은 [들깨](/ko/ingredients/seasoning/perilla-seed)의 잎입니다. 들깨는 아시아 여러 나라에서 기르지만, 잎을 즐겨 먹는 곳은 한국이 거의 유일합니다. 그래서 외국인에게는 가장 낯설고, 해외에 사는 한국인에게는 가장 그리운 향으로 꼽힙니다.\n\n장아찌는 '장에 담근 지'라는 뜻입니다. 옛말 '쟝앳디히'에서 왔으며, '디히'는 김치를 가리키는 순우리말입니다. 채소가 흔할 때 장에 담가 두었다가 귀할 때 꺼내 먹은 살림의 지혜입니다.\n\n고장마다 담그는 법이 달랐습니다. 전남과 제주에는 깻잎을 [된장](/ko/ingredients/seasoning/doenjang)에 박아 삭히는 장아찌가 있고, 충북에서는 데친 깻잎에 [멸치젓국](/ko/ingredients/seasoning/anchovy-fish-sauce) 양념을 발라 눌러 두었습니다. 제주에서는 깻잎장아찌를 '유잎지'라고도 부릅니다.\n\nK-BanChan의 레시피는 오래 삭히지 않고 하루 만에 먹는 간장 양념식입니다. [다시마](/ko/ingredients/main/dashima) 우린 물과 [배즙](/ko/ingredients/main/korean-pear)을 섞어 짜지 않게 만들었습니다. 대신 옛 장아찌만큼 오래 두지는 못하니 조금씩 담그는 편이 좋습니다. 고기를 구울 때 쌈 대신 곁들여도 잘 어울립니다.",
+        "modified_recipe": [
+          "깻잎된장장아찌: 깻잎 10장씩 묶어 된장에 켜켜이 묻고 한 달쯤 삭힙니다. 전남과 제주의 방식입니다.",
+          "깻잎찜: 양념한 깻잎을 찜기에서 5분 찌면 부드러워 어르신께 좋습니다.",
+          "액젓깻잎김치: 간장을 멸치액젓 3큰술로 바꾸면 감칠맛이 진해집니다(채식이 아닙니다).",
+          "깻잎주먹밥: 장아찌를 펼쳐 한입 크기로 뭉친 밥을 감쌉니다.",
+          "글루텐 없이: 글루텐 프리 간장을 씁니다.",
+          "해외에서 만들기: 한국 마트에서 perilla leaves(kkaennip)를 찾으세요. 일본 시소(shiso)는 향이 달라 맛이 다른 음식이 됩니다."
+        ],
+        "yield_description": "깻잎 50장 분량(하루 숙성 별도)",
         "ingredients": [
-          "[깻잎](/ko/ingredients/main/perilla-leaf) 30장",
-          "[간장](/ko/ingredients/seasoning/ganjang) 5T, [고춧가루](/ko/ingredients/seasoning/chili-powder) 1T"
+          "[깻잎](/ko/ingredients/main/perilla-leaf) 50장",
+          "[당근](/ko/ingredients/main/carrot) 20g",
+          "[양파](/ko/ingredients/main/onion) ¼개",
+          "[쪽파](/ko/ingredients/seasoning/scallion) 3줄기",
+          "양념: [진간장](/ko/ingredients/seasoning/ganjang) 5큰술, [다시마](/ko/ingredients/main/dashima) 우린 물 5큰술, [배즙](/ko/ingredients/main/korean-pear) 3큰술, [고춧가루](/ko/ingredients/seasoning/chili-powder) 1½큰술, [다진 마늘](/ko/ingredients/seasoning/garlic) 1큰술, [통깨](/ko/ingredients/garnish/whole-sesame) 1큰술"
         ],
         "instructions": [
           {
-            "text": "한 장씩 겹쳐 양념 바르고 재우기"
+            "name": "씻기",
+            "text": "깻잎은 흐르는 물에 한 장씩 앞뒤로 씻습니다.",
+            "duration": "PT480S"
+          },
+          {
+            "name": "물기 빼기",
+            "text": "꼭지를 1cm 남기고 자른 뒤 가지런히 세워 물기를 털고 키친타월로 닦습니다.",
+            "duration": "PT420S"
+          },
+          {
+            "name": "채소 썰기",
+            "text": "당근과 양파는 짧고 가늘게 채 썰고 쪽파는 송송 썹니다.",
+            "duration": "PT240S"
+          },
+          {
+            "name": "양념 만들기",
+            "text": "양념 재료를 섞고 썰어 둔 채소를 넣어 5분 둡니다.",
+            "duration": "PT360S"
+          },
+          {
+            "name": "켜켜이 바르기",
+            "text": "깻잎을 두세 장 겹쳐 놓고 양념을 한 숟가락씩 펴 바르기를 되풀이합니다. 꼭지 방향을 번갈아 놓으면 고르게 쌓입니다.",
+            "duration": "PT300S"
+          },
+          {
+            "name": "재우기",
+            "text": "남은 양념을 끼얹고 눌러 뚜껑을 덮습니다. 냉장고에서 하루 재우되 반나절 뒤 위아래를 한 번 뒤집습니다.",
+            "duration": "PT60S"
           }
         ],
         "tips": [
-          "한 장씩 겹쳐 발라야 골고루 절여집니다."
+          "물기를 잘 닦으세요. 물이 남으면 양념이 묽어지고 빨리 상합니다.",
+          "양념은 두세 장에 한 번만 바르세요. 장마다 바르면 짜집니다.",
+          "손바닥만 한 연한 잎이 좋습니다. 크고 억센 잎은 김이 오른 찜기에 1분 쪄서 쓰세요.",
+          "하루가 지나면 숨이 죽어 양념이 넉넉해집니다. 처음에 모자라 보여도 더 만들지 마세요.",
+          "덜 짜게 만든 장아찌입니다. 냉장고에 두고 일주일 안에 드세요.",
+          "한 장씩 떼기 어려우면 꼭지 쪽을 젓가락으로 눌러 잡고 당기세요."
+        ],
+        "keywords": [
+          "깻잎장아찌",
+          "깻잎장아찌 만드는 법",
+          "간장깻잎장아찌",
+          "깻잎지",
+          "깻잎김치",
+          "안 짠 깻잎장아찌",
+          "밥도둑",
+          "kkaennip-jangajji",
+          "Korean pickled perilla leaves",
+          "soy marinated perilla leaves",
+          "vegan banchan"
         ]
       },
       "en": {
@@ -3588,26 +3732,107 @@
     "image_source_url": "",
     "rank": 26,
     "related_story": "",
-    "refs": [],
+    "refs": [
+      "KBC-0124",
+      "KBC-0037",
+      "KBC-0008"
+    ],
     "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-12-23",
+    "total_time": "PT1H35M",
     "spicy_level": 0,
+    "is_vegetarian": false,
+    "is_vegan": false,
+    "is_halal_possible": true,
+    "is_gluten_free": true,
     "translations": {
       "ko": {
         "name": "배추겉절이",
+        "alt_names": [
+          "겉절이",
+          "생김치",
+          "날김치",
+          "생지"
+        ],
         "description": "배추겉절이는 배추를 고춧가루와 액젓에 바로 버무려 익히지 않고 먹는 김치로, 아삭하고 싱싱한 맛이 좋습니다.",
+        "summary": "배추겉절이는 [배추](/ko/ingredients/main/napa-cabbage)를 살짝 절여 [고춧가루](/ko/ingredients/seasoning/chili-powder)와 액젓 양념에 버무린 뒤 익히지 않고 바로 먹는 김치입니다. 배추의 달고 싱싱한 맛에 갓 버무린 양념의 향이 살아 있습니다. 칼국수나 [수육](/ko/banchan/suyuk-bossam) 곁에 놓이면 주인공 못지않게 젓가락이 갑니다.\n\n이름은 채소의 겉만 살짝 절인다는 뜻입니다. 전주에서는 '생지', 경상도에서는 '날김치'라고도 부릅니다. 배추뿐 아니라 [봄동](/ko/ingredients/main/napa-cabbage), [상추](/ko/ingredients/main/lettuce), [부추](/ko/ingredients/main/garlic-chives), 열무처럼 계절마다 나는 채소로 담가, 한 책에 실린 겉절이만 쉰 가지가 넘습니다.\n\n겉절이가 가장 반가운 때는 두 번입니다. 봄에는 묵은 [김장김치](/ko/banchan/baechu-kimchi)에 물릴 무렵 입맛을 깨우고, 가을에는 김장을 앞두고 갓 나온 연한 배추를 맛보게 합니다. 익히지 않으니 김치가 아니라는 의견도 있지만, 담가서 바로 먹는 것 또한 한국 김치 문화의 한 갈래입니다.\n\n맛있게 만들려면 절이는 정도를 지켜야 합니다. 줄기를 구부렸을 때 부러지지 않고 휘면서도 씹으면 아삭한 상태가 알맞습니다. K-BanChan의 레시피는 물엿 없이 [배즙](/ko/ingredients/main/korean-pear)으로 단맛을 냈습니다. [참기름](/ko/ingredients/seasoning/sesame-oil)은 넣으면 고소하고, 빼면 배추 맛이 또렷합니다. 전주식은 넣지 않습니다.\n\n남은 겉절이는 하루 이틀 지나면 물이 생기니 먹을 만큼만 버무립니다. 절인 배추와 양념을 따로 두었다가 그때그때 섞어도 됩니다.",
+        "modified_recipe": [
+          "봄동겉절이: 봄동은 절이지 않고 먹기 직전에 양념에 버무립니다.",
+          "과일겉절이: 배와 단감을 납작하게 썰어 넣으면 시원하고 답니다. 그날 다 드세요.",
+          "간장겉절이: 액젓과 새우젓 대신 진간장 4큰술을 쓰면 채식이 됩니다(밀이 들어 있습니다).",
+          "굴겉절이: 생식용 굴을 소금물에 씻어 먹기 직전에 넣고 바로 드세요.",
+          "맵지 않은 겉절이: 고춧가루를 1큰술로 줄이고 파프리카가루로 색을 냅니다.",
+          "해외에서 만들기: napa cabbage의 노란 속잎을 쓰고, 액젓은 피시소스로, 배즙은 간 사과로 대신합니다."
+        ],
+        "yield_description": "6인분",
         "ingredients": [
-          "[배추](/ko/ingredients/main/napa-cabbage) 1/2포기",
-          "[고춧가루](/ko/ingredients/seasoning/chili-powder) 3T, 액젓 1T"
+          "[알배추](/ko/ingredients/main/napa-cabbage) 1통(1kg)",
+          "[굵은소금](/ko/ingredients/seasoning/salt) ⅓컵(약 50g, 절임용)",
+          "물 1컵(200mL, 절임용)",
+          "[쪽파](/ko/ingredients/seasoning/scallion) 80g",
+          "[통깨](/ko/ingredients/garnish/whole-sesame) 1½큰술",
+          "[참기름](/ko/ingredients/seasoning/sesame-oil) ½큰술(선택)",
+          "찹쌀풀: 물 ½컵(100mL), [찹쌀가루](/ko/ingredients/seasoning/glutinous-rice-flour) 2작은술",
+          "양념: [고춧가루](/ko/ingredients/seasoning/chili-powder) ½컵(약 45g), [멸치액젓](/ko/ingredients/seasoning/anchovy-fish-sauce) 3큰술, [새우젓](/ko/ingredients/seasoning/salted-shrimp) 1큰술, [배즙](/ko/ingredients/main/korean-pear) 4큰술, [다진 마늘](/ko/ingredients/seasoning/garlic) 2큰술, 다진 [생강](/ko/ingredients/seasoning/ginger) 1작은술"
         ],
         "instructions": [
           {
-            "text": "즉석에서 무침"
+            "name": "배추 썰기",
+            "text": "알배추는 잎을 떼어 씻고 길이로 반 가른 뒤 어슷하게 한입 크기로 저며 썹니다.",
+            "duration": "PT420S"
+          },
+          {
+            "name": "절이기",
+            "text": "굵은소금과 물 1컵을 섞어 배추에 고루 끼얹고 1시간 절입니다. 30분 뒤 위아래를 뒤집습니다.",
+            "duration": "PT3600S"
+          },
+          {
+            "name": "찹쌀풀 쑤기",
+            "text": "절이는 동안 물에 찹쌀가루를 풀어 약불에서 저으며 걸쭉하게 끓인 뒤 식힙니다.",
+            "duration": "PT600S"
+          },
+          {
+            "name": "양념 불리기",
+            "text": "새우젓은 곱게 다집니다. 식은 찹쌀풀에 양념 재료를 모두 섞어 20분 이상 둡니다. 이것도 절이는 동안 합니다.",
+            "duration": "PT1200S"
+          },
+          {
+            "name": "헹궈 물 빼기",
+            "text": "배추를 찬물에 두 번 헹구고 체에 밭쳐 20분 물기를 뺍니다.",
+            "duration": "PT1320S"
+          },
+          {
+            "name": "버무리기",
+            "text": "쪽파를 4cm 길이로 썰어 배추와 함께 양념에 넣고 가볍게 버무립니다.",
+            "duration": "PT240S"
+          },
+          {
+            "name": "마무리",
+            "text": "통깨를 뿌리고, 바로 먹을 만큼만 참기름을 섞습니다.",
+            "duration": "PT60S"
           }
         ],
         "tips": [
-          "먹기 직전 무쳐야 아삭합니다."
+          "배추 줄기가 두꺼우면 더 비스듬히 얇게 저미세요. 잎과 줄기가 고르게 절여집니다.",
+          "헹군 뒤 한 조각을 맛보고 짜면 찬물에 5분 담갔다 건지세요.",
+          "물기를 충분히 빼야 양념이 겉돌지 않습니다.",
+          "참기름은 먹을 만큼에만 넣으세요. 넣어 두면 향이 변합니다.",
+          "익혀 먹고 싶으면 참기름을 넣지 말고 냉장고에서 일주일쯤 익히세요.",
+          "사흘 안에 먹는 것이 가장 맛있습니다. 시어지면 전이나 찌개에 쓰세요."
+        ],
+        "keywords": [
+          "배추겉절이",
+          "겉절이 만드는 법",
+          "겉절이 양념",
+          "칼국수 겉절이",
+          "알배추겉절이",
+          "생김치",
+          "날김치",
+          "baechu-geotjeori",
+          "fresh kimchi",
+          "Korean fresh kimchi salad",
+          "quick kimchi"
         ]
       },
       "en": {
@@ -4103,26 +4328,103 @@
     "image_source_url": "",
     "rank": 31,
     "related_story": "",
-    "refs": [],
+    "refs": [
+      "KBC-0087",
+      "KBC-0023",
+      "KBC-0037"
+    ],
     "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-12-23",
+    "total_time": "PT30M",
     "spicy_level": 0,
+    "is_vegetarian": false,
+    "is_vegan": false,
+    "is_halal_possible": true,
+    "is_gluten_free": false,
     "translations": {
       "ko": {
         "name": "오징어볶음",
-        "description": "타우린 풍부. 채소 수분 조절로 질척이지 않게 볶는 것이 꿀팁.",
+        "alt_names": [
+          "오징어야채볶음",
+          "매운 오징어볶음"
+        ],
+        "description": "오징어볶음은 칼집을 낸 오징어를 양배추, 양파와 함께 고추장 양념으로 센 불에 짧게 볶은 매콤한 반찬입니다.",
+        "summary": "오징어볶음은 칼집을 넣은 [오징어](/ko/ingredients/main/squid)를 [양배추](/ko/ingredients/main/cabbage), [양파](/ko/ingredients/main/onion)와 함께 [고추장](/ko/ingredients/seasoning/gochujang) 양념에 빠르게 볶은 반찬입니다. 탱글탱글한 오징어에 매콤달콤한 양념이 배고, 양배추가 단맛과 아삭함을 더합니다. 밥에 얹으면 그대로 한 그릇 덮밥이 됩니다.\n\n오징어는 오래전부터 우리 바다의 친숙한 먹을거리였습니다. 허균은 『도문대작』에 이름난 음식 재료로 적었고, 정약전은 『자산어보』에서 회나 포로 먹기 좋다고 했습니다. 『보감록』에는 살을 골패처럼 네모나게 썰어 기름에 살짝 볶는 방법이 나옵니다. 고추장이 들어가지 않았을 뿐, 짧게 볶는 원칙은 오늘날과 같습니다.\n\n모양이 예쁜 오징어볶음은 칼집에서 시작합니다. 오징어는 익으면서 안쪽으로 말리므로 칼집은 껍질 쪽이 아니라 반드시 내장이 닿던 안쪽에 냅니다. 그러면 솔방울 무늬가 살고, 양념도 칼집 사이로 잘 스며듭니다.\n\n오래 볶으면 두 가지가 나빠집니다. 오징어는 질겨지고, 채소에서는 물이 나와 국물이 흥건해집니다. K-BanChan은 채소를 먼저 볶고, 오징어와 양념을 넣은 뒤에는 3분 안에 끝냅니다. 물기가 생기지 않도록 [배즙](/ko/ingredients/main/korean-pear) 대신 [설탕](/ko/ingredients/seasoning/sugar)을 조금만 썼습니다.\n\n남은 양념에는 밥과 김 가루를 넣어 볶거나 삶은 [소면](/ko/ingredients/main/noodles)을 비벼 먹습니다. 매운맛은 맑은 콩나물국이 잘 [달래](/ko/ingredients/main/dallae) 줍니다.",
+        "modified_recipe": [
+          "간장오징어볶음: 고추장과 고춧가루를 빼고 진간장을 2큰술로 늘리면 아이도 먹을 수 있습니다.",
+          "오징어덮밥: 물 4큰술과 녹말물 1큰술을 넣어 자작하게 볶아 밥에 얹습니다.",
+          "오징어소면: 삶은 소면을 곁들여 양념에 비벼 먹습니다.",
+          "오징어삼겹살볶음: 얇은 삼겹살 200g을 먼저 볶고 이어서 만듭니다(할랄이 아닙니다).",
+          "해외에서 만들기: 손질해 파는 냉동 squid나 calamari를 쓰고, 고추장이 없으면 고춧가루와 간장을 1큰술씩 더 넣습니다."
+        ],
+        "yield_description": "3인분",
         "ingredients": [
-          "[오징어](/ko/ingredients/main/squid) 2마리, [양파](/ko/ingredients/main/onion) 1/2개, [대파](/ko/ingredients/seasoning/green-onion) 1/2대",
-          "[고추장](/ko/ingredients/seasoning/gochujang) 2T, [고춧가루](/ko/ingredients/seasoning/chili-powder) 2T, [간장](/ko/ingredients/seasoning/ganjang) 2T, [설탕](/ko/ingredients/seasoning/sugar) 1T"
+          "[오징어](/ko/ingredients/main/squid) 2마리(손질한 것 400g)",
+          "[양배추](/ko/ingredients/main/cabbage) 150g",
+          "[양파](/ko/ingredients/main/onion) ½개",
+          "[쪽파](/ko/ingredients/seasoning/scallion) 5줄기",
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) 1½큰술",
+          "[참기름](/ko/ingredients/seasoning/sesame-oil) ½큰술",
+          "[통깨](/ko/ingredients/garnish/whole-sesame) 1작은술",
+          "양념: [고추장](/ko/ingredients/seasoning/gochujang) 1½큰술, [고춧가루](/ko/ingredients/seasoning/chili-powder) 2큰술, [진간장](/ko/ingredients/seasoning/ganjang) 1큰술, [설탕](/ko/ingredients/seasoning/sugar) 1큰술, [다진 마늘](/ko/ingredients/seasoning/garlic) 1큰술, 다진 [생강](/ko/ingredients/seasoning/ginger) ½작은술, [후춧가루](/ko/ingredients/seasoning/black-pepper) 약간"
         ],
         "instructions": [
           {
-            "text": "센 불에서 빠르게 볶기"
+            "name": "오징어 손질",
+            "text": "오징어는 내장과 뼈를 떼고 씻습니다. 다리는 훑어 빨판의 딱딱한 부분을 없애고 물기를 닦습니다.",
+            "duration": "PT420S"
+          },
+          {
+            "name": "칼집 넣기",
+            "text": "몸통을 갈라 펴고 안쪽에 0.5cm 간격으로 비스듬히 엇갈리게 칼집을 냅니다. 4×2cm 크기로 썰고 다리도 비슷한 길이로 자릅니다.",
+            "duration": "PT360S"
+          },
+          {
+            "name": "채소 썰기",
+            "text": "양배추는 한입 크기로, 양파는 굵게 채 썰고 쪽파는 4cm 길이로 자릅니다.",
+            "duration": "PT240S"
+          },
+          {
+            "name": "양념 섞기",
+            "text": "그릇에 양념 재료를 모두 넣어 고루 섞습니다.",
+            "duration": "PT120S"
+          },
+          {
+            "name": "채소 볶기",
+            "text": "넓은 팬을 센 불에 달구어 식용유를 두르고 양배추와 양파를 2분 볶습니다.",
+            "duration": "PT120S"
+          },
+          {
+            "name": "오징어 볶기",
+            "text": "오징어와 양념을 넣고 센 불에서 2~3분 볶습니다. 오징어가 하얗고 불투명해지며 도르르 말리면 다 익은 것입니다.",
+            "duration": "PT180S"
+          },
+          {
+            "name": "마무리",
+            "text": "불을 끄고 참기름과 쪽파를 섞은 뒤 통깨를 뿌립니다.",
+            "duration": "PT60S"
           }
         ],
         "tips": [
-          "짧게 볶아야 식감이 탱글합니다."
+          "오징어의 물기를 키친타월로 꼼꼼히 닦으세요. 국물이 덜 생깁니다.",
+          "칼집은 두께의 절반까지만 넣으세요. 깊으면 끊어집니다.",
+          "양이 많으면 두 번에 나누어 볶으세요. 팬이 식으면 물이 나옵니다.",
+          "국물이 많아졌다면 건더기를 가장자리로 밀고 가운데 양념만 졸인 뒤 다시 섞으세요.",
+          "속까지 익히되 오래 두지 마세요. 냉동 오징어는 냉장고에서 완전히 녹여 쓰세요.",
+          "양념을 미리 섞어 두면 고춧가루가 불어 색이 곱고 팬에서 허둥대지 않습니다."
+        ],
+        "keywords": [
+          "오징어볶음",
+          "오징어볶음 만드는 법",
+          "오징어볶음 양념",
+          "오징어 칼집",
+          "물 안 생기는 오징어볶음",
+          "오징어덮밥",
+          "ojingeo-bokkeum",
+          "Korean spicy squid stir-fry",
+          "spicy stir-fried squid",
+          "gochujang squid"
         ]
       },
       "en": {
@@ -5035,26 +5337,97 @@
     "image_source_url": "",
     "rank": 38,
     "related_story": "",
-    "refs": [],
+    "refs": [
+      "KBC-0124",
+      "KBC-0095",
+      "KBC-0145",
+      "KBC-0044"
+    ],
     "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-12-23",
+    "total_time": "PT20M",
     "spicy_level": 0,
+    "is_vegetarian": false,
+    "is_vegan": false,
+    "is_halal_possible": true,
+    "is_gluten_free": false,
     "translations": {
       "ko": {
         "name": "북어포무침",
+        "alt_names": [
+          "북어채무침",
+          "황태채무침"
+        ],
         "description": "북어포무침은 촉촉하게 적신 북어채를 고추장 양념에 무친 밑반찬으로, 마요네즈에 먼저 버무리면 한결 부드럽습니다.",
+        "summary": "북어포무침은 말린 [명태](/ko/ingredients/main/pollack)를 찢은 [북어채](/ko/ingredients/main/pollack)를 살짝 적셔 [고추장](/ko/ingredients/seasoning/gochujang) 양념에 무친 밑반찬입니다. 씹을수록 구수한 [북어](/ko/ingredients/main/pollack) 맛이 우러나고 매콤달콤한 양념이 결마다 스며 있습니다. 불을 거의 쓰지 않고 만들어 며칠 두고 먹기 좋습니다.\n\n북어는 명태의 내장과 알을 빼고 말린 것입니다. 명태가 많이 잡히던 시절에는 겨울이면 강원도 고성, 속초, 강릉 바닷가에 덕장을 세우고 바닷바람에 두세 주 동안 말렸습니다. 2000년대 뒤로는 국산 명태가 거의 잡히지 않아 대개 먼바다에서 잡은 명태를 들여와 말립니다.\n\n옛 책의 '북어무침'은 지금과 모습이 달랐습니다. 『시의전서』의 방법은 북어 살을 손으로 비벼 솜처럼 보풀린 뒤 기름, [깨소금](/ko/ingredients/seasoning/sesame-seed), [고춧가루](/ko/ingredients/seasoning/chili-powder), 꿀, [간장](/ko/ingredients/seasoning/ganjang)으로 무치는 것입니다. 오늘날 '북어보푸라기'라고 부르는 음식입니다. 부드러워 죽상에 올렸고, 안동의 종가에서는 귀한 손님상에 냈습니다. 고추장에 무치는 북어포무침은 그 음식의 수더분한 친척이라 할 만합니다.\n\n마른 북어를 그대로 무치면 뻣뻣하고, 물에 담그면 구수한 맛이 빠집니다. K-BanChan은 물을 뿌려 촉촉하게만 만듭니다. 마요네즈는 넣지 않아도 되지만, 조금 넣으면 기름기가 결을 감싸 더 부드럽습니다.\n\n도시락 반찬이나 주먹밥 속으로도 잘 어울립니다.",
+        "modified_recipe": [
+          "간장북어포무침: 고추장과 고춧가루를 빼고 진간장 2큰술로 무치면 맵지 않습니다.",
+          "북어보푸라기: 북어 살을 강판에 갈아 솜처럼 부풀리고 간장, 소금, 고춧가루로 나누어 무치면 삼색이 됩니다.",
+          "황태채무침: 북어채 대신 황태채를 쓰면 더 폭신합니다. 물을 3큰술로 줄이세요.",
+          "북어포주먹밥: 잘게 썬 무침을 밥 속에 넣고 김으로 감쌉니다.",
+          "해외에서 만들기: 한국 마트에서 dried pollock strips(bugeochae)를 찾으세요. 배즙은 간 사과로 대신합니다."
+        ],
+        "yield_description": "5인분(밑반찬)",
         "ingredients": [
-          "[북어채](/ko/ingredients/main/pollack) 50g",
-          "[고추장](/ko/ingredients/seasoning/gochujang) 2T, [간장](/ko/ingredients/seasoning/ganjang), [설탕](/ko/ingredients/seasoning/sugar), 마요네즈"
+          "[북어채](/ko/ingredients/main/pollack) 80g",
+          "물 4큰술",
+          "마요네즈 1큰술(선택)",
+          "[참기름](/ko/ingredients/seasoning/sesame-oil) 1큰술",
+          "[통깨](/ko/ingredients/garnish/whole-sesame) 1큰술",
+          "양념: [고추장](/ko/ingredients/seasoning/gochujang) 2큰술, [고춧가루](/ko/ingredients/seasoning/chili-powder) 1큰술, [진간장](/ko/ingredients/seasoning/ganjang) ½큰술, [배즙](/ko/ingredients/main/korean-pear) 4큰술, [설탕](/ko/ingredients/seasoning/sugar) 1큰술, [다진 마늘](/ko/ingredients/seasoning/garlic) ½큰술"
         ],
         "instructions": [
           {
-            "text": "물에 살짝 적신 뒤 양념에 무치기"
+            "name": "북어채 손질",
+            "text": "북어채는 남은 가시와 껍질을 골라내고 5cm 길이로 자르거나 찢습니다.",
+            "duration": "PT300S"
+          },
+          {
+            "name": "적시기",
+            "text": "물을 골고루 뿌려 주무르고 5분 두어 촉촉하게 만듭니다. 물이 고이면 가볍게 짭니다.",
+            "duration": "PT360S"
+          },
+          {
+            "name": "마요네즈 버무리기",
+            "text": "마요네즈를 쓸 때는 이때 넣어 북어채에 얇게 묻힙니다.",
+            "duration": "PT60S"
+          },
+          {
+            "name": "양념 끓이기",
+            "text": "작은 팬에 양념 재료를 넣고 약불에서 저으며 2분 끓인 뒤 식힙니다.",
+            "duration": "PT360S"
+          },
+          {
+            "name": "무치기",
+            "text": "식은 양념에 북어채를 넣고 손끝으로 털듯이 무칩니다.",
+            "duration": "PT120S"
+          },
+          {
+            "name": "마무리",
+            "text": "참기름과 통깨를 넣고 섞습니다.",
+            "duration": "PT30S"
           }
         ],
         "tips": [
-          "마요네즈로 먼저 버무리면 부드러움."
+          "물에 담그지 말고 뿌리세요. 담그면 맛이 빠지고 물러집니다.",
+          "잔가시가 남아 있기 쉽습니다. 아이가 먹을 때는 손으로 한 번 더 만져 확인하세요.",
+          "양념을 한 번 끓이면 고추장의 날맛이 없어지고 더 오래갑니다.",
+          "양념은 식혀서 넣으세요. 뜨거우면 북어가 뻣뻣해집니다.",
+          "냉장고에 두면 굳을 수 있습니다. 먹기 전에 참기름을 몇 방울 떨어뜨려 다시 무치세요.",
+          "마요네즈를 넣었으면 사흘, 넣지 않았으면 닷새 안에 드세요."
+        ],
+        "keywords": [
+          "북어포무침",
+          "북어채무침",
+          "북어채무침 만드는 법",
+          "황태채무침",
+          "부드러운 북어채무침",
+          "북어보푸라기",
+          "도시락 반찬",
+          "bugeopo-muchim",
+          "Korean seasoned dried pollock",
+          "spicy dried pollock banchan"
         ]
       },
       "en": {
@@ -5436,7 +5809,7 @@
           "청경채나물볶음"
         ],
         "description": "청경채볶음은 청경채를 밑동째 길게 갈라 마늘 향을 낸 기름에 센 불로 재빨리 볶고 국간장과 소금으로 간한 반찬으로, 줄기는 아삭하고 잎은 부드럽습니다.",
-        "summary": "청경채볶음은 [청경채](/ko/ingredients/main/bok-choy)를 길이로 갈라 씻은 뒤, 얇게 저민 [마늘](/ko/ingredients/seasoning/garlic)을 기름에 볶아 향을 내고 센 불에서 1~2분 재빨리 볶아 [국간장](/ko/ingredients/seasoning/ganjang)과 [소금](/ko/ingredients/seasoning/salt)으로 간한 반찬입니다. 굵은 줄기는 아삭하고 잎은 부드러워 씹는 맛이 좋고, 떫은맛이 없어 아이들도 잘 먹습니다. 고기나 생선 요리에 곁들이면 상차림의 색이 한층 산뜻해집니다.\n\n청경채는 [배추](/ko/ingredients/main/napa-cabbage)의 한 종류로, 중국 화중 지방이 원산지이며 잎과 줄기가 모두 푸르다고 하여 이런 이름이 붙었습니다. 옛 의서에는 '[숭채(菘菜)](/ko/ingredients/main/napa-cabbage)'라는 이름으로 실려 있습니다. 중국 요리에 많이 쓰이는 채소였지만 더위와 추위에 강하고 기르기 쉬워, 지금은 한국에서도 일 년 내내 재배되는 친숙한 채소가 되었습니다. 볶음뿐 아니라 소금에 살짝 절여 버무리는 겉절이, 전골, [국수](/ko/ingredients/main/noodles) 요리에도 두루 쓰이고, 데쳐서 나물로 무쳐도 맛있습니다. 요즘은 10~15cm 정도의 작은 [미니 청경채](/ko/ingredients/main/bok-choy)도 나와 통째로 볶기 좋습니다.\n\n청경채 100g에는 칼슘 약 100mg과 베타카로틴이 들어 있는데, 칼슘은 [시금치](/ko/ingredients/main/spinach)의 두 배쯤 됩니다. 기름에 볶으면 지용성인 베타카로틴의 흡수에도 도움이 됩니다. 시판 레시피는 굴소스와 [설탕](/ko/ingredients/seasoning/sugar)으로 맛을 내는 경우가 많지만, K-BanChan의 레시피는 마늘 향과 국간장만으로 간을 해 청경채 본연의 단맛과 식감을 살렸습니다.",
+        "summary": "청경채볶음은 [청경채](/ko/ingredients/main/bok-choy)를 길이로 갈라 씻은 뒤, 얇게 저민 [마늘](/ko/ingredients/seasoning/garlic)을 기름에 볶아 향을 내고 센 불에서 1~2분 재빨리 볶아 [국간장](/ko/ingredients/seasoning/ganjang)과 [소금](/ko/ingredients/seasoning/salt)으로 간한 반찬입니다. 굵은 줄기는 아삭하고 잎은 부드러워 씹는 맛이 좋고, 떫은맛이 없어 아이들도 잘 먹습니다. 고기나 생선 요리에 곁들이면 상차림의 색이 한층 산뜻해집니다.\n\n청경채는 [배추](/ko/ingredients/main/napa-cabbage)의 한 종류로, 중국 화중 지방이 원산지이며 잎과 줄기가 모두 푸르다고 하여 이런 이름이 붙었습니다. 옛 의서에는 '[숭채(菘菜)](/ko/ingredients/main/napa-cabbage)'라는 이름으로 실려 있습니다. 중국 요리에 많이 쓰이는 채소였지만 더위와 추위에 강하고 기르기 쉬워, 지금은 한국에서도 일 년 내내 재배되는 친숙한 채소가 되었습니다. 볶음뿐 아니라 소금에 살짝 절여 버무리는 [겉절이](/ko/banchan/baechu-geotjeori), 전골, 국수 요리에도 두루 쓰이고, 데쳐서 나물로 무쳐도 맛있습니다. 요즘은 10~15cm 정도의 작은 [미니 청경채](/ko/ingredients/main/bok-choy)도 나와 통째로 볶기 좋습니다.\n\n청경채 100g에는 칼슘 약 100mg과 베타카로틴이 들어 있는데, 칼슘은 [시금치](/ko/ingredients/main/spinach)의 두 배쯤 됩니다. 기름에 볶으면 지용성인 베타카로틴의 흡수에도 도움이 됩니다. 시판 레시피는 굴소스와 [설탕](/ko/ingredients/seasoning/sugar)으로 맛을 내는 경우가 많지만, K-BanChan의 레시피는 마늘 향과 국간장만으로 간을 해 청경채 본연의 단맛과 식감을 살렸습니다.",
         "modified_recipe": [
           "청경채 버섯볶음: 느타리버섯이나 표고버섯을 먼저 볶다가 청경채를 넣으면 감칠맛이 깊어집니다.",
           "청경채 새우볶음: 손질한 새우를 마늘과 함께 먼저 볶아 익힌 뒤 청경채를 넣어 함께 볶습니다.",
@@ -16151,7 +16524,7 @@
           "봄동무침"
         ],
         "description": "봄동겉절이는 겨울을 난 납작한 배추 봄동을 절이지 않거나 살짝만 절여 액젓과 고춧가루 양념에 바로 무쳐 먹는 봄맛 김치입니다.",
-        "summary": "봄동겉절이는 [봄동](/ko/ingredients/main/napa-cabbage)을 먹기 좋게 뜯어 액젓과 [고춧가루](/ko/ingredients/seasoning/chili-powder), [마늘](/ko/ingredients/seasoning/garlic) 양념에 바로 무친 즉석 김치입니다. 봄동은 겨울 들판에서 속이 차지 않고 잎이 옆으로 퍼진 채 자란 배추입니다. 잎이 조금 두툼하지만 연하고, 씹을수록 고소하고 답니다.\n\n겉절이는 이름 그대로 채소의 겉만 살짝 절여 무치는 김치입니다. 오래 익혀 두고 먹는 [김장김치](/ko/banchan/baechu-kimchi)와 달리 무쳐서 바로 먹습니다. 전주에서는 '생지', 경상도에서는 '날김치'라고도 부릅니다. 김장김치가 시어 물릴 무렵에 나오는 봄동겉절이는 겨울이 끝났음을 알리는 밥상 위의 봄소식이었습니다.\n\n겉절이가 김치인지에 대해서는 의견이 갈리기도 합니다. 발효를 거치지 않으니 김치에서 빼야 한다는 견해가 있지만, 한국인의 밥상에서는 담가서 바로 먹는 김치로 여깁니다. 발효된 맛이 낯선 사람에게는 샐러드처럼 다가가기 쉬운 김치이기도 합니다.\n\n봄동은 [소금](/ko/ingredients/seasoning/salt)에 오래 절이면 단맛이 빠집니다. K-BanChan의 레시피는 절이는 과정을 줄이고, [설탕](/ko/ingredients/seasoning/sugar) 대신 [배즙](/ko/ingredients/main/korean-pear)으로 맛을 냈습니다. 먹을 만큼만 무쳐 그 자리에서 드세요.\n\n[된장찌개](/ko/banchan/doenjang-jjigae)와 보리밥, 봄동겉절이면 소박한 봄 밥상이 차려집니다. 고기를 구울 때 [상추](/ko/ingredients/main/lettuce) 대신 곁들여도 산뜻합니다. [참기름](/ko/ingredients/seasoning/sesame-oil)을 빼고 무치면 맛이 더 깔끔합니다.",
+        "summary": "봄동겉절이는 [봄동](/ko/ingredients/main/napa-cabbage)을 먹기 좋게 뜯어 액젓과 [고춧가루](/ko/ingredients/seasoning/chili-powder), 마늘 양념에 바로 무친 즉석 김치입니다. 봄동은 겨울 들판에서 속이 차지 않고 잎이 옆으로 퍼진 채 자란 배추입니다. 잎이 조금 두툼하지만 연하고, 씹을수록 고소하고 답니다.\n\n[겉절이](/ko/banchan/baechu-geotjeori)는 이름 그대로 채소의 겉만 살짝 절여 무치는 김치입니다. 오래 익혀 두고 먹는 [김장김치](/ko/banchan/baechu-kimchi)와 달리 무쳐서 바로 먹습니다. 전주에서는 '생지', 경상도에서는 '[날김치](/ko/banchan/baechu-geotjeori)'라고도 부릅니다. 김장김치가 시어 물릴 무렵에 나오는 봄동겉절이는 겨울이 끝났음을 알리는 밥상 위의 봄소식이었습니다.\n\n겉절이가 김치인지에 대해서는 의견이 갈리기도 합니다. 발효를 거치지 않으니 김치에서 빼야 한다는 견해가 있지만, 한국인의 밥상에서는 담가서 바로 먹는 김치로 여깁니다. 발효된 맛이 낯선 사람에게는 샐러드처럼 다가가기 쉬운 김치이기도 합니다.\n\n봄동은 [소금](/ko/ingredients/seasoning/salt)에 오래 절이면 단맛이 빠집니다. K-BanChan의 레시피는 절이는 과정을 줄이고, 설탕 대신 [배즙](/ko/ingredients/main/korean-pear)으로 맛을 냈습니다. 먹을 만큼만 무쳐 그 자리에서 드세요.\n\n[된장찌개](/ko/banchan/doenjang-jjigae)와 보리밥, 봄동겉절이면 소박한 봄 밥상이 차려집니다. 고기를 구울 때 [상추](/ko/ingredients/main/lettuce) 대신 곁들여도 산뜻합니다. [참기름](/ko/ingredients/seasoning/sesame-oil)을 빼고 무치면 맛이 더 깔끔합니다.",
         "modified_recipe": [
           "간장 봄동겉절이: 액젓 대신 국간장으로 간하면 비건으로 즐길 수 있습니다(글루텐이 걱정되면 글루텐 프리 간장).",
           "굴 봄동김치: 굴과 미나리, 실파를 넣어 버무리는 제주식입니다. 생굴은 '생식용'만 쓰고 바로 드세요.",
@@ -18892,7 +19265,7 @@
           "채소쌈밥"
         ],
         "description": "쌈밥은 상추와 깻잎, 데친 호박잎 같은 넓은 잎에 밥과 쌈장, 반찬을 얹어 한입에 싸 먹는 음식으로, 채소를 넉넉히 즐기는 밥상입니다.",
-        "summary": "쌈밥은 여러 채소 잎에 밥과 쌈장, 고기나 생선을 얹어 싸 먹는 밥상입니다. 차고 아삭한 잎 속에서 따뜻한 밥과 구수한 장이 만나고, 잎을 바꿀 때마다 향이 달라집니다.\n\n쌈을 싸 먹은 역사는 길지만 '쌈밥'이라는 이름은 생각보다 젊습니다. 1930년 신문에 처음 보이는 '쌈밥'은 뜻밖에도 일본의 김초밥을 우리말로 옮긴 것이었습니다. 1960년대부터 [불고기](/ko/banchan/bulgogi)를 [상추](/ko/ingredients/main/lettuce)에 싸 먹는 일이 유행했지만, 그때도 쌈밥이라 하지 않고 '쌈을 싸 먹는다'고 했습니다. 1990년대에 쌈밥 전문점이 생기면서 지금의 뜻으로 굳었습니다.\n\n쌈에는 복을 비는 마음도 담겼습니다. 밥을 싸 먹는 일을 복을 싸 먹는 것으로 여겨, 정월 대보름에는 김이나 나물 잎에 밥을 싼 '복쌈'을 먹었습니다. 가운데 놓인 푸짐한 잎을 여럿이 나누어 싸 먹는 모습 자체가 넉넉하고 정겨운 풍경입니다.\n\n잎은 날로 먹는 것과 익혀 먹는 것을 섞으면 좋습니다. 상추와 [깻잎](/ko/ingredients/main/perilla-leaf), 배추속대는 날로, 호박잎과 [양배추](/ko/ingredients/main/cabbage), 취는 찌거나 데쳐 냅니다. K-BanChan의 레시피는 쌈장에 [두부](/ko/ingredients/main/tofu)를 으깨 넣어 짠맛을 줄였습니다.\n\n[된장찌개](/ko/banchan/doenjang-jjigae)와 물김치를 곁들이면 상차림이 끝납니다. 각자 손으로 싸 먹으니 아이들도 채소를 즐겁게 먹습니다. 남은 잎은 다음 날 겉절이나 비빔밥에 넣으면 알뜰합니다.",
+        "summary": "쌈밥은 여러 채소 잎에 밥과 쌈장, 고기나 생선을 얹어 싸 먹는 밥상입니다. 차고 아삭한 잎 속에서 따뜻한 밥과 구수한 장이 만나고, 잎을 바꿀 때마다 향이 달라집니다.\n\n쌈을 싸 먹은 역사는 길지만 '쌈밥'이라는 이름은 생각보다 젊습니다. 1930년 신문에 처음 보이는 '쌈밥'은 뜻밖에도 일본의 김초밥을 우리말로 옮긴 것이었습니다. 1960년대부터 [불고기](/ko/banchan/bulgogi)를 [상추](/ko/ingredients/main/lettuce)에 싸 먹는 일이 유행했지만, 그때도 쌈밥이라 하지 않고 '쌈을 싸 먹는다'고 했습니다. 1990년대에 쌈밥 전문점이 생기면서 지금의 뜻으로 굳었습니다.\n\n쌈에는 복을 비는 마음도 담겼습니다. 밥을 싸 먹는 일을 복을 싸 먹는 것으로 여겨, 정월 대보름에는 김이나 나물 잎에 밥을 싼 '복쌈'을 먹었습니다. 가운데 놓인 푸짐한 잎을 여럿이 나누어 싸 먹는 모습 자체가 넉넉하고 정겨운 풍경입니다.\n\n잎은 날로 먹는 것과 익혀 먹는 것을 섞으면 좋습니다. 상추와 [깻잎](/ko/ingredients/main/perilla-leaf), 배추속대는 날로, 호박잎과 [양배추](/ko/ingredients/main/cabbage), 취는 찌거나 데쳐 냅니다. K-BanChan의 레시피는 쌈장에 [두부](/ko/ingredients/main/tofu)를 으깨 넣어 짠맛을 줄였습니다.\n\n[된장찌개](/ko/banchan/doenjang-jjigae)와 물김치를 곁들이면 상차림이 끝납니다. 각자 손으로 싸 먹으니 아이들도 채소를 즐겁게 먹습니다. 남은 잎은 다음 날 [겉절이](/ko/banchan/baechu-geotjeori)나 비빔밥에 넣으면 알뜰합니다.",
         "modified_recipe": [
           "미리 싼 쌈밥: 찐 양배추나 취에 밥과 쌈장을 넣고 돌돌 말면 도시락이 됩니다.",
           "우렁쌈밥: 데친 우렁이를 넣어 자작하게 끓인 쌈장을 곁들입니다.",
