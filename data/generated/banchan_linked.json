@@ -14744,5 +14744,2987 @@
     "availableLocales": [
       "ko"
     ]
+  },
+  {
+    "id": "banchan-116",
+    "course": "banchan",
+    "slug": "maesaengi-gulguk",
+    "uksc_code": "UKSC-A1-004",
+    "food_type": "A1",
+    "main_cooking_method": "M13",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
+    "image_file": "maesaengi-gulguk.webp",
+    "image_url": "/images/banchan/maesaengi-gulguk.webp",
+    "has_image": true,
+    "image_source": "own",
+    "image_credit": "",
+    "image_license": "K-BanChan Original",
+    "image_source_url": "",
+    "related_story": "",
+    "refs": [
+      "KBC-0124",
+      "KBC-0145",
+      "KBC-0179",
+      "KBC-0037"
+    ],
+    "is_published": false,
+    "published_date": "",
+    "modified_date": "2026-12-23",
+    "total_time": "PT25M",
+    "is_vegetarian": false,
+    "is_vegan": false,
+    "is_halal_possible": true,
+    "is_gluten_free": false,
+    "translations": {
+      "ko": {
+        "name": "매생이굴국",
+        "alt_names": [
+          "매생이국",
+          "매생이탕",
+          "굴매생이국"
+        ],
+        "description": "매생이굴국은 겨울 바다의 매생이와 굴을 참기름에 볶다가 물을 부어 살짝 끓인 남도의 국으로, 부드럽게 넘어가는 바다 향이 일품입니다.",
+        "summary": "매생이굴국은 [매생이](/ko/ingredients/main/maesaengi)와 굴로 끓이는 겨울 국입니다. 머리카락보다 가늘고 부드러운 매생이가 국물에 풀어지고, 굴에서 우러난 감칠맛이 그 사이를 채웁니다. 전라도에서는 매생이를 듬뿍 넣어 국이라기보다 덩이에 가깝게 걸쭉하게 끓이기도 합니다.\n\n매생이는 전라남도 강진, 장흥, 완도의 맑은 바다에서 겨울에 납니다. 『세종실록지리지』에 전라도 특산물 '매산'으로 나오니, 조선 초부터 이름난 먹을거리였습니다. 오랫동안 남도 바닷가 사람들의 겨울 음식이었다가, 서울의 식당에 알려지고 냉동 보관이 쉬워지면서 이제는 전국에서 사철 먹습니다.\n\n[매생이국](/ko/ingredients/main/maesaengi)은 '미운 사위국'이라고도 부릅니다. 가늘고 촘촘한 매생이는 열을 붙들어 두는 힘이 뛰어나 국이 좀처럼 식지 않습니다. 그런데 빛깔은 서늘한 푸른색이고 김도 별로 나지 않아 다 식은 국처럼 보입니다. 멋모르고 덥석 떠먹다가는 입안을 데기 쉽습니다. 딸을 고생시키는 사위에게 장모가 말없이 내미는 국이었다는 이야기입니다.\n\n끓이는 법은 간단합니다. 굴을 [참기름](/ko/ingredients/seasoning/sesame-oil)에 볶아 향을 내고, 매생이를 넣어 잠깐만 끓인 뒤 [국간장](/ko/ingredients/seasoning/ganjang)으로 간합니다. 매생이는 오래 끓이면 풀어지고 색이 누렇게 바뀌니 마지막에 넣는 것이 요령입니다.\n\n밥을 말면 그대로 매생이굴국밥이 되어 겨울 아침상이나 술 마신 다음 날 해장으로 좋습니다. 맛이 부드러우니 잘 익은 [깍두기](/ko/banchan/kkakdugi)나 배추김치처럼 아삭한 반찬을 곁들이면 균형이 맞습니다.",
+        "modified_recipe": [
+          "매생이떡국: 끓는 국에 불린 떡국떡을 넣어 익힌 뒤 매생이를 풀면 든든한 한 끼가 됩니다.",
+          "매생이굴죽: 불린 쌀을 참기름에 볶다가 육수를 부어 쑤고, 마지막에 굴과 매생이를 넣습니다.",
+          "해외에서 만들기: 냉동 매생이나 동결건조 매생이를 쓰세요. 없으면 파래로 대신할 수 있지만 식감은 조금 거칩니다.",
+          "굴 없이: 바지락살이나 새우살을 넣어도 국물이 시원합니다."
+        ],
+        "yield_description": "3~4인분",
+        "ingredients": [
+          "[매생이](/ko/ingredients/main/maesaengi) 250g(1재기 안팎)",
+          "[굴](/ko/ingredients/main/oyster) 200g",
+          "[무](/ko/ingredients/main/radish) 100g",
+          "[대파](/ko/ingredients/seasoning/green-onion) ½대",
+          "[홍고추](/ko/ingredients/seasoning/red-chili-pepper) ½개",
+          "[다진 마늘](/ko/ingredients/seasoning/garlic) 1큰술",
+          "[참기름](/ko/ingredients/seasoning/sesame-oil) 1큰술",
+          "[국간장](/ko/ingredients/seasoning/ganjang) 1큰술",
+          "[소금](/ko/ingredients/seasoning/salt) 약간",
+          "[멸치](/ko/ingredients/main/anchovy)다시마육수 5컵(1L)"
+        ],
+        "instructions": [
+          {
+            "name": "매생이 씻기",
+            "text": "매생이는 고운체에 담아 찬물에 흔들어 서너 번 헹구고 물기를 짠 뒤 가위로 두세 번 자릅니다.",
+            "duration": "PT300S"
+          },
+          {
+            "name": "굴 씻기",
+            "text": "굴은 옅은 소금물에 살살 흔들어 씻어 껍질 조각을 골라내고 체에 밭칩니다.",
+            "duration": "PT180S"
+          },
+          {
+            "name": "썰기",
+            "text": "무는 얇게 나박썰기하고, 대파와 홍고추는 송송 썹니다.",
+            "duration": "PT180S"
+          },
+          {
+            "name": "볶기",
+            "text": "냄비에 참기름을 두르고 무와 다진 마늘을 중약불에서 볶다가 굴의 절반을 넣어 1분쯤 볶습니다.",
+            "duration": "PT180S"
+          },
+          {
+            "name": "끓이기",
+            "text": "멸치다시마육수를 붓고 무가 투명해질 때까지 끓인 뒤 국간장으로 간합니다.",
+            "duration": "PT480S"
+          },
+          {
+            "name": "마무리",
+            "text": "남은 굴을 넣고 2~3분 끓여 속까지 익힙니다. 매생이를 풀어 넣고 다시 끓어오르면 대파와 홍고추를 넣어 불을 끄고, 모자란 간은 소금으로 맞춥니다.",
+            "duration": "PT240S"
+          }
+        ],
+        "tips": [
+          "매생이는 마지막에 넣고 한소끔만 끓이세요. 오래 끓이면 색이 누렇게 바뀌고 풀어집니다.",
+          "푸른 빛깔 때문에 식은 듯 보이고 김이 나지 않아도 속은 아주 뜨겁습니다. 작은 그릇에 덜어 식혀 드시고, 아이와 어르신께는 꼭 알려 주세요.",
+          "굴은 살이 통통해지고 가장자리가 오그라들 때까지 익히세요. '가열조리용' 굴은 중심 온도 85℃에서 1분 이상 익혀야 합니다.",
+          "매생이는 물에 오래 담가 두지 말고 재빨리 헹구세요. 고운체를 쓰면 흘려보내지 않습니다.",
+          "남은 매생이는 한 번 먹을 만큼 나누어 물기를 짜서 얼려 두면 일 년 내내 쓸 수 있습니다."
+        ],
+        "keywords": [
+          "매생이굴국",
+          "매생이국",
+          "매생이굴국 끓이는 법",
+          "매생이 손질",
+          "미운 사위국",
+          "미운사위국 뜻",
+          "겨울 국",
+          "굴국",
+          "maesaengi-gulguk",
+          "seaweed oyster soup",
+          "Korean winter soup"
+        ]
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "banchan-117",
+    "course": "banchan",
+    "slug": "sogogi-miyeokguk",
+    "uksc_code": "UKSC-A1-005",
+    "food_type": "A1",
+    "main_cooking_method": "M13",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
+    "image_file": "sogogi-miyeokguk.webp",
+    "image_url": "/images/banchan/sogogi-miyeokguk.webp",
+    "has_image": true,
+    "image_source": "own",
+    "image_credit": "",
+    "image_license": "K-BanChan Original",
+    "image_source_url": "",
+    "related_story": "",
+    "refs": [
+      "KBC-0124",
+      "KBC-0164",
+      "KBC-0095"
+    ],
+    "is_published": false,
+    "published_date": "",
+    "modified_date": "2026-12-23",
+    "total_time": "PT1H",
+    "is_vegetarian": false,
+    "is_vegan": false,
+    "is_halal_possible": true,
+    "is_gluten_free": false,
+    "translations": {
+      "ko": {
+        "name": "소고기미역국",
+        "alt_names": [
+          "미역국",
+          "쇠고기미역국",
+          "생일국"
+        ],
+        "description": "소고기미역국은 불린 미역과 쇠고기를 참기름에 볶아 푹 끓인 국으로, 산모의 첫 음식이자 한국인의 생일 아침상에 오르는 국입니다.",
+        "summary": "소고기미역국은 불린 [미역](/ko/ingredients/main/miyeok)과 [쇠고기](/ko/ingredients/main/beef)를 [참기름](/ko/ingredients/seasoning/sesame-oil)에 달달 볶은 뒤 물을 붓고 뭉근히 끓인 국입니다. 오래 끓일수록 미역이 부드러워지고 국물이 뽀얗게 깊어집니다.\n\n한국 사람은 태어나기 전부터 미역국과 인연을 맺습니다. 아기를 낳은 어머니가 가장 먼저 먹는 음식이 미역국이고, 아기의 돌날에도 해마다 돌아오는 생일 아침에도 미역국을 끓입니다. 생일에 먹는 미역국은 자신을 낳아 준 어머니를 떠올리게 하는 음식이기도 합니다.\n\n산모가 미역국을 먹는 풍속은 오래되었습니다. 조선의 실학자 이익은 『성호사설』에서 이를 우리나라의 중요한 풍속이라 하였고, 이규경은 고래 이야기를 전합니다. 바다에서 고래 배 속에 들어갔다 나온 사람이, 새끼를 낳은 고래가 미역을 먹고 몸을 추스르는 것을 보았다는 이야기입니다. 1778년 북경에 간 이덕무가 마른미역을 보여 주자 그곳 사람들은 무엇에 쓰는 물건인지 몰랐다고 합니다.\n\n미역국은 고장마다 다릅니다. 내륙에서는 쇠고기를 넣지만 거제에서는 [가자미](/ko/ingredients/main/flounder), 제주에서는 옥돔, 동해안에서는 [북어](/ko/ingredients/main/pollack)를 넣습니다. 한편 미끄러운 미역 때문에 시험을 앞둔 날에는 피하는 풍습도 있습니다. 축하의 국이면서 조심하는 국이기도 한 셈입니다.\n\n흰밥과 잘 익은 김치만 있어도 생일상이 됩니다. [잡채](/ko/banchan/japchae)와 [불고기](/ko/banchan/bulgogi)를 더하면 잔칫상으로 넉넉합니다.",
+        "modified_recipe": [
+          "가자미미역국: 볶은 미역에 물을 부어 끓이다가 토막 낸 가자미를 넣어 익히면 담백한 바닷가식이 됩니다.",
+          "들깨미역국: 쇠고기를 빼고 들깻가루 4큰술을 풀면 고소한 채소 미역국이 됩니다.",
+          "새알심미역국: 찹쌀가루를 익반죽해 동그랗게 빚어 넣으면 한 그릇으로 든든합니다.",
+          "해외에서 만들기: 마른미역은 일본 식품점의 와카메(wakame)로 대신할 수 있습니다. 얇아서 끓이는 시간을 15분 정도로 줄이세요."
+        ],
+        "yield_description": "4인분",
+        "ingredients": [
+          "마른미역 20g",
+          "[쇠고기](/ko/ingredients/main/beef)(양지 또는 국거리) 200g",
+          "[참기름](/ko/ingredients/seasoning/sesame-oil) 1큰술",
+          "[국간장](/ko/ingredients/seasoning/ganjang) 2큰술",
+          "[다진 마늘](/ko/ingredients/seasoning/garlic) 1큰술",
+          "물 8컵(1.6L)",
+          "[소금](/ko/ingredients/seasoning/salt) 약간"
+        ],
+        "instructions": [
+          {
+            "name": "미역 불리기",
+            "text": "마른미역은 찬물에 20분쯤 불려 바락바락 주물러 두세 번 헹군 뒤 물기를 짜고 4cm 길이로 썹니다.",
+            "duration": "PT1200S"
+          },
+          {
+            "name": "쇠고기 준비",
+            "text": "쇠고기는 한입 크기로 얇게 썰어 키친타월로 핏물을 닦습니다.",
+            "duration": "PT180S"
+          },
+          {
+            "name": "고기 볶기",
+            "text": "냄비에 참기름을 두르고 쇠고기와 국간장 1큰술을 넣어 중약불에서 겉면이 익을 때까지 볶습니다.",
+            "duration": "PT180S"
+          },
+          {
+            "name": "미역 볶기",
+            "text": "미역을 넣고 3~4분 더 볶아 고기의 맛이 배게 합니다.",
+            "duration": "PT240S"
+          },
+          {
+            "name": "끓이기",
+            "text": "물을 붓고 센 불에서 끓어오르면 거품을 걷고, 불을 줄여 뚜껑을 덮고 30분 이상 끓입니다.",
+            "duration": "PT1800S"
+          },
+          {
+            "name": "간하기",
+            "text": "다진 마늘과 남은 국간장을 넣고 5분 더 끓인 뒤 모자란 간은 소금으로 맞춥니다.",
+            "duration": "PT300S"
+          }
+        ],
+        "tips": [
+          "마른미역은 불리면 열 배 안팎으로 늘어납니다. 20g이면 네 사람이 먹기에 넉넉합니다.",
+          "미역을 고기와 함께 충분히 볶아야 비린 맛이 가시고 국물이 고소해집니다.",
+          "불을 줄여 오래 끓이세요. 다음 날 다시 데워 먹으면 맛이 더 깊어집니다.",
+          "마늘은 마지막에 조금만 넣으세요. 많이 넣으면 미역의 향을 가립니다.",
+          "간은 국간장으로 색과 향을 내고 소금으로 마무리하면 국물이 탁해지지 않습니다."
+        ],
+        "keywords": [
+          "소고기미역국",
+          "미역국 끓이는 법",
+          "쇠고기미역국",
+          "생일 미역국",
+          "산후조리 음식",
+          "미역 불리는 시간",
+          "miyeokguk",
+          "Korean seaweed soup",
+          "Korean birthday soup",
+          "beef seaweed soup"
+        ]
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "banchan-118",
+    "course": "banchan",
+    "slug": "sundubu-jjigae",
+    "uksc_code": "UKSC-A3-003",
+    "food_type": "A3",
+    "main_cooking_method": "M13",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
+    "image_file": "sundubu-jjigae.webp",
+    "image_url": "/images/banchan/sundubu-jjigae.webp",
+    "has_image": true,
+    "image_source": "own",
+    "image_credit": "",
+    "image_license": "K-BanChan Original",
+    "image_source_url": "",
+    "related_story": "",
+    "refs": [
+      "KBC-0095",
+      "KBC-0037",
+      "KBC-0036"
+    ],
+    "is_published": false,
+    "published_date": "",
+    "modified_date": "2026-12-23",
+    "total_time": "PT25M",
+    "is_vegetarian": false,
+    "is_vegan": false,
+    "is_halal_possible": false,
+    "is_gluten_free": false,
+    "translations": {
+      "ko": {
+        "name": "순두부찌개",
+        "alt_names": [
+          "순두부",
+          "얼큰 순두부찌개",
+          "해물순두부찌개"
+        ],
+        "description": "순두부찌개는 굳히기 전의 부드러운 순두부를 고춧가루 양념과 바지락 국물에 넣어 바글바글 끓인 얼큰한 찌개입니다.",
+        "summary": "순두부찌개는 틀에 눌러 굳히기 전의 몽글몽글한 [순두부](/ko/ingredients/main/tofu)를 얼큰한 국물에 끓인 찌개입니다. 기름에 볶은 [고춧가루](/ko/ingredients/seasoning/chili-powder)의 매운 향, [돼지고기](/ko/ingredients/main/pork)의 구수함과 [바지락](/ko/ingredients/main/manila-clam)의 시원한 맛을 순두부가 부드럽게 감쌉니다.\n\n[두부](/ko/ingredients/main/tofu)는 콩물에 간수를 넣어 엉기게 한 뒤 물기를 빼고 눌러 만듭니다. 엉기기 시작해 아직 물과 함께 있는 상태가 순두부입니다. 예전에는 이 순두부를 물과 함께 그릇에 떠서 초간장을 쳐 먹었습니다. 1450년 무렵의 『산가요록』에는 기름진 고기와 [생강](/ko/ingredients/seasoning/ginger), [산초](/ko/ingredients/seasoning/sancho), 맑은장을 넣어 끓인 순두부탕이 나옵니다. 지금의 찌개가 여기서 이어졌다고 말하기는 어렵지만, 매운 향신료와 순두부를 함께 끓이는 생각은 오백 년도 더 된 것입니다.\n\n오늘날처럼 고추기름으로 맛을 낸 붉은 순두부찌개는 1970년대 후반의 신문에서 확인됩니다. 1978년 한 요리 연구가가 [콩기름](/ko/ingredients/seasoning/cooking-oil)에 [마늘](/ko/ingredients/seasoning/garlic)과 고춧가루를 넣어 만든 고추기름에 굴과 조개를 더한 순두부탕을 소개했습니다. 그 뒤로 순두부찌개는 백반집과 분식집의 단골 차림이 되었고, 이제는 해외 한식당에서도 쉽게 만날 수 있습니다.\n\n순두부는 이미 익은 음식이라 오래 끓이지 않습니다. 국물을 먼저 진하게 만들고, 순두부는 큼직하게 떠 넣어 끓어오를 때까지만 끓입니다.\n\n뚝배기째 상에 올려 뜨거울 때 밥에 떠 얹어 먹습니다. 매콤한 국물에는 [콩나물무침](/ko/banchan/kongnamul-muchim)이나 구운 김처럼 순한 반찬이 어울립니다.",
+        "modified_recipe": [
+          "맑은 순두부찌개: 고춧가루를 빼고 새우젓으로 간하면 아이도 먹기 좋습니다.",
+          "김치순두부찌개: 익은 김치를 송송 썰어 고기와 함께 볶으면 맛이 진해집니다.",
+          "들깨순두부탕: 감자와 버섯을 들기름에 볶고 들깻가루 4큰술을 풀어 끓입니다.",
+          "돼지고기 없이: 고기를 빼고 바지락과 새우를 늘리면 돼지고기를 먹지 않는 분도 드실 수 있습니다.",
+          "채식으로: 고기와 바지락을 빼고 표고버섯과 다시마 국물을 쓰고, 달걀은 취향에 따라 뺍니다.",
+          "해외에서 만들기: 순두부는 silken tofu 또는 soft tofu로 대신하고, 바지락은 냉동 조개나 새우를 씁니다."
+        ],
+        "yield_description": "2인분",
+        "ingredients": [
+          "[순두부](/ko/ingredients/main/tofu) 1봉(350g)",
+          "[바지락](/ko/ingredients/main/manila-clam)(해감한 것) 150g",
+          "[돼지고기](/ko/ingredients/main/pork) 다짐육 50g",
+          "[양파](/ko/ingredients/main/onion) ¼개",
+          "[애호박](/ko/ingredients/main/squash) ¼개",
+          "[대파](/ko/ingredients/seasoning/green-onion) ⅓대",
+          "[청양고추](/ko/ingredients/seasoning/green-chili-pepper) 1개",
+          "[달걀](/ko/ingredients/main/egg) 1개",
+          "[고춧가루](/ko/ingredients/seasoning/chili-powder) 1½큰술",
+          "[다진 마늘](/ko/ingredients/seasoning/garlic) 1큰술",
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) 1큰술",
+          "[국간장](/ko/ingredients/seasoning/ganjang) ½큰술",
+          "[멸치](/ko/ingredients/main/anchovy)다시마육수 1컵(200mL)",
+          "[소금](/ko/ingredients/seasoning/salt) 약간"
+        ],
+        "instructions": [
+          {
+            "name": "재료 썰기",
+            "text": "양파와 애호박은 작게 썰고 대파와 청양고추는 송송 썹니다. 순두부는 봉지 가운데를 잘라 체에 밭쳐 물기를 뺍니다.",
+            "duration": "PT300S"
+          },
+          {
+            "name": "양념 볶기",
+            "text": "뚝배기에 식용유를 두르고 돼지고기 다짐육, 양파, 다진 마늘을 약불에서 볶다가 고춧가루와 국간장을 넣어 타지 않게 1분쯤 볶습니다.",
+            "duration": "PT180S"
+          },
+          {
+            "name": "국물 내기",
+            "text": "멸치다시마육수를 붓고 바지락과 애호박을 넣어 중불에서 끓입니다.",
+            "duration": "PT240S"
+          },
+          {
+            "name": "순두부 넣기",
+            "text": "바지락이 입을 벌리면 순두부를 숟가락으로 큼직하게 떠 넣고 바글바글 끓을 때까지 끓입니다.",
+            "duration": "PT180S"
+          },
+          {
+            "name": "마무리",
+            "text": "소금으로 간을 맞추고 대파와 청양고추를 넣습니다. 달걀을 깨어 넣고 원하는 만큼 익혀 상에 냅니다.",
+            "duration": "PT120S"
+          }
+        ],
+        "tips": [
+          "고춧가루는 약불에서 볶으세요. 센 불에서는 금세 타서 쓴맛이 납니다.",
+          "순두부 봉지는 짜지 말고 가운데를 잘라 꺼내야 모양이 살아 있습니다.",
+          "순두부에서 물이 나오니 국물은 처음부터 바특하게 잡으세요.",
+          "끝까지 입을 벌리지 않는 바지락은 골라내세요.",
+          "간은 순두부를 넣고 끓은 뒤에 맞추세요. 미리 맞추면 싱거워집니다."
+        ],
+        "keywords": [
+          "순두부찌개",
+          "순두부찌개 끓이는 법",
+          "얼큰 순두부찌개",
+          "해물순두부",
+          "바지락 순두부찌개",
+          "고추기름",
+          "sundubu jjigae",
+          "soft tofu stew",
+          "Korean spicy tofu stew",
+          "soondubu"
+        ]
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "banchan-119",
+    "course": "banchan",
+    "slug": "honghap-cho",
+    "uksc_code": "UKSC-B4-001",
+    "food_type": "B4",
+    "main_cooking_method": "M15",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
+    "image_file": "honghap-cho.webp",
+    "image_url": "/images/banchan/honghap-cho.webp",
+    "has_image": true,
+    "image_source": "own",
+    "image_credit": "",
+    "image_license": "K-BanChan Original",
+    "image_source_url": "",
+    "related_story": "",
+    "refs": [
+      "KBC-0087",
+      "KBC-0145",
+      "KBC-0044",
+      "KBC-0075"
+    ],
+    "is_published": false,
+    "published_date": "",
+    "modified_date": "2026-12-23",
+    "total_time": "PT30M",
+    "is_vegetarian": false,
+    "is_vegan": false,
+    "is_halal_possible": true,
+    "is_gluten_free": false,
+    "translations": {
+      "ko": {
+        "name": "홍합초",
+        "alt_names": [
+          "홍합조림",
+          "담치초"
+        ],
+        "description": "홍합초는 홍합을 간장 양념에 조리다가 녹말물로 윤기 나게 마무리한 음식으로, 궁중과 반가의 상차림에 오르던 반찬입니다.",
+        "summary": "홍합초는 데친 [홍합](/ko/ingredients/main/mussel)을 [간장](/ko/ingredients/seasoning/ganjang) 양념에 천천히 조리다가 녹말물을 조금 넣어 윤기 있게 마무리한 음식입니다. 짭조름하면서 은근히 달고, 졸깃한 홍합에 조림장이 얇게 감깁니다.\n\n'초(炒)'는 조림과 비슷하지만 간이 더 싱겁고 달며, 마지막에 [녹말](/ko/ingredients/seasoning/starch)을 풀어 국물이 재료에 엉기게 하는 조리법입니다. 전복초와 홍합초가 대표로 꼽힙니다. 19세기 말 『시의전서』에는 불린 홍합에 다진 [쇠고기](/ko/ingredients/main/beef)와 양념을 넣어 볶고 [잣가루](/ko/ingredients/garnish/pine-nut)를 뿌리는 법이 실렸습니다. 『조선무쌍신식요리제법』은 전복초, 해삼초, 홍합초를 한 그릇에 색 맞추어 담으라고 하였습니다. 제사상에 올리는 홍합초에는 녹말을 넣지 않았다고 합니다.\n\n홍합은 옛 책에서 '[담채(淡菜)](/ko/ingredients/main/mussel)', '[동해부인(東海夫人)](/ko/ingredients/main/mussel)'이라고도 불렀습니다. 『규합총서』는 바다에서 나는 것이 다 짠데 홍합만은 싱거워 담채라 한다고 풀이했습니다. 붉은 살은 암컷, 흰 살은 수컷이라 하여 붉은 것을 더 맛있게 여겼습니다.\n\n옛날에는 말린 홍합을 불려 오래 조렸고, 요즘은 생홍합이나 자숙 홍합으로 손쉽게 만듭니다. K-BanChan은 [설탕](/ko/ingredients/seasoning/sugar)을 조금 넣어 짙고 윤기 나는 빛깔을 내고, 나머지 단맛은 [배즙](/ko/ingredients/main/korean-pear)으로 채웁니다.\n\n맛이 진해 한 끼에 서너 점이면 충분합니다. 흰밥에 맑은국을 차린 상에 작은 그릇으로 곁들이면 상차림이 한결 정갈해집니다.",
+        "modified_recipe": [
+          "쇠고기 홍합초: 납작하게 썬 쇠고기 50g을 조림장에 먼저 익힌 뒤 홍합을 넣으면 옛 방식에 가깝습니다.",
+          "삼색초: 전복, 해삼, 홍합을 따로 조려 한 접시에 담으면 손님상에 어울립니다.",
+          "매콤 홍합초: 마른 고추 1개를 조림장에 함께 넣습니다.",
+          "해외에서 만들기: 냉동 그린홍합살이나 자숙 홍합살을 쓰면 데치는 과정을 줄일 수 있습니다."
+        ],
+        "yield_description": "4인분(밑반찬)",
+        "ingredients": [
+          "홍합살 300g",
+          "[마늘](/ko/ingredients/seasoning/garlic) 5쪽",
+          "[생강](/ko/ingredients/seasoning/ginger) 1톨(10g)",
+          "[대파](/ko/ingredients/seasoning/green-onion) 1대",
+          "[진간장](/ko/ingredients/seasoning/ganjang) 3큰술",
+          "[배즙](/ko/ingredients/main/korean-pear) 3큰술",
+          "[설탕](/ko/ingredients/seasoning/sugar) 1큰술",
+          "물 ½컵(100mL)",
+          "[참기름](/ko/ingredients/seasoning/sesame-oil) 1작은술",
+          "[후춧가루](/ko/ingredients/seasoning/black-pepper) 약간",
+          "[통깨](/ko/ingredients/garnish/whole-sesame) 또는 [잣가루](/ko/ingredients/garnish/pine-nut) 1작은술",
+          "녹말물: [감자전분](/ko/ingredients/seasoning/starch) 1작은술, 물 1큰술"
+        ],
+        "instructions": [
+          {
+            "name": "홍합 손질",
+            "text": "홍합살은 수염을 떼고 옅은 소금물에 흔들어 씻습니다.",
+            "duration": "PT300S"
+          },
+          {
+            "name": "데치기",
+            "text": "끓는 물에 홍합살을 1분쯤 데쳐 체에 밭칩니다.",
+            "duration": "PT120S"
+          },
+          {
+            "name": "썰기",
+            "text": "마늘과 생강은 얇게 저미고 대파는 3cm 길이로 썹니다.",
+            "duration": "PT180S"
+          },
+          {
+            "name": "조림장 끓이기",
+            "text": "냄비에 진간장, 배즙, 설탕, 물, 마늘, 생강을 넣고 중불에서 끓입니다.",
+            "duration": "PT240S"
+          },
+          {
+            "name": "조리기",
+            "text": "장물이 끓으면 홍합과 대파를 넣고 약불에서 장물을 끼얹으며 국물이 3~4큰술 남을 때까지 조립니다.",
+            "duration": "PT600S"
+          },
+          {
+            "name": "윤기 내기",
+            "text": "녹말물을 조금씩 넣어 엉기게 한 뒤 참기름과 후춧가루를 넣고, 그릇에 담아 통깨나 잣가루를 뿌립니다.",
+            "duration": "PT120S"
+          }
+        ],
+        "tips": [
+          "홍합은 살짝만 데치세요. 오래 데치면 줄어들고 질겨집니다.",
+          "설탕은 빛깔을 내려고 넣습니다. 약불에서 장물을 끼얹으며 조려야 타지 않고 색이 고르게 납니다.",
+          "녹말물은 한꺼번에 넣지 말고 조금씩 넣어 농도를 맞추세요.",
+          "말린 홍합을 쓸 때는 물에 충분히 불린 뒤 조리는 시간을 두 배로 잡으세요.",
+          "껍데기째 산 홍합은 깨진 것과 두드려도 입을 다물지 않는 것을 버리고, 익힌 뒤에도 벌어지지 않은 것은 드시지 마세요."
+        ],
+        "keywords": [
+          "홍합초",
+          "홍합초 만드는 법",
+          "홍합조림",
+          "홍합 요리",
+          "초 조리법",
+          "궁중 반찬",
+          "honghap-cho",
+          "braised mussels Korean",
+          "Korean glazed mussels"
+        ]
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "banchan-120",
+    "course": "banchan",
+    "slug": "kkaennip-jeon",
+    "uksc_code": "UKSC-C2-011",
+    "food_type": "C2",
+    "main_cooking_method": "M41",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
+    "image_file": "kkaennip-jeon.webp",
+    "image_url": "/images/banchan/kkaennip-jeon.webp",
+    "has_image": true,
+    "image_source": "own",
+    "image_credit": "",
+    "image_license": "K-BanChan Original",
+    "image_source_url": "",
+    "related_story": "",
+    "refs": [
+      "KBC-0145",
+      "KBC-0124"
+    ],
+    "is_published": false,
+    "published_date": "",
+    "modified_date": "2026-12-23",
+    "total_time": "PT35M",
+    "is_vegetarian": false,
+    "is_vegan": false,
+    "is_halal_possible": true,
+    "is_gluten_free": false,
+    "translations": {
+      "ko": {
+        "name": "깻잎전",
+        "alt_names": [
+          "깻잎고기전",
+          "들깻잎전"
+        ],
+        "description": "깻잎전은 깻잎에 밀가루와 달걀물을 입혀 지진 전으로, 고기소를 넣어 반으로 접거나 소 없이 활짝 펼쳐 부칩니다.",
+        "summary": "깻잎전은 [깻잎](/ko/ingredients/main/perilla-leaf)에 [밀가루](/ko/ingredients/seasoning/wheat-flour)와 달걀물을 입혀 지진 전입니다. K-BanChan은 두 가지 모양으로 부칩니다. 접은 깻잎전은 양념한 고기소를 넣어 반달로 접은 것으로, 향긋한 잎 속에서 소가 촉촉하게 씹힙니다. 펼친 깻잎전은 소 없이 잎 한 장을 그대로 부친 것입니다. 펼친 잎에는 고기소가 잘 붙어 있지 않아 떨어지기 쉬우니, 고기를 넣을 때는 접는 편이 쉽습니다.\n\n깻잎은 [들깨](/ko/ingredients/seasoning/perilla-seed)의 잎입니다. 들깨는 인도와 중국, 한국 등 아시아 여러 곳에서 기르지만, 잎을 이렇게 일상으로 먹는 곳은 한국이 거의 유일하다고 합니다. 깻잎은 특유의 향으로 고기의 누린내를 덮어 주어 쌈으로도 먹고, 장아찌와 찜, 김치로도 담급니다. 깻잎전은 그 향을 고기와 함께 달걀옷 속에 가두는 방법입니다.\n\n고장에 따라 만드는 법도 다릅니다. 농촌진흥청이 정리한 자료에는 볶은 [쇠고기](/ko/ingredients/main/beef)와 [양파](/ko/ingredients/main/onion)를 소로 넣는 방법과 함께, 전라남도에서 소 없이 밀가루 반죽만 잎 양면에 얇게 발라 지지는 방법이 실려 있습니다. 소박하지만 깻잎 향은 오히려 더 또렷합니다.\n\n명절과 제사, 도시락에 두루 어울리는 전입니다. [애호박전](/ko/banchan/aehobak-jeon), [동태전](/ko/banchan/dongtae-jeon), [동그랑땡](/ko/banchan/donggeurangttaeng)과 함께 담으면 모둠전 한 접시가 됩니다. 식어도 향이 남아 도시락에 넣기 좋습니다. 다시 데울 때는 기름 없이 약한 불에 천천히 구우면 됩니다.",
+        "modified_recipe": [
+          "전라남도식 깻잎전: 밀가루에 소금과 물을 넣은 반죽을 잎 양면에 얇게 발라 지집니다. 달걀을 쓰지 않습니다.",
+          "새우깻잎전: 쇠고기 대신 다진 새우살을 넣으면 담백합니다.",
+          "채식 깻잎전: 두부와 표고버섯, 당근을 다져 소를 만듭니다.",
+          "해외에서 만들기: 깻잎이 없으면 일본의 시소(차조기)로 만들 수 있습니다. 향이 다르고 잎이 작으니 두 장을 겹쳐 쓰세요."
+        ],
+        "yield_description": "3~4인분",
+        "ingredients": [
+          "[깻잎](/ko/ingredients/main/perilla-leaf) 20장(접을 것 12장, 펼칠 것 8장)",
+          "[쇠고기](/ko/ingredients/main/beef) 다짐육 100g",
+          "[두부](/ko/ingredients/main/tofu) 50g",
+          "[양파](/ko/ingredients/main/onion) ⅙개",
+          "[밀가루](/ko/ingredients/seasoning/wheat-flour) 4큰술",
+          "[달걀](/ko/ingredients/main/egg) 2개",
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) 3큰술",
+          "[소금](/ko/ingredients/seasoning/salt) 약간",
+          "소 양념: [진간장](/ko/ingredients/seasoning/ganjang) 1½작은술, 다진 [파](/ko/ingredients/seasoning/green-onion) 2작은술, [다진 마늘](/ko/ingredients/seasoning/garlic) 1작은술, [참기름](/ko/ingredients/seasoning/sesame-oil) ½작은술, [후춧가루](/ko/ingredients/seasoning/black-pepper) 약간",
+          "초간장: [진간장](/ko/ingredients/seasoning/ganjang) 1큰술, [식초](/ko/ingredients/seasoning/vinegar) ½큰술, 물 ½큰술"
+        ],
+        "instructions": [
+          {
+            "name": "깻잎 준비",
+            "text": "깻잎은 씻어 물기를 완전히 닦고 꼭지를 1cm쯤 남기고 자릅니다.",
+            "duration": "PT300S"
+          },
+          {
+            "name": "소 만들기",
+            "text": "두부는 물기를 꼭 짜서 으깨고 양파는 곱게 다집니다. 다짐육과 소 양념을 넣어 끈기가 생기도록 치댑니다.",
+            "duration": "PT420S"
+          },
+          {
+            "name": "접은 깻잎전 빚기",
+            "text": "깻잎 12장의 뒷면에 밀가루를 얇게 묻히고 소를 한쪽에 얇게 펴 바른 뒤 반으로 접어 누릅니다.",
+            "duration": "PT480S"
+          },
+          {
+            "name": "옷 입히기",
+            "text": "접은 깻잎과 펼친 깻잎 8장에 밀가루를 앞뒤로 얇게 묻혀 털고, 소금을 조금 넣어 푼 달걀물에 담급니다.",
+            "duration": "PT180S"
+          },
+          {
+            "name": "지지기",
+            "text": "팬에 식용유를 두르고 중약불에서 지집니다. 펼친 것은 앞뒤로 1분씩, 접은 것은 3분씩 소가 완전히 익을 때까지 익힙니다.",
+            "duration": "PT600S"
+          },
+          {
+            "name": "내기",
+            "text": "키친타월에 올려 기름을 빼고 초간장을 곁들입니다.",
+            "duration": "PT60S"
+          }
+        ],
+        "tips": [
+          "소는 얇게 펴세요. 두꺼우면 겉이 타는 동안 속이 익지 않습니다.",
+          "깻잎의 물기를 완전히 닦아야 밀가루가 뭉치지 않습니다.",
+          "중약불에서 천천히 지지면 달걀옷이 타지 않고 잎의 초록빛이 살아납니다.",
+          "접은 것은 가운데를 눌러 맑은 육즙이 나오면 다 익은 것입니다. 붉은 물이 나오면 더 익히세요.",
+          "빚어 놓고 바로 지지지 않을 때는 달걀물을 입히기 전 상태로 냉장하세요."
+        ],
+        "keywords": [
+          "깻잎전",
+          "깻잎전 만드는 법",
+          "깻잎고기전",
+          "접은 깻잎전",
+          "명절 전",
+          "깻잎 요리",
+          "도시락 반찬",
+          "kkaennip-jeon",
+          "perilla leaf pancake",
+          "Korean stuffed perilla leaves"
+        ]
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "banchan-121",
+    "course": "banchan",
+    "slug": "dubu-buchim",
+    "uksc_code": "UKSC-C2-012",
+    "food_type": "C2",
+    "main_cooking_method": "M41",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
+    "image_file": "dubu-buchim.webp",
+    "image_url": "/images/banchan/dubu-buchim.webp",
+    "has_image": true,
+    "image_source": "own",
+    "image_credit": "",
+    "image_license": "K-BanChan Original",
+    "image_source_url": "",
+    "related_story": "",
+    "refs": [
+      "KBC-0124",
+      "KBC-0037"
+    ],
+    "is_published": false,
+    "published_date": "",
+    "modified_date": "2026-12-23",
+    "total_time": "PT45M",
+    "is_vegetarian": true,
+    "is_vegan": true,
+    "is_halal_possible": true,
+    "is_gluten_free": false,
+    "translations": {
+      "ko": {
+        "name": "두부부침",
+        "alt_names": [
+          "두부전",
+          "두부구이",
+          "두부적"
+        ],
+        "description": "두부부침은 도톰하게 썬 두부에 소금을 뿌려 물기를 빼고 기름에 노릇하게 지진 음식으로, 양념장을 곁들이는 소박한 반찬입니다.",
+        "summary": "두부부침은 [두부](/ko/ingredients/main/tofu)를 도톰하게 썰어 [소금](/ko/ingredients/seasoning/salt)을 뿌리고 물기를 뺀 다음, 기름 두른 팬에 노릇하게 지진 음식입니다. 겉은 고소하고 졸깃하며 속은 촉촉합니다. 파와 [고춧가루](/ko/ingredients/seasoning/chili-powder)를 넣은 양념장을 얹으면 그것만으로 밥 한 그릇이 비워집니다.\n\n두부는 한국에서 절과 제사의 음식으로 발달했습니다. 고기를 먹지 않는 고려시대 사찰에서 두부 음식이 자리 잡았고, 조선시대에는 왕릉 제사에 쓸 두부를 만드는 절인 '조포사(造泡寺)'를 따로 두었습니다. 넓적하게 저며 기름에 지진 두부는 18세기 『증보산림경제』에 '두부적'이라는 이름으로 나옵니다. 제사상에 고기적, 생선적과 함께 올리는 '소적(素炙)'이 바로 이 두부입니다. 고기를 자주 먹을 수 없던 시절에 두부부침은 귀한 음식이었습니다.\n\n오늘날에는 가장 손쉬운 반찬 가운데 하나입니다. 그래도 맛있게 부치려면 서두르지 않아야 합니다. 소금을 뿌려 물기를 빼고, 중불에서 한 면을 충분히 익힌 뒤 한 번만 뒤집습니다. 노릇하고 단단하게 부쳐 두면 식어도 맛이 좋고, 조림이나 찌개에 넣어도 부서지지 않습니다.\n\n김치와 나물 한 접시만 곁들여도 든든한 채식 밥상이 됩니다. 넉넉히 부쳐 두었다가 다음 날 [간장](/ko/ingredients/seasoning/ganjang) 양념에 졸이면 [두부조림](/ko/banchan/dubu-jorim)으로 새롭게 즐길 수 있습니다.",
+        "modified_recipe": [
+          "녹말 두부부침: 녹말을 얇게 묻혀 지지면 겉이 더 바삭합니다.",
+          "달걀옷 두부전: 밀가루와 달걀물을 입혀 지지면 명절상에 어울립니다(달걀을 쓰므로 비건이 아닙니다).",
+          "달래장 두부부침: 봄에는 달래장을 얹으면 향긋합니다.",
+          "두부김치: 볶은 김치를 곁들이면 든든한 안주가 됩니다.",
+          "해외에서 만들기: extra firm tofu를 쓰면 물기 빼는 시간을 줄일 수 있습니다."
+        ],
+        "yield_description": "3인분",
+        "ingredients": [
+          "부침용 [두부](/ko/ingredients/main/tofu) 1모(300~400g)",
+          "[소금](/ko/ingredients/seasoning/salt) ½작은술",
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) 1큰술",
+          "[들기름](/ko/ingredients/seasoning/perilla-oil) 1큰술",
+          "양념장: [진간장](/ko/ingredients/seasoning/ganjang) 2큰술, 물 1큰술, [고춧가루](/ko/ingredients/seasoning/chili-powder) 1작은술, 송송 썬 [쪽파](/ko/ingredients/seasoning/scallion) 2큰술, [다진 마늘](/ko/ingredients/seasoning/garlic) ½작은술, [참기름](/ko/ingredients/seasoning/sesame-oil) 1작은술, [통깨](/ko/ingredients/garnish/whole-sesame) 1작은술"
+        ],
+        "instructions": [
+          {
+            "name": "두부 썰기",
+            "text": "두부는 1.5cm 두께로 썰어 키친타월 위에 올립니다.",
+            "duration": "PT120S"
+          },
+          {
+            "name": "물기 빼기",
+            "text": "소금을 고루 뿌려 20~30분 두었다가 겉에 배어 나온 물기를 닦습니다.",
+            "duration": "PT1500S"
+          },
+          {
+            "name": "양념장 만들기",
+            "text": "양념장 재료를 모두 섞습니다.",
+            "duration": "PT120S"
+          },
+          {
+            "name": "지지기",
+            "text": "팬을 달구어 식용유와 들기름을 두르고 두부를 올려 중불에서 5분쯤 그대로 지집니다.",
+            "duration": "PT300S"
+          },
+          {
+            "name": "뒤집기",
+            "text": "밑면이 노릇해지면 뒤집어 5분 더 지집니다.",
+            "duration": "PT300S"
+          },
+          {
+            "name": "내기",
+            "text": "접시에 담고 양념장을 곁들입니다.",
+            "duration": "PT60S"
+          }
+        ],
+        "tips": [
+          "물기를 충분히 닦아야 기름이 튀지 않고 노릇해집니다.",
+          "자주 뒤집지 마세요. 한 면이 단단해진 뒤 한 번만 뒤집어야 부서지지 않습니다.",
+          "들기름만 쓰면 쉽게 타니 식용유와 섞어 쓰세요.",
+          "찌개용 두부는 물이 많이 나와 흐물거립니다. 부침용 두부를 고르세요.",
+          "양념장은 먹기 직전에 얹으세요. 미리 얹으면 두부가 짜고 축축해집니다."
+        ],
+        "keywords": [
+          "두부부침",
+          "두부부침 만드는 법",
+          "두부전",
+          "두부구이",
+          "두부 양념장",
+          "제사 두부적",
+          "dubu-buchim",
+          "pan-fried tofu",
+          "Korean tofu side dish"
+        ]
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "banchan-122",
+    "course": "banchan",
+    "slug": "nakji-bokkeum",
+    "uksc_code": "UKSC-C4-018",
+    "food_type": "C4",
+    "main_cooking_method": "M42",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
+    "image_file": "nakji-bokkeum.webp",
+    "image_url": "/images/banchan/nakji-bokkeum.webp",
+    "has_image": true,
+    "image_source": "own",
+    "image_credit": "",
+    "image_license": "K-BanChan Original",
+    "image_source_url": "",
+    "related_story": "",
+    "refs": [
+      "KBC-0095",
+      "KBC-0124",
+      "KBC-0028",
+      "KBC-0037",
+      "KBC-0036",
+      "KBC-0145"
+    ],
+    "is_published": false,
+    "published_date": "",
+    "modified_date": "2026-12-23",
+    "total_time": "PT40M",
+    "is_vegetarian": false,
+    "is_vegan": false,
+    "is_halal_possible": true,
+    "is_gluten_free": false,
+    "translations": {
+      "ko": {
+        "name": "낙지볶음",
+        "alt_names": [
+          "매운 낙지볶음",
+          "무교동 낙지",
+          "낙지볶이"
+        ],
+        "description": "낙지볶음은 살짝 데친 낙지를 고춧가루와 마늘 양념으로 센 불에 재빨리 볶은 매운 요리로, 쫄깃한 낙지와 화끈한 양념이 어울립니다.",
+        "summary": "낙지볶음은 [낙지](/ko/ingredients/main/nakji)를 [고춧가루](/ko/ingredients/seasoning/chili-powder), [고추장](/ko/ingredients/seasoning/gochujang), [마늘](/ko/ingredients/seasoning/garlic) 양념으로 센 불에서 재빨리 볶은 음식입니다. 쫄깃한 낙지와 눈물이 날 만큼 매운 양념으로 이름났고, 밥이나 [소면](/ko/ingredients/main/noodles)에 비벼 먹습니다.\n\n이름은 19세기 조리서 『주식시의』에 '낙지볶이'로 나옵니다. 다만 그때의 음식은 기름장에 주물러 볶은 낙지에 장국을 부어 끓인 것이어서 전골에 가까웠고, 고춧가루도 쓰지 않았습니다. 너무 볶으면 낙지가 오그라드니 살짝만 익히라는 당부는 지금도 그대로 통합니다. 조선시대에는 낙지를 숙회나 전으로도 즐겼고, [배추김치](/ko/banchan/baechu-kimchi)에도 넣었습니다.\n\n지금처럼 매운 낙지볶음은 1960년대 서울 무교동에서 이름을 얻었습니다. 광화문 근처 골목의 작은 술집들이 매운 낙지볶음을 내면서 손님이 몰려들었고, '무교동 낙지'라는 말이 생겼습니다.\n\n'봄 조개, 가을 낙지'라는 말처럼 낙지는 가을이 제철입니다. 『자산어보』는 말라빠진 소에게 낙지 서너 마리를 먹이면 곧 힘을 얻는다고 적었습니다. 낙지는 익으면서 물이 많이 나오므로, 먼저 살짝 데친 뒤 센 불에서 짧게 볶아야 질기지 않고 양념이 겉돌지 않습니다.\n\n매운맛을 [달래](/ko/ingredients/main/dallae) 줄 콩나물국이나 [달걀찜](/ko/banchan/gyeranjjim)을 곁들이면 좋습니다. 남은 양념에 밥과 [김가루](/ko/ingredients/main/gim)를 넣어 볶으면 마지막 한 숟가락까지 알뜰하게 먹을 수 있습니다.",
+        "modified_recipe": [
+          "낙지소면: 삶은 소면을 곁들여 양념에 비벼 먹습니다.",
+          "낙지덮밥: 양념을 조금 넉넉히 만들어 밥 위에 얹습니다.",
+          "덜 매운 낙지볶음: 고춧가루를 1큰술로 줄이고 간장과 배즙을 늘리면 아이도 먹을 수 있습니다.",
+          "불낙볶음: 양념한 쇠고기를 먼저 볶은 뒤 낙지를 넣습니다.",
+          "해외에서 만들기: 냉동 낙지나 작은 문어(baby octopus)를 쓰고, 양배추 대신 브로콜리나 피망을 넣어도 좋습니다."
+        ],
+        "yield_description": "3인분",
+        "ingredients": [
+          "[낙지](/ko/ingredients/main/nakji) 600g(손질 전)",
+          "[양파](/ko/ingredients/main/onion) ½개",
+          "[양배추](/ko/ingredients/main/cabbage) 100g",
+          "[쪽파](/ko/ingredients/seasoning/scallion) 5줄기",
+          "[풋고추](/ko/ingredients/seasoning/green-chili-pepper) 1개",
+          "[홍고추](/ko/ingredients/seasoning/red-chili-pepper) 1개",
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) 1½큰술",
+          "[참기름](/ko/ingredients/seasoning/sesame-oil) 1작은술",
+          "[통깨](/ko/ingredients/garnish/whole-sesame) 1작은술",
+          "손질용: [밀가루](/ko/ingredients/seasoning/wheat-flour) 3큰술, [굵은소금](/ko/ingredients/seasoning/salt) 1큰술",
+          "양념: [고춧가루](/ko/ingredients/seasoning/chili-powder) 3큰술, [고추장](/ko/ingredients/seasoning/gochujang) 1큰술, [진간장](/ko/ingredients/seasoning/ganjang) 1½큰술, [다진 마늘](/ko/ingredients/seasoning/garlic) 1½큰술, [배즙](/ko/ingredients/main/korean-pear) 3큰술, 다진 [생강](/ko/ingredients/seasoning/ginger) ½작은술, [후춧가루](/ko/ingredients/seasoning/black-pepper) 약간"
+        ],
+        "instructions": [
+          {
+            "name": "낙지 손질",
+            "text": "낙지는 머리를 뒤집어 내장과 먹통을 떼고, 밀가루와 굵은소금으로 바락바락 주물러 미끈거림이 없어질 때까지 헹굽니다.",
+            "duration": "PT600S"
+          },
+          {
+            "name": "데치기",
+            "text": "끓는 물에 낙지를 20~30초만 데쳐 건져 5~6cm 길이로 썹니다.",
+            "duration": "PT120S"
+          },
+          {
+            "name": "양념 만들기",
+            "text": "양념 재료를 모두 섞어 둡니다.",
+            "duration": "PT120S"
+          },
+          {
+            "name": "채소 썰기",
+            "text": "양파와 양배추는 굵게 채 썰고, 고추는 어슷 썰고, 쪽파는 5cm 길이로 썹니다.",
+            "duration": "PT240S"
+          },
+          {
+            "name": "채소 볶기",
+            "text": "팬에 식용유를 두르고 센 불에서 양파와 양배추를 1분쯤 볶다가 양념을 넣어 1분 더 볶습니다.",
+            "duration": "PT120S"
+          },
+          {
+            "name": "낙지 볶기",
+            "text": "낙지와 고추를 넣고 센 불에서 1~2분만 재빨리 볶습니다.",
+            "duration": "PT90S"
+          },
+          {
+            "name": "마무리",
+            "text": "불을 끄고 쪽파, 참기름, 통깨를 넣어 섞습니다.",
+            "duration": "PT60S"
+          }
+        ],
+        "tips": [
+          "낙지는 데치는 시간과 볶는 시간을 모두 짧게 잡으세요. 오래 익힐수록 질겨집니다.",
+          "밀가루로 주물러 씻으면 빨판 속의 갯벌 흙까지 빠집니다.",
+          "양념을 미리 만들어 두어야 고춧가루가 불어 색이 곱고 텁텁하지 않습니다.",
+          "물이 생기면 낙지와 채소를 건져 내고 국물만 졸인 뒤 다시 버무리세요.",
+          "냉동 낙지는 냉장실에서 천천히 해동해 체에 밭쳐 물기를 충분히 뺀 뒤 쓰세요."
+        ],
+        "keywords": [
+          "낙지볶음",
+          "낙지볶음 만드는 법",
+          "무교동 낙지볶음",
+          "매운 낙지볶음",
+          "낙지 손질",
+          "낙지 질기지 않게",
+          "nakji-bokkeum",
+          "spicy stir-fried octopus",
+          "Korean octopus stir-fry"
+        ]
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "banchan-123",
+    "course": "banchan",
+    "slug": "hwangtae-chomuchim",
+    "uksc_code": "UKSC-D4-009",
+    "food_type": "D4",
+    "main_cooking_method": "M03",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
+    "image_file": "hwangtae-chomuchim.webp",
+    "image_url": "/images/banchan/hwangtae-chomuchim.webp",
+    "has_image": true,
+    "image_source": "own",
+    "image_credit": "",
+    "image_license": "K-BanChan Original",
+    "image_source_url": "",
+    "related_story": "",
+    "refs": [
+      "KBC-0037",
+      "KBC-0186",
+      "KBC-0124",
+      "KBC-0087"
+    ],
+    "is_published": false,
+    "published_date": "",
+    "modified_date": "2026-12-23",
+    "total_time": "PT40M",
+    "is_vegetarian": false,
+    "is_vegan": false,
+    "is_halal_possible": true,
+    "is_gluten_free": false,
+    "translations": {
+      "ko": {
+        "name": "황태초무침",
+        "alt_names": [
+          "황태채초무침",
+          "황태채무침",
+          "북어채초무침"
+        ],
+        "description": "황태초무침은 촉촉하게 적신 황태채를 넉넉한 고추장 식초 양념에 버무린 새콤매콤한 반찬으로, 불을 쓰지 않고 만듭니다.",
+        "summary": "황태초무침은 촉촉하게 적신 [황태](/ko/ingredients/main/pollack)채를 [고추장](/ko/ingredients/seasoning/gochujang)과 [고춧가루](/ko/ingredients/seasoning/chili-powder), [식초](/ko/ingredients/seasoning/vinegar)로 만든 양념에 버무린 무침입니다. 북어포무침보다 양념을 훨씬 넉넉하게 넣어, 부드럽게 불어난 황태에 새콤하고 매콤한 양념이 듬뿍 배어듭니다.\n\n황태는 [명태](/ko/ingredients/main/pollack)를 한겨울 덕장에 걸어 얼렸다 녹이기를 스무 번 넘게 되풀이하며 말린 것입니다. 그동안 살이 노르스름해지고 보슬보슬 부풀어, 바닷바람에 바싹 말린 북어보다 부드럽습니다. 한국전쟁 때 함경도에서 내려온 사람들이 고향에서 하던 방식대로 강원도 인제 용대리와 평창 횡계리에 덕장을 차리면서 남쪽에도 황태가 널리 퍼졌습니다.\n\n양념이 붉고 흥건해서 얼핏 보면 속초 [냉면](/ko/staple/mul-naengmyeon)에 얹는 명태회무침처럼 보입니다. 가게에서 '명태회초무침'이라는 이름으로 파는 것 가운데에도 이처럼 말린 살을 무친 것이 있습니다. 날생선이 아니라 말린 황태를 쓰니 집에서도 마음 편히 만들 수 있습니다.\n\n비결은 물을 조금만 뿌려 적시는 것입니다. 물에 담그면 맛이 빠지고 볶으면 뻣뻣해집니다. K-BanChan의 레시피는 물엿 대신 [배즙](/ko/ingredients/main/korean-pear)으로 단맛을 냈습니다.\n\n따뜻한 밥에 얹어 비비거나 [소면](/ko/ingredients/main/noodles), 냉면에 고명으로 올려도 좋습니다. 하룻밤 두면 양념이 속까지 배어 더 부드러워집니다. [수육](/ko/banchan/suyuk-bossam) 옆에 놓으면 기름진 맛을 새콤하게 잡아 줍니다.",
+        "modified_recipe": [
+          "북어초무침: 북어채로 만들 때는 물을 1~2큰술 더 뿌려 충분히 적십니다.",
+          "무 황태초무침: 굵게 채 썬 무 150g을 소금과 식초에 절여 꼭 짠 뒤 함께 버무립니다.",
+          "황태 비빔국수: 삶아 헹군 소면에 황태초무침과 채 썬 오이를 얹어 비빕니다.",
+          "글루텐 없이: 밀이 들지 않은 고추장과 글루텐 프리 간장을 쓰세요.",
+          "해외에서 만들기: 황태채는 한국 마트에서 dried pollock strips로 찾습니다. 배즙은 간 배나 사과즙으로 대신합니다."
+        ],
+        "yield_description": "4인분",
+        "ingredients": [
+          "[황태](/ko/ingredients/main/pollack)채 80g",
+          "물 5큰술",
+          "[쪽파](/ko/ingredients/seasoning/scallion) 3줄기",
+          "[참기름](/ko/ingredients/seasoning/sesame-oil) 1큰술",
+          "[통깨](/ko/ingredients/garnish/whole-sesame) 1큰술",
+          "양념: [고추장](/ko/ingredients/seasoning/gochujang) 3큰술, [고춧가루](/ko/ingredients/seasoning/chili-powder) 2큰술, [식초](/ko/ingredients/seasoning/vinegar) 3큰술, [배즙](/ko/ingredients/main/korean-pear) 5큰술, [진간장](/ko/ingredients/seasoning/ganjang) 1큰술, [다진 마늘](/ko/ingredients/seasoning/garlic) 1큰술"
+        ],
+        "instructions": [
+          {
+            "name": "황태채 손질",
+            "text": "황태채는 손으로 만져 가시를 골라내고, 긴 것은 5cm 길이로 자르고 굵은 것은 가늘게 찢습니다.",
+            "duration": "PT420S"
+          },
+          {
+            "name": "적시기",
+            "text": "황태채에 물 5큰술을 고루 뿌려 섞고 뚜껑을 덮어 20분 둡니다.",
+            "duration": "PT1200S"
+          },
+          {
+            "name": "양념 만들기",
+            "text": "양념 재료를 모두 섞어 10분쯤 두어 고춧가루를 불립니다. 황태채를 적시는 동안 만들어 둡니다.",
+            "duration": "PT600S"
+          },
+          {
+            "name": "버무리기",
+            "text": "부드러워진 황태채에 양념을 넣고 속까지 배도록 조물조물 무칩니다.",
+            "duration": "PT240S"
+          },
+          {
+            "name": "마무리",
+            "text": "송송 썬 쪽파와 참기름, 통깨를 넣어 가볍게 섞고 10분쯤 두었다가 냅니다.",
+            "duration": "PT600S"
+          }
+        ],
+        "tips": [
+          "황태채에는 잔가시가 남아 있을 수 있습니다. 아이가 먹을 때는 손으로 만져 꼼꼼히 골라내세요.",
+          "물에 담가 불리지 마세요. 뿌려서 적셔야 황태 맛이 빠지지 않습니다.",
+          "불에 볶지 말고 그대로 무치세요. 볶으면 살이 오그라들고 뻣뻣해집니다.",
+          "황태가 양념을 빨아들이니 처음에는 조금 흥건하다 싶게 무치세요. 되직해지면 배즙을 1큰술 더합니다.",
+          "무친 뒤에는 냉장고에 두고 사나흘 안에 드세요. 사진은 시판 제품을 담은 모습입니다."
+        ],
+        "keywords": [
+          "황태초무침",
+          "황태채무침",
+          "황태채초무침",
+          "황태 요리",
+          "북어채무침",
+          "새콤한 황태무침",
+          "냉면 고명",
+          "hwangtae-chomuchim",
+          "Korean dried pollock salad",
+          "spicy dried pollock"
+        ]
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "banchan-124",
+    "course": "banchan",
+    "slug": "bomdong-geotjeori",
+    "uksc_code": "UKSC-G1-011",
+    "food_type": "G1",
+    "main_cooking_method": "M55",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
+    "image_file": "bomdong-geotjeori.webp",
+    "image_url": "/images/banchan/bomdong-geotjeori.webp",
+    "has_image": true,
+    "image_source": "own",
+    "image_credit": "",
+    "image_license": "K-BanChan Original",
+    "image_source_url": "",
+    "related_story": "",
+    "refs": [
+      "KBC-0124",
+      "KBC-0145"
+    ],
+    "is_published": false,
+    "published_date": "",
+    "modified_date": "2026-12-23",
+    "total_time": "PT20M",
+    "is_vegetarian": false,
+    "is_vegan": false,
+    "is_halal_possible": true,
+    "is_gluten_free": true,
+    "translations": {
+      "ko": {
+        "name": "봄동겉절이",
+        "alt_names": [
+          "봄동김치",
+          "봄동무침"
+        ],
+        "description": "봄동겉절이는 겨울을 난 납작한 배추 봄동을 절이지 않거나 살짝만 절여 액젓과 고춧가루 양념에 바로 무쳐 먹는 봄맛 김치입니다.",
+        "summary": "봄동겉절이는 [봄동](/ko/ingredients/main/napa-cabbage)을 먹기 좋게 뜯어 액젓과 [고춧가루](/ko/ingredients/seasoning/chili-powder), [마늘](/ko/ingredients/seasoning/garlic) 양념에 바로 무친 즉석 김치입니다. 봄동은 겨울 들판에서 속이 차지 않고 잎이 옆으로 퍼진 채 자란 배추입니다. 잎이 조금 두툼하지만 연하고, 씹을수록 고소하고 답니다.\n\n겉절이는 이름 그대로 채소의 겉만 살짝 절여 무치는 김치입니다. 오래 익혀 두고 먹는 [김장김치](/ko/banchan/baechu-kimchi)와 달리 무쳐서 바로 먹습니다. 전주에서는 '생지', 경상도에서는 '날김치'라고도 부릅니다. 김장김치가 시어 물릴 무렵에 나오는 봄동겉절이는 겨울이 끝났음을 알리는 밥상 위의 봄소식이었습니다.\n\n겉절이가 김치인지에 대해서는 의견이 갈리기도 합니다. 발효를 거치지 않으니 김치에서 빼야 한다는 견해가 있지만, 한국인의 밥상에서는 담가서 바로 먹는 김치로 여깁니다. 발효된 맛이 낯선 사람에게는 샐러드처럼 다가가기 쉬운 김치이기도 합니다.\n\n봄동은 [소금](/ko/ingredients/seasoning/salt)에 오래 절이면 단맛이 빠집니다. K-BanChan의 레시피는 절이는 과정을 줄이고, [설탕](/ko/ingredients/seasoning/sugar) 대신 [배즙](/ko/ingredients/main/korean-pear)으로 맛을 냈습니다. 먹을 만큼만 무쳐 그 자리에서 드세요.\n\n[된장찌개](/ko/banchan/doenjang-jjigae)와 보리밥, 봄동겉절이면 소박한 봄 밥상이 차려집니다. 고기를 구울 때 [상추](/ko/ingredients/main/lettuce) 대신 곁들여도 산뜻합니다. [참기름](/ko/ingredients/seasoning/sesame-oil)을 빼고 무치면 맛이 더 깔끔합니다.",
+        "modified_recipe": [
+          "간장 봄동겉절이: 액젓 대신 국간장으로 간하면 비건으로 즐길 수 있습니다(글루텐이 걱정되면 글루텐 프리 간장).",
+          "굴 봄동김치: 굴과 미나리, 실파를 넣어 버무리는 제주식입니다. 생굴은 '생식용'만 쓰고 바로 드세요.",
+          "봄동비빔밥: 겉절이를 따뜻한 밥에 얹고 달걀프라이와 참기름을 더합니다.",
+          "해외에서 만들기: 봄동이 없으면 배추 속잎이나 어린 양배추, 로메인으로 만들어 보세요."
+        ],
+        "yield_description": "4인분",
+        "ingredients": [
+          "[봄동](/ko/ingredients/main/napa-cabbage) 1포기(300g)",
+          "[쪽파](/ko/ingredients/seasoning/scallion) 4줄기",
+          "양념: [고춧가루](/ko/ingredients/seasoning/chili-powder) 3큰술, [멸치액젓](/ko/ingredients/seasoning/anchovy-fish-sauce) 2큰술, [배즙](/ko/ingredients/main/korean-pear) 3큰술, [다진 마늘](/ko/ingredients/seasoning/garlic) 1큰술, 다진 [생강](/ko/ingredients/seasoning/ginger) ¼작은술",
+          "[참기름](/ko/ingredients/seasoning/sesame-oil) 1작은술",
+          "[통깨](/ko/ingredients/garnish/whole-sesame) 1큰술"
+        ],
+        "instructions": [
+          {
+            "name": "봄동 손질",
+            "text": "봄동은 밑동을 잘라 잎을 떼고 흐르는 물에 씻어 물기를 뺍니다. 큰 잎은 길게 두세 갈래로 찢습니다.",
+            "duration": "PT360S"
+          },
+          {
+            "name": "쪽파 썰기",
+            "text": "쪽파는 4cm 길이로 썹니다.",
+            "duration": "PT60S"
+          },
+          {
+            "name": "양념 만들기",
+            "text": "고춧가루, 멸치액젓, 배즙, 다진 마늘, 다진 생강을 섞어 10분쯤 둡니다.",
+            "duration": "PT600S"
+          },
+          {
+            "name": "무치기",
+            "text": "큰 그릇에 봄동과 쪽파를 담고 양념을 넣어 잎이 꺾이지 않게 살살 버무립니다.",
+            "duration": "PT120S"
+          },
+          {
+            "name": "마무리",
+            "text": "참기름과 통깨를 넣어 한 번 더 섞어 바로 냅니다.",
+            "duration": "PT30S"
+          }
+        ],
+        "tips": [
+          "씻은 뒤 물기를 잘 빼야 양념이 묽어지지 않습니다.",
+          "양념을 먼저 섞어 고춧가루를 불리면 색이 곱고 풋내가 나지 않습니다.",
+          "손끝으로 가볍게 무치세요. 세게 주무르면 풋내가 납니다.",
+          "먹기 직전에 무쳐야 아삭합니다. 양념만 미리 만들어 냉장해 두면 편합니다.",
+          "봄동은 잎이 짧고 속이 노란 것이 답니다."
+        ],
+        "keywords": [
+          "봄동겉절이",
+          "봄동겉절이 만드는 법",
+          "봄동김치",
+          "봄동무침",
+          "봄 김치",
+          "즉석 김치",
+          "bomdong-geotjeori",
+          "fresh kimchi salad",
+          "Korean spring cabbage kimchi"
+        ]
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "banchan-125",
+    "course": "banchan",
+    "slug": "seokbakji",
+    "uksc_code": "UKSC-G1-012",
+    "food_type": "G1",
+    "main_cooking_method": "M55",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
+    "image_file": "seokbakji.webp",
+    "image_url": "/images/banchan/seokbakji.webp",
+    "has_image": true,
+    "image_source": "own",
+    "image_credit": "",
+    "image_license": "K-BanChan Original",
+    "image_source_url": "",
+    "related_story": "",
+    "refs": [
+      "KBC-0087",
+      "KBC-0134"
+    ],
+    "is_published": false,
+    "published_date": "",
+    "modified_date": "2026-12-23",
+    "total_time": "PT2H20M",
+    "is_vegetarian": false,
+    "is_vegan": false,
+    "is_halal_possible": true,
+    "is_gluten_free": true,
+    "translations": {
+      "ko": {
+        "name": "섞박지",
+        "alt_names": [
+          "석박지",
+          "무섞박지",
+          "설렁탕집 김치"
+        ],
+        "description": "섞박지는 무를 큼직하고 납작하게 썰어 젓갈과 고춧가루 양념에 버무린 김치로, 설렁탕과 국밥에 곁들이는 시원한 무김치로 이름났습니다.",
+        "summary": "섞박지는 무를 큼직하고 납작하게 썰어 젓갈과 [고춧가루](/ko/ingredients/seasoning/chili-powder) 양념에 버무려 익힌 김치입니다. 베어 물면 아삭한 무에서 시원한 물이 나와, 설렁탕이나 국밥처럼 뜨거운 국물 음식과 잘 어울립니다.\n\n이름은 여러 재료를 '섞어' 담근다는 데서 왔습니다. 흔히 '석박지'라고도 적지만 표준어는 '섞박지'입니다. 지금은 무만으로 담근 것이 많지만, 본래는 무와 [배추](/ko/ingredients/main/napa-cabbage)에 [오이](/ko/ingredients/main/cucumber), [가지](/ko/ingredients/main/eggplant), 동아를 함께 넣고 젓갈과 해산물로 맛을 낸 호화로운 김치였습니다. 1795년 정조가 어머니 혜경궁 홍씨의 회갑 잔치를 기록한 『원행을묘정리의궤』에 '교침채(交沈菜)'라는 이름으로 나옵니다. 1809년 『규합총서』는 조기젓, 준치젓, 밴댕이젓에 [전복](/ko/ingredients/main/abalone), 소라, [낙지](/ko/ingredients/main/nakji)까지 넣어 켜켜이 담그는 법을 자세히 적었습니다.\n\n젓갈이 비싸던 시절에는 양반가에서나 담글 수 있는 귀한 김치였습니다. 19세기에 [고추](/ko/ingredients/seasoning/red-chili-pepper)가 널리 쓰이면서 오늘날처럼 붉은 섞박지가 되었고, 경상남도에서는 전어젓이나 갈치젓을 넣어 전어섞박지, 갈치섞박지로 담급니다.\n\n깍두기보다 크게 썰기 때문에 속까지 간이 배려면 충분히 절여야 합니다. K-BanChan의 레시피는 [설탕](/ko/ingredients/seasoning/sugar) 대신 배와 [양파](/ko/ingredients/main/onion)를 갈아 넣어 시원한 단맛을 냈습니다.\n\n잘 익은 섞박지 국물은 설렁탕에 두어 숟가락 넣어 간을 맞추기도 합니다. 라면이나 칼국수에 곁들여도 좋습니다.",
+        "modified_recipe": [
+          "배추섞박지: 절인 배추를 넓적하게 썰어 무와 함께 버무리면 옛 섞박지에 가까워집니다.",
+          "갈치섞박지: 삭힌 갈치젓을 넣어 담그는 경남식입니다.",
+          "백섞박지: 고춧가루를 빼고 배와 생강을 넉넉히 넣어 맑게 담급니다.",
+          "비건으로: 새우젓과 멸치액젓 대신 소금과 다시마 우린 물로 간합니다.",
+          "해외에서 만들기: 한국 무가 없으면 daikon을 쓰세요. 물이 많으니 절이는 시간을 30분쯤 늘립니다."
+        ],
+        "yield_description": "무 2kg 분량(숙성 2~5일 별도)",
+        "ingredients": [
+          "[무](/ko/ingredients/main/radish) 1개(2kg)",
+          "[굵은소금](/ko/ingredients/seasoning/salt) 4큰술",
+          "[쪽파](/ko/ingredients/seasoning/scallion) 50g",
+          "[고춧가루](/ko/ingredients/seasoning/chili-powder) ⅔컵",
+          "[새우젓](/ko/ingredients/seasoning/salted-shrimp) 3큰술",
+          "[멸치액젓](/ko/ingredients/seasoning/anchovy-fish-sauce) 2큰술",
+          "[다진 마늘](/ko/ingredients/seasoning/garlic) 3큰술",
+          "다진 [생강](/ko/ingredients/seasoning/ginger) 1작은술",
+          "[배](/ko/ingredients/main/korean-pear) ¼개",
+          "[양파](/ko/ingredients/main/onion) ½개",
+          "찹쌀풀: [찹쌀가루](/ko/ingredients/seasoning/glutinous-rice-flour) 1½큰술, 물 1컵"
+        ],
+        "instructions": [
+          {
+            "name": "무 썰기",
+            "text": "무는 깨끗이 씻어 껍질째 길이로 가른 뒤 가로세로 5cm, 두께 2cm로 큼직하게 썹니다.",
+            "duration": "PT600S"
+          },
+          {
+            "name": "절이기",
+            "text": "굵은소금을 고루 뿌려 1시간 30분쯤 절입니다. 중간에 한두 번 뒤집고, 체에 밭쳐 물기를 뺍니다.",
+            "duration": "PT5400S"
+          },
+          {
+            "name": "찹쌀풀 쑤기",
+            "text": "물에 찹쌀가루를 풀어 저으며 끓여 묽은 풀을 쑤고 식힙니다.",
+            "duration": "PT600S"
+          },
+          {
+            "name": "양념 만들기",
+            "text": "배와 양파를 갈아 찹쌀풀, 고춧가루, 새우젓, 멸치액젓, 마늘, 생강과 섞어 10분 둡니다.",
+            "duration": "PT900S"
+          },
+          {
+            "name": "버무리기",
+            "text": "절인 무에 양념을 넣어 고루 버무리고, 4cm로 썬 쪽파를 넣어 섞습니다.",
+            "duration": "PT420S"
+          },
+          {
+            "name": "익히기",
+            "text": "통에 눌러 담아 실온에서 하루쯤 두었다가 냉장고로 옮깁니다. 2~5일 뒤부터 맛이 듭니다.",
+            "duration": "PT300S"
+          }
+        ],
+        "tips": [
+          "무는 단단하고 묵직한 것을 고르세요. 겨울 무가 가장 달고 시원합니다.",
+          "절인 뒤 헹구지 말고 물기만 빼세요. 헹구면 무의 단맛이 빠집니다. 짜면 소금을 줄여 절이세요.",
+          "고춧가루로 먼저 색을 들인 뒤 나머지 양념을 넣으면 빛깔이 곱습니다.",
+          "통에 담을 때 꾹꾹 눌러 공기를 빼야 무르지 않습니다.",
+          "여름에는 실온에 두는 시간을 반나절로 줄이세요."
+        ],
+        "keywords": [
+          "섞박지",
+          "석박지",
+          "섞박지 담그는 법",
+          "설렁탕집 깍두기",
+          "무김치",
+          "국밥집 김치",
+          "seokbakji",
+          "large-cut radish kimchi",
+          "Korean radish kimchi"
+        ]
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "banchan-126",
+    "course": "banchan",
+    "slug": "nakji-jeot",
+    "uksc_code": "UKSC-G3-006",
+    "food_type": "G3",
+    "main_cooking_method": "M55",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
+    "image_file": "nakji-jeot.webp",
+    "image_url": "/images/banchan/nakji-jeot.webp",
+    "has_image": true,
+    "image_source": "own",
+    "image_credit": "",
+    "image_license": "K-BanChan Original",
+    "image_source_url": "",
+    "related_story": "",
+    "refs": [
+      "KBC-0124"
+    ],
+    "is_published": false,
+    "published_date": "",
+    "modified_date": "2026-12-23",
+    "total_time": "PT40M",
+    "is_vegetarian": false,
+    "is_vegan": false,
+    "is_halal_possible": true,
+    "is_gluten_free": true,
+    "translations": {
+      "ko": {
+        "name": "낙지젓",
+        "alt_names": [
+          "낙지젓갈",
+          "양념낙지젓"
+        ],
+        "description": "낙지젓은 낙지를 소금에 절인 뒤 고춧가루와 마늘 양념에 버무려 짧게 숙성한 젓갈로, 꼬들꼬들 씹히는 맛이 좋은 밥반찬입니다.",
+        "summary": "낙지젓은 낙지를 [소금](/ko/ingredients/seasoning/salt)에 절여 물기를 뺀 뒤 [고춧가루](/ko/ingredients/seasoning/chili-powder), [마늘](/ko/ingredients/seasoning/garlic), [고추](/ko/ingredients/seasoning/red-chili-pepper) 양념에 버무린 양념젓갈입니다. 꼬들꼬들하게 씹히는 맛과 매콤짭짤한 양념이 좋아 뜨거운 밥에 한 점씩 얹어 먹습니다.\n\n낙지는 서해안과 남해안의 갯벌에서 납니다. 예부터 회와 국, 구이로 즐겼고 『자산어보』에도 그 맛이 달다고 적혀 있습니다. 그런데 낙지젓에 대한 옛 기록은 찾아보기 어렵습니다. 낙지가 많이 잡히던 고장에서는 싱싱할 때 바로 먹었지 젓갈로 담그지 않았다고 합니다. 『한국 의식주 생활 사전』은 수입 낙지가 들어온 뒤에 낙지젓을 담갔다는 전북 지역의 설명을 전하며, 그 역사가 길지 않다고 봅니다.\n\n오래된 음식은 아니지만 낙지젓은 금세 인기를 얻었습니다. [새우젓](/ko/ingredients/seasoning/salted-shrimp)이나 멸치젓처럼 소금을 많이 넣어 오래 삭히는 젓갈이 아니라, 소금을 적게 쓰고 짧게 숙성해 바로 먹는 젓갈입니다. [명란젓](/ko/banchan/myeongnanjeot), [창난젓](/ko/banchan/changnanjeot)과 함께 해외 동포에게 보내는 젓갈로도 손꼽힙니다.\n\n소금이 적은 만큼 오래 두지 못합니다. K-BanChan의 레시피는 물엿 없이 만들며, 낙지를 데쳐 쓰는 방법도 함께 소개합니다. 가게에서 파는 낙지젓을 사서 [참기름](/ko/ingredients/seasoning/sesame-oil)과 [통깨](/ko/ingredients/garnish/whole-sesame)만 더해 내는 집도 많습니다.\n\n누룽지나 흰죽에 조금씩 얹어 먹으면 별미입니다. 짠맛이 있으니 한 번에 한두 점씩, [오이](/ko/ingredients/main/cucumber)나 두부처럼 담담한 재료와 함께 드세요.",
+        "modified_recipe": [
+          "데친 낙지무침: 낙지를 끓는 물에 속까지 익도록 데쳐 식힌 뒤 같은 양념에 무쳐 바로 먹습니다.",
+          "무말랭이 낙지젓: 불려 꼭 짠 무말랭이를 함께 버무리면 양이 늘고 덜 짭니다.",
+          "낙지젓 비빔밥: 따뜻한 밥에 낙지젓과 김가루, 참기름을 얹어 비빕니다.",
+          "해외에서 만들기: 냉동 낙지나 작은 문어(baby octopus)를 데쳐서 쓰세요."
+        ],
+        "yield_description": "6~8인분(냉장 숙성 2~3일 별도)",
+        "ingredients": [
+          "[낙지](/ko/ingredients/main/nakji)(냉동했던 것) 500g",
+          "[굵은소금](/ko/ingredients/seasoning/salt) 2큰술(절임용)",
+          "[마늘](/ko/ingredients/seasoning/garlic) 5쪽",
+          "[풋고추](/ko/ingredients/seasoning/green-chili-pepper) 2개",
+          "[홍고추](/ko/ingredients/seasoning/red-chili-pepper) 1개",
+          "[고춧가루](/ko/ingredients/seasoning/chili-powder) 4큰술",
+          "[멸치액젓](/ko/ingredients/seasoning/anchovy-fish-sauce) 1큰술",
+          "다진 [생강](/ko/ingredients/seasoning/ginger) ½작은술",
+          "[배즙](/ko/ingredients/main/korean-pear) 2큰술",
+          "[참기름](/ko/ingredients/seasoning/sesame-oil) 1작은술",
+          "[통깨](/ko/ingredients/garnish/whole-sesame) 1작은술",
+          "손질용: [밀가루](/ko/ingredients/seasoning/wheat-flour) 3큰술"
+        ],
+        "instructions": [
+          {
+            "name": "손질하기",
+            "text": "낙지는 내장과 먹통, 눈, 입을 떼어 내고 밀가루로 주물러 여러 번 헹군 뒤 물기를 닦습니다.",
+            "duration": "PT900S"
+          },
+          {
+            "name": "절이기",
+            "text": "낙지를 2~3cm 길이로 썰어 굵은소금에 버무리고 냉장고에서 3시간쯤 절입니다.",
+            "duration": "PT10800S"
+          },
+          {
+            "name": "물기 빼기",
+            "text": "절인 낙지를 찬물에 재빨리 헹구고 체에 밭쳐 물기를 꼭 짭니다.",
+            "duration": "PT600S"
+          },
+          {
+            "name": "썰기",
+            "text": "마늘은 얇게 저미고 고추는 송송 썹니다.",
+            "duration": "PT180S"
+          },
+          {
+            "name": "버무리기",
+            "text": "낙지에 고춧가루를 먼저 버무려 색을 들인 뒤 멸치액젓, 생강, 배즙, 마늘, 고추를 넣어 섞습니다.",
+            "duration": "PT240S"
+          },
+          {
+            "name": "숙성하기",
+            "text": "소독한 유리 용기에 눌러 담아 냉장고에서 2~3일 익힙니다. 먹을 때 참기름과 통깨를 넣어 무칩니다.",
+            "duration": "PT300S"
+          }
+        ],
+        "tips": [
+          "익히지 않은 해산물입니다. 싱싱한 것을 고르고, 손질부터 숙성까지 줄곧 냉장 온도를 지키세요.",
+          "소금을 적게 쓰는 젓갈이라 오래 두지 못합니다. 냉장고에 두고 일주일 안에 드세요.",
+          "임산부와 어린이, 간 질환이나 당뇨병이 있거나 면역력이 약한 분은 데친 낙지로 만들어 드세요.",
+          "물기를 꼭 짜야 양념이 묽어지지 않고 꼬들꼬들합니다.",
+          "시판 낙지젓을 살 때는 원산지와 원재료를 보고, 사 온 뒤에는 표시된 보관법과 소비기한을 지키세요. 사진은 시판 낙지젓을 담은 모습입니다.",
+          "덜어 낼 때는 물기 없는 깨끗한 젓가락을 쓰세요."
+        ],
+        "keywords": [
+          "낙지젓",
+          "낙지젓갈",
+          "낙지젓 만드는 법",
+          "양념젓갈",
+          "저염 젓갈",
+          "밥도둑 반찬",
+          "nakji-jeot",
+          "salted octopus",
+          "Korean octopus jeotgal"
+        ]
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "banchan-127",
+    "course": "banchan",
+    "slug": "yangnyeom-gejang",
+    "uksc_code": "UKSC-G3-007",
+    "food_type": "G3",
+    "main_cooking_method": "M55",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
+    "image_file": "yangnyeom-gejang.webp",
+    "image_url": "/images/banchan/yangnyeom-gejang.webp",
+    "has_image": true,
+    "image_source": "own",
+    "image_credit": "",
+    "image_license": "K-BanChan Original",
+    "image_source_url": "",
+    "related_story": "",
+    "refs": [
+      "KBC-0095",
+      "KBC-0124"
+    ],
+    "is_published": false,
+    "published_date": "",
+    "modified_date": "2026-12-23",
+    "total_time": "PT1H20M",
+    "is_vegetarian": false,
+    "is_vegan": false,
+    "is_halal_possible": true,
+    "is_gluten_free": false,
+    "translations": {
+      "ko": {
+        "name": "양념게장",
+        "alt_names": [
+          "꽃게무침",
+          "매운 게장",
+          "게무침"
+        ],
+        "description": "양념게장은 손질한 꽃게를 고춧가루와 간장, 마늘 양념에 버무린 음식으로, 매콤한 양념과 달큰한 게살이 어우러진 밥도둑입니다.",
+        "summary": "양념게장은 토막 낸 [꽃게](/ko/ingredients/main/crab)를 [고춧가루](/ko/ingredients/seasoning/chili-powder)와 [간장](/ko/ingredients/seasoning/ganjang), [마늘](/ko/ingredients/seasoning/garlic), [생강](/ko/ingredients/seasoning/ginger) 양념에 버무린 음식입니다. 껍데기를 잡고 살을 쭉 빨아 먹은 뒤, 남은 양념에 밥을 비비는 재미까지 있어 '밥도둑'이라 불립니다.\n\n게장은 오래된 음식이지만 양념게장은 비교적 젊은 음식입니다. 『한식문화사전』에 따르면 게장은 본래 장에 절인 게, 곧 [간장게장](/ko/ingredients/main/crab)을 뜻했습니다. 조선시대에는 '게젓'이라 불렀고, [소금](/ko/ingredients/seasoning/salt)이나 간장, 술지게미에 담가 오래 두고 먹었습니다. 양념게장이 1990년대 무렵 널리 퍼지자, 둘을 구분하려고 '간장게장'이라는 말이 생긴 것으로 봅니다. 그래서 양념게장은 엄밀히 말하면 게장보다 게무침에 가깝다고도 합니다.\n\n게를 붉은 양념에 버무리는 방식 자체는 고장마다 있었습니다. 전라남도와 경상남도에서는 간장에 재웠던 꽃게를 건져 고춧가루와 마늘, 생강으로 버무렸고, 경상북도에서는 조핏가루를 넣어 향을 냈습니다.\n\n게는 살이 꽉 찬 것을 골라야 합니다. 봄에는 알이 찬 암게, 가을에는 살이 오른 수게를 으뜸으로 칩니다. 익히지 않고 먹는 음식이니 신선도와 냉장 보관을 꼭 지켜야 합니다. K-BanChan의 레시피는 물엿을 빼고 배와 [양파](/ko/ingredients/main/onion)로 단맛을 냈습니다.\n\n뜨거운 흰밥과 맑은국, 구운 김을 곁들이면 매운맛이 부드러워집니다. 간이 센 편이니 다른 반찬은 심심하게 차리는 것이 좋습니다.",
+        "modified_recipe": [
+          "찐 게 양념무침: 게를 15분쯤 완전히 쪄서 식힌 뒤 같은 양념에 버무리면 누구나 안심하고 먹을 수 있습니다.",
+          "간장 밑간 양념게장: 게를 간장에 3시간쯤 재웠다 건져 버무리면 간이 깊게 뱁니다.",
+          "양념게장 비빔밥: 남은 양념에 밥과 김가루, 참기름을 넣어 비빕니다.",
+          "해외에서 만들기: 냉동 블루크랩(blue crab)을 쪄서 쓰세요. 날로 먹어도 되는 등급인지 알기 어려우면 반드시 익힙니다."
+        ],
+        "yield_description": "4인분(냉장 숙성 반나절 별도)",
+        "ingredients": [
+          "[꽃게](/ko/ingredients/main/crab)(급속 냉동 또는 활꽃게) 3마리(1kg)",
+          "[쪽파](/ko/ingredients/seasoning/scallion) 5줄기",
+          "[풋고추](/ko/ingredients/seasoning/green-chili-pepper) 1개",
+          "[홍고추](/ko/ingredients/seasoning/red-chili-pepper) 1개",
+          "[통깨](/ko/ingredients/garnish/whole-sesame) 1큰술",
+          "[참기름](/ko/ingredients/seasoning/sesame-oil) 1큰술",
+          "양념: [고춧가루](/ko/ingredients/seasoning/chili-powder) ⅔컵, [진간장](/ko/ingredients/seasoning/ganjang) 5큰술, [멸치액젓](/ko/ingredients/seasoning/anchovy-fish-sauce) 1큰술, [배](/ko/ingredients/main/korean-pear) ¼개, [양파](/ko/ingredients/main/onion) ¼개, [다진 마늘](/ko/ingredients/seasoning/garlic) 3큰술, 다진 [생강](/ko/ingredients/seasoning/ginger) 1큰술"
+        ],
+        "instructions": [
+          {
+            "name": "게 씻기",
+            "text": "꽃게는 솔로 구석구석 문질러 흐르는 물에 씻습니다. 살아 있는 게는 냉동실에 1시간쯤 두었다가 손질합니다.",
+            "duration": "PT900S"
+          },
+          {
+            "name": "손질하기",
+            "text": "배딱지를 떼고 등딱지를 벌려 아가미와 모래주머니를 떼어 냅니다. 다리 끝마디를 자르고 몸통을 4등분합니다.",
+            "duration": "PT900S"
+          },
+          {
+            "name": "물기 빼기",
+            "text": "체에 밭쳐 냉장고에서 30분쯤 물기를 뺍니다.",
+            "duration": "PT1800S"
+          },
+          {
+            "name": "양념 만들기",
+            "text": "배와 양파를 갈아 나머지 양념 재료와 섞고 10분 둡니다.",
+            "duration": "PT720S"
+          },
+          {
+            "name": "버무리기",
+            "text": "게의 잘린 면에 양념이 들어가도록 살살 버무리고, 썬 쪽파와 고추, 참기름, 통깨를 넣습니다.",
+            "duration": "PT300S"
+          },
+          {
+            "name": "맛 들이기",
+            "text": "밀폐 용기에 담아 냉장고에서 반나절쯤 두었다가 먹습니다.",
+            "duration": "PT300S"
+          }
+        ],
+        "tips": [
+          "익히지 않은 음식입니다. 임산부와 어린이, 간 질환이나 당뇨병이 있거나 면역력이 약한 분은 날게 대신 쪄서 버무린 것을 드세요.",
+          "바닷게만 쓰세요. 민물게는 폐흡충이 있을 수 있어 날로 무치면 안 됩니다.",
+          "바닷물이 따뜻한 8~10월에는 비브리오패혈증 환자가 늘어나니 날로 먹지 말고, 손질하는 내내 차게 두세요.",
+          "냉장고에 두고 이틀 안에 드세요. 오래 두면 살이 녹고 비린내가 납니다.",
+          "냉동 꽃게는 냉장실에서 반쯤 녹았을 때 손질하면 살이 흘러나오지 않습니다.",
+          "물기를 충분히 빼야 양념이 묽어지지 않습니다."
+        ],
+        "keywords": [
+          "양념게장",
+          "양념게장 만드는 법",
+          "꽃게무침",
+          "매운 게장",
+          "꽃게 손질",
+          "밥도둑",
+          "yangnyeom-gejang",
+          "spicy marinated crab",
+          "Korean raw crab"
+        ]
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "banchan-128",
+    "course": "banchan",
+    "slug": "gim-jaban",
+    "uksc_code": "UKSC-H1-001",
+    "food_type": "H1",
+    "main_cooking_method": "M42",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
+    "image_file": "gim-jaban.webp",
+    "image_url": "/images/banchan/gim-jaban.webp",
+    "has_image": true,
+    "image_source": "own",
+    "image_credit": "",
+    "image_license": "K-BanChan Original",
+    "image_source_url": "",
+    "related_story": "",
+    "refs": [
+      "KBC-0095",
+      "KBC-0087",
+      "KBC-0145"
+    ],
+    "is_published": false,
+    "published_date": "",
+    "modified_date": "2026-12-23",
+    "total_time": "PT15M",
+    "is_vegetarian": true,
+    "is_vegan": true,
+    "is_halal_possible": true,
+    "is_gluten_free": false,
+    "translations": {
+      "ko": {
+        "name": "김자반",
+        "alt_names": [
+          "김자반볶음",
+          "김볶음",
+          "해의좌반"
+        ],
+        "description": "김자반은 김을 간장과 기름으로 양념해 말리거나 볶은 밑반찬으로, 바삭하고 고소해 밥 한 그릇에 가볍게 곁들이기 좋습니다.",
+        "summary": "김자반은 김에 [간장](/ko/ingredients/seasoning/ganjang)과 기름, 깨를 더해 오래 두고 먹도록 만든 밑반찬입니다. 요즘 집에서 흔히 만드는 것은 잘게 뜯은 김을 기름에 볶은 볶음 김자반으로, 바삭하고 고소해 아이들도 좋아합니다.\n\n'자반'은 한자로 '좌반(佐飯)'이라 쓰고, 밥 먹는 것을 돕는 반찬이라는 뜻입니다. 옛 김자반은 지금과 모양이 달랐습니다. 19세기 말 『시의전서』의 김자반은 김을 여러 장 겹쳐 [진간장](/ko/ingredients/seasoning/ganjang), [깨소금](/ko/ingredients/seasoning/sesame-seed), [고춧가루](/ko/ingredients/seasoning/chili-powder), 기름을 섞은 양념에 적시고 채반에 말린 다음 반듯하게 썰어 먹는 것이었습니다. 찹쌀풀에 양념을 섞어 바르고 말렸다가 구워 먹기도 했습니다. 기름에 튀기는 [김부각](/ko/banchan/gim-bugak)과 달리 김자반은 불에 살짝 굽는 것이 다릅니다.\n\n김자반은 먼 길에 챙겨 가는 반찬이기도 했습니다. 1761년 사신 행렬을 따라 북경에 간 이의봉은 숙소에서 짐 속의 김을 꺼내 먹고, 그 맛이 여덟 가지 진미보다 낫다고 적었습니다. 기름과 간장을 먹여 햇볕에 말린 김이었으니 김자반이었을 것으로 봅니다.\n\n볶음 김자반은 마른 팬에서 김의 수분을 먼저 날리는 것이 중요합니다. K-BanChan의 레시피는 [설탕](/ko/ingredients/seasoning/sugar)을 넣지 않고 간장과 [들기름](/ko/ingredients/seasoning/perilla-oil), 깨만으로 고소한 맛을 냅니다.\n\n반찬이 마땅치 않은 날 뜨거운 밥에 뿌리기만 해도 한 끼가 됩니다. 죽이나 [국수](/ko/ingredients/main/noodles)의 고명으로도 쓰고, 주먹밥에 섞으면 도시락이 간단해집니다.",
+        "modified_recipe": [
+          "옛날식 김자반: 간장, 깨소금, 고춧가루, 참기름을 섞어 김에 바르고 여러 장 겹쳐 말린 뒤 살짝 구워 썹니다.",
+          "견과 김자반: 다진 아몬드나 호두를 볶아 마지막에 섞습니다.",
+          "김자반 주먹밥: 따뜻한 밥에 섞어 동그랗게 뭉치면 도시락으로 좋습니다.",
+          "글루텐 없이: 진간장 대신 글루텐 프리 간장(타마리)이나 소금으로 간하세요.",
+          "해외에서 만들기: 초밥용 김(nori)을 써도 됩니다. 얇으니 볶는 시간을 줄이세요."
+        ],
+        "yield_description": "4인분(밑반찬)",
+        "ingredients": [
+          "[김](/ko/ingredients/main/gim)(재래김 또는 [곱창김](/ko/ingredients/main/gim)) 15장",
+          "[들기름](/ko/ingredients/seasoning/perilla-oil) 1큰술",
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) 1큰술",
+          "[진간장](/ko/ingredients/seasoning/ganjang) 2작은술",
+          "물 2작은술",
+          "[통깨](/ko/ingredients/garnish/whole-sesame) 1큰술",
+          "[소금](/ko/ingredients/seasoning/salt) 약간"
+        ],
+        "instructions": [
+          {
+            "name": "김 뜯기",
+            "text": "김은 티를 골라내고 비닐봉지에 넣어 손으로 비벼 잘게 부숩니다.",
+            "duration": "PT180S"
+          },
+          {
+            "name": "마른 팬에 볶기",
+            "text": "마른 팬을 약불로 달구어 김을 넣고 파릇해질 때까지 저으며 볶아 수분을 날립니다.",
+            "duration": "PT180S"
+          },
+          {
+            "name": "기름 넣기",
+            "text": "들기름과 식용유를 고루 뿌리고 약불에서 2분쯤 뒤적입니다.",
+            "duration": "PT120S"
+          },
+          {
+            "name": "간하기",
+            "text": "진간장과 물을 섞어 팬 가장자리에 조금씩 둘러 넣고 재빨리 섞은 뒤, 다시 바삭해질 때까지 볶습니다.",
+            "duration": "PT180S"
+          },
+          {
+            "name": "마무리",
+            "text": "통깨를 넣고 소금으로 모자란 간을 맞춘 다음 넓은 그릇에 펴서 완전히 식힙니다.",
+            "duration": "PT300S"
+          }
+        ],
+        "tips": [
+          "처음부터 끝까지 약불을 지키세요. 김은 순식간에 탑니다.",
+          "간장은 물과 섞어 조금씩 넣어야 뭉치지 않고 고르게 뱁니다.",
+          "완전히 식힌 뒤 밀폐 용기에 담으세요. 더울 때 담으면 김이 서려 눅눅해집니다.",
+          "눅눅해지면 마른 팬에 약불로 다시 볶으면 바삭함이 돌아옵니다.",
+          "얇은 김밥용 김보다 거칠고 도톰한 재래김이 씹는 맛이 좋습니다."
+        ],
+        "keywords": [
+          "김자반",
+          "김자반 만드는 법",
+          "김자반볶음",
+          "볶음 김자반",
+          "김 밑반찬",
+          "설탕 없는 김자반",
+          "gim-jaban",
+          "seasoned seaweed flakes",
+          "Korean crumbled seaweed"
+        ]
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "banchan-129",
+    "course": "staple",
+    "slug": "deulkkae-juk",
+    "uksc_code": "UKSC-J1-002",
+    "food_type": "J1",
+    "main_cooking_method": "M13",
+    "pre_cooking_method": "",
+    "meal_function": "주식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
+    "image_file": "deulkkae-juk.webp",
+    "image_url": "/images/banchan/deulkkae-juk.webp",
+    "has_image": true,
+    "image_source": "own",
+    "image_credit": "",
+    "image_license": "K-BanChan Original",
+    "image_source_url": "",
+    "related_story": "",
+    "refs": [
+      "KBC-0145",
+      "KBC-0094",
+      "KBC-0124"
+    ],
+    "is_published": false,
+    "published_date": "",
+    "modified_date": "2026-12-23",
+    "total_time": "PT40M",
+    "is_vegetarian": true,
+    "is_vegan": true,
+    "is_halal_possible": true,
+    "is_gluten_free": true,
+    "translations": {
+      "ko": {
+        "name": "들깨죽",
+        "alt_names": [
+          "유죽",
+          "들깨쌀죽"
+        ],
+        "description": "들깨죽은 들깨와 불린 쌀을 갈아 부드럽게 쑨 죽으로, 고소하고 든든해 겨울 아침이나 기운이 없을 때 먹기 좋습니다.",
+        "summary": "들깨죽은 [들깨](/ko/ingredients/seasoning/perilla-seed)를 물과 함께 갈아 불린 쌀과 끓인 죽입니다. 우유처럼 뽀얀 국물에 들깨의 진한 고소함이 배어 있고, 별다른 반찬 없이도 속이 든든합니다.\n\n들깨는 잎은 [깻잎](/ko/ingredients/main/perilla-leaf)으로, 씨는 기름과 가루로 쓰는 버릴 것 없는 작물입니다. 『한국 의식주 생활 사전』은 우리 땅에서 들깨를 기른 역사가 참깨보다 길다고 전합니다. 제주에서는 깻잎을 '유잎'이라 하듯 들깨죽을 '유죽'이라고 부릅니다. 깨로 쑤는 죽에는 참깨죽과 [검은깨](/ko/ingredients/garnish/black-sesame)로 쑤는 흑임자죽도 있는데, 들깨죽은 그 가운데 향이 가장 구수합니다.\n\n죽은 한국 밥상에서 여러 몫을 합니다. 쌀을 아끼는 음식이었고, 새벽에 어른께 올리는 음식이었으며, 아픈 사람을 돌보는 음식이었습니다. 들깨죽은 고기나 해물 없이도 기름지고 부드러워 채식하는 사람에게도 잘 맞습니다.\n\n쑤는 법에서 꼭 지킬 것은 간하는 때입니다. [소금](/ko/ingredients/seasoning/salt)을 먼저 넣으면 죽이 삭아 묽어지므로, 다 끓인 뒤에 간을 맞춥니다. 쌀을 곱게 갈면 미음처럼 매끄럽고, 반쯤만 갈면 쌀알이 씹힙니다.\n\n아침상에는 [동치미](/ko/banchan/dongchimi)나 물김치처럼 맑고 시원한 김치를 곁들입니다. 맛이 순하니 [간장](/ko/ingredients/seasoning/ganjang)이나 소금을 따로 내어 먹는 사람이 간을 맞추게 하면 좋습니다. 지방이 많은 들깨는 적은 양으로도 든든합니다.",
+        "modified_recipe": [
+          "버섯들깨죽: 표고버섯과 느타리버섯을 들기름에 볶아 넣습니다.",
+          "찹쌀들깨죽: 멥쌀의 절반을 찹쌀로 바꾸면 더 차지고 부드럽습니다.",
+          "감자들깨죽: 작게 썬 감자를 쌀과 함께 끓이면 포만감이 좋습니다.",
+          "해외에서 만들기: 들깨는 perilla seed 또는 deulkkae로 찾습니다. 없으면 참깨와 캐슈너트를 섞어 갈면 비슷하게 고소합니다."
+        ],
+        "yield_description": "3인분",
+        "ingredients": [
+          "[멥쌀](/ko/ingredients/main/rice) 1컵(180g)",
+          "[들깨](/ko/ingredients/seasoning/perilla-seed)(껍질 벗긴 것) ½컵(60g)",
+          "물 7컵(1.4L)",
+          "[소금](/ko/ingredients/seasoning/salt) 1작은술"
+        ],
+        "instructions": [
+          {
+            "name": "쌀 불리기",
+            "text": "멥쌀은 씻어 물에 1시간 이상 불린 뒤 체에 밭칩니다.",
+            "duration": "PT3600S"
+          },
+          {
+            "name": "들깨 씻기",
+            "text": "들깨는 물에 담가 뜨는 티를 걷어 내고 여러 번 헹궈 물기를 뺍니다.",
+            "duration": "PT300S"
+          },
+          {
+            "name": "갈기",
+            "text": "들깨에 물 1컵을 넣어 곱게 갈아 고운체에 거르고, 쌀은 물 1컵을 넣어 쌀알이 반쯤 부서지게 갑니다.",
+            "duration": "PT300S"
+          },
+          {
+            "name": "쌀 끓이기",
+            "text": "냄비에 간 쌀과 물 5컵을 붓고 중불에서 바닥까지 저으며 끓입니다.",
+            "duration": "PT900S"
+          },
+          {
+            "name": "들깨 넣기",
+            "text": "쌀이 퍼지면 들깨물을 조금씩 넣고 약불에서 10분쯤 저으며 끓입니다.",
+            "duration": "PT600S"
+          },
+          {
+            "name": "간하기",
+            "text": "불을 끄고 소금으로 간합니다.",
+            "duration": "PT60S"
+          }
+        ],
+        "tips": [
+          "소금은 반드시 마지막에 넣으세요. 먼저 넣으면 죽이 삭아 묽어집니다.",
+          "바닥이 눌어붙기 쉬우니 나무 주걱으로 바닥을 긁듯이 저으세요.",
+          "들깨는 산패하기 쉽습니다. 쓸 만큼만 갈고 남은 들깨는 냉동 보관하세요.",
+          "죽은 식으면서 되직해집니다. 먹고 싶은 농도보다 조금 묽을 때 불을 끄세요.",
+          "시간이 없으면 거피 들깻가루 6큰술과 식은 밥으로 쑤어도 됩니다."
+        ],
+        "keywords": [
+          "들깨죽",
+          "들깨죽 만드는 법",
+          "들깨죽 끓이는 법",
+          "들깻가루 요리",
+          "아침 죽",
+          "채식 죽",
+          "deulkkae-juk",
+          "perilla seed porridge",
+          "Korean porridge",
+          "vegan Korean porridge"
+        ]
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "banchan-130",
+    "course": "staple",
+    "slug": "hobak-juk",
+    "uksc_code": "UKSC-J1-003",
+    "food_type": "J1",
+    "main_cooking_method": "M13",
+    "pre_cooking_method": "",
+    "meal_function": "주식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
+    "image_file": "hobak-juk.webp",
+    "image_url": "/images/banchan/hobak-juk.webp",
+    "has_image": true,
+    "image_source": "own",
+    "image_credit": "",
+    "image_license": "K-BanChan Original",
+    "image_source_url": "",
+    "related_story": "",
+    "refs": [
+      "KBC-0087",
+      "KBC-0037",
+      "KBC-0095"
+    ],
+    "is_published": false,
+    "published_date": "",
+    "modified_date": "2026-12-23",
+    "total_time": "PT1H",
+    "is_vegetarian": true,
+    "is_vegan": true,
+    "is_halal_possible": true,
+    "is_gluten_free": true,
+    "translations": {
+      "ko": {
+        "name": "호박죽",
+        "alt_names": [
+          "늙은호박죽",
+          "단호박죽"
+        ],
+        "description": "호박죽은 푹 삶은 늙은 호박을 곱게 으깨 찹쌀가루를 풀어 쑨 노란 죽으로, 은은한 단맛이 나 입맛이 없을 때도 잘 넘어갑니다.",
+        "summary": "호박죽은 [늙은 호박](/ko/ingredients/main/squash)을 푹 삶아 으깨고 [찹쌀가루](/ko/ingredients/seasoning/glutinous-rice-flour)를 풀어 쑨 죽입니다. 고운 황금빛에 은근한 단맛이 돌고 목 넘김이 부드러워, 아이부터 어르신까지 두루 좋아합니다.\n\n[호박](/ko/ingredients/main/squash)은 임진왜란 무렵 이 땅에 들어온 채소입니다. 처음에는 절에서 많이 먹어 '승소(僧蔬)'라 불렀고, 점차 널리 퍼져 서민의 반찬이 되었습니다. 흉년에는 배를 채우는 구황식품이었습니다. 늙은 호박은 서리가 내린 뒤에 거두어 겨우내 두고 먹을 수 있어서, 채소가 귀한 겨울에 더없이 고마운 먹을거리였습니다.\n\n조선 후기의 문인 윤기는 늙은 호박에서 숨은 인재를 떠올렸습니다. 눈에 띄는 호박은 사람들이 모두 따 갔지만, 덤불 속에 가려져 있던 커다란 호박 하나가 낙엽이 진 뒤에야 모습을 드러냈다는 이야기입니다.\n\n호박죽과 비슷한 음식으로 호박범벅이 있습니다. 팥이나 콩, 밤을 넣고 죽보다 되직하게 쑨 것입니다. K-BanChan의 레시피는 늙은 호박에 단호박을 섞어, [설탕](/ko/ingredients/seasoning/sugar)을 넣지 않아도 달고 색이 진하게 했습니다.\n\n아침 식사로도, 잔칫상의 첫 음식으로도 잘 어울립니다. 맛이 달고 부드러우니 [동치미](/ko/banchan/dongchimi)나 [백김치](/ko/banchan/baek-kimchi)를 곁들이면 물리지 않습니다. 따뜻하게도, 차게 식혀서도 먹습니다. 새알심을 넣으면 한 끼로 든든합니다.",
+        "modified_recipe": [
+          "새알심 호박죽: 찹쌀가루를 익반죽해 동그랗게 빚어 넣고 떠오를 때까지 끓입니다.",
+          "호박범벅: 삶은 팥과 강낭콩을 넣고 찹쌀가루를 늘려 되직하게 쑵니다.",
+          "견과 호박죽: 볶은 호박씨와 잣을 얹으면 고소합니다.",
+          "해외에서 만들기: 늙은 호박 대신 버터넛 스쿼시(butternut squash)나 카보차(kabocha)를 쓰면 됩니다."
+        ],
+        "yield_description": "5인분",
+        "ingredients": [
+          "[늙은 호박](/ko/ingredients/main/squash)(손질한 것) 800g",
+          "단호박(손질한 것) 300g",
+          "[찹쌀가루](/ko/ingredients/seasoning/glutinous-rice-flour) ½컵",
+          "물 4컵(800mL)",
+          "[소금](/ko/ingredients/seasoning/salt) 1작은술",
+          "[대추](/ko/ingredients/main/jujube) 2개"
+        ],
+        "instructions": [
+          {
+            "name": "호박 손질",
+            "text": "호박은 반으로 갈라 씨와 속을 긁어내고 껍질을 벗겨 큼직하게 토막 냅니다.",
+            "duration": "PT900S"
+          },
+          {
+            "name": "삶기",
+            "text": "냄비에 호박과 물 3컵을 넣고 끓어오르면 중약불로 줄여 뚜껑을 덮고 20분쯤 무르게 삶습니다.",
+            "duration": "PT1500S"
+          },
+          {
+            "name": "갈기",
+            "text": "한 김 식힌 뒤 삶은 물과 함께 곱게 갈거나 체에 내립니다.",
+            "duration": "PT300S"
+          },
+          {
+            "name": "찹쌀물 만들기",
+            "text": "찹쌀가루를 물 1컵에 멍울 없이 풉니다.",
+            "duration": "PT120S"
+          },
+          {
+            "name": "끓이기",
+            "text": "간 호박을 다시 끓이다가 찹쌀물을 조금씩 넣으며 저어 걸쭉해질 때까지 약불에서 10분쯤 끓입니다.",
+            "duration": "PT600S"
+          },
+          {
+            "name": "마무리",
+            "text": "소금으로 간하고 돌려 깎아 채 썬 대추를 얹습니다.",
+            "duration": "PT120S"
+          }
+        ],
+        "tips": [
+          "단단한 호박은 전자레인지에 3~4분 돌린 뒤 자르면 칼이 잘 들어갑니다. 손을 다치지 않게 평평한 면을 바닥에 두고 자르세요.",
+          "찹쌀물은 불을 줄이고 조금씩 넣어야 멍울이 지지 않습니다.",
+          "걸쭉한 죽은 끓으면서 튑니다. 긴 주걱을 쓰고 약불을 지키세요.",
+          "단맛이 모자라면 설탕보다 단호박을 조금 더 넣어 보세요. 꿀을 넣은 죽은 돌이 안 된 아기에게 먹이지 마세요.",
+          "호박을 삶아 갈아 얼려 두면 겨우내 손쉽게 쑬 수 있습니다."
+        ],
+        "keywords": [
+          "호박죽",
+          "호박죽 만드는 법",
+          "늙은호박죽",
+          "단호박죽",
+          "설탕 없는 호박죽",
+          "호박범벅",
+          "hobak-juk",
+          "Korean pumpkin porridge",
+          "pumpkin soup Korean"
+        ]
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "banchan-131",
+    "course": "staple",
+    "slug": "janchi-guksu",
+    "uksc_code": "UKSC-M1-001",
+    "food_type": "M1",
+    "main_cooking_method": "M12",
+    "pre_cooking_method": "",
+    "meal_function": "주식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
+    "image_file": "janchi-guksu.webp",
+    "image_url": "/images/banchan/janchi-guksu.webp",
+    "has_image": true,
+    "image_source": "own",
+    "image_credit": "",
+    "image_license": "K-BanChan Original",
+    "image_source_url": "",
+    "related_story": "",
+    "refs": [
+      "KBC-0087",
+      "KBC-0124",
+      "KBC-0095",
+      "KBC-0037"
+    ],
+    "is_published": false,
+    "published_date": "",
+    "modified_date": "2026-12-23",
+    "total_time": "PT40M",
+    "is_vegetarian": false,
+    "is_vegan": false,
+    "is_halal_possible": true,
+    "is_gluten_free": false,
+    "translations": {
+      "ko": {
+        "name": "잔치국수",
+        "alt_names": [
+          "국수장국",
+          "온면",
+          "멸치국수"
+        ],
+        "description": "잔치국수는 삶은 소면에 맑은 장국을 붓고 고명을 얹은 국수로, 긴 면발처럼 오래 잘 살라는 뜻을 담아 잔칫날 손님에게 대접했습니다.",
+        "summary": "잔치국수는 삶아 헹군 [소면](/ko/ingredients/main/noodles)에 뜨거운 장국을 붓고 고명을 얹은 국수입니다. 맑고 시원한 국물에 가는 면발이 술술 넘어가, 한 그릇이 금세 비워집니다.\n\n이름에 잔치가 들어간 까닭은 결혼식과 생일, 환갑날 손님에게 이 [국수](/ko/ingredients/main/noodles)를 냈기 때문입니다. 길게 이어지는 면발에 오래 살고 인연이 이어지라는 뜻을 담았습니다. 지금도 한국 사람은 결혼 계획을 물을 때 \"국수 언제 먹여 줄 거야?\"라고 합니다.\n\n값싸고 흔한 음식이 되었지만 옛날의 국수는 귀했습니다. 고려에 온 송나라 사신의 기록에는 밀이 귀해 큰 예식이 아니면 국수를 먹지 못한다고 나옵니다. 그래서 조선 사람들은 밀가루보다 [메밀가루](/ko/ingredients/main/buckwheat)로 국수를 많이 만들었습니다. 원래 이름은 '국수장국'이고, [쇠고기](/ko/ingredients/main/beef)나 꿩고기로 국물을 냈습니다. [멸치](/ko/ingredients/main/anchovy) 국물에 마른 소면을 쓰는 지금의 모습은 뒤에 자리 잡은 것입니다.\n\n많은 손님을 치르기에도 알맞았습니다. 미리 삶아 사리 지어 둔 국수에 뜨거운 국물을 부었다 따르기를 되풀이하는 '토렴'을 하면, 금세 따뜻한 한 그릇이 됩니다. 집에서도 토렴을 한두 번 해 보세요. 국수가 국물을 미지근하게 식히지 않습니다.\n\n[배추김치](/ko/banchan/baechu-kimchi) 한 접시면 상차림이 끝납니다. 손님이 많을 때는 고명을 미리 만들어 두고 국수만 그때그때 토렴해 내면 됩니다.",
+        "modified_recipe": [
+          "고기 잔치국수: 쇠고기 양지로 국물을 내고 볶은 고기와 지단, 미나리를 올리면 옛 국수장국에 가깝습니다.",
+          "애호박 잔치국수: 채 썬 애호박을 국물에 익히고 달걀을 풀어 간단히 만듭니다.",
+          "채식 잔치국수: 멸치 대신 다시마와 말린 표고로 국물을 내고 달걀지단을 뺍니다. 김치도 젓갈 없는 것을 씁니다.",
+          "해외에서 만들기: 소면은 somyeon 또는 somen으로 찾고, 멸치가 없으면 닭 육수를 씁니다."
+        ],
+        "yield_description": "2인분",
+        "ingredients": [
+          "[소면](/ko/ingredients/main/noodles) 200g",
+          "[달걀](/ko/ingredients/main/egg) 1개",
+          "익은 배추김치 80g",
+          "[김](/ko/ingredients/main/gim) 1장",
+          "[풋고추](/ko/ingredients/seasoning/green-chili-pepper) 1개",
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) 약간",
+          "[국간장](/ko/ingredients/seasoning/ganjang) 1큰술",
+          "[소금](/ko/ingredients/seasoning/salt) 약간",
+          "국물: 물 7컵(1.4L), 국물용 [멸치](/ko/ingredients/main/anchovy) 20마리, [다시마](/ko/ingredients/main/dashima)(10×10cm) 1장, [대파](/ko/ingredients/seasoning/green-onion) ½대",
+          "김치 양념: [참기름](/ko/ingredients/seasoning/sesame-oil) 1작은술, [통깨](/ko/ingredients/garnish/whole-sesame) 1작은술"
+        ],
+        "instructions": [
+          {
+            "name": "국물 내기",
+            "text": "멸치는 내장을 떼고 마른 냄비에 살짝 볶은 뒤 물, 다시마, 대파를 넣습니다. 끓어오르면 다시마를 건지고 15분 더 끓여 거릅니다.",
+            "duration": "PT1500S"
+          },
+          {
+            "name": "간하기",
+            "text": "거른 국물에 국간장과 소금을 넣어 조금 간간하게 맞추고 약불에 올려 뜨겁게 둡니다.",
+            "duration": "PT120S"
+          },
+          {
+            "name": "고명 만들기",
+            "text": "달걀은 풀어 식용유를 얇게 바른 팬에 부쳐 채 썰고, 김치는 송송 썰어 김치 양념에 무칩니다. 김은 구워 부수고 풋고추는 송송 썹니다.",
+            "duration": "PT480S"
+          },
+          {
+            "name": "소면 삶기",
+            "text": "넉넉한 물이 끓으면 소면을 펼쳐 넣습니다. 끓어오를 때마다 찬물을 반 컵씩 두 번 부으며 3~4분 삶습니다.",
+            "duration": "PT240S"
+          },
+          {
+            "name": "헹구기",
+            "text": "찬물에 여러 번 비벼 헹궈 전분을 씻고 물기를 뺀 뒤 한 그릇씩 사리를 짓습니다.",
+            "duration": "PT120S"
+          },
+          {
+            "name": "토렴해 담기",
+            "text": "그릇에 사리를 담고 뜨거운 국물을 부었다 따르기를 한두 번 한 다음, 국물을 넉넉히 붓고 고명을 얹습니다.",
+            "duration": "PT180S"
+          }
+        ],
+        "tips": [
+          "소면은 먹기 직전에 삶으세요. 미리 삶으면 불어서 끈기가 없어집니다.",
+          "찬물에 비벼 헹궈야 면발이 매끄럽고 국물이 탁해지지 않습니다.",
+          "국물은 따로 먹을 때보다 조금 짭짤하게 맞추세요. 면이 들어가면 싱거워집니다.",
+          "삶은 면을 국물에 넣고 다시 끓이지 마세요. 퍼지고 국물이 걸쭉해집니다.",
+          "멸치는 마른 냄비에 볶아 쓰면 비린내가 줄어듭니다."
+        ],
+        "keywords": [
+          "잔치국수",
+          "잔치국수 만드는 법",
+          "멸치국수",
+          "국수장국",
+          "잔치국수 육수",
+          "소면 삶는 법",
+          "토렴",
+          "janchi-guksu",
+          "Korean banquet noodles",
+          "Korean noodle soup"
+        ]
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "banchan-132",
+    "course": "dessert",
+    "slug": "yakgwa",
+    "uksc_code": "UKSC-K1-001",
+    "food_type": "K1",
+    "main_cooking_method": "M44",
+    "pre_cooking_method": "",
+    "meal_function": "후식류",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
+    "image_file": "yakgwa.webp",
+    "image_url": "/images/banchan/yakgwa.webp",
+    "has_image": true,
+    "image_source": "own",
+    "image_credit": "",
+    "image_license": "K-BanChan Original",
+    "image_source_url": "",
+    "related_story": "",
+    "refs": [
+      "KBC-0087",
+      "KBC-0044",
+      "KBC-0124",
+      "KBC-0179",
+      "KBC-0145"
+    ],
+    "is_published": false,
+    "published_date": "",
+    "modified_date": "2026-12-23",
+    "total_time": "PT1H",
+    "is_vegetarian": true,
+    "is_halal_possible": true,
+    "is_gluten_free": false,
+    "translations": {
+      "ko": {
+        "name": "약과",
+        "alt_names": [
+          "유밀과",
+          "과줄"
+        ],
+        "description": "약과는 밀가루를 참기름과 꿀로 반죽해 기름에 천천히 지지고 조청에 재운 한과로, 켜켜이 배어든 달콤하고 고소한 맛이 특징입니다.",
+        "summary": "약과는 [밀가루](/ko/ingredients/seasoning/wheat-flour)에 [참기름](/ko/ingredients/seasoning/sesame-oil)과 꿀을 넣어 반죽하고, 낮은 온도의 기름에 천천히 지진 뒤 [조청](/ko/ingredients/seasoning/jocheong)에 담가 맛을 들인 과자입니다. 겉은 졸깃하고 속은 켜가 살아 있어, 씹을수록 꿀과 참기름, [생강](/ko/ingredients/seasoning/ginger) 향이 배어 나옵니다.\n\n이름의 '약(藥)'은 귀한 재료에서 왔습니다. 옛사람들은 꿀을 약으로 여겨, 꿀과 참기름이 들어간 음식에 약과, 약식, 약고추장처럼 '약' 자를 붙였습니다.\n\n고려시대에 약과는 아주 귀한 과자였습니다. 밀가루부터 나라 밖에서 사들여 오던 재료였고, [계피](/ko/ingredients/seasoning/cinnamon)와 꿀, 참기름도 흔치 않았습니다. 원나라에서는 '고려병(高麗餠)'이라 부르며 즐겼습니다. 그런데 귀족들이 잔치마다 약과를 높이 쌓으며 사치를 부리자, 1192년 명종은 유밀과 대신 과일을 쓰게 했습니다. 조선에서도 태조부터 영조까지 여러 임금이 거듭 금했지만 소용이 없었습니다. 금지령이 되풀이되었다는 것은 그만큼 사람들이 계속 만들어 먹었다는 뜻입니다.\n\n지금은 누구나 즐기는 간식입니다. 그 귀하던 밀가루가 흔해지자 이제는 [찹쌀가루](/ko/ingredients/seasoning/glutinous-rice-flour)로 만든 약과를 더 높게 치기도 하니, 시대마다 약과의 위상이 달라진 셈입니다. 반죽을 치대지 않는 것과 기름 온도를 낮게 지키는 것, 이 두 가지가 맛을 좌우합니다.\n\n크게 만들면 제사상과 잔칫상에 쌓아 올리고, 작게 만들면 찻상에 냅니다. 맛이 진하니 쌉쌀한 차나 따뜻한 우유와 함께 하나씩 즐기기 좋습니다.",
+        "modified_recipe": [
+          "찹쌀약과: 밀가루의 절반을 찹쌀가루로 바꾸면 더 쫀득합니다. 경북 문경의 찹쌀약과도 두 가루를 섞어 만듭니다.",
+          "개성 모약과: 네모나게 썰어 켜를 많이 살리고 속까지 즙청을 배게 합니다.",
+          "구운 약과: 160℃ 오븐에서 20분쯤 구워 즙청하면 기름이 적습니다. 질감은 쿠키에 가깝습니다.",
+          "비건으로: 반죽의 꿀을 조청으로 바꿉니다.",
+          "옛 방식: 물 대신 소주나 청주로 반죽하면 더 바삭합니다(할랄이 아닙니다).",
+          "해외에서 만들기: 중력분은 all-purpose flour, 조청은 현미시럽(brown rice syrup)을 씁니다."
+        ],
+        "yield_description": "약 20개",
+        "ingredients": [
+          "[밀가루](/ko/ingredients/seasoning/wheat-flour)([중력분](/ko/ingredients/seasoning/wheat-flour)) 2컵(220g)",
+          "[참기름](/ko/ingredients/seasoning/sesame-oil) 4큰술",
+          "[소금](/ko/ingredients/seasoning/salt) ½작은술",
+          "[계핏가루](/ko/ingredients/seasoning/cinnamon) ½작은술",
+          "[꿀](/ko/ingredients/main/oyster) 4큰술",
+          "[생강즙](/ko/ingredients/seasoning/ginger) 1큰술",
+          "물 2큰술",
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) 4컵(튀김용)",
+          "[잣가루](/ko/ingredients/garnish/pine-nut) 1큰술",
+          "즙청: [조청](/ko/ingredients/seasoning/jocheong) 1½컵, 물 3큰술, 저민 [생강](/ko/ingredients/seasoning/ginger) 3쪽"
+        ],
+        "instructions": [
+          {
+            "name": "가루 비비기",
+            "text": "밀가루에 소금, 계핏가루, 참기름을 넣고 손으로 고루 비벼 체에 내립니다.",
+            "duration": "PT480S"
+          },
+          {
+            "name": "반죽하기",
+            "text": "꿀과 생강즙, 물을 섞어 가루에 넣고, 치대지 말고 주걱으로 자르듯 한 덩이로 모읍니다.",
+            "duration": "PT300S"
+          },
+          {
+            "name": "모양내기",
+            "text": "반죽을 두세 번 접어 1cm 두께로 밀어 썰거나 약과 틀에 눌러 찍고, 꼬치로 구멍을 몇 개 냅니다.",
+            "duration": "PT900S"
+          },
+          {
+            "name": "즙청 만들기",
+            "text": "즙청 재료를 약불에서 끓어오를 때까지만 데워 식힙니다.",
+            "duration": "PT480S"
+          },
+          {
+            "name": "낮은 온도로 지지기",
+            "text": "기름을 110~120℃로 데워 약과를 넣고, 켜가 일며 떠오를 때까지 10분쯤 천천히 지집니다.",
+            "duration": "PT720S"
+          },
+          {
+            "name": "색 내기",
+            "text": "온도를 140~150℃로 올려 앞뒤로 뒤집으며 갈색이 나게 지지고 기름을 뺍니다.",
+            "duration": "PT420S"
+          },
+          {
+            "name": "즙청에 재우기",
+            "text": "따뜻할 때 즙청에 담가 2시간 이상 재운 뒤 건져 잣가루를 뿌립니다.",
+            "duration": "PT7200S"
+          }
+        ],
+        "tips": [
+          "반죽을 치대면 글루텐이 생겨 딱딱해집니다. 날가루가 조금 보일 때 멈추세요.",
+          "처음부터 뜨거운 기름에 넣으면 겉만 타고 속이 익지 않습니다. 온도계를 쓰면 안전합니다.",
+          "기름을 불에 올린 채 자리를 비우지 마세요. 연기가 나면 바로 불을 끄세요.",
+          "기름을 충분히 뺀 뒤 따뜻할 때 즙청해야 속까지 단맛이 스며듭니다.",
+          "꿀이 들어 있습니다. 돌이 안 된 아기에게는 먹이지 마세요."
+        ],
+        "keywords": [
+          "약과",
+          "약과 만드는 법",
+          "수제 약과",
+          "개성약과",
+          "유밀과",
+          "전통 한과",
+          "명절 간식",
+          "yakgwa",
+          "Korean honey cookie",
+          "Korean honey pastry"
+        ]
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "banchan-133",
+    "course": "dessert",
+    "slug": "kkae-yeotgangjeong",
+    "uksc_code": "UKSC-K6-002",
+    "food_type": "K6",
+    "main_cooking_method": "M15",
+    "pre_cooking_method": "",
+    "meal_function": "후식류",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
+    "image_file": "kkae-yeotgangjeong.webp",
+    "image_url": "/images/banchan/kkae-yeotgangjeong.webp",
+    "has_image": true,
+    "image_source": "own",
+    "image_credit": "",
+    "image_license": "K-BanChan Original",
+    "image_source_url": "",
+    "related_story": "",
+    "refs": [
+      "KBC-0087",
+      "KBC-0145"
+    ],
+    "is_published": false,
+    "published_date": "",
+    "modified_date": "2026-12-23",
+    "total_time": "PT50M",
+    "is_vegetarian": true,
+    "is_halal_possible": true,
+    "is_gluten_free": true,
+    "translations": {
+      "ko": {
+        "name": "깨엿강정",
+        "alt_names": [
+          "깨강정",
+          "참깨강정",
+          "흑임자강정"
+        ],
+        "description": "깨엿강정은 볶은 참깨와 검은깨, 들깨를 엿물에 버무려 얇게 밀어 썬 한과로, 바삭하고 고소해 설날 다과상에 빠지지 않습니다.",
+        "summary": "깨엿강정은 [볶은 깨](/ko/ingredients/seasoning/sesame-seed)를 엿물에 버무려 얇게 펴고, 굳기 전에 썰어 만든 한과입니다. 깨물면 바삭하게 부서지며 고소한 향이 입안에 퍼집니다. [흰깨](/ko/ingredients/seasoning/sesame-seed), [검은깨](/ko/ingredients/garnish/black-sesame), [들깨](/ko/ingredients/seasoning/perilla-seed)로 따로 만들어 돌려 담으면 색도 곱습니다.\n\n엿강정은 곡식이나 견과를 [조청](/ko/ingredients/seasoning/jocheong)이나 엿물에 버무려 굳힌 과자를 두루 이릅니다. 깨뿐 아니라 잣, [호두](/ko/ingredients/garnish/walnut), 땅콩, 콩으로도 만듭니다. 『조선요리제법』에는 잣엿강정, 호두엿강정, 깨엿강정, 콩엿강정 같은 여러 엿강정이 실려 있습니다. 고려시대에 차를 마시는 풍속과 함께 한과가 발달했고, 조선시대에는 임금의 상에서부터 혼례와 제사상까지 두루 올랐습니다. 평범한 집에서는 설을 앞두고 조청을 고아 엿강정을 만드는 것이 명절 준비의 시작이었습니다.\n\n엿강정의 맛은 엿물이 좌우합니다. 조청만 쓰면 늘어지고 굳지 않아, 옛사람들도 [설탕](/ko/ingredients/seasoning/sugar)과 꿀, 엿을 섞어 썼습니다. 엿물이 깨보다 많으면 깨의 맛이 묻힙니다. K-BanChan의 레시피는 조청을 중심으로 하고 설탕은 굳는 데 필요한 만큼만 넣었습니다.\n\n작게 썰어 수정과나 따뜻한 차에 곁들입니다. 한 조각씩 포장해 상자에 담으면 설날 선물로도 좋습니다. 깨와 조청이 주재료라 열량이 높으니 한두 조각씩 천천히 즐기세요.",
+        "modified_recipe": [
+          "견과 엿강정: 땅콩, 호박씨, 말린 크랜베리를 섞어 같은 엿물에 버무립니다.",
+          "쌀엿강정: 튀긴 쌀에 버무려 두툼하게 썹니다.",
+          "생강 엿강정: 엿물에 생강즙 1작은술을 넣으면 뒷맛이 깔끔합니다.",
+          "해외에서 만들기: 조청 대신 현미시럽(brown rice syrup)을 쓰세요. 흰깨와 검은깨만으로도 충분합니다."
+        ],
+        "yield_description": "약 30조각",
+        "ingredients": [
+          "[볶은 참깨](/ko/ingredients/garnish/whole-sesame) 1½컵(180g)",
+          "볶은 [검은깨](/ko/ingredients/garnish/black-sesame) 1½컵(180g)",
+          "볶은 [들깨](/ko/ingredients/seasoning/perilla-seed) 1½컵(170g)",
+          "[잣](/ko/ingredients/garnish/pine-nut) 2큰술",
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) 약간",
+          "엿물: [조청](/ko/ingredients/seasoning/jocheong) 1컵(280g), [설탕](/ko/ingredients/seasoning/sugar) 6큰술, 물 3큰술, [소금](/ko/ingredients/seasoning/salt) ¼작은술"
+        ],
+        "instructions": [
+          {
+            "name": "깨 볶기",
+            "text": "깨는 종류별로 마른 팬에 약불로 볶아 따뜻하게 둡니다.",
+            "duration": "PT600S"
+          },
+          {
+            "name": "틀 준비",
+            "text": "쟁반과 밀대에 식용유를 얇게 바르거나 유산지를 깝니다.",
+            "duration": "PT120S"
+          },
+          {
+            "name": "엿물 끓이기",
+            "text": "냄비에 엿물 재료를 넣고 젓지 않은 채 중약불에서 끓입니다. 찬물에 떨어뜨려 말랑한 덩어리로 뭉치면 불을 끕니다.",
+            "duration": "PT480S"
+          },
+          {
+            "name": "버무리기",
+            "text": "엿물의 3분의 1을 팬에 덜어 약불에 두고 참깨를 넣어 실이 보일 때까지 섞습니다. 검은깨와 들깨도 따로 버무립니다.",
+            "duration": "PT420S"
+          },
+          {
+            "name": "밀기",
+            "text": "뜨거울 때 쟁반에 쏟아 잣을 얹고 밀대로 0.5cm 두께로 폅니다.",
+            "duration": "PT300S"
+          },
+          {
+            "name": "썰기",
+            "text": "만져서 따뜻할 만큼 식으면 네모나 마름모로 썰고, 완전히 식혀 떼어 냅니다.",
+            "duration": "PT900S"
+          }
+        ],
+        "tips": [
+          "엿물은 아주 뜨겁고 살에 달라붙습니다. 긴팔을 입고, 아이가 가까이 오지 않게 하세요.",
+          "깨를 따뜻하게 두어야 엿물이 굳기 전에 고루 섞입니다.",
+          "완전히 식은 뒤에 썰면 부서집니다. 따뜻할 때 칼금을 넣으세요.",
+          "늘어지면 엿물을 덜 졸인 것이고, 딱딱하면 너무 졸인 것입니다. 찬물에 떨어뜨려 확인하세요.",
+          "한 장씩 유산지를 끼워 밀폐해 서늘한 곳에 두세요. 습기를 먹으면 끈적해집니다."
+        ],
+        "keywords": [
+          "깨엿강정",
+          "깨강정 만드는 법",
+          "깨강정",
+          "흑임자강정",
+          "설날 한과",
+          "수제 강정",
+          "kkae-yeotgangjeong",
+          "Korean sesame brittle",
+          "sesame candy",
+          "Korean traditional sweets"
+        ]
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "banchan-134",
+    "course": "dessert",
+    "slug": "siru-tteok",
+    "uksc_code": "UKSC-T1-002",
+    "food_type": "T1",
+    "main_cooking_method": "M21",
+    "pre_cooking_method": "",
+    "meal_function": "후식류",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
+    "image_file": "siru-tteok.webp",
+    "image_url": "/images/banchan/siru-tteok.webp",
+    "has_image": true,
+    "image_source": "own",
+    "image_credit": "",
+    "image_license": "K-BanChan Original",
+    "image_source_url": "",
+    "related_story": "",
+    "refs": [
+      "KBC-0087",
+      "KBC-0095",
+      "KBC-0163"
+    ],
+    "is_published": false,
+    "published_date": "",
+    "modified_date": "2026-12-23",
+    "total_time": "PT1H50M",
+    "is_vegetarian": true,
+    "is_vegan": true,
+    "is_halal_possible": true,
+    "is_gluten_free": true,
+    "translations": {
+      "ko": {
+        "name": "팥시루떡",
+        "alt_names": [
+          "시루떡",
+          "붉은팥시루떡",
+          "고사떡"
+        ],
+        "description": "팥시루떡은 쌀가루와 붉은팥 고물을 켜켜이 안쳐 시루에 찐 떡으로, 고사와 이삿날에 이웃과 나누어 먹던 한국의 대표 떡입니다.",
+        "summary": "팥시루떡은 [쌀가루](/ko/ingredients/seasoning/non-glutinous-rice-flour) 사이사이에 [붉은팥](/ko/ingredients/main/red-bean) 고물을 켜켜이 뿌려 시루에 찐 떡입니다. 포슬포슬한 팥과 촉촉한 떡이 층을 이루고, 달지 않아 물리지 않습니다.\n\n시루는 바닥에 구멍이 뚫린 질그릇으로, 솥에 올려 김으로 음식을 찝니다. 시루떡은 이 그릇의 이름을 딴 떡입니다. 고물 없이 한 덩이로 찌는 백설기와 달리, 켜를 나누어 찌므로 한 켜씩 떼어 먹기 좋습니다. 1670년 무렵의 『음식디미방』은 다른 떡을 설명하면서 '팥시루편처럼 안치라'고 했으니, 그때 이미 누구나 아는 기본 떡이었습니다.\n\n팥의 붉은빛은 나쁜 기운을 막는다고 여겼습니다. 그래서 음력 10월 상달 고사에는 팥시루떡을 쪄서 집을 지키는 신들에게 올리고, 외양간에도 놓아 소와 말의 건강을 빌었습니다. 그런 다음 이웃과 나누어 먹었습니다. 새집으로 이사하면 떡을 돌리는 풍습도 여기서 이어졌습니다. 떡을 건네는 일이 곧 첫인사였던 셈입니다.\n\n집에서는 찜기와 면포만 있으면 찔 수 있습니다. 쌀가루에 물을 알맞게 주고 체에 내리는 것이 부드러운 떡의 비결입니다.\n\n갓 쪄서 김이 오를 때 [동치미](/ko/banchan/dongchimi) 국물과 함께 먹으면 가장 맛있습니다. 한 켜씩 떼어 싸 두면 바쁜 날 아침 식사로도 좋습니다.",
+        "modified_recipe": [
+          "찰시루떡: 찹쌀가루의 비율을 높입니다. 찹쌀은 김이 잘 오르지 않으니 맨 아래 켜는 멥쌀가루로 안칩니다.",
+          "무시루떡: 채 썬 무를 쌀가루에 섞으면 촉촉하고 달큰합니다.",
+          "호박고지 시루떡: 불린 호박고지를 켜 사이에 넣습니다.",
+          "해외에서 만들기: 냉동 습식 쌀가루(frozen wet rice flour)를 한국 마트에서 찾고, 팥은 adzuki bean을 씁니다."
+        ],
+        "yield_description": "8인분",
+        "ingredients": [
+          "[멥쌀가루](/ko/ingredients/seasoning/non-glutinous-rice-flour)(방앗간에서 빻은 습식) 500g",
+          "[찹쌀가루](/ko/ingredients/seasoning/glutinous-rice-flour)(습식) 200g",
+          "[붉은팥](/ko/ingredients/main/red-bean) 2컵(320g)",
+          "물 4~6큰술",
+          "[설탕](/ko/ingredients/seasoning/sugar) 5큰술",
+          "[소금](/ko/ingredients/seasoning/salt) 1작은술(팥고물용)"
+        ],
+        "instructions": [
+          {
+            "name": "팥 삶기",
+            "text": "팥은 씻어 물을 붓고 끓어오르면 첫물을 버립니다. 새 물을 넉넉히 부어 팥알이 쉽게 으깨질 때까지 40분쯤 삶습니다.",
+            "duration": "PT3000S"
+          },
+          {
+            "name": "고물 만들기",
+            "text": "물을 따라 내고 약불에서 수분을 날린 뒤 소금을 넣어 굵게 찧습니다.",
+            "duration": "PT600S"
+          },
+          {
+            "name": "쌀가루 물 주기",
+            "text": "멥쌀가루와 찹쌀가루를 섞고 물을 조금씩 넣어 비빕니다. 손으로 쥐어 뭉치고 가볍게 던져도 깨지지 않으면 알맞습니다.",
+            "duration": "PT420S"
+          },
+          {
+            "name": "체에 내리기",
+            "text": "체에 두 번 내린 뒤 설탕을 가볍게 섞습니다.",
+            "duration": "PT300S"
+          },
+          {
+            "name": "안치기",
+            "text": "찜기에 젖은 면포를 깔고 팥고물, 쌀가루, 팥고물 순으로 켜켜이 고르게 안칩니다.",
+            "duration": "PT300S"
+          },
+          {
+            "name": "찌기",
+            "text": "김이 오른 솥에 올려 뚜껑에 면포를 싸고 센 불에서 25분 찐 뒤, 불을 끄고 5분 뜸을 들입니다.",
+            "duration": "PT1800S"
+          }
+        ],
+        "tips": [
+          "설탕은 찌기 직전에 섞으세요. 미리 넣으면 가루가 뭉쳐 떡이 고르게 익지 않습니다.",
+          "찜기에 안친 뒤 쌀가루를 누르지 마세요. 김이 올라올 틈이 있어야 합니다.",
+          "찌기 전에 칼금을 넣어 두면 익은 뒤 깔끔하게 떨어집니다.",
+          "마른 쌀가루를 쓸 때는 물의 양을 크게 늘려야 합니다. 조금씩 넣으며 뭉치는 정도로 확인하세요.",
+          "남은 떡은 식기 전에 한 조각씩 싸서 얼렸다가 다시 쪄 드세요. 냉장하면 딱딱해집니다."
+        ],
+        "keywords": [
+          "시루떡",
+          "팥시루떡",
+          "시루떡 만드는 법",
+          "고사떡",
+          "이사떡",
+          "찜기 시루떡",
+          "siru-tteok",
+          "red bean rice cake",
+          "Korean steamed rice cake"
+        ]
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "banchan-135",
+    "course": "dessert",
+    "slug": "yakbap",
+    "uksc_code": "UKSC-T1-003",
+    "food_type": "T1",
+    "main_cooking_method": "M21",
+    "pre_cooking_method": "",
+    "meal_function": "후식류",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
+    "image_file": "yakbap.webp",
+    "image_url": "/images/banchan/yakbap.webp",
+    "has_image": true,
+    "image_source": "own",
+    "image_credit": "",
+    "image_license": "K-BanChan Original",
+    "image_source_url": "",
+    "related_story": "",
+    "refs": [
+      "KBC-0087",
+      "KBC-0044",
+      "KBC-0063"
+    ],
+    "is_published": false,
+    "published_date": "",
+    "modified_date": "2026-12-23",
+    "total_time": "PT3H",
+    "is_vegetarian": true,
+    "is_halal_possible": true,
+    "is_gluten_free": false,
+    "translations": {
+      "ko": {
+        "name": "약밥",
+        "alt_names": [
+          "약식",
+          "약반"
+        ],
+        "description": "약밥은 찐 찹쌀에 간장, 꿀, 참기름을 버무리고 밤, 대추, 건포도, 잣을 섞어 다시 찐 달콤한 밥으로, 정월 대보름과 잔칫날에 먹습니다.",
+        "summary": "약밥은 [찹쌀](/ko/ingredients/main/glutinous-rice)을 쪄서 [간장](/ko/ingredients/seasoning/ganjang)과 꿀, [참기름](/ko/ingredients/seasoning/sesame-oil)으로 버무리고 밤과 [대추](/ko/ingredients/main/jujube), 잣을 섞어 다시 찐 음식입니다. 이름은 밥이지만 떡처럼 썰어 후식으로 먹습니다.\n\n약밥에는 까마귀 이야기가 전합니다. 『삼국유사』에 따르면 488년 정월 보름날, 신라 소지왕이 까마귀를 따라갔다가 얻은 글 덕분에 목숨을 구했습니다. 왕은 이날을 까마귀를 기리는 날로 삼고 찰밥을 지어 제사 지내게 했습니다. 그 뒤로 정월 대보름에 약밥을 먹게 되었다고 합니다. 허균도 까마귀에게 약밥을 먹이는 것이 경주의 옛 풍속이라고 적었습니다.\n\n신라의 찰밥은 아무것도 넣지 않은 밥이었을 것으로 보입니다. 고려시대에 꿀과 기름을 섞으면서 지금처럼 달고 윤기 나는 약밥이 되었고, 중국 사람들은 이를 '고려반(高麗飯)'이라 불렀습니다. 꿀을 약으로 여겨 꿀이 든 밥을 약밥이라 한 것은 약과의 이름과 같은 까닭입니다.\n\n옛날에는 양념한 찹쌀을 하루 종일 뭉근히 쪄서 진한 빛깔을 냈습니다. K-BanChan의 레시피는 캐러멜 색소를 쓰지 않고 간장과 대추 달인 물로 색을 냅니다. 요즘은 건포도를 넣는 집이 많아 함께 넣었습니다. 새콤달콤한 맛이 밤의 포슬함과 잘 어울립니다.\n\n식혜나 수정과를 곁들이면 잔칫상의 후식이 되고, 한 조각씩 싸 두면 든든한 간식이 됩니다. 단단히 식힌 뒤 썰어야 단면이 고릅니다.",
+        "modified_recipe": [
+          "압력밥솥 약밥: 불린 찹쌀에 양념과 물 1½컵, 밤, 대추, 건포도를 함께 넣고 취사하면 한 번에 됩니다.",
+          "호두 약밥: 잣 대신 호두와 호박씨를 넣습니다.",
+          "한입 약밥: 작은 틀에 눌러 담아 하나씩 포장하면 선물하기 좋습니다.",
+          "비건으로: 꿀 대신 조청을 씁니다.",
+          "해외에서 만들기: 찹쌀은 sweet rice, 대추는 dried jujube로 찾습니다. 대추가 없으면 데이츠나 말린 크랜베리를 쓰세요."
+        ],
+        "yield_description": "8인분",
+        "ingredients": [
+          "[찹쌀](/ko/ingredients/main/glutinous-rice) 3컵(540g)",
+          "[밤](/ko/ingredients/garnish/chestnut) 10개",
+          "[대추](/ko/ingredients/main/jujube) 15개",
+          "건포도 4큰술",
+          "[잣](/ko/ingredients/garnish/pine-nut) 2큰술",
+          "물 1½컵",
+          "[소금](/ko/ingredients/seasoning/salt) ½작은술(소금물용: 물 ½컵에 섞음)",
+          "양념: [진간장](/ko/ingredients/seasoning/ganjang) 3큰술, [꿀](/ko/ingredients/main/oyster) 4큰술, [흑설탕](/ko/ingredients/seasoning/sugar) 4큰술, [참기름](/ko/ingredients/seasoning/sesame-oil) 3큰술, [계핏가루](/ko/ingredients/seasoning/cinnamon) ½작은술"
+        ],
+        "instructions": [
+          {
+            "name": "찹쌀 불리기",
+            "text": "찹쌀은 씻어 4시간 이상 불리고 체에 밭쳐 물기를 뺍니다.",
+            "duration": "PT14400S"
+          },
+          {
+            "name": "대추 손질",
+            "text": "대추는 돌려 깎아 씨를 빼고 3~4조각으로 썹니다. 씨는 물 1½컵에 넣고 3큰술쯤 남을 때까지 졸여 거릅니다.",
+            "duration": "PT1200S"
+          },
+          {
+            "name": "밤 손질",
+            "text": "밤은 속껍질까지 벗겨 3~4등분합니다.",
+            "duration": "PT600S"
+          },
+          {
+            "name": "한 번 찌기",
+            "text": "찜기에 면포를 깔고 찹쌀을 40분 찝니다. 중간에 소금물을 고루 뿌리고 위아래를 섞습니다.",
+            "duration": "PT2400S"
+          },
+          {
+            "name": "버무리기",
+            "text": "뜨거운 찰밥에 흑설탕을 먼저 섞고 진간장, 대추 물, 꿀, 계핏가루, 참기름을 넣어 버무린 뒤 밤과 대추, 건포도를 섞어 30분 둡니다.",
+            "duration": "PT2100S"
+          },
+          {
+            "name": "다시 찌기",
+            "text": "찜기에 담아 중불에서 40분 찝니다. 잣을 섞습니다.",
+            "duration": "PT2400S"
+          },
+          {
+            "name": "모양내기",
+            "text": "참기름을 바른 네모난 틀에 눌러 담아 식힌 뒤 썹니다.",
+            "duration": "PT1800S"
+          }
+        ],
+        "tips": [
+          "찹쌀이 뜨거울 때 양념해야 속까지 색과 맛이 뱁니다.",
+          "설탕을 먼저 넣고 간장을 넣으면 밥알이 고르게 물듭니다.",
+          "참기름은 마지막에 넣으세요. 먼저 넣으면 밥알에 막이 생겨 양념이 배지 않습니다.",
+          "건포도가 딱딱하면 미지근한 물에 5분 담갔다가 물기를 닦아 넣으세요.",
+          "식기 전에 한 조각씩 싸서 얼리면 오래 두고 먹습니다. 먹을 때 자연 해동하거나 살짝 찌세요.",
+          "꿀이 들어 있습니다. 돌이 안 된 아기에게는 먹이지 마세요."
+        ],
+        "keywords": [
+          "약밥",
+          "약식",
+          "약밥 만드는 법",
+          "약식 만들기",
+          "정월대보름 음식",
+          "압력밥솥 약밥",
+          "yakbap",
+          "yaksik",
+          "Korean sweet rice",
+          "sweet rice with nuts"
+        ]
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "banchan-136",
+    "course": "dessert",
+    "slug": "injeolmi",
+    "uksc_code": "UKSC-T2-001",
+    "food_type": "T2",
+    "main_cooking_method": "M23",
+    "pre_cooking_method": "",
+    "meal_function": "후식류",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
+    "image_file": "injeolmi.webp",
+    "image_url": "/images/banchan/injeolmi.webp",
+    "has_image": true,
+    "image_source": "own",
+    "image_credit": "",
+    "image_license": "K-BanChan Original",
+    "image_source_url": "",
+    "related_story": "",
+    "refs": [
+      "KBC-0087",
+      "KBC-0179"
+    ],
+    "is_published": false,
+    "published_date": "",
+    "modified_date": "2026-12-23",
+    "total_time": "PT1H10M",
+    "is_vegetarian": true,
+    "is_vegan": true,
+    "is_halal_possible": true,
+    "is_gluten_free": true,
+    "translations": {
+      "ko": {
+        "name": "인절미",
+        "alt_names": [
+          "콩고물인절미",
+          "찰떡",
+          "인절병"
+        ],
+        "description": "인절미는 찐 찹쌀을 차지게 쳐서 썰고 고소한 콩고물을 묻힌 떡으로, 혼례와 잔치부터 일상 간식까지 두루 사랑받아 왔습니다.",
+        "summary": "인절미는 [찹쌀](/ko/ingredients/main/glutinous-rice)을 쪄서 떡메로 치고, 먹기 좋게 썰어 [콩고물](/ko/ingredients/seasoning/soybean-flour)을 묻힌 떡입니다. 손가락에 달라붙을 만큼 차지고, 고소한 [콩가루](/ko/ingredients/seasoning/soybean-flour)가 단맛 없이도 입맛을 당깁니다.\n\n이름은 찰진 떡을 '잡아당겨 자른다'는 뜻의 한자말에서 왔습니다. 재미있는 이야기도 전합니다. 이괄의 난 때 공산성으로 피란한 인조가 콩고물 묻힌 떡을 맛있게 먹고 이름을 묻자, 임씨 집에서 썰어 바친 떡이라 하여 '임절미'라 부르게 했다는 것입니다. 다만 인조보다 앞선 시기의 기록에 이미 이 떡이 나오므로, 뒤에 붙은 이야기로 보입니다. 『임원경제지』는 콩가루를 묻힌 이 떡을 떡 가운데 가장 오래된 것으로 꼽았습니다.\n\n인절미의 끈기에는 여러 바람이 담겼습니다. 혼례를 마친 부부는 인절미를 나누어 먹으며 찰떡같이 살기를 빌었고, 돌상에는 아이가 끈기 있고 단단하게 자라라고 올렸습니다. 시집간 딸이 친정에 다녀갈 때 들려 보낸 인절미는 '입마개떡'이라고도 했습니다. 고된 시집살이에도 입을 다물고 살라는, 아픈 뜻이 담긴 이름입니다.\n\n황해도 연안의 인절미가 으뜸으로 꼽혔습니다. 집에서는 절구 대신 찜기와 튼튼한 그릇, 방망이만 있으면 만들 수 있습니다.\n\n식혜나 따뜻한 차와 함께 내고, 팥빙수에 얹어 먹기도 합니다. 갓 쳐낸 떡은 그 자리에서 먹는 것이 가장 좋습니다.",
+        "modified_recipe": [
+          "쑥인절미: 데쳐서 곱게 다진 쑥을 찰밥과 함께 칩니다.",
+          "흑임자인절미: 콩가루 대신 검은깨가루를 묻힙니다.",
+          "구운 인절미: 굳은 인절미를 약불에 구워 조청에 찍어 먹습니다. 옛 책에는 엿을 넣어 구워 아침으로 먹었다고 나옵니다.",
+          "전자레인지 인절미: 찹쌀가루에 물을 섞어 전자레인지에 2분씩 두세 번 돌리며 치대면 간편합니다.",
+          "해외에서 만들기: 모치코(mochiko)와 볶은 콩가루(kinako)를 쓰면 쉽게 만들 수 있습니다."
+        ],
+        "yield_description": "4~6인분",
+        "ingredients": [
+          "[찹쌀](/ko/ingredients/main/glutinous-rice) 3컵(540g)",
+          "[소금](/ko/ingredients/seasoning/salt) 1작은술",
+          "물 ½컵(소금물용)",
+          "볶은 [콩가루](/ko/ingredients/seasoning/soybean-flour) 1컵(100g)",
+          "[소금](/ko/ingredients/seasoning/salt) ¼작은술(콩고물용)"
+        ],
+        "instructions": [
+          {
+            "name": "찹쌀 불리기",
+            "text": "찹쌀은 씻어 4시간 이상 불리고 체에 밭쳐 물기를 뺍니다.",
+            "duration": "PT14400S"
+          },
+          {
+            "name": "찌기",
+            "text": "김이 오른 찜기에 면포를 깔고 찹쌀을 올려 40~50분 찝니다. 중간에 소금물을 뿌리고 위아래를 섞습니다.",
+            "duration": "PT2700S"
+          },
+          {
+            "name": "치기",
+            "text": "뜨거운 찰밥을 큰 그릇에 담고, 물을 묻힌 방망이로 밥알이 거의 보이지 않을 때까지 찧습니다.",
+            "duration": "PT900S"
+          },
+          {
+            "name": "펴기",
+            "text": "도마에 콩가루를 깔고 떡을 쏟아 2cm 두께로 폅니다.",
+            "duration": "PT180S"
+          },
+          {
+            "name": "썰어 묻히기",
+            "text": "물 묻힌 칼이나 접시 가장자리로 자르고 소금을 섞은 콩가루를 고루 묻힙니다.",
+            "duration": "PT300S"
+          }
+        ],
+        "tips": [
+          "찰떡은 목에 걸리기 쉽습니다. 어린아이와 어르신께는 작게 잘라 드리고, 물과 함께 천천히 드시게 하세요.",
+          "떡은 뜨거울 때 쳐야 차집니다. 식으면 잘 뭉개지지 않습니다.",
+          "방망이와 칼에 소금물을 묻히면 달라붙지 않습니다.",
+          "콩가루는 먹기 직전에 한 번 더 묻히면 고소함이 살아납니다.",
+          "남은 떡은 콩가루를 털고 한 조각씩 싸서 바로 얼리세요. 자연 해동하면 다시 말랑해집니다."
+        ],
+        "keywords": [
+          "인절미",
+          "인절미 만드는 법",
+          "콩고물 인절미",
+          "쑥인절미",
+          "전자레인지 인절미",
+          "찹쌀 인절미",
+          "injeolmi",
+          "Korean soybean rice cake",
+          "Korean mochi"
+        ]
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "banchan-137",
+    "course": "dessert",
+    "slug": "jeolpyeon",
+    "uksc_code": "UKSC-T2-002",
+    "food_type": "T2",
+    "main_cooking_method": "M23",
+    "pre_cooking_method": "",
+    "meal_function": "후식류",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
+    "image_file": "jeolpyeon.webp",
+    "image_url": "/images/banchan/jeolpyeon.webp",
+    "has_image": true,
+    "image_source": "own",
+    "image_credit": "",
+    "image_license": "K-BanChan Original",
+    "image_source_url": "",
+    "related_story": "",
+    "refs": [
+      "KBC-0087",
+      "KBC-0179",
+      "KBC-0056"
+    ],
+    "is_published": false,
+    "published_date": "",
+    "modified_date": "2026-12-23",
+    "total_time": "PT1H",
+    "is_vegetarian": true,
+    "is_vegan": true,
+    "is_halal_possible": true,
+    "is_gluten_free": true,
+    "translations": {
+      "ko": {
+        "name": "절편",
+        "alt_names": [
+          "쑥절편",
+          "떡살떡",
+          "절떡"
+        ],
+        "description": "절편은 멥쌀가루를 쪄서 차지게 치고 떡살로 무늬를 찍은 떡으로, 흰 절편과 쑥절편을 함께 담아 담백하게 즐깁니다.",
+        "summary": "절편은 [멥쌀가루](/ko/ingredients/seasoning/non-glutinous-rice-flour)를 쪄서 매끄럽게 치고, 길게 비벼 떡살로 무늬를 눌러 찍은 떡입니다. [참기름](/ko/ingredients/seasoning/sesame-oil)을 살짝 발라 윤기가 나고, 달지 않아 꿀이나 [조청](/ko/ingredients/seasoning/jocheong)에 찍어 먹습니다. 쑥을 넣어 초록빛을 낸 쑥절편도 함께 만듭니다.\n\n절편의 멋은 무늬에 있습니다. 떡살은 나무나 사기에 무늬를 새긴 도장으로, 꽃과 새, 거북, 복을 비는 글자를 새겼습니다. 조선시대에는 집집마다 떡살을 만들어 썼기 때문에 무늬만 보아도 어느 집 떡인지 알 수 있었다고 합니다. 떡에 찍는 그 집안의 이름표였던 셈입니다.\n\n모양과 색에 따라 이름도 달라집니다. 둥글게 빚으면 달떡, 용처럼 빚으면 용떡이 됩니다. 단오에는 [수리취](/ko/ingredients/main/chwinamul)를 넣은 절편을 먹었고, 절에서는 범어 글자를 새긴 떡살로 찍어 부처님께 올렸습니다. 제주에서는 반달 모양으로 만들어 '반달떡'이라 부릅니다.\n\n집에서 만들 때는 떡살이 없어도 괜찮습니다. 젓가락이나 포크, 쿠키 도장으로 눌러도 고운 무늬가 납니다. 떡이 따뜻할 때 빠르게 모양을 잡는 것이 요령입니다.\n\n흰색과 초록색을 엇갈려 담으면 꾸밈없이도 단정합니다. 맛이 담백해 꿀이나 조청, [콩가루](/ko/ingredients/seasoning/soybean-flour)와 두루 어울립니다. 굳은 절편은 기름을 조금 두른 팬에 노릇하게 구워 먹어도 맛있습니다.",
+        "modified_recipe": [
+          "수리취절편: 쑥 대신 데친 수리취를 넣는 단오 떡입니다.",
+          "단호박절편: 쪄서 으깬 단호박을 넣어 노란색을 냅니다. 물은 줄입니다.",
+          "꽃절편: 색을 들인 작은 떡을 가운데 얹고 떡살로 눌러 무늬를 냅니다.",
+          "해외에서 만들기: 한국 마트의 냉동 멥쌀가루를 쓰고, 쑥은 쑥가루(mugwort powder) 1큰술로 대신합니다."
+        ],
+        "yield_description": "4~6인분",
+        "ingredients": [
+          "[멥쌀가루](/ko/ingredients/seasoning/non-glutinous-rice-flour)(습식) 500g",
+          "물 ⅔컵(130mL) 안팎",
+          "[소금](/ko/ingredients/seasoning/salt) 1작은술(가루에 간이 되어 있으면 생략)",
+          "데친 [쑥](/ko/ingredients/main/ssuk) 60g",
+          "[참기름](/ko/ingredients/seasoning/sesame-oil) 2큰술"
+        ],
+        "instructions": [
+          {
+            "name": "물 주기",
+            "text": "멥쌀가루에 소금을 섞고 물을 넣어 손으로 비벼 촉촉한 덩어리가 지게 합니다.",
+            "duration": "PT300S"
+          },
+          {
+            "name": "쑥 준비",
+            "text": "데친 쑥은 물기를 꼭 짜서 아주 곱게 다집니다.",
+            "duration": "PT300S"
+          },
+          {
+            "name": "찌기",
+            "text": "찜기에 젖은 면포를 깔고 가루를 올려 센 불에서 20분 찝니다.",
+            "duration": "PT1200S"
+          },
+          {
+            "name": "치기",
+            "text": "뜨거울 때 절반은 그대로, 절반은 쑥을 넣어 매끄러워질 때까지 방망이로 치고 손으로 치댑니다.",
+            "duration": "PT900S"
+          },
+          {
+            "name": "모양내기",
+            "text": "길게 비벼 5cm로 자르고 떡살이나 젓가락으로 눌러 무늬를 찍습니다.",
+            "duration": "PT600S"
+          },
+          {
+            "name": "기름 바르기",
+            "text": "참기름을 얇게 발라 서로 붙지 않게 합니다.",
+            "duration": "PT120S"
+          }
+        ],
+        "tips": [
+          "떡이 식으면 갈라집니다. 젖은 면포로 덮어 두고 조금씩 떼어 쓰세요.",
+          "오래 칠수록 매끄럽고 쫄깃합니다. 반죽기를 쓰면 5분이면 됩니다.",
+          "쑥의 물기를 꼭 짜야 떡이 질어지지 않습니다.",
+          "떡살에는 참기름을 살짝 발라야 무늬가 깨끗하게 떨어집니다.",
+          "어린아이와 어르신께는 작게 잘라 드리세요. 굳은 떡은 다시 쪄서 드세요."
+        ],
+        "keywords": [
+          "절편",
+          "절편 만드는 법",
+          "쑥절편",
+          "떡살",
+          "수리취떡",
+          "단오 음식",
+          "jeolpyeon",
+          "Korean stamped rice cake",
+          "mugwort rice cake"
+        ]
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "banchan-138",
+    "course": "dessert",
+    "slug": "chapssal-tteok",
+    "uksc_code": "UKSC-T2-003",
+    "food_type": "T2",
+    "main_cooking_method": "M23",
+    "pre_cooking_method": "",
+    "meal_function": "후식류",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
+    "image_file": "chapssal-tteok.webp",
+    "image_url": "/images/banchan/chapssal-tteok.webp",
+    "has_image": true,
+    "image_source": "own",
+    "image_credit": "",
+    "image_license": "K-BanChan Original",
+    "image_source_url": "",
+    "related_story": "",
+    "refs": [
+      "KBC-0087",
+      "KBC-0167",
+      "KBC-0095"
+    ],
+    "is_published": false,
+    "published_date": "",
+    "modified_date": "2026-12-23",
+    "total_time": "PT1H50M",
+    "is_vegetarian": true,
+    "is_vegan": true,
+    "is_halal_possible": true,
+    "is_gluten_free": true,
+    "translations": {
+      "ko": {
+        "name": "찹쌀떡",
+        "alt_names": [
+          "찹쌀모찌",
+          "팥찹쌀떡",
+          "모찌떡"
+        ],
+        "description": "찹쌀떡은 말랑한 찹쌀 반죽에 팥소를 넣어 둥글게 빚은 떡으로, 시험을 앞둔 사람에게 합격을 비는 선물로도 주고받습니다.",
+        "summary": "찹쌀떡은 쪄서 친 [찹쌀](/ko/ingredients/main/glutinous-rice) 반죽에 달콤한 팥소를 가득 넣고 둥글게 빚은 떡입니다. 겉에 묻힌 [녹말가루](/ko/ingredients/seasoning/starch)가 보송하고, 한입 물면 말랑한 떡 사이로 팥소가 나옵니다.\n\n찹쌀떡의 뿌리는 일본의 다이후쿠모치입니다. 에도시대에 먹던 팥떡이 1771년 무렵 [설탕](/ko/ingredients/seasoning/sugar) 넣은 팥소의 작은 떡으로 바뀌면서 자리 잡았고, 일제강점기에 한국으로 들어왔습니다. 지금도 '모찌떡'이라고 부르는 사람이 있는 것은 그 때문입니다. 찹쌀로 만든 한국의 오랜 떡인 인절미와는 시작이 다릅니다.\n\n그러나 한국에 들어온 찹쌀떡은 한국 사람의 삶 속에서 새로운 뜻을 얻었습니다. 겨울밤이면 골목을 돌며 [메밀묵](/ko/ingredients/seasoning/memilmuk)과 찹쌀떡을 팔던 장수의 목소리가 정겨운 풍경으로 남았습니다. 대학 입학시험을 앞두고는 '찰싹 붙으라'는 뜻으로 엿과 함께 찹쌀떡을 선물합니다. 끈끈한 떡에 합격의 바람을 담은 것입니다.\n\n집에서는 [찹쌀가루](/ko/ingredients/seasoning/glutinous-rice-flour)와 전자레인지만으로도 만들 수 있습니다. K-BanChan의 레시피는 팥소의 설탕을 줄여 팥 맛이 살아나게 했습니다.\n\n따뜻한 녹차나 우유와 잘 어울립니다. 하나씩 싸서 상자에 담으면 응원 선물이 됩니다. 떡을 건네는 마음까지 함께 전하는 음식이라, 직접 빚은 찹쌀떡에는 정성이 한 겹 더해집니다.",
+        "modified_recipe": [
+          "딸기찹쌀떡: 딸기를 팥소로 얇게 싸서 넣습니다. 그날 바로 드세요.",
+          "쑥찹쌀떡: 쑥가루 1큰술을 찹쌀가루에 섞습니다.",
+          "콩찹쌀떡: 삶은 콩을 반죽에 섞어 씹는 맛을 냅니다.",
+          "전자레인지로: 찹쌀가루 반죽에 랩을 씌워 2분, 섞어서 다시 1~2분 돌리면 찜기 없이도 됩니다.",
+          "해외에서 만들기: 모치코(mochiko)와 시판 팥앙금(red bean paste)을 쓰면 30분이면 됩니다."
+        ],
+        "yield_description": "12개",
+        "ingredients": [
+          "[찹쌀가루](/ko/ingredients/seasoning/glutinous-rice-flour)(습식) 300g",
+          "물 5~7큰술",
+          "[설탕](/ko/ingredients/seasoning/sugar) 2큰술",
+          "[소금](/ko/ingredients/seasoning/salt) ½작은술",
+          "[감자전분](/ko/ingredients/seasoning/starch) 또는 옥수수전분 ½컵(덧가루)",
+          "팥소: [붉은팥](/ko/ingredients/main/red-bean) 1컵(160g), [설탕](/ko/ingredients/seasoning/sugar) 5큰술, [소금](/ko/ingredients/seasoning/salt) ¼작은술"
+        ],
+        "instructions": [
+          {
+            "name": "팥소 만들기",
+            "text": "팥은 첫물을 버리고 새 물에 40분쯤 무르게 삶습니다. 으깨어 설탕과 소금을 넣고 되직하게 졸여 식힙니다.",
+            "duration": "PT3600S"
+          },
+          {
+            "name": "팥소 빚기",
+            "text": "팥소를 25g씩 떼어 동그랗게 빚습니다.",
+            "duration": "PT300S"
+          },
+          {
+            "name": "덧가루 익히기",
+            "text": "전분을 접시에 펴서 전자레인지에 1분씩 두 번 돌려 보송하게 익힙니다.",
+            "duration": "PT180S"
+          },
+          {
+            "name": "반죽 찌기",
+            "text": "찹쌀가루에 물, 설탕, 소금을 섞어 젖은 면포를 깐 찜기에서 20분 찝니다.",
+            "duration": "PT1200S"
+          },
+          {
+            "name": "치기",
+            "text": "뜨거운 반죽을 그릇에 담아 방망이로 5분쯤 쳐서 차지고 매끄럽게 만듭니다.",
+            "duration": "PT300S"
+          },
+          {
+            "name": "싸기",
+            "text": "손에 덧가루를 묻히고 반죽을 30g씩 떼어 펴서 팥소를 넣고 오므려 여밉니다. 덧가루를 묻혀 털어 냅니다.",
+            "duration": "PT900S"
+          }
+        ],
+        "tips": [
+          "찰떡은 목에 걸리기 쉽습니다. 어린아이와 어르신께는 작게 잘라 드리고, 물과 함께 천천히 드시게 하세요.",
+          "팥소는 되직하게 졸여 완전히 식혀야 싸기 쉽습니다.",
+          "반죽이 따뜻할 때 싸야 잘 붙습니다. 뜨거우니 면장갑 위에 위생장갑을 끼세요.",
+          "전분은 익혀서 쓰세요. 날가루를 묻히면 텁텁합니다.",
+          "만든 날 먹는 것이 가장 맛있습니다. 남으면 하나씩 싸서 얼리고 자연 해동하세요."
+        ],
+        "keywords": [
+          "찹쌀떡",
+          "찹쌀떡 만드는 법",
+          "수능 찹쌀떡",
+          "합격떡",
+          "팥찹쌀떡",
+          "전자레인지 찹쌀떡",
+          "딸기찹쌀떡",
+          "chapssal-tteok",
+          "Korean mochi",
+          "red bean rice cake"
+        ]
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "banchan-139",
+    "course": "dessert",
+    "slug": "osaek-gyeongdan",
+    "uksc_code": "UKSC-T4-001",
+    "food_type": "T4",
+    "main_cooking_method": "M12",
+    "pre_cooking_method": "",
+    "meal_function": "후식류",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
+    "image_file": "osaek-gyeongdan.webp",
+    "image_url": "/images/banchan/osaek-gyeongdan.webp",
+    "has_image": true,
+    "image_source": "own",
+    "image_credit": "",
+    "image_license": "K-BanChan Original",
+    "image_source_url": "",
+    "related_story": "",
+    "refs": [
+      "KBC-0124"
+    ],
+    "is_published": false,
+    "published_date": "",
+    "modified_date": "2026-12-23",
+    "total_time": "PT1H",
+    "is_vegetarian": true,
+    "is_halal_possible": true,
+    "is_gluten_free": true,
+    "translations": {
+      "ko": {
+        "name": "오색경단",
+        "alt_names": [
+          "경단",
+          "오색 찹쌀경단",
+          "삼색경단"
+        ],
+        "description": "오색경단은 찹쌀 반죽을 동그랗게 빚어 삶고 다섯 가지 색의 고물을 묻힌 떡으로, 백일과 돌, 잔칫상에 화사하게 올립니다.",
+        "summary": "오색경단은 [찹쌀가루](/ko/ingredients/seasoning/glutinous-rice-flour)를 익반죽해 동그랗게 빚고, 끓는 물에 삶아 다섯 가지 색의 고물을 묻힌 떡입니다. 말랑하고 쫄깃한 떡이 고물에 따라 저마다 다른 맛을 냅니다.\n\n경단은 17세기 조리서 『요록』에 '경단병(瓊團餠)'이라는 이름으로 처음 나옵니다. 그때는 삶은 떡을 꿀물에 담갔다 먹었고, 고물을 묻히는 방식은 나중에 자리 잡았습니다. 개성에서는 팥앙금을 여러 번 찌고 말려 만든 '경아가루'를 묻혔고, 밀양에서는 [곶감](/ko/ingredients/main/dried-persimmon) 채를 묻혔습니다. 메밀이나 [수수](/ko/ingredients/main/sorghum), 감자로 만드는 고장도 있습니다.\n\n한국 사람에게 경단은 아이의 자람을 비는 떡입니다. 백일상과 돌상에는 [붉은팥](/ko/ingredients/main/red-bean) 고물을 묻힌 수수경단을 올렸는데, 붉은색이 나쁜 기운을 막아 아이가 탈 없이 자란다고 믿었기 때문입니다.\n\n전통 오색경단은 노란 [콩가루](/ko/ingredients/seasoning/soybean-flour), 푸른 콩가루, 붉은팥, [거피팥](/ko/ingredients/main/red-bean), [검은깨](/ko/ingredients/garnish/black-sesame)로 다섯 색을 냅니다. 노랑, 초록, 빨강, 하양, 검정의 [오방색](/ko/articles/obangsaek)을 한 접시에 담는 셈입니다. K-BanChan은 시판하는 고물 가루로 간편하게 만들었습니다. 노란색은 [녹두가루](/ko/ingredients/main/mung-bean), 초록색은 [완두콩](/ko/ingredients/main/green-pea)가루, 붉은색은 팥가루이고, 검은깨와 참깨를 더했습니다. 빚고 삶기가 쉬워 아이와 함께 만들기에도 좋습니다.\n\n작은 꼬치에 색색으로 꿰면 손에 묻지 않아 아이들 생일상에 내기 좋습니다. 식혜나 오미자차처럼 빛깔 고운 음료를 곁들이면 잔칫상이 더욱 환해집니다.",
+        "modified_recipe": [
+          "옛 오색경단: 노란 콩가루, 푸른 콩가루, 붉은팥, 거피팥, 검은깨로 색을 냅니다.",
+          "수수팥경단: 찰수수가루로 빚어 붉은팥 고물을 묻히면 돌상 떡이 됩니다.",
+          "꿀물경단: 고물 없이 차게 식힌 꿀물에 띄워 냅니다.",
+          "밤·대추 채 경단: 곱게 채 썬 밤과 대추를 묻히면 손님상에 어울립니다.",
+          "해외에서 만들기: 모치코(mochiko, 찹쌀가루)를 쓰면 됩니다. 마른 가루이니 물을 더 넣으세요."
+        ],
+        "yield_description": "약 30개",
+        "ingredients": [
+          "[찹쌀가루](/ko/ingredients/seasoning/glutinous-rice-flour)(습식) 400g",
+          "뜨거운 물 5~7큰술",
+          "[소금](/ko/ingredients/seasoning/salt) ½작은술",
+          "[꿀](/ko/ingredients/main/oyster) 2큰술",
+          "노란 고물: 고물용 [녹두가루](/ko/ingredients/main/mung-bean) ½컵",
+          "초록 고물: 고물용 [완두콩](/ko/ingredients/main/green-pea)가루 ½컵",
+          "붉은 고물: 고물용 [팥](/ko/ingredients/main/red-bean)가루 ½컵",
+          "검은 고물: [검은깨](/ko/ingredients/garnish/black-sesame)가루 ½컵",
+          "[깨](/ko/ingredients/seasoning/sesame-seed) 고물: [볶은 참깨](/ko/ingredients/garnish/whole-sesame) ½컵"
+        ],
+        "instructions": [
+          {
+            "name": "익반죽하기",
+            "text": "찹쌀가루에 소금을 섞고 뜨거운 물을 조금씩 넣으며 귓불처럼 말랑해질 때까지 치댑니다.",
+            "duration": "PT600S"
+          },
+          {
+            "name": "빚기",
+            "text": "반죽을 15g씩 떼어 지름 2.5cm로 동그랗게 빚습니다.",
+            "duration": "PT900S"
+          },
+          {
+            "name": "고물 준비",
+            "text": "다섯 가지 고물을 넓은 접시에 따로 담습니다.",
+            "duration": "PT300S"
+          },
+          {
+            "name": "삶기",
+            "text": "끓는 물에 경단을 넣고, 떠오른 뒤 1~2분 더 삶아 속까지 익힙니다.",
+            "duration": "PT360S"
+          },
+          {
+            "name": "식히기",
+            "text": "찬물에 헹궈 식히고 체에 밭쳐 물기를 뺍니다.",
+            "duration": "PT180S"
+          },
+          {
+            "name": "고물 묻히기",
+            "text": "꿀을 물기 뺀 경단에 가볍게 묻히고 고물에 굴립니다.",
+            "duration": "PT480S"
+          }
+        ],
+        "tips": [
+          "찰떡은 목에 걸리기 쉽습니다. 어린아이와 어르신께는 작게 잘라 드리고, 물과 함께 천천히 드시게 하세요.",
+          "반드시 뜨거운 물로 익반죽하세요. 찬물로 반죽하면 갈라집니다.",
+          "떠오르자마자 건지면 가운데가 설익습니다. 1~2분 더 두세요.",
+          "녹두가루, 완두콩가루, 팥가루는 볶거나 쪄서 익힌 고물용을 사세요. 익히지 않은 생가루는 그대로 묻히면 안 됩니다.",
+          "물기를 충분히 빼야 고물이 질척해지지 않습니다.",
+          "만든 날 드세요. 냉장하면 굳습니다. 남기려면 고물을 묻히지 않고 얼리세요."
+        ],
+        "keywords": [
+          "오색경단",
+          "경단 만드는 법",
+          "찹쌀경단",
+          "수수팥경단",
+          "돌상 떡",
+          "아이와 만들기",
+          "gyeongdan",
+          "Korean rice ball cake",
+          "colorful rice cake balls"
+        ]
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "banchan-140",
+    "course": "dessert",
+    "slug": "sikhye",
+    "uksc_code": "UKSC-W3-001",
+    "food_type": "W3",
+    "main_cooking_method": "M07",
+    "pre_cooking_method": "",
+    "meal_function": "후식류",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
+    "image_file": "sikhye.webp",
+    "image_url": "/images/banchan/sikhye.webp",
+    "has_image": true,
+    "image_source": "own",
+    "image_credit": "",
+    "image_license": "K-BanChan Original",
+    "image_source_url": "",
+    "related_story": "",
+    "refs": [
+      "KBC-0087"
+    ],
+    "is_published": false,
+    "published_date": "",
+    "modified_date": "2026-12-23",
+    "total_time": "PT7H",
+    "is_vegetarian": true,
+    "is_vegan": true,
+    "is_halal_possible": true,
+    "is_gluten_free": false,
+    "translations": {
+      "ko": {
+        "name": "식혜",
+        "alt_names": [
+          "단술",
+          "감주"
+        ],
+        "description": "식혜는 엿기름 우린 물에 밥을 삭혀 만든 달콤한 전통 음료로, 밥알을 동동 띄워 명절과 잔칫날 후식으로 마십니다.",
+        "summary": "식혜는 [엿기름](/ko/ingredients/seasoning/yeotgireum)을 우린 물에 밥을 삭히고 한소끔 끓여 차게 마시는 음료입니다. 맑은 물 위로 하얀 밥알과 잣이 떠 있고, 은은한 단맛 끝에 [생강](/ko/ingredients/seasoning/ginger) 향이 스칩니다.\n\n단맛은 [설탕](/ko/ingredients/seasoning/sugar)이 아니라 밥에서 나옵니다. [보리](/ko/ingredients/main/barley)에 싹을 틔워 말린 엿기름에는 [녹말](/ko/ingredients/seasoning/starch)을 당으로 바꾸는 효소가 들어 있습니다. 따뜻하게 두면 이 효소가 밥의 녹말을 엿당으로 바꾸어 줍니다. 누룩을 쓰면 술이 되지만, 엿기름만 쓰면 알코올 없이 달콤한 음료가 됩니다. 잔칫날 기름진 음식을 많이 먹은 뒤 식혜를 내는 까닭도 소화를 돕는다고 여겼기 때문입니다.\n\n언제부터 마셨는지는 분명하지 않습니다. 『삼국유사』에 수로왕의 제사에 단술을 올렸다는 기록이 있어 그 뿌리를 짐작할 뿐입니다. 만드는 법을 자세히 적은 글은 1740년 무렵의 『소문사설』에 보입니다. 경상북도 안동에는 [고춧가루](/ko/ingredients/seasoning/chili-powder)와 무를 넣어 붉고 매콤하게 만드는 안동식혜가 따로 있습니다.\n\n생선을 삭힌 반찬 '식해(食醢)'와는 이름만 비슷한 다른 음식입니다. 식혜를 만들 때 가장 중요한 것은 온도입니다. 60℃ 안팎을 지켜야 하므로 전기밥솥의 보온 기능이 큰 도움이 됩니다.\n\n떡이나 한과와 함께 다과상에 올리고, 매운 음식을 먹은 뒤에 입가심으로도 마십니다. 살얼음이 낄 만큼 차게 두면 여름에도 시원합니다.",
+        "modified_recipe": [
+          "단호박식혜: 쪄서 간 단호박을 끓일 때 넣으면 노랗고 구수합니다.",
+          "현미식혜: 멥쌀 대신 현미로 지은 밥을 씁니다.",
+          "안동식혜: 무와 생강, 고춧가루 물을 넣어 끓이지 않고 삭히는 안동의 별미입니다.",
+          "해외에서 만들기: 엿기름가루는 malted barley powder로 찾습니다. 전기밥솥이 없으면 요구르트 기계나 60℃로 맞춘 수비드 기계를 쓸 수 있습니다."
+        ],
+        "yield_description": "10잔",
+        "ingredients": [
+          "[엿기름](/ko/ingredients/seasoning/yeotgireum)가루 200g",
+          "미지근한 물 12컵(2.4L)",
+          "[멥쌀](/ko/ingredients/main/rice) 1½컵(270g)",
+          "[생강](/ko/ingredients/seasoning/ginger) 1톨(15g)",
+          "[설탕](/ko/ingredients/seasoning/sugar) ½컵(80g)",
+          "[잣](/ko/ingredients/garnish/pine-nut) 1큰술"
+        ],
+        "instructions": [
+          {
+            "name": "엿기름 우리기",
+            "text": "엿기름을 면 주머니에 담아 미지근한 물에 30분 담갔다가 바락바락 주물러 뽀얀 물을 냅니다.",
+            "duration": "PT2400S"
+          },
+          {
+            "name": "앙금 가라앉히기",
+            "text": "우린 물을 1시간 이상 가만히 두어 앙금을 가라앉히고 윗물만 조심스레 따릅니다.",
+            "duration": "PT3600S"
+          },
+          {
+            "name": "고두밥 짓기",
+            "text": "멥쌀은 물을 적게 잡아 고슬고슬하게 밥을 짓습니다.",
+            "duration": "PT1800S"
+          },
+          {
+            "name": "삭히기",
+            "text": "전기밥솥에 밥과 엿기름 윗물을 넣고 보온으로 4~5시간 둡니다. 밥알이 열 알쯤 떠오르면 다 삭은 것입니다.",
+            "duration": "PT16200S"
+          },
+          {
+            "name": "밥알 건지기",
+            "text": "밥알을 건져 찬물에 헹군 뒤 물에 담가 냉장합니다.",
+            "duration": "PT180S"
+          },
+          {
+            "name": "끓이기",
+            "text": "남은 물에 저민 생강과 설탕을 넣고 끓이며 거품을 걷고 10분 더 끓입니다.",
+            "duration": "PT900S"
+          },
+          {
+            "name": "차게 내기",
+            "text": "완전히 식혀 냉장하고, 낼 때 밥알과 잣을 띄웁니다.",
+            "duration": "PT120S"
+          }
+        ],
+        "tips": [
+          "앙금이 들어가면 색이 탁하고 텁텁해집니다. 윗물만 쓰세요.",
+          "온도가 너무 높으면 효소가 힘을 잃고, 낮으면 쉽니다. 60~65℃를 지키고 뚜껑을 자주 열지 마세요.",
+          "삭힌 뒤에는 바로 끓이세요. 그대로 두면 시어집니다.",
+          "설탕은 끓인 뒤 맛을 보며 줄여도 됩니다. 삭히는 시간이 충분하면 적게 넣어도 달콤합니다.",
+          "밥알을 헹궈 따로 두어야 가라앉지 않고 동동 뜹니다.",
+          "냉장고에서 사나흘 안에 드시고, 오래 두려면 얼리세요."
+        ],
+        "keywords": [
+          "식혜",
+          "식혜 만드는 법",
+          "전기밥솥 식혜",
+          "단술",
+          "감주",
+          "엿기름",
+          "안동식혜",
+          "sikhye",
+          "Korean sweet rice drink",
+          "Korean rice punch"
+        ]
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
   }
 ]
