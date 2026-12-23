@@ -4726,7 +4726,7 @@
     "refs": [],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-07",
+    "modified_date": "2026-12-23",
     "spicy_level": 0,
     "translations": {
       "ko": {
@@ -4742,7 +4742,9 @@
           }
         ],
         "tips": [
-          "두부 물기를 최대한 제거해야 함."
+          "두부 물기를 최대한 제거해야 함.",
+          "생톳은 끓는 물에 5분 데치고, 말린 톳은 30분 불린 뒤 30분 삶으세요. 식약처가 톳의 무기비소를 줄이는 방법으로 안내하는 시간입니다.",
+          "톳을 불린 물과 데치거나 삶은 물은 요리에 쓰지 말고 버리세요. 데친 톳은 찬물에 두세 번 헹굽니다."
         ]
       },
       "en": {
@@ -17720,6 +17722,734 @@
           "sikhye",
           "Korean sweet rice drink",
           "Korean rice punch"
+        ]
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "banchan-141",
+    "course": "banchan",
+    "slug": "budae-jjigae",
+    "uksc_code": "UKSC-A3-004",
+    "food_type": "A3",
+    "main_cooking_method": "M13",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
+    "image_file": "",
+    "image_url": "",
+    "has_image": false,
+    "image_source": "",
+    "image_credit": "",
+    "image_license": "",
+    "image_source_url": "",
+    "related_story": "budaejjigae-birth",
+    "refs": [
+      "KBC-0124",
+      "KBC-0037"
+    ],
+    "is_published": false,
+    "published_date": "",
+    "modified_date": "2026-12-23",
+    "total_time": "PT35M",
+    "is_vegetarian": false,
+    "is_vegan": false,
+    "is_halal_possible": false,
+    "is_gluten_free": false,
+    "translations": {
+      "ko": {
+        "name": "부대찌개",
+        "alt_names": [
+          "부대전골",
+          "존슨탕",
+          "의정부찌개"
+        ],
+        "description": "부대찌개는 햄과 소시지, 김치, 두부, 베이크드빈을 고추장 양념 국물에 함께 끓인 찌개로, 한국전쟁 뒤에 생겨난 얼큰한 음식입니다.",
+        "summary": "부대찌개는 햄과 소시지에 김치, [두부](/ko/ingredients/main/tofu), 버섯, 베이크드빈을 넣고 [고추장](/ko/ingredients/seasoning/gochujang) 양념으로 끓인 찌개입니다. 짭짤한 햄에서 우러난 맛을 김치가 잡아 주어, 진하면서도 얼큰한 국물이 됩니다.\n\n이름의 '부대'는 미군 부대를 뜻합니다. 한국전쟁 뒤 먹을거리가 모자라던 때, 의정부와 동두천, 송탄 같은 기지 주변 사람들은 부대에서 나온 햄과 소시지를 구해 김치와 고추장을 넣고 끓였습니다. 낯선 고기의 느끼한 맛이 익숙한 양념을 만나 새로운 음식이 된 것입니다. 당시 미국 대통령의 이름을 따서 '존슨탕'이라고도 불렀습니다.\n\n1960~70년대에는 적은 돈으로 여럿이 배불리 먹을 수 있어 공장 노동자들의 회식 음식으로 자리 잡았습니다. 가난 속에서 태어났지만 지금은 라면 사리와 떡, 치즈를 넣어 둘러앉아 먹는 즐거운 음식이 되었습니다. 이 음식에 얽힌 더 긴 이야기는 스토리 '부대찌개의 탄생 비화'에 담았습니다.\n\n햄과 소시지는 짜고 기름집니다. K-BanChan의 레시피는 햄을 한 번 데치고 두부와 버섯, 채소를 넉넉히 넣어 맛의 균형을 맞추었습니다.\n\n식탁에서 끓이며 먹는 음식이라 흰밥과 물김치만 있어도 상이 찹니다. 먼저 라면 사리를 건져 먹고, 진해진 국물에 밥을 비벼 마무리합니다. 채소를 더 넣고 육수를 보태며 천천히 즐기는 것도 좋습니다.",
+        "modified_recipe": [
+          "채소 부대찌개: 햄을 절반으로 줄이고 배추와 콩나물, 두부를 늘립니다.",
+          "사골 부대찌개: 사골 국물을 쓰면 더 진하고 고소합니다.",
+          "맑은 부대찌개: 고추장을 빼고 고춧가루와 새우젓으로 간하면 국물이 개운합니다.",
+          "할랄로: 쇠고기나 닭고기로 만든 할랄 인증 소시지를 쓰고 육수와 라면 사리의 성분을 확인하세요.",
+          "해외에서 만들기: 통조림 햄과 베이크드빈은 어디서나 구하기 쉽습니다. 김치가 없으면 사우어크라우트를 씻어 고춧가루에 버무려 쓰세요."
+        ],
+        "yield_description": "3~4인분",
+        "ingredients": [
+          "통조림 햄 150g",
+          "소시지 2개(100g)",
+          "익은 배추김치 150g",
+          "[두부](/ko/ingredients/main/tofu) ½모(150g)",
+          "베이크드빈 3큰술",
+          "[양파](/ko/ingredients/main/onion) ½개",
+          "[느타리버섯](/ko/ingredients/main/oyster-mushroom) 80g",
+          "[대파](/ko/ingredients/seasoning/green-onion) 1대",
+          "[홍고추](/ko/ingredients/seasoning/red-chili-pepper) 1개",
+          "[떡국떡](/ko/ingredients/main/garaetteok) 한 줌",
+          "라면 사리 1개",
+          "슬라이스 치즈 1장",
+          "[멸치](/ko/ingredients/main/anchovy)다시마육수 4컵(800mL)",
+          "양념장: [고춧가루](/ko/ingredients/seasoning/chili-powder) 1½큰술, [고추장](/ko/ingredients/seasoning/gochujang) 1큰술, [국간장](/ko/ingredients/seasoning/ganjang) ½큰술, [다진 마늘](/ko/ingredients/seasoning/garlic) 1큰술, [후춧가루](/ko/ingredients/seasoning/black-pepper) 약간"
+        ],
+        "instructions": [
+          {
+            "name": "햄 데치기",
+            "text": "햄은 1cm 두께로 납작하게, 소시지는 어슷 썰어 끓는 물에 30초 데칩니다.",
+            "duration": "PT180S"
+          },
+          {
+            "name": "재료 썰기",
+            "text": "김치와 양파는 굵게 채 썰고, 두부는 납작하게 썹니다. 대파와 홍고추는 어슷 썰고, 버섯은 찢습니다.",
+            "duration": "PT480S"
+          },
+          {
+            "name": "양념장 섞기",
+            "text": "양념장 재료에 육수 2큰술을 넣어 고루 풉니다.",
+            "duration": "PT60S"
+          },
+          {
+            "name": "냄비에 담기",
+            "text": "넓은 냄비에 양파를 깔고 나머지 재료를 돌려 담은 뒤 베이크드빈과 양념장을 가운데 얹습니다.",
+            "duration": "PT240S"
+          },
+          {
+            "name": "끓이기",
+            "text": "육수를 붓고 센 불에서 끓어오르면 중불로 줄여 10분쯤 끓입니다.",
+            "duration": "PT720S"
+          },
+          {
+            "name": "사리 넣기",
+            "text": "떡국떡과 라면 사리를 넣고 3분 더 끓인 뒤 치즈를 얹습니다.",
+            "duration": "PT200S"
+          }
+        ],
+        "tips": [
+          "햄은 꼭 데쳐서 쓰세요. 기름과 짠맛이 줄고 국물이 깔끔해집니다.",
+          "양념장은 절반만 먼저 풀고 끓이면서 맛을 보며 더하세요. 햄에서 짠맛이 계속 나옵니다.",
+          "신김치는 참기름에 살짝 무쳐 넣으면 신맛이 부드러워집니다.",
+          "라면 사리는 국물을 많이 빨아들입니다. 마지막에 넣고 육수를 조금 남겨 두세요.",
+          "나트륨이 많은 음식입니다. 국물보다 건더기를 즐기고 채소를 넉넉히 넣으세요."
+        ],
+        "keywords": [
+          "부대찌개",
+          "부대찌개 끓이는 법",
+          "의정부 부대찌개",
+          "존슨탕",
+          "햄찌개",
+          "부대찌개 양념장",
+          "budae-jjigae",
+          "army stew",
+          "Korean army base stew"
+        ]
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "banchan-142",
+    "course": "banchan",
+    "slug": "galbitang",
+    "uksc_code": "UKSC-A2-001",
+    "food_type": "A2",
+    "main_cooking_method": "M14",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
+    "image_file": "",
+    "image_url": "",
+    "has_image": false,
+    "image_source": "",
+    "image_credit": "",
+    "image_license": "",
+    "image_source_url": "",
+    "related_story": "",
+    "refs": [
+      "KBC-0095",
+      "KBC-0145"
+    ],
+    "is_published": false,
+    "published_date": "",
+    "modified_date": "2026-12-23",
+    "total_time": "PT2H30M",
+    "is_vegetarian": false,
+    "is_vegan": false,
+    "is_halal_possible": true,
+    "is_gluten_free": false,
+    "translations": {
+      "ko": {
+        "name": "갈비탕",
+        "alt_names": [
+          "가리탕",
+          "갈비국"
+        ],
+        "description": "갈비탕은 쇠갈비를 무와 함께 오래 끓여 맑게 우려낸 국물 음식으로, 결혼식 하객상과 보양 한 끼로 사랑받아 왔습니다.",
+        "summary": "갈비탕은 쇠갈비를 토막 내어 무와 함께 푹 끓인 맑은 탕입니다. 기름을 걷어 낸 국물은 깔끔하면서 깊고, 살은 뼈에서 쉽게 떨어질 만큼 부드럽습니다. 밥을 말고 [깍두기](/ko/banchan/kkakdugi)를 얹으면 든든한 한 끼가 됩니다.\n\n옛 이름은 '가리탕'입니다. '가리'는 갈비의 옛말입니다. [갈비찜](/ko/banchan/galbijjim)이 일찍부터 궁중 상차림에 오른 것과 달리, 갈비탕은 19세기 말 이후의 궁중 잔치 기록에서 보입니다. 1957년 『이조궁정요리통고』는 갈비를 무와 함께 끓이다가, 연해지면 건져 [간장](/ko/ingredients/seasoning/ganjang) 양념에 주무른 뒤 다시 국물에 넣어 끓이라고 했습니다.\n\n식당에서는 갈비구이가 술안주였다면 갈비탕은 식사였습니다. 한 그릇으로 배부르고 많은 손님에게 한꺼번에 내기 좋아, 결혼식 피로연의 단골 음식이 되었습니다. 탕 속의 [당면](/ko/ingredients/main/dangmyeon)에도 사연이 있습니다. 쌀이 모자라던 1960년대에 정부가 혼식과 분식을 장려하면서 탕에 면을 섞어 팔게 했는데, 그 흔적이 지금까지 남은 것으로 봅니다.\n\n맑은 국물의 비결은 핏물 빼기와 첫 물 버리기입니다. 서두르지 않고 약한 불에 오래 끓이면 다른 조미료가 필요 없습니다.\n\n잘 익은 깍두기나 섞박지가 가장 좋은 짝입니다. 고기는 [겨자](/ko/ingredients/seasoning/mustard)를 푼 간장에 찍어 먹고, 밥은 처음부터 말지 말고 국물 맛을 먼저 본 뒤에 마세요. 넉넉히 끓여 한 번 먹을 만큼씩 얼려 두면 편합니다.",
+        "modified_recipe": [
+          "우거지갈비탕: 된장에 무친 우거지를 넣어 끓이는 전라남도식입니다.",
+          "영양갈비탕: 대추와 인삼, 밤을 함께 끓입니다.",
+          "매운갈비탕: 고춧가루와 다진 마늘로 만든 양념을 풀어 얼큰하게 먹습니다.",
+          "해외에서 만들기: beef short ribs를 뼈째 토막 낸 것으로 삽니다. 무는 daikon을 씁니다."
+        ],
+        "yield_description": "4인분",
+        "ingredients": [
+          "쇠갈비(탕용) 1.2kg",
+          "[무](/ko/ingredients/main/radish) 400g",
+          "[대파](/ko/ingredients/seasoning/green-onion) 2대",
+          "[양파](/ko/ingredients/main/onion) ½개",
+          "[통마늘](/ko/ingredients/seasoning/garlic) 8쪽",
+          "[생강](/ko/ingredients/seasoning/ginger) 1톨",
+          "물 14컵(2.8L)",
+          "[당면](/ko/ingredients/main/dangmyeon) 60g",
+          "[달걀](/ko/ingredients/main/egg) 1개",
+          "[국간장](/ko/ingredients/seasoning/ganjang) 1½큰술",
+          "[소금](/ko/ingredients/seasoning/salt) 약간",
+          "[후춧가루](/ko/ingredients/seasoning/black-pepper) 약간",
+          "고기 양념: [국간장](/ko/ingredients/seasoning/ganjang) 1큰술, 다진 [파](/ko/ingredients/seasoning/green-onion) 2큰술, [다진 마늘](/ko/ingredients/seasoning/garlic) 1큰술, [참기름](/ko/ingredients/seasoning/sesame-oil) 1작은술, [후춧가루](/ko/ingredients/seasoning/black-pepper) 약간"
+        ],
+        "instructions": [
+          {
+            "name": "핏물 빼기",
+            "text": "갈비는 찬물에 담가 냉장고에서 2시간쯤 두고, 중간에 물을 두세 번 갈아 줍니다.",
+            "duration": "PT7200S"
+          },
+          {
+            "name": "첫 물 버리기",
+            "text": "끓는 물에 갈비를 넣어 5분 삶아 건지고 찬물에 씻어 불순물을 없앱니다.",
+            "duration": "PT600S"
+          },
+          {
+            "name": "끓이기",
+            "text": "냄비에 갈비와 물, 대파 1대, 양파, 통마늘, 생강을 넣고 끓어오르면 약불로 줄여 1시간 30분 끓입니다.",
+            "duration": "PT5700S"
+          },
+          {
+            "name": "무 넣기",
+            "text": "향신 채소를 건지고 큼직하게 썬 무를 넣어 20분 더 끓입니다.",
+            "duration": "PT1200S"
+          },
+          {
+            "name": "고기 양념하기",
+            "text": "갈비와 무를 건져 무는 납작하게 썰고, 함께 고기 양념에 버무립니다. 국물의 기름은 걷어 냅니다.",
+            "duration": "PT480S"
+          },
+          {
+            "name": "다시 끓이기",
+            "text": "국물에 갈비와 무를 넣고 국간장과 소금으로 간해 10분 끓입니다. 불린 당면을 넣어 익힙니다.",
+            "duration": "PT720S"
+          },
+          {
+            "name": "담기",
+            "text": "달걀지단과 송송 썬 대파를 얹고 후춧가루를 뿌립니다.",
+            "duration": "PT240S"
+          }
+        ],
+        "tips": [
+          "핏물을 뺄 때는 실온에 오래 두지 말고 냉장고에 두세요.",
+          "첫 물을 버리고 갈비를 씻어야 국물이 맑고 잡내가 나지 않습니다.",
+          "센 불에 팔팔 끓이면 국물이 탁해집니다. 약불에서 잔잔하게 끓이세요.",
+          "하룻밤 냉장하면 기름이 하얗게 굳어 걷어 내기 쉽습니다. 큰 냄비째 두지 말고 얕은 그릇에 나누어 빨리 식혀 넣으세요.",
+          "당면은 따로 불려 먹기 직전에 넣으세요. 미리 넣으면 국물을 다 빨아들입니다."
+        ],
+        "keywords": [
+          "갈비탕",
+          "갈비탕 끓이는 법",
+          "가리탕",
+          "맑은 갈비탕",
+          "갈비탕 핏물",
+          "보양식",
+          "galbitang",
+          "Korean short rib soup",
+          "beef rib soup"
+        ]
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "banchan-143",
+    "course": "banchan",
+    "slug": "oi-seon",
+    "uksc_code": "UKSC-B2-001",
+    "food_type": "B2",
+    "main_cooking_method": "M21",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
+    "image_file": "",
+    "image_url": "",
+    "has_image": false,
+    "image_source": "",
+    "image_credit": "",
+    "image_license": "",
+    "image_source_url": "",
+    "related_story": "",
+    "refs": [
+      "KBC-0094",
+      "KBC-0145",
+      "KBC-0087"
+    ],
+    "is_published": false,
+    "published_date": "",
+    "modified_date": "2026-12-23",
+    "total_time": "PT40M",
+    "is_vegetarian": false,
+    "is_vegan": false,
+    "is_halal_possible": true,
+    "is_gluten_free": false,
+    "translations": {
+      "ko": {
+        "name": "오이선",
+        "alt_names": [
+          "외선",
+          "황과선"
+        ],
+        "description": "오이선은 칼집 낸 오이에 쇠고기와 표고버섯, 황백 지단을 색색으로 끼우고 새콤달콤한 촛물을 끼얹은 정갈한 전채 요리입니다.",
+        "summary": "오이선은 [오이](/ko/ingredients/main/cucumber)에 어슷하게 칼집을 내고, 그 사이에 볶은 [쇠고기](/ko/ingredients/main/beef)와 [표고버섯](/ko/ingredients/main/shiitake-mushroom), 노랗고 흰 [달걀지단](/ko/ingredients/main/egg)을 끼워 만든 음식입니다. 상에 내기 직전에 새콤달콤한 촛물을 끼얹어 차고 산뜻하게 먹습니다. 한입 크기에 초록, 노랑, 하양, 검정, 빨강의 다섯 색이 담깁니다.\n\n'선(膳)'은 본래 '좋은 음식'이라는 뜻입니다. 요리로는 채소나 [두부](/ko/ingredients/main/tofu), 생선에 소를 넣어 익힌 것을 이릅니다. 오이선은 17세기 말 『주방문』에 이름이 나오고, 『시의전서』에는 '외선', 『조선무쌍신식요리제법』에는 '황과선'으로 실렸습니다. 손이 많이 가서 일상 반찬보다는 손님을 맞는 교자상이나 술상에 올렸습니다.\n\n오이선의 맛은 대비에서 나옵니다. 아삭한 오이와 짭조름한 고기, 부드러운 지단, 새콤한 국물이 한입에 만납니다. 오이는 소금물에 절였다가 기름에 살짝 볶아 얼른 식혀야 색이 곱고 물이 생기지 않습니다. K-BanChan의 레시피는 [설탕](/ko/ingredients/seasoning/sugar)을 줄이고 [배즙](/ko/ingredients/main/korean-pear)으로 단맛을 보탰습니다.\n\n여름 상차림의 첫 음식으로 잘 어울리고, [겨자장](/ko/ingredients/seasoning/mustard)을 곁들이면 입맛을 돋웁니다.\n\n작은 접시에 두세 점씩 담아 한 사람 앞에 따로 내면 정갈합니다. 고기구이나 갈비찜처럼 맛이 진한 음식에 앞서 먹으면 입안이 산뜻해집니다. 만들어 차게 두었다가 촛물만 그 자리에서 끼얹으세요.",
+        "modified_recipe": [
+          "새우 오이선: 쇠고기 대신 데친 새우살을 채 썰어 끼웁니다.",
+          "채식 오이선: 고기를 빼고 표고버섯과 당근을 볶아 채웁니다.",
+          "겨자 오이선: 촛물에 갠 겨자를 ½작은술 풉니다.",
+          "해외에서 만들기: 페르시안 오이(Persian cucumber)가 크기와 식감이 알맞습니다."
+        ],
+        "yield_description": "4인분",
+        "ingredients": [
+          "[오이](/ko/ingredients/main/cucumber) 2개",
+          "[쇠고기](/ko/ingredients/main/beef)([우둔](/ko/ingredients/main/beef)) 80g",
+          "마른 [표고버섯](/ko/ingredients/main/shiitake-mushroom) 2개",
+          "[달걀](/ko/ingredients/main/egg) 1개",
+          "[실고추](/ko/ingredients/garnish/shredded-red-chili) 약간",
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) 1큰술",
+          "절임물: 물 1컵, [소금](/ko/ingredients/seasoning/salt) 1큰술",
+          "고기 양념: [진간장](/ko/ingredients/seasoning/ganjang) 2작은술, 다진 [파](/ko/ingredients/seasoning/green-onion) 1작은술, [다진 마늘](/ko/ingredients/seasoning/garlic) ½작은술, [참기름](/ko/ingredients/seasoning/sesame-oil) 1작은술, [후춧가루](/ko/ingredients/seasoning/black-pepper) 약간",
+          "촛물: [식초](/ko/ingredients/seasoning/vinegar) 1½큰술, [배즙](/ko/ingredients/main/korean-pear) 2큰술, 물 1큰술, [설탕](/ko/ingredients/seasoning/sugar) 1작은술, [소금](/ko/ingredients/seasoning/salt) ⅓작은술"
+        ],
+        "instructions": [
+          {
+            "name": "오이 손질",
+            "text": "오이는 소금으로 문질러 씻어 길이로 반 가르고, 어슷하게 칼집을 세 번 넣은 뒤 네 번째에 자릅니다.",
+            "duration": "PT360S"
+          },
+          {
+            "name": "절이기",
+            "text": "절임물에 15분 담갔다가 물기를 꼭 짭니다.",
+            "duration": "PT900S"
+          },
+          {
+            "name": "고기와 버섯 볶기",
+            "text": "불린 표고버섯과 쇠고기를 2cm 길이로 가늘게 채 썰어 고기 양념에 무쳐 볶고 식힙니다.",
+            "duration": "PT420S"
+          },
+          {
+            "name": "지단 부치기",
+            "text": "달걀은 흰자와 노른자를 나누어 얇게 부쳐 2cm 길이로 가늘게 채 썹니다.",
+            "duration": "PT300S"
+          },
+          {
+            "name": "오이 볶기",
+            "text": "팬에 식용유를 두르고 센 불에서 오이를 30초쯤 볶아 바로 펼쳐 식힙니다.",
+            "duration": "PT90S"
+          },
+          {
+            "name": "채워 담기",
+            "text": "칼집 사이에 고기와 버섯, 황색 지단, 흰색 지단을 한 칸씩 끼우고 실고추를 얹습니다. 내기 직전에 촛물을 끼얹습니다.",
+            "duration": "PT600S"
+          }
+        ],
+        "tips": [
+          "칼집은 오이 두께의 3분의 2까지만 넣으세요. 나무젓가락을 양옆에 대면 끝까지 잘리지 않습니다.",
+          "절인 뒤 물기를 꼭 짜야 칼집이 벌어지고 싱거워지지 않습니다.",
+          "볶은 오이는 겹치지 않게 펼쳐 식혀야 초록빛이 살아 있습니다.",
+          "촛물은 먹기 직전에 끼얹으세요. 미리 부으면 오이가 누렇게 변합니다.",
+          "씨가 적고 가는 오이가 좋습니다."
+        ],
+        "keywords": [
+          "오이선",
+          "오이선 만드는 법",
+          "궁중 요리",
+          "손님상 전채",
+          "한식 전채",
+          "오이 요리",
+          "oi-seon",
+          "stuffed cucumber",
+          "Korean cucumber appetizer"
+        ]
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "banchan-144",
+    "course": "banchan",
+    "slug": "hobak-seon",
+    "uksc_code": "UKSC-B2-002",
+    "food_type": "B2",
+    "main_cooking_method": "M21",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
+    "image_file": "",
+    "image_url": "",
+    "has_image": false,
+    "image_source": "",
+    "image_credit": "",
+    "image_license": "",
+    "image_source_url": "",
+    "related_story": "",
+    "refs": [
+      "KBC-0094",
+      "KBC-0145",
+      "KBC-0087"
+    ],
+    "is_published": false,
+    "published_date": "",
+    "modified_date": "2026-12-23",
+    "total_time": "PT55M",
+    "is_vegetarian": false,
+    "is_vegan": false,
+    "is_halal_possible": true,
+    "is_gluten_free": false,
+    "translations": {
+      "ko": {
+        "name": "호박선",
+        "alt_names": [
+          "애호박선",
+          "남과선"
+        ],
+        "description": "호박선은 칼집 낸 애호박에 쇠고기와 표고버섯을 채워 장국에 부드럽게 익히고 지단을 얹은 음식으로, 겨자장을 곁들여 냅니다.",
+        "summary": "호박선은 [애호박](/ko/ingredients/main/squash)에 칼집을 내어 양념한 [쇠고기](/ko/ingredients/main/beef)와 [표고버섯](/ko/ingredients/main/shiitake-mushroom)을 채우고, 자작한 장국에 익힌 음식입니다. 달큰하고 부드러운 [호박](/ko/ingredients/main/squash)에 고기의 감칠맛이 스며들어, 따뜻할 때 먹으면 속이 편안합니다.\n\n여름이면 어느 집 울타리에나 달리던 흔한 애호박이, 칼집과 고명을 만나 손님상의 음식이 됩니다. 호박은 조선시대에 무, [오이](/ko/ingredients/main/cucumber), [가지](/ko/ingredients/main/eggplant)와 함께 가장 많이 심어 먹던 채소였습니다. 나물과 전, 찌개로 늘 먹던 재료를 정성으로 바꾸어 낸 것이 호박선입니다. 『시의전서』를 비롯한 여러 조리서에 실렸고, 호박의 한자 이름을 따서 '남과선(南瓜膳)'이라고도 했습니다.\n\n같은 '선'이라도 오이선은 차게, 호박선은 따뜻하게 냅니다. 오이선이 아삭함을 살린다면 호박선은 부드러움을 살립니다. 다만 너무 오래 익히면 모양이 무너지므로, 젓가락이 들어갈 만큼만 익히고 국물을 끼얹어 간을 들입니다.\n\n이가 약한 어르신께 대접하기 좋고, 맑은국과 흰밥에 곁들이면 점잖은 한 상이 됩니다. [겨자장](/ko/ingredients/seasoning/mustard)의 톡 쏘는 맛이 호박의 단맛을 또렷하게 해 줍니다.\n\n국물을 자작하게 남겨 함께 떠먹으면 촉촉합니다. 식은 뒤에도 맛이 순해 도시락이나 어른 생신상에 올리기 좋습니다. 오이선과 나란히 담으면 차고 따뜻한 두 가지 맛을 한 번에 보여 줄 수 있습니다.",
+        "modified_recipe": [
+          "닭고기 호박선: 쇠고기 대신 다진 닭가슴살을 넣으면 맛이 가볍습니다.",
+          "두부 호박선: 물기 짠 두부와 버섯을 채우고 채소 국물에 익힙니다.",
+          "한입 호박선: 호박을 원통으로 잘라 속을 조금 파내고 소를 채웁니다.",
+          "해외에서 만들기: 주키니(zucchini) 작은 것을 쓰세요. 물이 많으니 절이는 시간을 조금 늘립니다."
+        ],
+        "yield_description": "4인분",
+        "ingredients": [
+          "[애호박](/ko/ingredients/main/squash) 1개(300g)",
+          "[쇠고기](/ko/ingredients/main/beef)([우둔](/ko/ingredients/main/beef)) 100g",
+          "마른 [표고버섯](/ko/ingredients/main/shiitake-mushroom) 2개",
+          "[달걀](/ko/ingredients/main/egg) 1개",
+          "[실고추](/ko/ingredients/garnish/shredded-red-chili) 약간",
+          "절임물: 물 1컵, [소금](/ko/ingredients/seasoning/salt) 1큰술",
+          "소 양념: [진간장](/ko/ingredients/seasoning/ganjang) 1큰술, 다진 [파](/ko/ingredients/seasoning/green-onion) 2작은술, [다진 마늘](/ko/ingredients/seasoning/garlic) 1작은술, [참기름](/ko/ingredients/seasoning/sesame-oil) 1작은술, [깨소금](/ko/ingredients/seasoning/sesame-seed) 1작은술, [후춧가루](/ko/ingredients/seasoning/black-pepper) 약간",
+          "장국: 쇠고기육수 또는 물 1컵, [국간장](/ko/ingredients/seasoning/ganjang) 1작은술",
+          "[겨자장](/ko/ingredients/seasoning/mustard): 갠 [겨자](/ko/ingredients/seasoning/mustard) ½작은술, [진간장](/ko/ingredients/seasoning/ganjang) 1큰술, [식초](/ko/ingredients/seasoning/vinegar) 1큰술, 물 1큰술"
+        ],
+        "instructions": [
+          {
+            "name": "호박 손질",
+            "text": "애호박은 길이로 반 갈라 어슷하게 칼집을 세 번씩 넣으며 5cm 길이로 자릅니다.",
+            "duration": "PT300S"
+          },
+          {
+            "name": "절이기",
+            "text": "절임물에 20분 담갔다가 물기를 닦습니다.",
+            "duration": "PT1200S"
+          },
+          {
+            "name": "소 만들기",
+            "text": "불린 표고버섯과 쇠고기를 곱게 채 썰거나 다져 소 양념에 무칩니다.",
+            "duration": "PT420S"
+          },
+          {
+            "name": "채우기",
+            "text": "호박의 칼집 사이에 소를 얇게 채워 넣습니다.",
+            "duration": "PT480S"
+          },
+          {
+            "name": "익히기",
+            "text": "냄비에 장국을 끓이고 호박을 놓아 뚜껑을 덮고 중약불에서 8~10분 익힙니다. 중간에 국물을 끼얹습니다.",
+            "duration": "PT600S"
+          },
+          {
+            "name": "고명 얹기",
+            "text": "황백 지단을 부쳐 채 썰어 실고추와 함께 얹고, 겨자장을 곁들입니다.",
+            "duration": "PT360S"
+          }
+        ],
+        "tips": [
+          "애호박은 가늘고 단단한 것을 고르세요. 씨가 크면 익으면서 무너집니다.",
+          "소는 욕심내지 말고 얇게 채우세요. 두꺼우면 고기가 덜 익습니다.",
+          "고기가 완전히 익었는지 가운데를 벌려 확인하세요.",
+          "불을 끈 뒤 오래 두면 호박이 물러집니다. 바로 그릇에 옮기세요.",
+          "찜기에 10분쯤 찌면 모양이 더 깔끔합니다."
+        ],
+        "keywords": [
+          "호박선",
+          "호박선 만드는 법",
+          "애호박선",
+          "궁중 요리",
+          "애호박 요리",
+          "손님상 요리",
+          "hobak-seon",
+          "stuffed zucchini",
+          "Korean stuffed squash"
+        ]
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "banchan-145",
+    "course": "banchan",
+    "slug": "gaji-seon",
+    "uksc_code": "UKSC-B2-003",
+    "food_type": "B2",
+    "main_cooking_method": "M21",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
+    "image_file": "",
+    "image_url": "",
+    "has_image": false,
+    "image_source": "",
+    "image_credit": "",
+    "image_license": "",
+    "image_source_url": "",
+    "related_story": "",
+    "refs": [
+      "KBC-0094",
+      "KBC-0145",
+      "KBC-0095"
+    ],
+    "is_published": false,
+    "published_date": "",
+    "modified_date": "2026-12-23",
+    "total_time": "PT50M",
+    "is_vegetarian": false,
+    "is_vegan": false,
+    "is_halal_possible": true,
+    "is_gluten_free": false,
+    "translations": {
+      "ko": {
+        "name": "가지선",
+        "alt_names": [
+          "가지찜선",
+          "외가지선"
+        ],
+        "description": "가지선은 칼집 낸 가지에 쇠고기와 버섯, 채소를 채워 쪄 낸 음식으로, 보랏빛 가지와 색색의 소가 어우러진 여름 손님상 요리입니다.",
+        "summary": "가지선은 [가지](/ko/ingredients/main/eggplant)를 토막 내어 칼집을 넣고, 그 사이에 [쇠고기](/ko/ingredients/main/beef)와 [표고버섯](/ko/ingredients/main/shiitake-mushroom), 채소를 채워 찐 음식입니다. 폭신하게 익은 가지가 고기의 맛을 머금어, 씹기도 전에 부드럽게 풀어집니다.\n\n가지는 조선 사람들이 매우 즐겨 먹던 채소입니다. 신사임당의 그림에도 가지와 방아깨비가 나란히 나옵니다. 집 가까운 텃밭에 심어 두고 나물과 김치, 찜, 장아찌, 전으로 먹었습니다. 여름 가지보다 가을 가지가 달고 맛있다 하여 '가을 가지는 며느리에게 주지 말라'는 짓궂은 옛말까지 있었습니다.\n\n가지선은 17세기 말 『주방문』에 이름이 보이고, 19세기 말 『시의전서』에도 실렸습니다. 특별한 재료 없이 칼집과 소만으로 격을 높인 음식입니다. 오이선, 호박선과 함께 채소로 만든 '선'의 대표로 꼽힙니다.\n\n가지는 물과 기름을 잘 빨아들입니다. 소금물에 담가 떫은맛을 빼고, [녹말](/ko/ingredients/seasoning/starch)을 살짝 묻혀 찌면 소가 떨어지지 않고 겉이 매끈해집니다. [겨자장](/ko/ingredients/seasoning/mustard)이나 초간장을 곁들이고, 세 가지 선을 한 접시에 담으면 보라와 초록이 어울려 여름 상차림이 환해집니다.\n\n따뜻하게도, 차게 식혀서도 먹을 수 있어 손님상을 미리 준비하기 편합니다. 맛이 부드러우니 아삭한 [오이무침](/ko/banchan/oi-muchim)이나 생채를 함께 차리면 씹는 맛이 살아납니다.",
+        "modified_recipe": [
+          "육수 가지선: 볶지 않은 소를 채워 자작한 육수를 끼얹으며 속까지 익히는 옛 방식입니다.",
+          "채식 가지선: 고기 대신 버섯과 두부를 채웁니다.",
+          "매콤 가지선: 소에 고춧가루 1작은술과 풋고추를 더합니다.",
+          "해외에서 만들기: 길고 가는 Japanese 또는 Chinese eggplant를 쓰세요. 굵은 가지는 껍질이 질깁니다."
+        ],
+        "yield_description": "4인분",
+        "ingredients": [
+          "[가지](/ko/ingredients/main/eggplant) 2개",
+          "[쇠고기](/ko/ingredients/main/beef)([우둔](/ko/ingredients/main/beef)) 120g",
+          "마른 [표고버섯](/ko/ingredients/main/shiitake-mushroom) 2개",
+          "[오이](/ko/ingredients/main/cucumber) ½개",
+          "[당근](/ko/ingredients/main/carrot) ¼개",
+          "[달걀](/ko/ingredients/main/egg) 1개",
+          "[녹말가루](/ko/ingredients/seasoning/starch) 1큰술",
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) 약간",
+          "[소금](/ko/ingredients/seasoning/salt) 약간",
+          "절임물: 물 3컵, [소금](/ko/ingredients/seasoning/salt) 1큰술",
+          "소 양념: [진간장](/ko/ingredients/seasoning/ganjang) 1큰술, 다진 [파](/ko/ingredients/seasoning/green-onion) 2작은술, [다진 마늘](/ko/ingredients/seasoning/garlic) 1작은술, [참기름](/ko/ingredients/seasoning/sesame-oil) 1작은술, [깨소금](/ko/ingredients/seasoning/sesame-seed) 1작은술, [후춧가루](/ko/ingredients/seasoning/black-pepper) 약간",
+          "[겨자장](/ko/ingredients/seasoning/mustard): 갠 [겨자](/ko/ingredients/seasoning/mustard) ½작은술, [진간장](/ko/ingredients/seasoning/ganjang) 1큰술, [식초](/ko/ingredients/seasoning/vinegar) 1큰술, 물 1큰술"
+        ],
+        "instructions": [
+          {
+            "name": "가지 손질",
+            "text": "가지는 길이로 반 갈라 4~5cm로 자르고, 껍질 쪽에 어슷하게 칼집을 세 번 넣습니다.",
+            "duration": "PT300S"
+          },
+          {
+            "name": "담그기",
+            "text": "절임물에 15분 담갔다가 물기를 꼭 짭니다.",
+            "duration": "PT900S"
+          },
+          {
+            "name": "고기와 버섯 볶기",
+            "text": "쇠고기와 불린 표고버섯을 곱게 채 썰어 소 양념에 무쳐 볶습니다.",
+            "duration": "PT420S"
+          },
+          {
+            "name": "채소와 지단 준비",
+            "text": "오이와 당근은 곱게 채 썰어 소금을 조금 넣고 살짝 볶고, 달걀은 황백 지단을 부쳐 채 썹니다.",
+            "duration": "PT540S"
+          },
+          {
+            "name": "채우기",
+            "text": "칼집 안쪽에 녹말가루를 살짝 묻히고 고기와 채소, 지단을 끼웁니다.",
+            "duration": "PT480S"
+          },
+          {
+            "name": "찌기",
+            "text": "김이 오른 찜기에서 5~6분 찌고 한 김 식혀 겨자장을 곁들입니다.",
+            "duration": "PT360S"
+          }
+        ],
+        "tips": [
+          "가지는 자른 뒤 바로 소금물에 담가야 검게 변하지 않습니다.",
+          "가늘고 곧은 가지가 칼집 넣기 좋습니다.",
+          "너무 오래 찌면 보랏빛이 바래고 물러집니다. 5~6분이면 충분합니다.",
+          "소를 미리 익혀 채우므로 찌는 시간이 짧아도 안전합니다.",
+          "찐 뒤 접시에 물이 고이면 키친타월로 닦아 내세요."
+        ],
+        "keywords": [
+          "가지선",
+          "가지선 만드는 법",
+          "가지 요리",
+          "가지찜",
+          "궁중 요리",
+          "여름 손님상",
+          "gaji-seon",
+          "stuffed eggplant",
+          "Korean steamed eggplant"
+        ]
+      }
+    },
+    "availableLocales": [
+      "ko"
+    ]
+  },
+  {
+    "id": "banchan-146",
+    "course": "banchan",
+    "slug": "ganjang-gejang",
+    "uksc_code": "UKSC-G3-008",
+    "food_type": "G3",
+    "main_cooking_method": "M05",
+    "pre_cooking_method": "",
+    "meal_function": "찬류·부식",
+    "main_ingredient": "",
+    "heating_state": "",
+    "moisture_state": "",
+    "storage_principle": "",
+    "serving_style": "",
+    "meal_role": "",
+    "image_file": "",
+    "image_url": "",
+    "has_image": false,
+    "image_source": "",
+    "image_credit": "",
+    "image_license": "",
+    "image_source_url": "",
+    "related_story": "",
+    "refs": [
+      "KBC-0095",
+      "KBC-0124",
+      "KBC-0134"
+    ],
+    "is_published": false,
+    "published_date": "",
+    "modified_date": "2026-12-23",
+    "total_time": "PT1H20M",
+    "is_vegetarian": false,
+    "is_vegan": false,
+    "is_halal_possible": true,
+    "is_gluten_free": false,
+    "translations": {
+      "ko": {
+        "name": "간장게장",
+        "alt_names": [
+          "게장",
+          "게젓",
+          "꽃게장"
+        ],
+        "description": "간장게장은 싱싱한 꽃게를 끓여 식힌 간장물에 담가 숙성한 음식으로, 달큰한 게살과 고소한 알에 밥이 끝없이 들어가는 밥도둑입니다.",
+        "summary": "[간장게장](/ko/ingredients/main/crab)은 깨끗이 손질한 [꽃게](/ko/ingredients/main/crab)에 향신 채소를 넣고 끓여 식힌 간장물을 부어 숙성한 음식입니다. 차고 매끄러운 게살에 짭조름한 장이 배고, 등딱지에 고인 알과 내장에 밥을 비비면 그 자체로 별미입니다.\n\n'게장'은 본래 이 음식만을 뜻했습니다. 조선시대에는 '게젓'이라 불렀고, [소금](/ko/ingredients/seasoning/salt)이나 [간장](/ko/ingredients/seasoning/ganjang), [식초](/ko/ingredients/seasoning/vinegar), 술지게미에 담가 저장했습니다. 『증보산림경제』에는 술에 담그는 법, 간장과 식초를 쓰는 법처럼 게를 담그는 방법이 여럿 실려 있습니다. 상하지 않게 하려고 천초를 넣기도 했습니다. 양념에 무친 게장이 널리 퍼진 뒤에야 둘을 구분하려고 '간장게장'이라는 이름을 쓰게 된 것으로 봅니다.\n\n임금도 이 맛을 좋아했습니다. 1790년 몸이 편치 않던 정조가 게장을 먹고 싶어 하자, 신하가 철이 아닌데도 포구를 돌며 게장을 구해 올렸다는 기록이 『조선왕조실록』에 있습니다.\n\n지금은 봄에 알이 찬 꽃게 암컷으로 많이 담급니다. 예전에는 민물의 [참게](/ko/ingredients/main/crab)도 썼지만, 기생충 위험 때문에 집에서 담글 때는 바닷게만 써야 합니다. 옛 게장보다 훨씬 싱겁게 담그므로 오래 두지 말고 며칠 안에 먹습니다.\n\n간이 센 음식이니 국은 맑게, 다른 반찬은 심심하게 차립니다. 구운 김에 밥과 게살을 싸 먹어도 맛있습니다. 남은 간장물은 날것이 닿은 것이므로 꼭 팔팔 끓인 뒤 조림이나 볶음에 쓰세요.",
+        "modified_recipe": [
+          "찐 게 간장절임: 완전히 쪄서 식힌 게에 간장물을 부어 하루 둡니다. 날것이 걱정되는 분께 알맞습니다.",
+          "간장새우장: 생식용 새우로 같은 간장물에 하루 담급니다. 날것이므로 같은 주의가 필요합니다.",
+          "게장비빔밥: 등딱지의 알과 내장에 밥, 김가루, 참기름을 넣어 비빕니다.",
+          "해외에서 만들기: 날로 먹어도 되는 게를 구하기 어려우면 블루크랩(blue crab)을 쪄서 간장절임으로 만드세요."
+        ],
+        "yield_description": "4~6인분(냉장 숙성 2~3일 별도)",
+        "ingredients": [
+          "[꽃게](/ko/ingredients/main/crab)(급속 냉동 또는 활꽃게) 4마리(1.2kg)",
+          "[청양고추](/ko/ingredients/seasoning/green-chili-pepper) 2개",
+          "[홍고추](/ko/ingredients/seasoning/red-chili-pepper) 1개",
+          "[통깨](/ko/ingredients/garnish/whole-sesame) 1작은술",
+          "간장물: [진간장](/ko/ingredients/seasoning/ganjang) 2컵, 물 4컵, [다시마](/ko/ingredients/main/dashima)(10×10cm) 1장, [양파](/ko/ingredients/main/onion) 1개, [대파](/ko/ingredients/seasoning/green-onion) 1대, [통마늘](/ko/ingredients/seasoning/garlic) 10쪽, [생강](/ko/ingredients/seasoning/ginger) 1톨, 마른 [고추](/ko/ingredients/seasoning/red-chili-pepper) 2개, [통후추](/ko/ingredients/seasoning/black-pepper) 1작은술, [사과](/ko/ingredients/main/apple) ½개"
+        ],
+        "instructions": [
+          {
+            "name": "게 손질",
+            "text": "꽃게는 솔로 문질러 흐르는 물에 씻고 물기를 뺍니다. 살아 있는 게는 냉동실에 1시간쯤 두었다가 손질하고, 다리 끝마디를 자릅니다.",
+            "duration": "PT1200S"
+          },
+          {
+            "name": "간장물 끓이기",
+            "text": "간장물 재료를 냄비에 넣고 끓어오르면 다시마를 건진 뒤 약불에서 20분 끓입니다.",
+            "duration": "PT1500S"
+          },
+          {
+            "name": "거르고 식히기",
+            "text": "체에 걸러 완전히 식힌 다음 냉장고에서 차게 만듭니다.",
+            "duration": "PT3600S"
+          },
+          {
+            "name": "담그기",
+            "text": "소독한 통에 게를 배가 위로 가게 담고 게가 잠기도록 차가운 간장물을 붓습니다.",
+            "duration": "PT300S"
+          },
+          {
+            "name": "한 번 더 끓이기",
+            "text": "하루 뒤 간장물만 따라 내어 팔팔 끓이고, 다시 완전히 식혀 붓습니다.",
+            "duration": "PT1500S"
+          },
+          {
+            "name": "먹기",
+            "text": "냉장고에서 하루 이틀 더 둔 뒤 먹기 좋게 잘라, 썬 청양고추와 홍고추, 통깨를 얹습니다.",
+            "duration": "PT300S"
+          }
+        ],
+        "tips": [
+          "익히지 않은 음식입니다. 임산부와 어린이, 간 질환이나 당뇨병이 있거나 면역력이 약한 분은 드시지 말고 찐 게로 대신하세요.",
+          "바닷게만 쓰세요. 민물게는 기생충(폐흡충) 위험이 있어 날로 담그면 안 됩니다.",
+          "간장물은 반드시 차게 식혀 부으세요. 미지근하면 게가 상하기 쉽습니다.",
+          "담그는 동안 줄곧 냉장고에 두고, 완성된 뒤 이삼일 안에 드세요. 남으면 게만 건져 얼립니다.",
+          "바닷물이 따뜻한 8~10월에는 비브리오패혈증 위험이 커지니 날것으로 담그지 마세요."
+        ],
+        "keywords": [
+          "간장게장",
+          "간장게장 담그는 법",
+          "게장",
+          "꽃게장",
+          "밥도둑",
+          "간장게장 보관",
+          "ganjang-gejang",
+          "soy marinated crab",
+          "Korean raw crab"
         ]
       }
     },
