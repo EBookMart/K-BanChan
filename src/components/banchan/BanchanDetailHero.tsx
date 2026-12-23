@@ -31,6 +31,7 @@ interface Props {
   imageSourceUrl?: string;
   totalTimeLabel?: string;
   totalTimeText?: string;
+  yieldText?: string;
 }
 
 export default function BanchanDetailHero({
@@ -61,6 +62,7 @@ export default function BanchanDetailHero({
   imageSourceUrl,
   totalTimeLabel,
   totalTimeText,
+  yieldText,
 }: Props) {
   const hasImage = Boolean(imageUrl && imageUrl.trim() !== "");
   const creditParts = [imageCredit?.trim(), imageLicense?.trim()].filter(Boolean);
@@ -179,14 +181,24 @@ export default function BanchanDetailHero({
             )}
           </div>
 
-          {totalTimeText && (
-            <div className="col-span-2 border-t border-slate-800/80 pt-3 mt-1 flex items-center justify-between">
+          {(totalTimeText || yieldText) && (
+            <div className="col-span-2 border-t border-slate-800/80 pt-3 mt-1 flex items-center justify-between gap-3">
               <span className="text-[10px] text-slate-500 uppercase tracking-wider font-bold">
-                {totalTimeLabel || "총 조리시간"}
+                {totalTimeText ? (totalTimeLabel || "총 조리시간") : "Yield"}
               </span>
-              <span className="text-sm font-semibold text-slate-200 inline-flex items-center gap-1.5">
-                <Clock className="w-4 h-4 text-amber-400" />
-                {totalTimeText}
+              <span className="text-sm font-semibold text-slate-200 inline-flex items-center gap-1.5 text-right flex-wrap justify-end">
+                {totalTimeText && (
+                  <>
+                    <Clock className="w-4 h-4 text-amber-400 shrink-0" />
+                    <span>{totalTimeText}</span>
+                  </>
+                )}
+                {totalTimeText && yieldText && (
+                  <span className="text-slate-500">·</span>
+                )}
+                {yieldText && (
+                  <span className="text-slate-300 font-medium">{yieldText}</span>
+                )}
               </span>
             </div>
           )}

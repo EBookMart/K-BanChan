@@ -206,6 +206,7 @@ export default async function DishDetailView({ dish, locale }: DishDetailViewPro
             imageSourceUrl={dish.image_source_url}
             totalTimeLabel={t("detail.total_time_label")}
             totalTimeText={totalTimeText}
+            yieldText={dish.yield_description?.trim() || undefined}
           />
 
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 mb-16">
