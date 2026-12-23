@@ -36,6 +36,13 @@
       "dishCategory": "main_dish"
     },
     {
+      "id": "osaek-gyeongdan",
+      "title": "오색경단",
+      "url": "/ko/dessert/osaek-gyeongdan",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
       "id": "seogi-mushroom",
       "title": "석이버섯",
       "url": "/ko/ingredients/main/seogi-mushroom",
@@ -897,6 +904,27 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "sundubu-jjigae",
+      "title": "순두부찌개",
+      "url": "/ko/banchan/sundubu-jjigae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "kkaennip-jeon",
+      "title": "깻잎전",
+      "url": "/ko/banchan/kkaennip-jeon",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "janchi-guksu",
+      "title": "잔치국수",
+      "url": "/ko/staple/janchi-guksu",
+      "type": "dish",
+      "dishCategory": "main_dish"
+    },
+    {
       "id": "dalgyal-jidan",
       "title": "달걀지단(황백지단)",
       "url": "/ko/cooking-methods/garnish-prep/dalgyal-jidan",
@@ -1679,6 +1707,160 @@
       "dishCategory": "dessert"
     },
     {
+      "id": "maesaengi-gulguk",
+      "title": "매생이굴국",
+      "url": "/ko/banchan/maesaengi-gulguk",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "sogogi-miyeokguk",
+      "title": "소고기미역국",
+      "url": "/ko/banchan/sogogi-miyeokguk",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "sundubu-jjigae",
+      "title": "순두부찌개",
+      "url": "/ko/banchan/sundubu-jjigae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "kkaennip-jeon",
+      "title": "깻잎전",
+      "url": "/ko/banchan/kkaennip-jeon",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "dubu-buchim",
+      "title": "두부부침",
+      "url": "/ko/banchan/dubu-buchim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "nakji-bokkeum",
+      "title": "낙지볶음",
+      "url": "/ko/banchan/nakji-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "bomdong-geotjeori",
+      "title": "봄동겉절이",
+      "url": "/ko/banchan/bomdong-geotjeori",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "seokbakji",
+      "title": "섞박지",
+      "url": "/ko/banchan/seokbakji",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "nakji-jeot",
+      "title": "낙지젓",
+      "url": "/ko/banchan/nakji-jeot",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "yangnyeom-gejang",
+      "title": "양념게장",
+      "url": "/ko/banchan/yangnyeom-gejang",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "gim-jaban",
+      "title": "김자반",
+      "url": "/ko/banchan/gim-jaban",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "deulkkae-juk",
+      "title": "들깨죽",
+      "url": "/ko/staple/deulkkae-juk",
+      "type": "dish",
+      "dishCategory": "main_dish"
+    },
+    {
+      "id": "hobak-juk",
+      "title": "호박죽",
+      "url": "/ko/staple/hobak-juk",
+      "type": "dish",
+      "dishCategory": "main_dish"
+    },
+    {
+      "id": "janchi-guksu",
+      "title": "잔치국수",
+      "url": "/ko/staple/janchi-guksu",
+      "type": "dish",
+      "dishCategory": "main_dish"
+    },
+    {
+      "id": "yakgwa",
+      "title": "약과",
+      "url": "/ko/dessert/yakgwa",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "kkae-yeotgangjeong",
+      "title": "깨엿강정",
+      "url": "/ko/dessert/kkae-yeotgangjeong",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "siru-tteok",
+      "title": "팥시루떡",
+      "url": "/ko/dessert/siru-tteok",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "yakbap",
+      "title": "약밥",
+      "url": "/ko/dessert/yakbap",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "injeolmi",
+      "title": "인절미",
+      "url": "/ko/dessert/injeolmi",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "jeolpyeon",
+      "title": "절편",
+      "url": "/ko/dessert/jeolpyeon",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "chapssal-tteok",
+      "title": "찹쌀떡",
+      "url": "/ko/dessert/chapssal-tteok",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "osaek-gyeongdan",
+      "title": "오색경단",
+      "url": "/ko/dessert/osaek-gyeongdan",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
       "id": "eunhaeng-bokki",
       "title": "은행 볶기",
       "url": "/ko/cooking-methods/garnish-prep/eunhaeng-bokki",
@@ -2316,6 +2498,41 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "maesaengi-gulguk",
+      "title": "매생이굴국",
+      "url": "/ko/banchan/maesaengi-gulguk",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "sundubu-jjigae",
+      "title": "순두부찌개",
+      "url": "/ko/banchan/sundubu-jjigae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "honghap-cho",
+      "title": "홍합초",
+      "url": "/ko/banchan/honghap-cho",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "kkaennip-jeon",
+      "title": "깻잎전",
+      "url": "/ko/banchan/kkaennip-jeon",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "janchi-guksu",
+      "title": "잔치국수",
+      "url": "/ko/staple/janchi-guksu",
+      "type": "dish",
+      "dishCategory": "main_dish"
+    },
+    {
       "id": "eoseut-sseolgi",
       "title": "어슷썰기",
       "url": "/ko/cooking-methods/cutting/eoseut-sseolgi",
@@ -2868,6 +3085,76 @@
       "dishCategory": "dessert"
     },
     {
+      "id": "honghap-cho",
+      "title": "홍합초",
+      "url": "/ko/banchan/honghap-cho",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "bomdong-geotjeori",
+      "title": "봄동겉절이",
+      "url": "/ko/banchan/bomdong-geotjeori",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "seokbakji",
+      "title": "섞박지",
+      "url": "/ko/banchan/seokbakji",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "gim-jaban",
+      "title": "김자반",
+      "url": "/ko/banchan/gim-jaban",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "hobak-juk",
+      "title": "호박죽",
+      "url": "/ko/staple/hobak-juk",
+      "type": "dish",
+      "dishCategory": "main_dish"
+    },
+    {
+      "id": "kkae-yeotgangjeong",
+      "title": "깨엿강정",
+      "url": "/ko/dessert/kkae-yeotgangjeong",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "siru-tteok",
+      "title": "팥시루떡",
+      "url": "/ko/dessert/siru-tteok",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "yakbap",
+      "title": "약밥",
+      "url": "/ko/dessert/yakbap",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "chapssal-tteok",
+      "title": "찹쌀떡",
+      "url": "/ko/dessert/chapssal-tteok",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "sikhye",
+      "title": "식혜",
+      "url": "/ko/dessert/sikhye",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
       "id": "ganjang-yangnyeomjang",
       "title": "간장 양념장(불고기·갈비)",
       "url": "/ko/cooking-methods/sauces/ganjang-yangnyeomjang",
@@ -3414,12 +3701,6 @@
       "type": "ingredient"
     },
     {
-      "id": "jocheong",
-      "title": "조청",
-      "url": "/ko/ingredients/seasoning/jocheong",
-      "type": "ingredient"
-    },
-    {
       "id": "honey",
       "title": "꿀",
       "url": "/ko/ingredients/seasoning/honey",
@@ -3794,6 +4075,62 @@
       "dishCategory": "dessert"
     },
     {
+      "id": "sundubu-jjigae",
+      "title": "순두부찌개",
+      "url": "/ko/banchan/sundubu-jjigae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "kkaennip-jeon",
+      "title": "깻잎전",
+      "url": "/ko/banchan/kkaennip-jeon",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "dubu-buchim",
+      "title": "두부부침",
+      "url": "/ko/banchan/dubu-buchim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "nakji-bokkeum",
+      "title": "낙지볶음",
+      "url": "/ko/banchan/nakji-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "gim-jaban",
+      "title": "김자반",
+      "url": "/ko/banchan/gim-jaban",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "janchi-guksu",
+      "title": "잔치국수",
+      "url": "/ko/staple/janchi-guksu",
+      "type": "dish",
+      "dishCategory": "main_dish"
+    },
+    {
+      "id": "yakgwa",
+      "title": "약과",
+      "url": "/ko/dessert/yakgwa",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "kkae-yeotgangjeong",
+      "title": "깨엿강정",
+      "url": "/ko/dessert/kkae-yeotgangjeong",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
       "id": "yeotgireum",
       "title": "엿기름",
       "url": "/ko/ingredients/seasoning/yeotgireum",
@@ -3911,6 +4248,27 @@
       "url": "/ko/banchan/tteokbokki",
       "type": "dish",
       "dishCategory": "banchan"
+    },
+    {
+      "id": "maesaengi-gulguk",
+      "title": "매생이굴국",
+      "url": "/ko/banchan/maesaengi-gulguk",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "sundubu-jjigae",
+      "title": "순두부찌개",
+      "url": "/ko/banchan/sundubu-jjigae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "janchi-guksu",
+      "title": "잔치국수",
+      "url": "/ko/staple/janchi-guksu",
+      "type": "dish",
+      "dishCategory": "main_dish"
     },
     {
       "id": "myeolchi-dasima-yuksu",
@@ -4570,6 +4928,97 @@
       "url": "/ko/banchan/nokdu-jeon",
       "type": "dish",
       "dishCategory": "banchan"
+    },
+    {
+      "id": "maesaengi-gulguk",
+      "title": "매생이굴국",
+      "url": "/ko/banchan/maesaengi-gulguk",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "sogogi-miyeokguk",
+      "title": "소고기미역국",
+      "url": "/ko/banchan/sogogi-miyeokguk",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "sundubu-jjigae",
+      "title": "순두부찌개",
+      "url": "/ko/banchan/sundubu-jjigae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "honghap-cho",
+      "title": "홍합초",
+      "url": "/ko/banchan/honghap-cho",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "kkaennip-jeon",
+      "title": "깻잎전",
+      "url": "/ko/banchan/kkaennip-jeon",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "dubu-buchim",
+      "title": "두부부침",
+      "url": "/ko/banchan/dubu-buchim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "nakji-bokkeum",
+      "title": "낙지볶음",
+      "url": "/ko/banchan/nakji-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "hwangtae-chomuchim",
+      "title": "황태초무침",
+      "url": "/ko/banchan/hwangtae-chomuchim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "yangnyeom-gejang",
+      "title": "양념게장",
+      "url": "/ko/banchan/yangnyeom-gejang",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "gim-jaban",
+      "title": "김자반",
+      "url": "/ko/banchan/gim-jaban",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "deulkkae-juk",
+      "title": "들깨죽",
+      "url": "/ko/staple/deulkkae-juk",
+      "type": "dish",
+      "dishCategory": "main_dish"
+    },
+    {
+      "id": "janchi-guksu",
+      "title": "잔치국수",
+      "url": "/ko/staple/janchi-guksu",
+      "type": "dish",
+      "dishCategory": "main_dish"
+    },
+    {
+      "id": "yakbap",
+      "title": "약밥",
+      "url": "/ko/dessert/yakbap",
+      "type": "dish",
+      "dishCategory": "dessert"
     },
     {
       "id": "yukmi",
@@ -6053,6 +6502,90 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "maesaengi-gulguk",
+      "title": "매생이굴국",
+      "url": "/ko/banchan/maesaengi-gulguk",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "sogogi-miyeokguk",
+      "title": "소고기미역국",
+      "url": "/ko/banchan/sogogi-miyeokguk",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "sundubu-jjigae",
+      "title": "순두부찌개",
+      "url": "/ko/banchan/sundubu-jjigae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "honghap-cho",
+      "title": "홍합초",
+      "url": "/ko/banchan/honghap-cho",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "kkaennip-jeon",
+      "title": "깻잎전",
+      "url": "/ko/banchan/kkaennip-jeon",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "dubu-buchim",
+      "title": "두부부침",
+      "url": "/ko/banchan/dubu-buchim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "nakji-bokkeum",
+      "title": "낙지볶음",
+      "url": "/ko/banchan/nakji-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "hwangtae-chomuchim",
+      "title": "황태초무침",
+      "url": "/ko/banchan/hwangtae-chomuchim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "bomdong-geotjeori",
+      "title": "봄동겉절이",
+      "url": "/ko/banchan/bomdong-geotjeori",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "seokbakji",
+      "title": "섞박지",
+      "url": "/ko/banchan/seokbakji",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "nakji-jeot",
+      "title": "낙지젓",
+      "url": "/ko/banchan/nakji-jeot",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "yangnyeom-gejang",
+      "title": "양념게장",
+      "url": "/ko/banchan/yangnyeom-gejang",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "obangsaek",
       "title": "五方色 (五方色): 视觉和谐 - 五行",
       "url": "/zh/articles/obangsaek",
@@ -6169,12 +6702,6 @@
       "url": "/fr/cooking-methods/cutting/dajigi",
       "type": "cooking_method",
       "section": "cutting"
-    },
-    {
-      "id": "story-20",
-      "title": "고추는 언제 왔을까: 한국 매운맛의 기원 논쟁",
-      "url": "/ko/story/gochu-when-did-chili-arrive",
-      "type": "story"
     },
     {
       "id": "story-25",
@@ -6394,6 +6921,27 @@
       "id": "oranda",
       "title": "오란다",
       "url": "/ko/dessert/oranda",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "yakgwa",
+      "title": "약과",
+      "url": "/ko/dessert/yakgwa",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "kkae-yeotgangjeong",
+      "title": "깨엿강정",
+      "url": "/ko/dessert/kkae-yeotgangjeong",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "jeolpyeon",
+      "title": "절편",
+      "url": "/ko/dessert/jeolpyeon",
       "type": "dish",
       "dishCategory": "dessert"
     },
@@ -6897,6 +7445,104 @@
       "url": "/ko/banchan/nokdu-jeon",
       "type": "dish",
       "dishCategory": "banchan"
+    },
+    {
+      "id": "maesaengi-gulguk",
+      "title": "매생이굴국",
+      "url": "/ko/banchan/maesaengi-gulguk",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "sogogi-miyeokguk",
+      "title": "소고기미역국",
+      "url": "/ko/banchan/sogogi-miyeokguk",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "honghap-cho",
+      "title": "홍합초",
+      "url": "/ko/banchan/honghap-cho",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "kkaennip-jeon",
+      "title": "깻잎전",
+      "url": "/ko/banchan/kkaennip-jeon",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "dubu-buchim",
+      "title": "두부부침",
+      "url": "/ko/banchan/dubu-buchim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "nakji-bokkeum",
+      "title": "낙지볶음",
+      "url": "/ko/banchan/nakji-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "hwangtae-chomuchim",
+      "title": "황태초무침",
+      "url": "/ko/banchan/hwangtae-chomuchim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "bomdong-geotjeori",
+      "title": "봄동겉절이",
+      "url": "/ko/banchan/bomdong-geotjeori",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "nakji-jeot",
+      "title": "낙지젓",
+      "url": "/ko/banchan/nakji-jeot",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "yangnyeom-gejang",
+      "title": "양념게장",
+      "url": "/ko/banchan/yangnyeom-gejang",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "janchi-guksu",
+      "title": "잔치국수",
+      "url": "/ko/staple/janchi-guksu",
+      "type": "dish",
+      "dishCategory": "main_dish"
+    },
+    {
+      "id": "yakgwa",
+      "title": "약과",
+      "url": "/ko/dessert/yakgwa",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "yakbap",
+      "title": "약밥",
+      "url": "/ko/dessert/yakbap",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "jeolpyeon",
+      "title": "절편",
+      "url": "/ko/dessert/jeolpyeon",
+      "type": "dish",
+      "dishCategory": "dessert"
     },
     {
       "id": "gogi-mitgan",
@@ -7479,6 +8125,83 @@
       "dishCategory": "dessert"
     },
     {
+      "id": "honghap-cho",
+      "title": "홍합초",
+      "url": "/ko/banchan/honghap-cho",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "dubu-buchim",
+      "title": "두부부침",
+      "url": "/ko/banchan/dubu-buchim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "nakji-bokkeum",
+      "title": "낙지볶음",
+      "url": "/ko/banchan/nakji-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "hwangtae-chomuchim",
+      "title": "황태초무침",
+      "url": "/ko/banchan/hwangtae-chomuchim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "bomdong-geotjeori",
+      "title": "봄동겉절이",
+      "url": "/ko/banchan/bomdong-geotjeori",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "nakji-jeot",
+      "title": "낙지젓",
+      "url": "/ko/banchan/nakji-jeot",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "yangnyeom-gejang",
+      "title": "양념게장",
+      "url": "/ko/banchan/yangnyeom-gejang",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "gim-jaban",
+      "title": "김자반",
+      "url": "/ko/banchan/gim-jaban",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "janchi-guksu",
+      "title": "잔치국수",
+      "url": "/ko/staple/janchi-guksu",
+      "type": "dish",
+      "dishCategory": "main_dish"
+    },
+    {
+      "id": "kkae-yeotgangjeong",
+      "title": "깨엿강정",
+      "url": "/ko/dessert/kkae-yeotgangjeong",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "osaek-gyeongdan",
+      "title": "오색경단",
+      "url": "/ko/dessert/osaek-gyeongdan",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
       "id": "silkkae",
       "title": "실깨",
       "url": "/ko/cooking-methods/garnish-prep/silkkae",
@@ -7848,6 +8571,76 @@
       "url": "/ko/banchan/galbijjim",
       "type": "dish",
       "dishCategory": "banchan"
+    },
+    {
+      "id": "sundubu-jjigae",
+      "title": "순두부찌개",
+      "url": "/ko/banchan/sundubu-jjigae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "dubu-buchim",
+      "title": "두부부침",
+      "url": "/ko/banchan/dubu-buchim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "nakji-bokkeum",
+      "title": "낙지볶음",
+      "url": "/ko/banchan/nakji-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "hwangtae-chomuchim",
+      "title": "황태초무침",
+      "url": "/ko/banchan/hwangtae-chomuchim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "bomdong-geotjeori",
+      "title": "봄동겉절이",
+      "url": "/ko/banchan/bomdong-geotjeori",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "seokbakji",
+      "title": "섞박지",
+      "url": "/ko/banchan/seokbakji",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "nakji-jeot",
+      "title": "낙지젓",
+      "url": "/ko/banchan/nakji-jeot",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "yangnyeom-gejang",
+      "title": "양념게장",
+      "url": "/ko/banchan/yangnyeom-gejang",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "gim-jaban",
+      "title": "김자반",
+      "url": "/ko/banchan/gim-jaban",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "sikhye",
+      "title": "식혜",
+      "url": "/ko/dessert/sikhye",
+      "type": "dish",
+      "dishCategory": "dessert"
     },
     {
       "id": "yukmi",
@@ -8604,6 +9397,34 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "sogogi-miyeokguk",
+      "title": "소고기미역국",
+      "url": "/ko/banchan/sogogi-miyeokguk",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "honghap-cho",
+      "title": "홍합초",
+      "url": "/ko/banchan/honghap-cho",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "kkaennip-jeon",
+      "title": "깻잎전",
+      "url": "/ko/banchan/kkaennip-jeon",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "janchi-guksu",
+      "title": "잔치국수",
+      "url": "/ko/staple/janchi-guksu",
+      "type": "dish",
+      "dishCategory": "main_dish"
+    },
+    {
       "id": "sogogi-yuksu",
       "title": "소고기 육수(양지·사태)",
       "url": "/ko/cooking-methods/stocks/sogogi-yuksu",
@@ -9083,6 +9904,20 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "sogogi-miyeokguk",
+      "title": "소고기미역국",
+      "url": "/ko/banchan/sogogi-miyeokguk",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "hwangtae-chomuchim",
+      "title": "황태초무침",
+      "url": "/ko/banchan/hwangtae-chomuchim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "hwangtae-yuksu",
       "title": "황태(북어) 육수",
       "url": "/ko/cooking-methods/stocks/hwangtae-yuksu",
@@ -9259,6 +10094,27 @@
       "id": "donggeurangttaeng",
       "title": "동그랑땡",
       "url": "/ko/banchan/donggeurangttaeng",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "sundubu-jjigae",
+      "title": "순두부찌개",
+      "url": "/ko/banchan/sundubu-jjigae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "kkaennip-jeon",
+      "title": "깻잎전",
+      "url": "/ko/banchan/kkaennip-jeon",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "dubu-buchim",
+      "title": "두부부침",
+      "url": "/ko/banchan/dubu-buchim",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -9682,6 +10538,20 @@
       "id": "tteokbokki",
       "title": "떡볶이",
       "url": "/ko/banchan/tteokbokki",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "nakji-bokkeum",
+      "title": "낙지볶음",
+      "url": "/ko/banchan/nakji-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "hwangtae-chomuchim",
+      "title": "황태초무침",
+      "url": "/ko/banchan/hwangtae-chomuchim",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -10389,6 +11259,20 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "kkaennip-jeon",
+      "title": "깻잎전",
+      "url": "/ko/banchan/kkaennip-jeon",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "hwangtae-chomuchim",
+      "title": "황태초무침",
+      "url": "/ko/banchan/hwangtae-chomuchim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "yukmi",
       "title": "육미 (六味)와 손맛",
       "url": "/ko/articles/yukmi",
@@ -10839,6 +11723,48 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "dubu-buchim",
+      "title": "두부부침",
+      "url": "/ko/banchan/dubu-buchim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "nakji-bokkeum",
+      "title": "낙지볶음",
+      "url": "/ko/banchan/nakji-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "hwangtae-chomuchim",
+      "title": "황태초무침",
+      "url": "/ko/banchan/hwangtae-chomuchim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "bomdong-geotjeori",
+      "title": "봄동겉절이",
+      "url": "/ko/banchan/bomdong-geotjeori",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "seokbakji",
+      "title": "섞박지",
+      "url": "/ko/banchan/seokbakji",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "yangnyeom-gejang",
+      "title": "양념게장",
+      "url": "/ko/banchan/yangnyeom-gejang",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "songsong-sseolgi",
       "title": "송송썰기",
       "url": "/ko/cooking-methods/cutting/songsong-sseolgi",
@@ -11113,6 +12039,27 @@
       "id": "kimchi-bokkeumbap",
       "title": "김치볶음밥",
       "url": "/ko/staple/kimchi-bokkeumbap",
+      "type": "dish",
+      "dishCategory": "main_dish"
+    },
+    {
+      "id": "nakji-bokkeum",
+      "title": "낙지볶음",
+      "url": "/ko/banchan/nakji-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "gim-jaban",
+      "title": "김자반",
+      "url": "/ko/banchan/gim-jaban",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "janchi-guksu",
+      "title": "잔치국수",
+      "url": "/ko/staple/janchi-guksu",
       "type": "dish",
       "dishCategory": "main_dish"
     },
@@ -11464,6 +12411,41 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "sundubu-jjigae",
+      "title": "순두부찌개",
+      "url": "/ko/banchan/sundubu-jjigae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "kkaennip-jeon",
+      "title": "깻잎전",
+      "url": "/ko/banchan/kkaennip-jeon",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "nakji-bokkeum",
+      "title": "낙지볶음",
+      "url": "/ko/banchan/nakji-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "seokbakji",
+      "title": "섞박지",
+      "url": "/ko/banchan/seokbakji",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "yangnyeom-gejang",
+      "title": "양념게장",
+      "url": "/ko/banchan/yangnyeom-gejang",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "story-6",
       "title": "부대찌개의 탄생 비화: 전쟁이 남긴 재료로 끓인 한 냄비",
       "url": "/ko/story/budaejjigae-birth",
@@ -11627,6 +12609,27 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "honghap-cho",
+      "title": "홍합초",
+      "url": "/ko/banchan/honghap-cho",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "chapssal-tteok",
+      "title": "찹쌀떡",
+      "url": "/ko/dessert/chapssal-tteok",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "sikhye",
+      "title": "식혜",
+      "url": "/ko/dessert/sikhye",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
       "id": "glutinous-rice",
       "title": "찹쌀",
       "url": "/ko/ingredients/main/glutinous-rice",
@@ -11654,12 +12657,6 @@
       "id": "chinese-herring",
       "title": "준치",
       "url": "/ko/ingredients/main/chinese-herring",
-      "type": "ingredient"
-    },
-    {
-      "id": "non-glutinous-rice-flour",
-      "title": "멥쌀가루",
-      "url": "/ko/ingredients/seasoning/non-glutinous-rice-flour",
       "type": "ingredient"
     },
     {
@@ -11893,6 +12890,27 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "honghap-cho",
+      "title": "홍합초",
+      "url": "/ko/banchan/honghap-cho",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "kkaennip-jeon",
+      "title": "깻잎전",
+      "url": "/ko/banchan/kkaennip-jeon",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "nakji-bokkeum",
+      "title": "낙지볶음",
+      "url": "/ko/banchan/nakji-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "story-20",
       "title": "고추는 언제 왔을까: 한국 매운맛의 기원 논쟁",
       "url": "/ko/story/gochu-when-did-chili-arrive",
@@ -12095,6 +13113,41 @@
       "url": "/ko/banchan/nokdu-jeon",
       "type": "dish",
       "dishCategory": "banchan"
+    },
+    {
+      "id": "sundubu-jjigae",
+      "title": "순두부찌개",
+      "url": "/ko/banchan/sundubu-jjigae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "nakji-bokkeum",
+      "title": "낙지볶음",
+      "url": "/ko/banchan/nakji-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "nakji-jeot",
+      "title": "낙지젓",
+      "url": "/ko/banchan/nakji-jeot",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "yangnyeom-gejang",
+      "title": "양념게장",
+      "url": "/ko/banchan/yangnyeom-gejang",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "janchi-guksu",
+      "title": "잔치국수",
+      "url": "/ko/staple/janchi-guksu",
+      "type": "dish",
+      "dishCategory": "main_dish"
     },
     {
       "id": "eoseut-sseolgi",
@@ -12424,6 +13477,41 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "maesaengi-gulguk",
+      "title": "매생이굴국",
+      "url": "/ko/banchan/maesaengi-gulguk",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "nakji-bokkeum",
+      "title": "낙지볶음",
+      "url": "/ko/banchan/nakji-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "seokbakji",
+      "title": "섞박지",
+      "url": "/ko/banchan/seokbakji",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "nakji-jeot",
+      "title": "낙지젓",
+      "url": "/ko/banchan/nakji-jeot",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "yangnyeom-gejang",
+      "title": "양념게장",
+      "url": "/ko/banchan/yangnyeom-gejang",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "obangsaek",
       "title": "시각적 조화: 오방색 (五方色)과 오행",
       "url": "/ko/articles/obangsaek",
@@ -12634,12 +13722,6 @@
       "type": "ingredient"
     },
     {
-      "id": "green-chili-pepper",
-      "title": "풋고추",
-      "url": "/ko/ingredients/seasoning/green-chili-pepper",
-      "type": "ingredient"
-    },
-    {
       "id": "sancho",
       "title": "산초",
       "url": "/ko/ingredients/seasoning/sancho",
@@ -12742,6 +13824,20 @@
       "id": "oi-sobagi",
       "title": "오이소박이",
       "url": "/ko/banchan/oi-sobagi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "seokbakji",
+      "title": "섞박지",
+      "url": "/ko/banchan/seokbakji",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "nakji-jeot",
+      "title": "낙지젓",
+      "url": "/ko/banchan/nakji-jeot",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -13299,6 +14395,20 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "sundubu-jjigae",
+      "title": "순두부찌개",
+      "url": "/ko/banchan/sundubu-jjigae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "hobak-juk",
+      "title": "호박죽",
+      "url": "/ko/staple/hobak-juk",
+      "type": "dish",
+      "dishCategory": "main_dish"
+    },
+    {
       "id": "tong-sseolgi",
       "title": "통(둥글)썰기",
       "url": "/ko/cooking-methods/cutting/tong-sseolgi",
@@ -13512,6 +14622,20 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "dubu-buchim",
+      "title": "두부부침",
+      "url": "/ko/banchan/dubu-buchim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "gim-jaban",
+      "title": "김자반",
+      "url": "/ko/banchan/gim-jaban",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "story-22",
       "title": "나물 민족: 잎과 줄기와 뿌리를 다 먹는 까닭",
       "url": "/ko/story/namul-people",
@@ -13657,6 +14781,20 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "seokbakji",
+      "title": "섞박지",
+      "url": "/ko/banchan/seokbakji",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "nakji-jeot",
+      "title": "낙지젓",
+      "url": "/ko/banchan/nakji-jeot",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "squash",
       "title": "호박",
       "url": "/ko/ingredients/main/squash",
@@ -13732,6 +14870,13 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "seokbakji",
+      "title": "섞박지",
+      "url": "/ko/banchan/seokbakji",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "squash",
       "title": "호박",
       "url": "/ko/ingredients/main/squash",
@@ -13785,6 +14930,13 @@
       "id": "kimchi-bokkeum",
       "title": "김치볶음",
       "url": "/ko/banchan/kimchi-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "hwangtae-chomuchim",
+      "title": "황태초무침",
+      "url": "/ko/banchan/hwangtae-chomuchim",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -13927,6 +15079,13 @@
       "id": "nokdu-jeon",
       "title": "녹두전",
       "url": "/ko/banchan/nokdu-jeon",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "sundubu-jjigae",
+      "title": "순두부찌개",
+      "url": "/ko/banchan/sundubu-jjigae",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -14134,6 +15293,27 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "nakji-bokkeum",
+      "title": "낙지볶음",
+      "url": "/ko/banchan/nakji-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "bomdong-geotjeori",
+      "title": "봄동겉절이",
+      "url": "/ko/banchan/bomdong-geotjeori",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "janchi-guksu",
+      "title": "잔치국수",
+      "url": "/ko/staple/janchi-guksu",
+      "type": "dish",
+      "dishCategory": "main_dish"
+    },
+    {
       "id": "story-20",
       "title": "고추는 언제 왔을까: 한국 매운맛의 기원 논쟁",
       "url": "/ko/story/gochu-when-did-chili-arrive",
@@ -14299,6 +15479,13 @@
       "url": "/ko/banchan/galbijjim",
       "type": "dish",
       "dishCategory": "banchan"
+    },
+    {
+      "id": "janchi-guksu",
+      "title": "잔치국수",
+      "url": "/ko/staple/janchi-guksu",
+      "type": "dish",
+      "dishCategory": "main_dish"
     },
     {
       "id": "myeolchi-dasima-yuksu",
@@ -14672,6 +15859,20 @@
       "id": "galbijjim",
       "title": "갈비찜",
       "url": "/ko/banchan/galbijjim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "maesaengi-gulguk",
+      "title": "매생이굴국",
+      "url": "/ko/banchan/maesaengi-gulguk",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "seokbakji",
+      "title": "섞박지",
+      "url": "/ko/banchan/seokbakji",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -15636,6 +16837,27 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "gim-jaban",
+      "title": "김자반",
+      "url": "/ko/banchan/gim-jaban",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "kkae-yeotgangjeong",
+      "title": "깨엿강정",
+      "url": "/ko/dessert/kkae-yeotgangjeong",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "osaek-gyeongdan",
+      "title": "오색경단",
+      "url": "/ko/dessert/osaek-gyeongdan",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
       "id": "silkkae",
       "title": "실깨",
       "url": "/ko/cooking-methods/garnish-prep/silkkae",
@@ -15927,6 +17149,69 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "sundubu-jjigae",
+      "title": "순두부찌개",
+      "url": "/ko/banchan/sundubu-jjigae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "honghap-cho",
+      "title": "홍합초",
+      "url": "/ko/banchan/honghap-cho",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "nakji-bokkeum",
+      "title": "낙지볶음",
+      "url": "/ko/banchan/nakji-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "bomdong-geotjeori",
+      "title": "봄동겉절이",
+      "url": "/ko/banchan/bomdong-geotjeori",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "seokbakji",
+      "title": "섞박지",
+      "url": "/ko/banchan/seokbakji",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "nakji-jeot",
+      "title": "낙지젓",
+      "url": "/ko/banchan/nakji-jeot",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "yangnyeom-gejang",
+      "title": "양념게장",
+      "url": "/ko/banchan/yangnyeom-gejang",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "yakgwa",
+      "title": "약과",
+      "url": "/ko/dessert/yakgwa",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "sikhye",
+      "title": "식혜",
+      "url": "/ko/dessert/sikhye",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
       "id": "yalpak-sseolgi",
       "title": "얄팍썰기(편썰기)",
       "url": "/ko/cooking-methods/cutting/yalpak-sseolgi",
@@ -16048,12 +17333,6 @@
       "id": "dambukjang",
       "title": "담북장",
       "url": "/ko/ingredients/seasoning/dambukjang",
-      "type": "ingredient"
-    },
-    {
-      "id": "red-chili-pepper",
-      "title": "홍고추",
-      "url": "/ko/ingredients/seasoning/red-chili-pepper",
       "type": "ingredient"
     },
     {
@@ -16229,6 +17508,55 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "honghap-cho",
+      "title": "홍합초",
+      "url": "/ko/banchan/honghap-cho",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "nakji-bokkeum",
+      "title": "낙지볶음",
+      "url": "/ko/banchan/nakji-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "hwangtae-chomuchim",
+      "title": "황태초무침",
+      "url": "/ko/banchan/hwangtae-chomuchim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "bomdong-geotjeori",
+      "title": "봄동겉절이",
+      "url": "/ko/banchan/bomdong-geotjeori",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "seokbakji",
+      "title": "섞박지",
+      "url": "/ko/banchan/seokbakji",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "nakji-jeot",
+      "title": "낙지젓",
+      "url": "/ko/banchan/nakji-jeot",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "yangnyeom-gejang",
+      "title": "양념게장",
+      "url": "/ko/banchan/yangnyeom-gejang",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "ganjang-yangnyeomjang",
       "title": "간장 양념장(불고기·갈비)",
       "url": "/ko/cooking-methods/sauces/ganjang-yangnyeomjang",
@@ -16328,6 +17656,20 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "kkaennip-jeon",
+      "title": "깻잎전",
+      "url": "/ko/banchan/kkaennip-jeon",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "deulkkae-juk",
+      "title": "들깨죽",
+      "url": "/ko/staple/deulkkae-juk",
+      "type": "dish",
+      "dishCategory": "main_dish"
+    },
+    {
       "id": "story-19",
       "title": "손바닥 위의 밥상: 상추쌈 1,500년",
       "url": "/ko/story/ssam-a-meal-in-your-palm",
@@ -16355,7 +17697,7 @@
       "dishCategory": "banchan"
     }
   ],
-  "miyeok": [
+  "sogogi-miyeokguk": [
     {
       "id": "miyeokjulgi-bokkeum",
       "title": "미역줄기볶음",
@@ -16364,33 +17706,46 @@
       "dishCategory": "banchan"
     },
     {
-      "id": "story-17",
-      "title": "바다가 키운 검은 반도체: 김 한 장에 담긴 600년의 과학과 역사",
-      "url": "/ko/story/gim-sea-forest",
-      "type": "story"
+      "id": "jogae-yuksu",
+      "title": "조개 육수",
+      "url": "/ko/cooking-methods/stocks/jogae-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "flounder",
+      "title": "가자미",
+      "url": "/ko/ingredients/main/flounder",
+      "type": "ingredient"
+    },
+    {
+      "id": "venus-clam",
+      "title": "모시조개",
+      "url": "/ko/ingredients/main/venus-clam",
+      "type": "ingredient"
+    },
+    {
+      "id": "manila-clam",
+      "title": "바지락",
+      "url": "/ko/ingredients/main/manila-clam",
+      "type": "ingredient"
+    },
+    {
+      "id": "miyeok",
+      "title": "미역",
+      "url": "/ko/ingredients/main/miyeok",
+      "type": "ingredient"
+    },
+    {
+      "id": "perilla-oil",
+      "title": "들기름",
+      "url": "/ko/ingredients/seasoning/perilla-oil",
+      "type": "ingredient"
     },
     {
       "id": "sesame-oil",
       "title": "참기름",
       "url": "/ko/ingredients/seasoning/sesame-oil",
-      "type": "ingredient"
-    },
-    {
-      "id": "miyeok-julgi",
-      "title": "미역줄기",
-      "url": "/ko/ingredients/main/miyeok-julgi",
-      "type": "ingredient"
-    },
-    {
-      "id": "cheonggak",
-      "title": "청각",
-      "url": "/ko/ingredients/main/cheonggak",
-      "type": "ingredient"
-    },
-    {
-      "id": "water",
-      "title": "물",
-      "url": "/ko/ingredients/main/water",
       "type": "ingredient"
     }
   ],
@@ -16755,6 +18110,34 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "bomdong-geotjeori",
+      "title": "봄동겉절이",
+      "url": "/ko/banchan/bomdong-geotjeori",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "seokbakji",
+      "title": "섞박지",
+      "url": "/ko/banchan/seokbakji",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "nakji-jeot",
+      "title": "낙지젓",
+      "url": "/ko/banchan/nakji-jeot",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "yangnyeom-gejang",
+      "title": "양념게장",
+      "url": "/ko/banchan/yangnyeom-gejang",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "anchovy",
       "title": "멸치",
       "url": "/ko/ingredients/main/anchovy",
@@ -16816,6 +18199,20 @@
       "url": "/ko/staple/kimchi-bokkeumbap",
       "type": "dish",
       "dishCategory": "main_dish"
+    },
+    {
+      "id": "bomdong-geotjeori",
+      "title": "봄동겉절이",
+      "url": "/ko/banchan/bomdong-geotjeori",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "seokbakji",
+      "title": "섞박지",
+      "url": "/ko/banchan/seokbakji",
+      "type": "dish",
+      "dishCategory": "banchan"
     },
     {
       "id": "chaesu",
@@ -17894,6 +19291,34 @@
       "dishCategory": "dessert"
     },
     {
+      "id": "kkaennip-jeon",
+      "title": "깻잎전",
+      "url": "/ko/banchan/kkaennip-jeon",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "nakji-bokkeum",
+      "title": "낙지볶음",
+      "url": "/ko/banchan/nakji-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "nakji-jeot",
+      "title": "낙지젓",
+      "url": "/ko/banchan/nakji-jeot",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "yakgwa",
+      "title": "약과",
+      "url": "/ko/dessert/yakgwa",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
       "id": "minari-chodae",
       "title": "미나리초대",
       "url": "/ko/cooking-methods/garnish-prep/minari-chodae",
@@ -18278,6 +19703,48 @@
       "id": "hotteok",
       "title": "호떡",
       "url": "/ko/dessert/hotteok",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "seokbakji",
+      "title": "섞박지",
+      "url": "/ko/banchan/seokbakji",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "hobak-juk",
+      "title": "호박죽",
+      "url": "/ko/staple/hobak-juk",
+      "type": "dish",
+      "dishCategory": "main_dish"
+    },
+    {
+      "id": "yakgwa",
+      "title": "약과",
+      "url": "/ko/dessert/yakgwa",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "siru-tteok",
+      "title": "팥시루떡",
+      "url": "/ko/dessert/siru-tteok",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "chapssal-tteok",
+      "title": "찹쌀떡",
+      "url": "/ko/dessert/chapssal-tteok",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "osaek-gyeongdan",
+      "title": "오색경단",
+      "url": "/ko/dessert/osaek-gyeongdan",
       "type": "dish",
       "dishCategory": "dessert"
     },
@@ -18776,6 +20243,34 @@
       "dishCategory": "main_dish"
     },
     {
+      "id": "nakji-bokkeum",
+      "title": "낙지볶음",
+      "url": "/ko/banchan/nakji-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "hwangtae-chomuchim",
+      "title": "황태초무침",
+      "url": "/ko/banchan/hwangtae-chomuchim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "gim-jaban",
+      "title": "김자반",
+      "url": "/ko/banchan/gim-jaban",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "janchi-guksu",
+      "title": "잔치국수",
+      "url": "/ko/staple/janchi-guksu",
+      "type": "dish",
+      "dishCategory": "main_dish"
+    },
+    {
       "id": "story-18",
       "title": "팥죽 한 그릇의 위로: 고려 시인의 비취 사발에서 가짜 왕의 밤참까지",
       "url": "/ko/story/patjuk-bowl-of-comfort",
@@ -18967,6 +20462,13 @@
       "dishCategory": "main_dish"
     },
     {
+      "id": "jeolpyeon",
+      "title": "절편",
+      "url": "/ko/dessert/jeolpyeon",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
       "id": "story-17",
       "title": "바다가 키운 검은 반도체: 김 한 장에 담긴 600년의 과학과 역사",
       "url": "/ko/story/gim-sea-forest",
@@ -19016,6 +20518,13 @@
       "id": "gungchae-namul",
       "title": "궁채나물",
       "url": "/ko/banchan/gungchae-namul",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "bomdong-geotjeori",
+      "title": "봄동겉절이",
+      "url": "/ko/banchan/bomdong-geotjeori",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -19141,6 +20650,20 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "siru-tteok",
+      "title": "팥시루떡",
+      "url": "/ko/dessert/siru-tteok",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "jeolpyeon",
+      "title": "절편",
+      "url": "/ko/dessert/jeolpyeon",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
       "id": "story-6",
       "title": "부대찌개의 탄생 비화: 전쟁이 남긴 재료로 끓인 한 냄비",
       "url": "/ko/story/budaejjigae-birth",
@@ -19211,6 +20734,13 @@
       "id": "tteokguk",
       "title": "떡국",
       "url": "/ko/banchan/tteokguk",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "sundubu-jjigae",
+      "title": "순두부찌개",
+      "url": "/ko/banchan/sundubu-jjigae",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -19336,12 +20866,6 @@
       "type": "ingredient"
     },
     {
-      "id": "egg-yolk-jidan",
-      "title": "계란 노른자 지단",
-      "url": "/ko/ingredients/garnish/egg-yolk-jidan",
-      "type": "ingredient"
-    },
-    {
       "id": "egg-white-jidan",
       "title": "계란 흰자 지단",
       "url": "/ko/ingredients/garnish/egg-white-jidan",
@@ -19403,6 +20927,41 @@
       "url": "/ko/banchan/galbijjim",
       "type": "dish",
       "dishCategory": "banchan"
+    },
+    {
+      "id": "honghap-cho",
+      "title": "홍합초",
+      "url": "/ko/banchan/honghap-cho",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "yakgwa",
+      "title": "약과",
+      "url": "/ko/dessert/yakgwa",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "kkae-yeotgangjeong",
+      "title": "깨엿강정",
+      "url": "/ko/dessert/kkae-yeotgangjeong",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "yakbap",
+      "title": "약밥",
+      "url": "/ko/dessert/yakbap",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "sikhye",
+      "title": "식혜",
+      "url": "/ko/dessert/sikhye",
+      "type": "dish",
+      "dishCategory": "dessert"
     },
     {
       "id": "jat-gomyeong",
@@ -19769,6 +21328,27 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "yakbap",
+      "title": "약밥",
+      "url": "/ko/dessert/yakbap",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "injeolmi",
+      "title": "인절미",
+      "url": "/ko/dessert/injeolmi",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "chapssal-tteok",
+      "title": "찹쌀떡",
+      "url": "/ko/dessert/chapssal-tteok",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
       "id": "rice",
       "title": "멥쌀",
       "url": "/ko/ingredients/main/rice",
@@ -19839,6 +21419,45 @@
       "type": "ingredient"
     }
   ],
+  "siru-tteok": [
+    {
+      "id": "patjuk",
+      "title": "팥죽",
+      "url": "/ko/staple/patjuk",
+      "type": "dish",
+      "dishCategory": "main_dish"
+    },
+    {
+      "id": "story-18",
+      "title": "팥죽 한 그릇의 위로: 고려 시인의 비취 사발에서 가짜 왕의 밤참까지",
+      "url": "/ko/story/patjuk-bowl-of-comfort",
+      "type": "story"
+    },
+    {
+      "id": "red-bean",
+      "title": "팥",
+      "url": "/ko/ingredients/main/red-bean",
+      "type": "ingredient"
+    },
+    {
+      "id": "green-pea",
+      "title": "완두",
+      "url": "/ko/ingredients/main/green-pea",
+      "type": "ingredient"
+    },
+    {
+      "id": "kidney-bean",
+      "title": "강낭콩",
+      "url": "/ko/ingredients/main/kidney-bean",
+      "type": "ingredient"
+    },
+    {
+      "id": "collection-1",
+      "title": "동지 상차림: 팥죽과 동치미로 맞는 가장 긴 밤",
+      "url": "/ko/hot/dongji",
+      "type": "article"
+    }
+  ],
   "red-bean": [
     {
       "id": "patjuk",
@@ -19846,6 +21465,27 @@
       "url": "/ko/staple/patjuk",
       "type": "dish",
       "dishCategory": "main_dish"
+    },
+    {
+      "id": "siru-tteok",
+      "title": "팥시루떡",
+      "url": "/ko/dessert/siru-tteok",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "chapssal-tteok",
+      "title": "찹쌀떡",
+      "url": "/ko/dessert/chapssal-tteok",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "osaek-gyeongdan",
+      "title": "오색경단",
+      "url": "/ko/dessert/osaek-gyeongdan",
+      "type": "dish",
+      "dishCategory": "dessert"
     },
     {
       "id": "collection-1",
@@ -19882,6 +21522,27 @@
       "url": "/ko/staple/bibim-guksu",
       "type": "dish",
       "dishCategory": "main_dish"
+    },
+    {
+      "id": "deulkkae-juk",
+      "title": "들깨죽",
+      "url": "/ko/staple/deulkkae-juk",
+      "type": "dish",
+      "dishCategory": "main_dish"
+    },
+    {
+      "id": "hobak-juk",
+      "title": "호박죽",
+      "url": "/ko/staple/hobak-juk",
+      "type": "dish",
+      "dishCategory": "main_dish"
+    },
+    {
+      "id": "siru-tteok",
+      "title": "팥시루떡",
+      "url": "/ko/dessert/siru-tteok",
+      "type": "dish",
+      "dishCategory": "dessert"
     },
     {
       "id": "story-18",
@@ -19926,6 +21587,20 @@
       "id": "songpyeon",
       "title": "송편",
       "url": "/ko/dessert/songpyeon",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "deulkkae-juk",
+      "title": "들깨죽",
+      "url": "/ko/staple/deulkkae-juk",
+      "type": "dish",
+      "dishCategory": "main_dish"
+    },
+    {
+      "id": "sikhye",
+      "title": "식혜",
+      "url": "/ko/dessert/sikhye",
       "type": "dish",
       "dishCategory": "dessert"
     },
@@ -20163,6 +21838,13 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "yakbap",
+      "title": "약밥",
+      "url": "/ko/dessert/yakbap",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
       "id": "bam-gomyeong",
       "title": "밤 고명(밤채·편밤)",
       "url": "/ko/cooking-methods/garnish-prep/bam-gomyeong",
@@ -20233,6 +21915,20 @@
       "url": "/ko/banchan/galbijjim",
       "type": "dish",
       "dishCategory": "banchan"
+    },
+    {
+      "id": "hobak-juk",
+      "title": "호박죽",
+      "url": "/ko/staple/hobak-juk",
+      "type": "dish",
+      "dishCategory": "main_dish"
+    },
+    {
+      "id": "yakbap",
+      "title": "약밥",
+      "url": "/ko/dessert/yakbap",
+      "type": "dish",
+      "dishCategory": "dessert"
     },
     {
       "id": "daechu-gomyeong",
@@ -20356,6 +22052,13 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "maesaengi-gulguk",
+      "title": "매생이굴국",
+      "url": "/ko/banchan/maesaengi-gulguk",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "kkakduk-sseolgi",
       "title": "깍둑썰기",
       "url": "/ko/cooking-methods/cutting/kkakduk-sseolgi",
@@ -20399,6 +22102,13 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "nakji-bokkeum",
+      "title": "낙지볶음",
+      "url": "/ko/banchan/nakji-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "egg",
       "title": "달걀",
       "url": "/ko/ingredients/main/egg",
@@ -20429,6 +22139,13 @@
       "id": "dongtae-jjigae",
       "title": "동태찌개",
       "url": "/ko/banchan/dongtae-jjigae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "nakji-jeot",
+      "title": "낙지젓",
+      "url": "/ko/banchan/nakji-jeot",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -20466,6 +22183,34 @@
       "url": "/ko/banchan/gul-jeon",
       "type": "dish",
       "dishCategory": "banchan"
+    },
+    {
+      "id": "maesaengi-gulguk",
+      "title": "매생이굴국",
+      "url": "/ko/banchan/maesaengi-gulguk",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "yakgwa",
+      "title": "약과",
+      "url": "/ko/dessert/yakgwa",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "yakbap",
+      "title": "약밥",
+      "url": "/ko/dessert/yakbap",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "osaek-gyeongdan",
+      "title": "오색경단",
+      "url": "/ko/dessert/osaek-gyeongdan",
+      "type": "dish",
+      "dishCategory": "dessert"
     }
   ],
   "myeongnanjeot": [
@@ -20480,6 +22225,13 @@
       "id": "dongtae-jjigae",
       "title": "동태찌개",
       "url": "/ko/banchan/dongtae-jjigae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "nakji-jeot",
+      "title": "낙지젓",
+      "url": "/ko/banchan/nakji-jeot",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -20591,6 +22343,13 @@
       "dishCategory": "dessert"
     },
     {
+      "id": "kkae-yeotgangjeong",
+      "title": "깨엿강정",
+      "url": "/ko/dessert/kkae-yeotgangjeong",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
       "id": "dried-persimmon",
       "title": "곶감",
       "url": "/ko/ingredients/main/dried-persimmon",
@@ -20670,6 +22429,27 @@
       "url": "/ko/banchan/hobakgoji-namul",
       "type": "dish",
       "dishCategory": "banchan"
+    },
+    {
+      "id": "kkaennip-jeon",
+      "title": "깻잎전",
+      "url": "/ko/banchan/kkaennip-jeon",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "deulkkae-juk",
+      "title": "들깨죽",
+      "url": "/ko/staple/deulkkae-juk",
+      "type": "dish",
+      "dishCategory": "main_dish"
+    },
+    {
+      "id": "kkae-yeotgangjeong",
+      "title": "깨엿강정",
+      "url": "/ko/dessert/kkae-yeotgangjeong",
+      "type": "dish",
+      "dishCategory": "dessert"
     },
     {
       "id": "perilla-leaf",
@@ -20818,6 +22598,13 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "osaek-gyeongdan",
+      "title": "오색경단",
+      "url": "/ko/dessert/osaek-gyeongdan",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
       "id": "mung-bean-sprouts",
       "title": "숙주",
       "url": "/ko/ingredients/main/mung-bean-sprouts",
@@ -20863,6 +22650,13 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "hwangtae-chomuchim",
+      "title": "황태초무침",
+      "url": "/ko/banchan/hwangtae-chomuchim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "sogogi-yuksu",
       "title": "소고기 육수(양지·사태)",
       "url": "/ko/cooking-methods/stocks/sogogi-yuksu",
@@ -20874,12 +22668,6 @@
       "title": "냉면은 하나가 아니다: 평양·함흥·해주·진주의 냉면",
       "url": "/ko/story/naengmyeon-four-cities",
       "type": "story"
-    },
-    {
-      "id": "radish",
-      "title": "무",
-      "url": "/ko/ingredients/main/radish",
-      "type": "ingredient"
     },
     {
       "id": "beef",
@@ -20933,6 +22721,13 @@
       "dishCategory": "main_dish"
     },
     {
+      "id": "nakji-bokkeum",
+      "title": "낙지볶음",
+      "url": "/ko/banchan/nakji-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "story-6",
       "title": "부대찌개의 탄생 비화: 전쟁이 남긴 재료로 끓인 한 냄비",
       "url": "/ko/story/budaejjigae-birth",
@@ -20965,6 +22760,13 @@
       "id": "songpyeon",
       "title": "송편",
       "url": "/ko/dessert/songpyeon",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "osaek-gyeongdan",
+      "title": "오색경단",
+      "url": "/ko/dessert/osaek-gyeongdan",
       "type": "dish",
       "dishCategory": "dessert"
     }
@@ -21020,6 +22822,13 @@
       "id": "parae-muchim",
       "title": "파래무침",
       "url": "/ko/banchan/parae-muchim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "maesaengi-gulguk",
+      "title": "매생이굴국",
+      "url": "/ko/banchan/maesaengi-gulguk",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -21165,6 +22974,13 @@
       "id": "dwaeji-bulgogi",
       "title": "돼지불고기",
       "url": "/ko/banchan/dwaeji-bulgogi",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "sogogi-miyeokguk",
+      "title": "소고기미역국",
+      "url": "/ko/banchan/sogogi-miyeokguk",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -21316,6 +23132,13 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "seokbakji",
+      "title": "섞박지",
+      "url": "/ko/banchan/seokbakji",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "carrot",
       "title": "당근",
       "url": "/ko/ingredients/main/carrot",
@@ -21431,6 +23254,20 @@
       "dishCategory": "dessert"
     },
     {
+      "id": "yakgwa",
+      "title": "약과",
+      "url": "/ko/dessert/yakgwa",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "yakbap",
+      "title": "약밥",
+      "url": "/ko/dessert/yakbap",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
       "id": "story-18",
       "title": "팥죽 한 그릇의 위로: 고려 시인의 비취 사발에서 가짜 왕의 밤참까지",
       "url": "/ko/story/patjuk-bowl-of-comfort",
@@ -21460,6 +23297,13 @@
       "id": "donggeurangttaeng",
       "title": "동그랑땡",
       "url": "/ko/banchan/donggeurangttaeng",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "kkaennip-jeon",
+      "title": "깻잎전",
+      "url": "/ko/banchan/kkaennip-jeon",
       "type": "dish",
       "dishCategory": "banchan"
     },
@@ -21495,9 +23339,31 @@
       "dishCategory": "banchan"
     },
     {
+      "id": "kkaennip-jeon",
+      "title": "깻잎전",
+      "url": "/ko/banchan/kkaennip-jeon",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
       "id": "pollack",
       "title": "명태",
       "url": "/ko/ingredients/main/pollack",
+      "type": "ingredient"
+    }
+  ],
+  "kkaennip-jeon": [
+    {
+      "id": "donggeurangttaeng",
+      "title": "동그랑땡",
+      "url": "/ko/banchan/donggeurangttaeng",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "perilla-leaf",
+      "title": "들깻잎",
+      "url": "/ko/ingredients/main/perilla-leaf",
       "type": "ingredient"
     }
   ],
@@ -21506,6 +23372,13 @@
       "id": "aehobak-jeon",
       "title": "애호박전",
       "url": "/ko/banchan/aehobak-jeon",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "kkaennip-jeon",
+      "title": "깻잎전",
+      "url": "/ko/banchan/kkaennip-jeon",
       "type": "dish",
       "dishCategory": "banchan"
     }
@@ -21532,52 +23405,68 @@
       "type": "ingredient"
     }
   ],
-  "doraji-muchim": [
+  "flounder": [
     {
-      "id": "yaksik-dongwon",
-      "title": "약식동원 (藥食同源)",
-      "url": "/ko/articles/yaksik-dongwon",
-      "type": "article"
+      "id": "sogogi-miyeokguk",
+      "title": "소고기미역국",
+      "url": "/ko/banchan/sogogi-miyeokguk",
+      "type": "dish",
+      "dishCategory": "banchan"
     },
     {
-      "id": "saengchae-yangnyeom",
-      "title": "생채양념",
-      "url": "/ko/cooking-methods/sauces/saengchae-yangnyeom",
-      "type": "cooking_method",
-      "section": "sauces"
+      "id": "miyeok",
+      "title": "미역",
+      "url": "/ko/ingredients/main/miyeok",
+      "type": "ingredient"
     }
   ],
-  "yeongeun-jorim": [
+  "miyeok": [
     {
-      "id": "yaksik-dongwon",
-      "title": "약식동원 (藥食同源)",
-      "url": "/ko/articles/yaksik-dongwon",
-      "type": "article"
+      "id": "sogogi-miyeokguk",
+      "title": "소고기미역국",
+      "url": "/ko/banchan/sogogi-miyeokguk",
+      "type": "dish",
+      "dishCategory": "banchan"
     },
     {
-      "id": "danmat-jorimjang",
-      "title": "단맛 조림장",
-      "url": "/ko/cooking-methods/sauces/danmat-jorimjang",
-      "type": "cooking_method",
-      "section": "sauces"
-    }
-  ],
-  "galchi-jorim": [
-    {
-      "id": "yukmi",
-      "title": "육미 (六味)와 손맛",
-      "url": "/ko/articles/yukmi",
-      "type": "article"
+      "id": "story-17",
+      "title": "바다가 키운 검은 반도체: 김 한 장에 담긴 600년의 과학과 역사",
+      "url": "/ko/story/gim-sea-forest",
+      "type": "story"
     },
     {
-      "id": "maekomhan-jorimjang",
-      "title": "매콤한 조림장",
-      "url": "/ko/cooking-methods/sauces/maekomhan-jorimjang",
-      "type": "cooking_method",
-      "section": "sauces"
+      "id": "sesame-oil",
+      "title": "참기름",
+      "url": "/ko/ingredients/seasoning/sesame-oil",
+      "type": "ingredient"
+    },
+    {
+      "id": "miyeok-julgi",
+      "title": "미역줄기",
+      "url": "/ko/ingredients/main/miyeok-julgi",
+      "type": "ingredient"
+    },
+    {
+      "id": "cheonggak",
+      "title": "청각",
+      "url": "/ko/ingredients/main/cheonggak",
+      "type": "ingredient"
+    },
+    {
+      "id": "water",
+      "title": "물",
+      "url": "/ko/ingredients/main/water",
+      "type": "ingredient"
     }
   ],
   "japchae": [
+    {
+      "id": "sogogi-miyeokguk",
+      "title": "소고기미역국",
+      "url": "/ko/banchan/sogogi-miyeokguk",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
     {
       "id": "obangsaek",
       "title": "시각적 조화: 오방색 (五方色)과 오행",
@@ -21692,7 +23581,281 @@
       "type": "ingredient"
     }
   ],
+  "kongnamul-muchim": [
+    {
+      "id": "sundubu-jjigae",
+      "title": "순두부찌개",
+      "url": "/ko/banchan/sundubu-jjigae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "gukganjang-namul-yangnyeom",
+      "title": "국간장 나물양념",
+      "url": "/ko/cooking-methods/sauces/gukganjang-namul-yangnyeom",
+      "type": "cooking_method",
+      "section": "sauces"
+    }
+  ],
+  "manila-clam": [
+    {
+      "id": "sundubu-jjigae",
+      "title": "순두부찌개",
+      "url": "/ko/banchan/sundubu-jjigae",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "jogae-yuksu",
+      "title": "조개 육수",
+      "url": "/ko/cooking-methods/stocks/jogae-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "jogae-yuksu",
+      "title": "Jogae yuksu",
+      "url": "/en/cooking-methods/stocks/jogae-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "jogae-yuksu",
+      "title": "Jogae yuksu",
+      "url": "/ja/cooking-methods/stocks/jogae-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "jogae-yuksu",
+      "title": "Jogae yuksu",
+      "url": "/zh/cooking-methods/stocks/jogae-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "jogae-yuksu",
+      "title": "Jogae yuksu",
+      "url": "/es/cooking-methods/stocks/jogae-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "jogae-yuksu",
+      "title": "Jogae yuksu",
+      "url": "/ar/cooking-methods/stocks/jogae-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "jogae-yuksu",
+      "title": "Jogae yuksu",
+      "url": "/ru/cooking-methods/stocks/jogae-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "jogae-yuksu",
+      "title": "Jogae yuksu",
+      "url": "/fr/cooking-methods/stocks/jogae-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "story-21",
+      "title": "냉면은 하나가 아니다: 평양·함흥·해주·진주의 냉면",
+      "url": "/ko/story/naengmyeon-four-cities",
+      "type": "story"
+    }
+  ],
+  "mussel": [
+    {
+      "id": "honghap-cho",
+      "title": "홍합초",
+      "url": "/ko/banchan/honghap-cho",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "miyeok",
+      "title": "미역",
+      "url": "/ko/ingredients/main/miyeok",
+      "type": "ingredient"
+    },
+    {
+      "id": "sea-cucumber",
+      "title": "해삼",
+      "url": "/ko/ingredients/main/sea-cucumber",
+      "type": "ingredient"
+    }
+  ],
+  "dubu-jorim": [
+    {
+      "id": "dubu-buchim",
+      "title": "두부부침",
+      "url": "/ko/banchan/dubu-buchim",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "maekomhan-jorimjang",
+      "title": "매콤한 조림장",
+      "url": "/ko/cooking-methods/sauces/maekomhan-jorimjang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "manneung-ganjang",
+      "title": "만능간장",
+      "url": "/ko/cooking-methods/sauces/manneung-ganjang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "tofu",
+      "title": "두부",
+      "url": "/ko/ingredients/main/tofu",
+      "type": "ingredient"
+    }
+  ],
+  "nakji": [
+    {
+      "id": "nakji-bokkeum",
+      "title": "낙지볶음",
+      "url": "/ko/banchan/nakji-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "seokbakji",
+      "title": "섞박지",
+      "url": "/ko/banchan/seokbakji",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "nakji-jeot",
+      "title": "낙지젓",
+      "url": "/ko/banchan/nakji-jeot",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "small-octopus",
+      "title": "주꾸미",
+      "url": "/ko/ingredients/main/small-octopus",
+      "type": "ingredient"
+    },
+    {
+      "id": "croaker",
+      "title": "민어",
+      "url": "/ko/ingredients/main/croaker",
+      "type": "ingredient"
+    }
+  ],
+  "dallae": [
+    {
+      "id": "nakji-bokkeum",
+      "title": "낙지볶음",
+      "url": "/ko/banchan/nakji-bokkeum",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "dallae-jang",
+      "title": "달래장",
+      "url": "/ko/cooking-methods/sauces/dallae-jang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "dallae-jang",
+      "title": "달래장",
+      "url": "/en/cooking-methods/sauces/dallae-jang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "dallae-jang",
+      "title": "달래장",
+      "url": "/ja/cooking-methods/sauces/dallae-jang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "dallae-jang",
+      "title": "달래장",
+      "url": "/zh/cooking-methods/sauces/dallae-jang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "dallae-jang",
+      "title": "달래장",
+      "url": "/es/cooking-methods/sauces/dallae-jang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "dallae-jang",
+      "title": "달래장",
+      "url": "/ar/cooking-methods/sauces/dallae-jang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "dallae-jang",
+      "title": "달래장",
+      "url": "/ru/cooking-methods/sauces/dallae-jang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "dallae-jang",
+      "title": "달래장",
+      "url": "/fr/cooking-methods/sauces/dallae-jang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "story-25",
+      "title": "곰이 먹은 풀, 한국인이 사랑한 마늘",
+      "url": "/ko/story/garlic-and-koreans",
+      "type": "story"
+    },
+    {
+      "id": "garlic-chives",
+      "title": "부추",
+      "url": "/ko/ingredients/main/garlic-chives",
+      "type": "ingredient"
+    },
+    {
+      "id": "garlic",
+      "title": "마늘",
+      "url": "/ko/ingredients/seasoning/garlic",
+      "type": "ingredient"
+    },
+    {
+      "id": "deodeok",
+      "title": "더덕",
+      "url": "/ko/ingredients/main/deodeok",
+      "type": "ingredient"
+    },
+    {
+      "id": "naengi",
+      "title": "냉이",
+      "url": "/ko/ingredients/main/naengi",
+      "type": "ingredient"
+    }
+  ],
   "doenjang-jjigae": [
+    {
+      "id": "bomdong-geotjeori",
+      "title": "봄동겉절이",
+      "url": "/ko/banchan/bomdong-geotjeori",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
     {
       "id": "myeolchi-dasima-yuksu",
       "title": "멸치다시마 육수",
@@ -21790,6 +23953,712 @@
       "id": "mideodeok",
       "title": "미더덕",
       "url": "/ko/ingredients/main/mideodeok",
+      "type": "ingredient"
+    }
+  ],
+  "crab": [
+    {
+      "id": "yangnyeom-gejang",
+      "title": "양념게장",
+      "url": "/ko/banchan/yangnyeom-gejang",
+      "type": "dish",
+      "dishCategory": "banchan"
+    }
+  ],
+  "gim-bugak": [
+    {
+      "id": "gim-jaban",
+      "title": "김자반",
+      "url": "/ko/banchan/gim-jaban",
+      "type": "dish",
+      "dishCategory": "banchan"
+    },
+    {
+      "id": "story-17",
+      "title": "바다가 키운 검은 반도체: 김 한 장에 담긴 600년의 과학과 역사",
+      "url": "/ko/story/gim-sea-forest",
+      "type": "story"
+    },
+    {
+      "id": "gim",
+      "title": "김",
+      "url": "/ko/ingredients/main/gim",
+      "type": "ingredient"
+    },
+    {
+      "id": "glutinous-rice-flour",
+      "title": "찹쌀가루",
+      "url": "/ko/ingredients/seasoning/glutinous-rice-flour",
+      "type": "ingredient"
+    }
+  ],
+  "black-sesame": [
+    {
+      "id": "deulkkae-juk",
+      "title": "들깨죽",
+      "url": "/ko/staple/deulkkae-juk",
+      "type": "dish",
+      "dishCategory": "main_dish"
+    },
+    {
+      "id": "kkae-yeotgangjeong",
+      "title": "깨엿강정",
+      "url": "/ko/dessert/kkae-yeotgangjeong",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "osaek-gyeongdan",
+      "title": "오색경단",
+      "url": "/ko/dessert/osaek-gyeongdan",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "sesame-seed",
+      "title": "참깨",
+      "url": "/ko/ingredients/seasoning/sesame-seed",
+      "type": "ingredient"
+    }
+  ],
+  "baek-kimchi": [
+    {
+      "id": "hobak-juk",
+      "title": "호박죽",
+      "url": "/ko/staple/hobak-juk",
+      "type": "dish",
+      "dishCategory": "main_dish"
+    },
+    {
+      "id": "bam-gomyeong",
+      "title": "밤 고명(밤채·편밤)",
+      "url": "/ko/cooking-methods/garnish-prep/bam-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "silgochu",
+      "title": "실고추",
+      "url": "/ko/cooking-methods/garnish-prep/silgochu",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "korean-pear",
+      "title": "배",
+      "url": "/ko/ingredients/main/korean-pear",
+      "type": "ingredient"
+    },
+    {
+      "id": "shredded-red-chili",
+      "title": "실고추",
+      "url": "/ko/ingredients/garnish/shredded-red-chili",
+      "type": "ingredient"
+    },
+    {
+      "id": "mustard-greens",
+      "title": "갓",
+      "url": "/ko/ingredients/main/mustard-greens",
+      "type": "ingredient"
+    },
+    {
+      "id": "cheonggak",
+      "title": "청각",
+      "url": "/ko/ingredients/main/cheonggak",
+      "type": "ingredient"
+    }
+  ],
+  "buckwheat": [
+    {
+      "id": "janchi-guksu",
+      "title": "잔치국수",
+      "url": "/ko/staple/janchi-guksu",
+      "type": "dish",
+      "dishCategory": "main_dish"
+    },
+    {
+      "id": "story-21",
+      "title": "냉면은 하나가 아니다: 평양·함흥·해주·진주의 냉면",
+      "url": "/ko/story/naengmyeon-four-cities",
+      "type": "story"
+    },
+    {
+      "id": "rice",
+      "title": "멥쌀",
+      "url": "/ko/ingredients/main/rice",
+      "type": "ingredient"
+    },
+    {
+      "id": "seogi-mushroom",
+      "title": "석이버섯",
+      "url": "/ko/ingredients/main/seogi-mushroom",
+      "type": "ingredient"
+    },
+    {
+      "id": "noodles",
+      "title": "국수",
+      "url": "/ko/ingredients/main/noodles",
+      "type": "ingredient"
+    },
+    {
+      "id": "memilmuk",
+      "title": "메밀묵",
+      "url": "/ko/ingredients/seasoning/memilmuk",
+      "type": "ingredient"
+    },
+    {
+      "id": "chamnamul",
+      "title": "참나물",
+      "url": "/ko/ingredients/main/chamnamul",
+      "type": "ingredient"
+    },
+    {
+      "id": "gondeure",
+      "title": "곤드레",
+      "url": "/ko/ingredients/main/gondeure",
+      "type": "ingredient"
+    }
+  ],
+  "yakbap": [
+    {
+      "id": "yakgwa",
+      "title": "약과",
+      "url": "/ko/dessert/yakgwa",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "eunhaeng-bokki",
+      "title": "은행 볶기",
+      "url": "/ko/cooking-methods/garnish-prep/eunhaeng-bokki",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "daechu-gomyeong",
+      "title": "대추 고명(대추채·대추꽃)",
+      "url": "/ko/cooking-methods/garnish-prep/daechu-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "bam-gomyeong",
+      "title": "밤 고명(밤채·편밤)",
+      "url": "/ko/cooking-methods/garnish-prep/bam-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "glutinous-rice",
+      "title": "찹쌀",
+      "url": "/ko/ingredients/main/glutinous-rice",
+      "type": "ingredient"
+    },
+    {
+      "id": "jujube",
+      "title": "대추",
+      "url": "/ko/ingredients/main/jujube",
+      "type": "ingredient"
+    },
+    {
+      "id": "ganjang",
+      "title": "간장",
+      "url": "/ko/ingredients/seasoning/ganjang",
+      "type": "ingredient"
+    },
+    {
+      "id": "cinnamon",
+      "title": "계피",
+      "url": "/ko/ingredients/seasoning/cinnamon",
+      "type": "ingredient"
+    },
+    {
+      "id": "honey",
+      "title": "꿀",
+      "url": "/ko/ingredients/seasoning/honey",
+      "type": "ingredient"
+    },
+    {
+      "id": "ginkgo-nut",
+      "title": "은행",
+      "url": "/ko/ingredients/garnish/ginkgo-nut",
+      "type": "ingredient"
+    },
+    {
+      "id": "chestnut",
+      "title": "밤",
+      "url": "/ko/ingredients/garnish/chestnut",
+      "type": "ingredient"
+    },
+    {
+      "id": "walnut",
+      "title": "호두",
+      "url": "/ko/ingredients/garnish/walnut",
+      "type": "ingredient"
+    }
+  ],
+  "yakgwa": [
+    {
+      "id": "yakbap",
+      "title": "약밥",
+      "url": "/ko/dessert/yakbap",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "cinnamon",
+      "title": "계피",
+      "url": "/ko/ingredients/seasoning/cinnamon",
+      "type": "ingredient"
+    },
+    {
+      "id": "honey",
+      "title": "꿀",
+      "url": "/ko/ingredients/seasoning/honey",
+      "type": "ingredient"
+    },
+    {
+      "id": "black-pepper",
+      "title": "후춧가루",
+      "url": "/ko/ingredients/seasoning/black-pepper",
+      "type": "ingredient"
+    }
+  ],
+  "sikhye": [
+    {
+      "id": "yakbap",
+      "title": "약밥",
+      "url": "/ko/dessert/yakbap",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "injeolmi",
+      "title": "인절미",
+      "url": "/ko/dessert/injeolmi",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "jat-gomyeong",
+      "title": "잣 고명(통잣·비늘잣·잣가루)",
+      "url": "/ko/cooking-methods/garnish-prep/jat-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "daechu-gomyeong",
+      "title": "대추 고명(대추채·대추꽃)",
+      "url": "/ko/cooking-methods/garnish-prep/daechu-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "rice",
+      "title": "멥쌀",
+      "url": "/ko/ingredients/main/rice",
+      "type": "ingredient"
+    },
+    {
+      "id": "glutinous-rice",
+      "title": "찹쌀",
+      "url": "/ko/ingredients/main/glutinous-rice",
+      "type": "ingredient"
+    },
+    {
+      "id": "barley",
+      "title": "보리",
+      "url": "/ko/ingredients/main/barley",
+      "type": "ingredient"
+    },
+    {
+      "id": "honey",
+      "title": "꿀",
+      "url": "/ko/ingredients/seasoning/honey",
+      "type": "ingredient"
+    },
+    {
+      "id": "pine-nut",
+      "title": "잣",
+      "url": "/ko/ingredients/garnish/pine-nut",
+      "type": "ingredient"
+    },
+    {
+      "id": "collection-1",
+      "title": "동지 상차림: 팥죽과 동치미로 맞는 가장 긴 밤",
+      "url": "/ko/hot/dongji",
+      "type": "article"
+    }
+  ],
+  "soybean-flour": [
+    {
+      "id": "injeolmi",
+      "title": "인절미",
+      "url": "/ko/dessert/injeolmi",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "jeolpyeon",
+      "title": "절편",
+      "url": "/ko/dessert/jeolpyeon",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "osaek-gyeongdan",
+      "title": "오색경단",
+      "url": "/ko/dessert/osaek-gyeongdan",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "soybean",
+      "title": "대두",
+      "url": "/ko/ingredients/main/soybean",
+      "type": "ingredient"
+    }
+  ],
+  "ssuk": [
+    {
+      "id": "jeolpyeon",
+      "title": "절편",
+      "url": "/ko/dessert/jeolpyeon",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "story-25",
+      "title": "곰이 먹은 풀, 한국인이 사랑한 마늘",
+      "url": "/ko/story/garlic-and-koreans",
+      "type": "story"
+    }
+  ],
+  "memilmuk": [
+    {
+      "id": "chapssal-tteok",
+      "title": "찹쌀떡",
+      "url": "/ko/dessert/chapssal-tteok",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "buckwheat",
+      "title": "메밀",
+      "url": "/ko/ingredients/main/buckwheat",
+      "type": "ingredient"
+    }
+  ],
+  "injeolmi": [
+    {
+      "id": "chapssal-tteok",
+      "title": "찹쌀떡",
+      "url": "/ko/dessert/chapssal-tteok",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "glutinous-rice",
+      "title": "찹쌀",
+      "url": "/ko/ingredients/main/glutinous-rice",
+      "type": "ingredient"
+    },
+    {
+      "id": "green-pea",
+      "title": "완두",
+      "url": "/ko/ingredients/main/green-pea",
+      "type": "ingredient"
+    },
+    {
+      "id": "cinnamon",
+      "title": "계피",
+      "url": "/ko/ingredients/seasoning/cinnamon",
+      "type": "ingredient"
+    },
+    {
+      "id": "jocheong",
+      "title": "조청",
+      "url": "/ko/ingredients/seasoning/jocheong",
+      "type": "ingredient"
+    },
+    {
+      "id": "non-glutinous-rice-flour",
+      "title": "멥쌀가루",
+      "url": "/ko/ingredients/seasoning/non-glutinous-rice-flour",
+      "type": "ingredient"
+    },
+    {
+      "id": "glutinous-rice-flour",
+      "title": "찹쌀가루",
+      "url": "/ko/ingredients/seasoning/glutinous-rice-flour",
+      "type": "ingredient"
+    },
+    {
+      "id": "black-sesame",
+      "title": "흑임자",
+      "url": "/ko/ingredients/garnish/black-sesame",
+      "type": "ingredient"
+    },
+    {
+      "id": "soybean-flour",
+      "title": "콩가루",
+      "url": "/ko/ingredients/seasoning/soybean-flour",
+      "type": "ingredient"
+    }
+  ],
+  "sorghum": [
+    {
+      "id": "osaek-gyeongdan",
+      "title": "오색경단",
+      "url": "/ko/dessert/osaek-gyeongdan",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "jocheong",
+      "title": "조청",
+      "url": "/ko/ingredients/seasoning/jocheong",
+      "type": "ingredient"
+    },
+    {
+      "id": "starch",
+      "title": "녹말",
+      "url": "/ko/ingredients/seasoning/starch",
+      "type": "ingredient"
+    },
+    {
+      "id": "corn",
+      "title": "옥수수",
+      "url": "/ko/ingredients/main/corn",
+      "type": "ingredient"
+    }
+  ],
+  "dried-persimmon": [
+    {
+      "id": "osaek-gyeongdan",
+      "title": "오색경단",
+      "url": "/ko/dessert/osaek-gyeongdan",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "cinnamon",
+      "title": "계피",
+      "url": "/ko/ingredients/seasoning/cinnamon",
+      "type": "ingredient"
+    },
+    {
+      "id": "walnut",
+      "title": "호두",
+      "url": "/ko/ingredients/garnish/walnut",
+      "type": "ingredient"
+    },
+    {
+      "id": "persimmon",
+      "title": "감",
+      "url": "/ko/ingredients/main/persimmon",
+      "type": "ingredient"
+    },
+    {
+      "id": "collection-1",
+      "title": "동지 상차림: 팥죽과 동치미로 맞는 가장 긴 밤",
+      "url": "/ko/hot/dongji",
+      "type": "article"
+    }
+  ],
+  "yeotgireum": [
+    {
+      "id": "sikhye",
+      "title": "식혜",
+      "url": "/ko/dessert/sikhye",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "barley",
+      "title": "보리",
+      "url": "/ko/ingredients/main/barley",
+      "type": "ingredient"
+    },
+    {
+      "id": "flounder",
+      "title": "가자미",
+      "url": "/ko/ingredients/main/flounder",
+      "type": "ingredient"
+    },
+    {
+      "id": "gochujang",
+      "title": "고추장",
+      "url": "/ko/ingredients/seasoning/gochujang",
+      "type": "ingredient"
+    },
+    {
+      "id": "jocheong",
+      "title": "조청",
+      "url": "/ko/ingredients/seasoning/jocheong",
+      "type": "ingredient"
+    }
+  ],
+  "barley": [
+    {
+      "id": "sikhye",
+      "title": "식혜",
+      "url": "/ko/dessert/sikhye",
+      "type": "dish",
+      "dishCategory": "dessert"
+    },
+    {
+      "id": "rice",
+      "title": "멥쌀",
+      "url": "/ko/ingredients/main/rice",
+      "type": "ingredient"
+    },
+    {
+      "id": "wheat",
+      "title": "밀",
+      "url": "/ko/ingredients/main/wheat",
+      "type": "ingredient"
+    },
+    {
+      "id": "soybean",
+      "title": "대두",
+      "url": "/ko/ingredients/main/soybean",
+      "type": "ingredient"
+    },
+    {
+      "id": "gochujang",
+      "title": "고추장",
+      "url": "/ko/ingredients/seasoning/gochujang",
+      "type": "ingredient"
+    },
+    {
+      "id": "makjang",
+      "title": "막장",
+      "url": "/ko/ingredients/seasoning/makjang",
+      "type": "ingredient"
+    },
+    {
+      "id": "red-chili-pepper",
+      "title": "홍고추",
+      "url": "/ko/ingredients/seasoning/red-chili-pepper",
+      "type": "ingredient"
+    },
+    {
+      "id": "jocheong",
+      "title": "조청",
+      "url": "/ko/ingredients/seasoning/jocheong",
+      "type": "ingredient"
+    },
+    {
+      "id": "yeotgireum",
+      "title": "엿기름",
+      "url": "/ko/ingredients/seasoning/yeotgireum",
+      "type": "ingredient"
+    }
+  ],
+  "doraji-muchim": [
+    {
+      "id": "yaksik-dongwon",
+      "title": "약식동원 (藥食同源)",
+      "url": "/ko/articles/yaksik-dongwon",
+      "type": "article"
+    },
+    {
+      "id": "saengchae-yangnyeom",
+      "title": "생채양념",
+      "url": "/ko/cooking-methods/sauces/saengchae-yangnyeom",
+      "type": "cooking_method",
+      "section": "sauces"
+    }
+  ],
+  "yeongeun-jorim": [
+    {
+      "id": "yaksik-dongwon",
+      "title": "약식동원 (藥食同源)",
+      "url": "/ko/articles/yaksik-dongwon",
+      "type": "article"
+    },
+    {
+      "id": "danmat-jorimjang",
+      "title": "단맛 조림장",
+      "url": "/ko/cooking-methods/sauces/danmat-jorimjang",
+      "type": "cooking_method",
+      "section": "sauces"
+    }
+  ],
+  "galchi-jorim": [
+    {
+      "id": "yukmi",
+      "title": "육미 (六味)와 손맛",
+      "url": "/ko/articles/yukmi",
+      "type": "article"
+    },
+    {
+      "id": "maekomhan-jorimjang",
+      "title": "매콤한 조림장",
+      "url": "/ko/cooking-methods/sauces/maekomhan-jorimjang",
+      "type": "cooking_method",
+      "section": "sauces"
+    }
+  ],
+  "janchi-guksu": [
+    {
+      "id": "myeolchi-dasima-yuksu",
+      "title": "멸치다시마 육수",
+      "url": "/ko/cooking-methods/stocks/myeolchi-dasima-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "minari-chodae",
+      "title": "미나리초대",
+      "url": "/ko/cooking-methods/garnish-prep/minari-chodae",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "gogi-gomyeong",
+      "title": "고기고명",
+      "url": "/ko/cooking-methods/garnish-prep/gogi-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "beoseot-gomyeong",
+      "title": "버섯고명(표고·석이·목이)",
+      "url": "/ko/cooking-methods/garnish-prep/beoseot-gomyeong",
+      "type": "cooking_method",
+      "section": "garnish-prep"
+    },
+    {
+      "id": "dallae-jang",
+      "title": "달래장",
+      "url": "/ko/cooking-methods/sauces/dallae-jang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
+    {
+      "id": "noodles",
+      "title": "국수",
+      "url": "/ko/ingredients/main/noodles",
+      "type": "ingredient"
+    },
+    {
+      "id": "shredded-red-chili",
+      "title": "실고추",
+      "url": "/ko/ingredients/garnish/shredded-red-chili",
+      "type": "ingredient"
+    },
+    {
+      "id": "egg-yolk-jidan",
+      "title": "계란 노른자 지단",
+      "url": "/ko/ingredients/garnish/egg-yolk-jidan",
+      "type": "ingredient"
+    },
+    {
+      "id": "egg-white-jidan",
+      "title": "계란 흰자 지단",
+      "url": "/ko/ingredients/garnish/egg-white-jidan",
       "type": "ingredient"
     }
   ],
@@ -22032,92 +24901,6 @@
       "type": "ingredient"
     }
   ],
-  "dubu-jorim": [
-    {
-      "id": "maekomhan-jorimjang",
-      "title": "매콤한 조림장",
-      "url": "/ko/cooking-methods/sauces/maekomhan-jorimjang",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "manneung-ganjang",
-      "title": "만능간장",
-      "url": "/ko/cooking-methods/sauces/manneung-ganjang",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "tofu",
-      "title": "두부",
-      "url": "/ko/ingredients/main/tofu",
-      "type": "ingredient"
-    }
-  ],
-  "manila-clam": [
-    {
-      "id": "jogae-yuksu",
-      "title": "조개 육수",
-      "url": "/ko/cooking-methods/stocks/jogae-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "jogae-yuksu",
-      "title": "Jogae yuksu",
-      "url": "/en/cooking-methods/stocks/jogae-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "jogae-yuksu",
-      "title": "Jogae yuksu",
-      "url": "/ja/cooking-methods/stocks/jogae-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "jogae-yuksu",
-      "title": "Jogae yuksu",
-      "url": "/zh/cooking-methods/stocks/jogae-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "jogae-yuksu",
-      "title": "Jogae yuksu",
-      "url": "/es/cooking-methods/stocks/jogae-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "jogae-yuksu",
-      "title": "Jogae yuksu",
-      "url": "/ar/cooking-methods/stocks/jogae-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "jogae-yuksu",
-      "title": "Jogae yuksu",
-      "url": "/ru/cooking-methods/stocks/jogae-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "jogae-yuksu",
-      "title": "Jogae yuksu",
-      "url": "/fr/cooking-methods/stocks/jogae-yuksu",
-      "type": "cooking_method",
-      "section": "stocks"
-    },
-    {
-      "id": "story-21",
-      "title": "냉면은 하나가 아니다: 평양·함흥·해주·진주의 냉면",
-      "url": "/ko/story/naengmyeon-four-cities",
-      "type": "story"
-    }
-  ],
   "venus-clam": [
     {
       "id": "jogae-yuksu",
@@ -22174,6 +24957,39 @@
       "url": "/fr/cooking-methods/stocks/jogae-yuksu",
       "type": "cooking_method",
       "section": "stocks"
+    }
+  ],
+  "sundubu-jjigae": [
+    {
+      "id": "jogae-yuksu",
+      "title": "조개 육수",
+      "url": "/ko/cooking-methods/stocks/jogae-yuksu",
+      "type": "cooking_method",
+      "section": "stocks"
+    },
+    {
+      "id": "venus-clam",
+      "title": "모시조개",
+      "url": "/ko/ingredients/main/venus-clam",
+      "type": "ingredient"
+    },
+    {
+      "id": "manila-clam",
+      "title": "바지락",
+      "url": "/ko/ingredients/main/manila-clam",
+      "type": "ingredient"
+    },
+    {
+      "id": "green-chili-pepper",
+      "title": "풋고추",
+      "url": "/ko/ingredients/seasoning/green-chili-pepper",
+      "type": "ingredient"
+    },
+    {
+      "id": "tofu",
+      "title": "두부",
+      "url": "/ko/ingredients/main/tofu",
+      "type": "ingredient"
     }
   ],
   "sogogi-jangjorim": [
@@ -22314,15 +25130,6 @@
       "type": "story"
     }
   ],
-  "kongnamul-muchim": [
-    {
-      "id": "gukganjang-namul-yangnyeom",
-      "title": "국간장 나물양념",
-      "url": "/ko/cooking-methods/sauces/gukganjang-namul-yangnyeom",
-      "type": "cooking_method",
-      "section": "sauces"
-    }
-  ],
   "sigeumchi-namul": [
     {
       "id": "gukganjang-namul-yangnyeom",
@@ -22377,46 +25184,6 @@
       "type": "ingredient"
     }
   ],
-  "baek-kimchi": [
-    {
-      "id": "bam-gomyeong",
-      "title": "밤 고명(밤채·편밤)",
-      "url": "/ko/cooking-methods/garnish-prep/bam-gomyeong",
-      "type": "cooking_method",
-      "section": "garnish-prep"
-    },
-    {
-      "id": "silgochu",
-      "title": "실고추",
-      "url": "/ko/cooking-methods/garnish-prep/silgochu",
-      "type": "cooking_method",
-      "section": "garnish-prep"
-    },
-    {
-      "id": "korean-pear",
-      "title": "배",
-      "url": "/ko/ingredients/main/korean-pear",
-      "type": "ingredient"
-    },
-    {
-      "id": "shredded-red-chili",
-      "title": "실고추",
-      "url": "/ko/ingredients/garnish/shredded-red-chili",
-      "type": "ingredient"
-    },
-    {
-      "id": "mustard-greens",
-      "title": "갓",
-      "url": "/ko/ingredients/main/mustard-greens",
-      "type": "ingredient"
-    },
-    {
-      "id": "cheonggak",
-      "title": "청각",
-      "url": "/ko/ingredients/main/cheonggak",
-      "type": "ingredient"
-    }
-  ],
   "ueong-jorim": [
     {
       "id": "kkakka-sseolgi",
@@ -22454,7 +25221,14 @@
       "type": "ingredient"
     }
   ],
-  "dallae": [
+  "dubu-buchim": [
+    {
+      "id": "yangnyeom-ganjang",
+      "title": "양념간장",
+      "url": "/ko/cooking-methods/sauces/yangnyeom-ganjang",
+      "type": "cooking_method",
+      "section": "sauces"
+    },
     {
       "id": "dallae-jang",
       "title": "달래장",
@@ -22463,82 +25237,15 @@
       "section": "sauces"
     },
     {
-      "id": "dallae-jang",
-      "title": "달래장",
-      "url": "/en/cooking-methods/sauces/dallae-jang",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "dallae-jang",
-      "title": "달래장",
-      "url": "/ja/cooking-methods/sauces/dallae-jang",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "dallae-jang",
-      "title": "달래장",
-      "url": "/zh/cooking-methods/sauces/dallae-jang",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "dallae-jang",
-      "title": "달래장",
-      "url": "/es/cooking-methods/sauces/dallae-jang",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "dallae-jang",
-      "title": "달래장",
-      "url": "/ar/cooking-methods/sauces/dallae-jang",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "dallae-jang",
-      "title": "달래장",
-      "url": "/ru/cooking-methods/sauces/dallae-jang",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "dallae-jang",
-      "title": "달래장",
-      "url": "/fr/cooking-methods/sauces/dallae-jang",
-      "type": "cooking_method",
-      "section": "sauces"
-    },
-    {
-      "id": "story-25",
-      "title": "곰이 먹은 풀, 한국인이 사랑한 마늘",
-      "url": "/ko/story/garlic-and-koreans",
+      "id": "story-14",
+      "title": "무한 진화하는 김밥: 어머니의 말린 두부 김밥에서 아보카도 황태채 김밥까지",
+      "url": "/ko/story/gimbap-infinite-evolution",
       "type": "story"
     },
     {
-      "id": "garlic-chives",
-      "title": "부추",
-      "url": "/ko/ingredients/main/garlic-chives",
-      "type": "ingredient"
-    },
-    {
-      "id": "garlic",
-      "title": "마늘",
-      "url": "/ko/ingredients/seasoning/garlic",
-      "type": "ingredient"
-    },
-    {
-      "id": "deodeok",
-      "title": "더덕",
-      "url": "/ko/ingredients/main/deodeok",
-      "type": "ingredient"
-    },
-    {
-      "id": "naengi",
-      "title": "냉이",
-      "url": "/ko/ingredients/main/naengi",
+      "id": "tofu",
+      "title": "두부",
+      "url": "/ko/ingredients/main/tofu",
       "type": "ingredient"
     }
   ],
@@ -22616,26 +25323,6 @@
       "type": "story"
     }
   ],
-  "gim-bugak": [
-    {
-      "id": "story-17",
-      "title": "바다가 키운 검은 반도체: 김 한 장에 담긴 600년의 과학과 역사",
-      "url": "/ko/story/gim-sea-forest",
-      "type": "story"
-    },
-    {
-      "id": "gim",
-      "title": "김",
-      "url": "/ko/ingredients/main/gim",
-      "type": "ingredient"
-    },
-    {
-      "id": "glutinous-rice-flour",
-      "title": "찹쌀가루",
-      "url": "/ko/ingredients/seasoning/glutinous-rice-flour",
-      "type": "ingredient"
-    }
-  ],
   "patjuk": [
     {
       "id": "story-18",
@@ -22684,47 +25371,29 @@
       "type": "ingredient"
     }
   ],
-  "buckwheat": [
+  "seokbakji": [
     {
-      "id": "story-21",
-      "title": "냉면은 하나가 아니다: 평양·함흥·해주·진주의 냉면",
-      "url": "/ko/story/naengmyeon-four-cities",
+      "id": "story-20",
+      "title": "고추는 언제 왔을까: 한국 매운맛의 기원 논쟁",
+      "url": "/ko/story/gochu-when-did-chili-arrive",
       "type": "story"
     },
     {
-      "id": "rice",
-      "title": "멥쌀",
-      "url": "/ko/ingredients/main/rice",
+      "id": "radish",
+      "title": "무",
+      "url": "/ko/ingredients/main/radish",
       "type": "ingredient"
     },
     {
-      "id": "seogi-mushroom",
-      "title": "석이버섯",
-      "url": "/ko/ingredients/main/seogi-mushroom",
+      "id": "red-chili-pepper",
+      "title": "홍고추",
+      "url": "/ko/ingredients/seasoning/red-chili-pepper",
       "type": "ingredient"
     },
     {
-      "id": "noodles",
-      "title": "국수",
-      "url": "/ko/ingredients/main/noodles",
-      "type": "ingredient"
-    },
-    {
-      "id": "memilmuk",
-      "title": "메밀묵",
-      "url": "/ko/ingredients/seasoning/memilmuk",
-      "type": "ingredient"
-    },
-    {
-      "id": "chamnamul",
-      "title": "참나물",
-      "url": "/ko/ingredients/main/chamnamul",
-      "type": "ingredient"
-    },
-    {
-      "id": "gondeure",
-      "title": "곤드레",
-      "url": "/ko/ingredients/main/gondeure",
+      "id": "cheonggak",
+      "title": "청각",
+      "url": "/ko/ingredients/main/cheonggak",
       "type": "ingredient"
     }
   ],
@@ -22764,64 +25433,6 @@
       "type": "story"
     }
   ],
-  "ssuk": [
-    {
-      "id": "story-25",
-      "title": "곰이 먹은 풀, 한국인이 사랑한 마늘",
-      "url": "/ko/story/garlic-and-koreans",
-      "type": "story"
-    }
-  ],
-  "barley": [
-    {
-      "id": "rice",
-      "title": "멥쌀",
-      "url": "/ko/ingredients/main/rice",
-      "type": "ingredient"
-    },
-    {
-      "id": "wheat",
-      "title": "밀",
-      "url": "/ko/ingredients/main/wheat",
-      "type": "ingredient"
-    },
-    {
-      "id": "soybean",
-      "title": "대두",
-      "url": "/ko/ingredients/main/soybean",
-      "type": "ingredient"
-    },
-    {
-      "id": "gochujang",
-      "title": "고추장",
-      "url": "/ko/ingredients/seasoning/gochujang",
-      "type": "ingredient"
-    },
-    {
-      "id": "makjang",
-      "title": "막장",
-      "url": "/ko/ingredients/seasoning/makjang",
-      "type": "ingredient"
-    },
-    {
-      "id": "red-chili-pepper",
-      "title": "홍고추",
-      "url": "/ko/ingredients/seasoning/red-chili-pepper",
-      "type": "ingredient"
-    },
-    {
-      "id": "jocheong",
-      "title": "조청",
-      "url": "/ko/ingredients/seasoning/jocheong",
-      "type": "ingredient"
-    },
-    {
-      "id": "yeotgireum",
-      "title": "엿기름",
-      "url": "/ko/ingredients/seasoning/yeotgireum",
-      "type": "ingredient"
-    }
-  ],
   "songpyeon": [
     {
       "id": "rice",
@@ -22854,29 +25465,75 @@
       "type": "ingredient"
     }
   ],
-  "yeotgireum": [
+  "osaek-gyeongdan": [
     {
-      "id": "barley",
-      "title": "보리",
-      "url": "/ko/ingredients/main/barley",
+      "id": "glutinous-rice",
+      "title": "찹쌀",
+      "url": "/ko/ingredients/main/glutinous-rice",
       "type": "ingredient"
     },
     {
-      "id": "flounder",
-      "title": "가자미",
-      "url": "/ko/ingredients/main/flounder",
+      "id": "sorghum",
+      "title": "수수",
+      "url": "/ko/ingredients/main/sorghum",
       "type": "ingredient"
     },
     {
-      "id": "gochujang",
-      "title": "고추장",
-      "url": "/ko/ingredients/seasoning/gochujang",
+      "id": "jujube",
+      "title": "대추",
+      "url": "/ko/ingredients/main/jujube",
       "type": "ingredient"
     },
     {
-      "id": "jocheong",
-      "title": "조청",
-      "url": "/ko/ingredients/seasoning/jocheong",
+      "id": "cinnamon",
+      "title": "계피",
+      "url": "/ko/ingredients/seasoning/cinnamon",
+      "type": "ingredient"
+    },
+    {
+      "id": "glutinous-rice-flour",
+      "title": "찹쌀가루",
+      "url": "/ko/ingredients/seasoning/glutinous-rice-flour",
+      "type": "ingredient"
+    },
+    {
+      "id": "black-sesame",
+      "title": "흑임자",
+      "url": "/ko/ingredients/garnish/black-sesame",
+      "type": "ingredient"
+    },
+    {
+      "id": "soybean-flour",
+      "title": "콩가루",
+      "url": "/ko/ingredients/seasoning/soybean-flour",
+      "type": "ingredient"
+    }
+  ],
+  "chapssal-tteok": [
+    {
+      "id": "red-bean",
+      "title": "팥",
+      "url": "/ko/ingredients/main/red-bean",
+      "type": "ingredient"
+    },
+    {
+      "id": "glutinous-rice-flour",
+      "title": "찹쌀가루",
+      "url": "/ko/ingredients/seasoning/glutinous-rice-flour",
+      "type": "ingredient"
+    }
+  ],
+  "hobak-juk": [
+    {
+      "id": "kidney-bean",
+      "title": "강낭콩",
+      "url": "/ko/ingredients/main/kidney-bean",
+      "type": "ingredient"
+    },
+    {
+      "id": "squash",
+      "title": "호박",
+      "url": "/ko/ingredients/main/squash",
       "type": "ingredient"
     }
   ],
@@ -22911,14 +25568,6 @@
       "id": "dambukjang",
       "title": "담북장",
       "url": "/ko/ingredients/seasoning/dambukjang",
-      "type": "ingredient"
-    }
-  ],
-  "soybean-flour": [
-    {
-      "id": "soybean",
-      "title": "대두",
-      "url": "/ko/ingredients/main/soybean",
       "type": "ingredient"
     }
   ],
@@ -23078,20 +25727,6 @@
       "type": "ingredient"
     }
   ],
-  "nakji": [
-    {
-      "id": "small-octopus",
-      "title": "주꾸미",
-      "url": "/ko/ingredients/main/small-octopus",
-      "type": "ingredient"
-    },
-    {
-      "id": "croaker",
-      "title": "민어",
-      "url": "/ko/ingredients/main/croaker",
-      "type": "ingredient"
-    }
-  ],
   "chinese-herring": [
     {
       "id": "croaker",
@@ -23132,6 +25767,14 @@
       "type": "ingredient"
     }
   ],
+  "yangnyeom-gejang": [
+    {
+      "id": "crab",
+      "title": "게",
+      "url": "/ko/ingredients/main/crab",
+      "type": "ingredient"
+    }
+  ],
   "miyeokjulgi-bokkeum": [
     {
       "id": "miyeok",
@@ -23146,33 +25789,19 @@
       "type": "ingredient"
     }
   ],
-  "flounder": [
-    {
-      "id": "miyeok",
-      "title": "미역",
-      "url": "/ko/ingredients/main/miyeok",
-      "type": "ingredient"
-    }
-  ],
-  "mussel": [
-    {
-      "id": "miyeok",
-      "title": "미역",
-      "url": "/ko/ingredients/main/miyeok",
-      "type": "ingredient"
-    },
-    {
-      "id": "sea-cucumber",
-      "title": "해삼",
-      "url": "/ko/ingredients/main/sea-cucumber",
-      "type": "ingredient"
-    }
-  ],
   "parae-muchim": [
     {
       "id": "green-laver",
       "title": "파래",
       "url": "/ko/ingredients/main/green-laver",
+      "type": "ingredient"
+    }
+  ],
+  "maesaengi-gulguk": [
+    {
+      "id": "maesaengi",
+      "title": "매생이",
+      "url": "/ko/ingredients/main/maesaengi",
       "type": "ingredient"
     }
   ],
@@ -23234,46 +25863,12 @@
       "type": "ingredient"
     }
   ],
-  "black-sesame": [
-    {
-      "id": "sesame-seed",
-      "title": "참깨",
-      "url": "/ko/ingredients/seasoning/sesame-seed",
-      "type": "ingredient"
-    }
-  ],
   "pa-kimchi": [
     {
       "id": "scallion",
       "title": "실파",
       "url": "/ko/ingredients/seasoning/scallion",
       "type": "ingredient"
-    }
-  ],
-  "dried-persimmon": [
-    {
-      "id": "cinnamon",
-      "title": "계피",
-      "url": "/ko/ingredients/seasoning/cinnamon",
-      "type": "ingredient"
-    },
-    {
-      "id": "walnut",
-      "title": "호두",
-      "url": "/ko/ingredients/garnish/walnut",
-      "type": "ingredient"
-    },
-    {
-      "id": "persimmon",
-      "title": "감",
-      "url": "/ko/ingredients/main/persimmon",
-      "type": "ingredient"
-    },
-    {
-      "id": "collection-1",
-      "title": "동지 상차림: 팥죽과 동치미로 맞는 가장 긴 밤",
-      "url": "/ko/hot/dongji",
-      "type": "article"
     }
   ],
   "corn": [
@@ -23299,26 +25894,6 @@
       "id": "gondeure",
       "title": "곤드레",
       "url": "/ko/ingredients/main/gondeure",
-      "type": "ingredient"
-    }
-  ],
-  "sorghum": [
-    {
-      "id": "jocheong",
-      "title": "조청",
-      "url": "/ko/ingredients/seasoning/jocheong",
-      "type": "ingredient"
-    },
-    {
-      "id": "starch",
-      "title": "녹말",
-      "url": "/ko/ingredients/seasoning/starch",
-      "type": "ingredient"
-    },
-    {
-      "id": "corn",
-      "title": "옥수수",
-      "url": "/ko/ingredients/main/corn",
       "type": "ingredient"
     }
   ],
@@ -23374,19 +25949,25 @@
       "type": "ingredient"
     }
   ],
+  "kkae-yeotgangjeong": [
+    {
+      "id": "whole-sesame",
+      "title": "통깨",
+      "url": "/ko/ingredients/garnish/whole-sesame",
+      "type": "ingredient"
+    },
+    {
+      "id": "black-sesame",
+      "title": "흑임자",
+      "url": "/ko/ingredients/garnish/black-sesame",
+      "type": "ingredient"
+    }
+  ],
   "hodu-jeonggwa": [
     {
       "id": "walnut",
       "title": "호두",
       "url": "/ko/ingredients/garnish/walnut",
-      "type": "ingredient"
-    }
-  ],
-  "memilmuk": [
-    {
-      "id": "buckwheat",
-      "title": "메밀",
-      "url": "/ko/ingredients/main/buckwheat",
       "type": "ingredient"
     }
   ],
@@ -23403,6 +25984,14 @@
       "id": "bok-choy",
       "title": "청경채",
       "url": "/ko/ingredients/main/bok-choy",
+      "type": "ingredient"
+    }
+  ],
+  "nakji-bokkeum": [
+    {
+      "id": "nakji",
+      "title": "낙지",
+      "url": "/ko/ingredients/main/nakji",
       "type": "ingredient"
     }
   ],
@@ -23524,11 +26113,27 @@
       "type": "ingredient"
     }
   ],
+  "honghap-cho": [
+    {
+      "id": "mussel",
+      "title": "홍합",
+      "url": "/ko/ingredients/main/mussel",
+      "type": "ingredient"
+    }
+  ],
   "sea-bream": [
     {
       "id": "eomuk",
       "title": "어묵",
       "url": "/ko/ingredients/main/eomuk",
+      "type": "ingredient"
+    }
+  ],
+  "deulkkae-juk": [
+    {
+      "id": "perilla-seed",
+      "title": "들깨",
+      "url": "/ko/ingredients/seasoning/perilla-seed",
       "type": "ingredient"
     }
   ],

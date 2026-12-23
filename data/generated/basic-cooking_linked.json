@@ -1406,7 +1406,7 @@
           ],
           "spec": "",
           "target": "",
-          "uses": "[된장찌개](/ko/banchan/doenjang-jjigae)·잔치국수·칼국수·뭇국 등 가장 두루 쓰임",
+          "uses": "[된장찌개](/ko/banchan/doenjang-jjigae)·[잔치국수](/ko/staple/janchi-guksu)·칼국수·뭇국 등 가장 두루 쓰임",
           "tips": [
             "찬물 우림법: 멸치·다시마를 찬물에 넣어 냉장고에서 하룻밤 우린 뒤 한소끔만 끓여도 맑고 쓴맛 없는 육수가 됩니다."
           ],
@@ -3286,7 +3286,7 @@
           "ingredients_amount": [],
           "spec": "",
           "target": "",
-          "uses": "신선로, 전골, 국수장국, [탕평채](/ko/banchan/tangpyeongchae), [잡채](/ko/banchan/japchae)의 초록 고명",
+          "uses": "신선로, 전골, [국수장국](/ko/staple/janchi-guksu), [탕평채](/ko/banchan/tangpyeongchae), [잡채](/ko/banchan/japchae)의 초록 고명",
           "tips": [
             "미나리를 꿰기 전에 끓는 소금물에 살짝 데쳐 숨을 죽이면 꿰기 쉽고 평평하게 지져집니다.",
             "달걀물은 노른자만 쓰면 노란빛과 초록빛이 함께 살아 더 곱습니다.",
@@ -5119,7 +5119,7 @@
           "ingredients_amount": [],
           "spec": "",
           "target": "",
-          "uses": "순두부찌개·[된장찌개](/ko/banchan/doenjang-jjigae)·칼국수·미역국",
+          "uses": "[순두부찌개](/ko/banchan/sundubu-jjigae)·[된장찌개](/ko/banchan/doenjang-jjigae)·칼국수·[미역국](/ko/banchan/sogogi-miyeokguk)",
           "tips": [],
           "body": ""
         },
@@ -5414,7 +5414,7 @@
           "ingredients_amount": [],
           "spec": "",
           "target": "",
-          "uses": "[떡국](/ko/banchan/tteokguk), 국수장국, 비빔밥, [묵무침](/ko/banchan/dotorimuk-muchim), 죽 고명",
+          "uses": "[떡국](/ko/banchan/tteokguk), [국수장국](/ko/staple/janchi-guksu), 비빔밥, [묵무침](/ko/banchan/dotorimuk-muchim), 죽 고명",
           "tips": [
             "다진 고기는 물기 없이 볶아야 보슬보슬한 고명이 됩니다.",
             "양념은 싱겁게 합니다. 국물이나 다른 양념과 함께 먹는 고명이기 때문입니다."
@@ -6017,7 +6017,7 @@
           "ingredients_amount": [],
           "spec": "",
           "target": "",
-          "uses": "[잡채](/ko/banchan/japchae), 국수장국, [떡국](/ko/banchan/tteokguk), 전골, 떡·한과 웃기",
+          "uses": "[잡채](/ko/banchan/japchae), [국수장국](/ko/staple/janchi-guksu), [떡국](/ko/banchan/tteokguk), 전골, 떡·한과 웃기",
           "tips": [
             "석이는 이물질이 많아 비벼 씻기를 여러 번 해야 합니다. 볶을 때 기름을 조금만 써야 검은빛이 선명합니다.",
             "표고 불린 물은 버리지 말고 육수에 씁니다.",
@@ -6621,7 +6621,7 @@
           "ingredients_amount": [],
           "spec": "",
           "target": "",
-          "uses": "신선로, 찜, 전골, 약식, 꼬치 고명",
+          "uses": "신선로, 찜, 전골, [약식](/ko/dessert/yakbap), 꼬치 고명",
           "tips": [
             "은행은 날로 먹지 않으며, 한 번에 많이 먹지 않습니다. 특히 어린이는 몇 알만 먹게 합니다.",
             "볶은 은행을 꼬치에 서너 알씩 꿰면 술안주나 고명으로 쓰기 좋습니다.",
@@ -7067,7 +7067,7 @@
           "ingredients_amount": [],
           "spec": "",
           "target": "",
-          "uses": "화채, 식혜, 수정과, 구절판, 전, 육포, 떡·한과",
+          "uses": "화채, [식혜](/ko/dessert/sikhye), 수정과, 구절판, 전, 육포, 떡·한과",
           "tips": [
             "잣가루를 믹서에 갈면 기름이 나와 뭉치니 칼로 다지는 것이 좋습니다.",
             "잣은 기름이 많아 쉽게 산패하므로 밀봉해 냉동 보관합니다.",
@@ -7521,7 +7521,7 @@
           "ingredients_amount": [],
           "spec": "",
           "target": "",
-          "uses": "떡, 약식, 식혜, 수정과, 화채, 삼계탕, 찜 고명",
+          "uses": "떡, [약식](/ko/dessert/yakbap), [식혜](/ko/dessert/sikhye), 수정과, 화채, 삼계탕, 찜 고명",
           "tips": [
             "대추가 너무 마르면 김에 잠시 쪄서 부드럽게 한 뒤 깎습니다.",
             "깎고 남은 씨 부분은 버리지 말고 물에 끓여 대추차나 육수로 씁니다."
@@ -7973,7 +7973,7 @@
           "ingredients_amount": [],
           "spec": "",
           "target": "",
-          "uses": "[백김치](/ko/banchan/baek-kimchi)·보쌈김치, [잡채](/ko/banchan/japchae), 떡, 약식, 겨자채",
+          "uses": "[백김치](/ko/banchan/baek-kimchi)·보쌈김치, [잡채](/ko/banchan/japchae), 떡, [약식](/ko/dessert/yakbap), 겨자채",
           "tips": [
             "물에 담갔다가 썰면 부서지기 쉬우니 마른 상태에서 썹니다.",
             "썬 밤은 공기에 닿으면 색이 변하니 쓰기 직전에 썹니다.",
@@ -9351,7 +9351,7 @@
           ],
           "spec": "",
           "target": "",
-          "uses": "두부부침·[도토리묵](/ko/banchan/dotorimuk-muchim)·콩나물밥·김",
+          "uses": "[두부부침](/ko/banchan/dubu-buchim)·[도토리묵](/ko/banchan/dotorimuk-muchim)·콩나물밥·김",
           "tips": [],
           "body": ""
         },
@@ -9642,7 +9642,7 @@
           ],
           "spec": "",
           "target": "",
-          "uses": "콩나물밥, 무밥, 구운 김, 두부부침, [도토리묵](/ko/banchan/dotorimuk-muchim), 잔치국수",
+          "uses": "콩나물밥, 무밥, 구운 김, [두부부침](/ko/banchan/dubu-buchim), [도토리묵](/ko/banchan/dotorimuk-muchim), [잔치국수](/ko/staple/janchi-guksu)",
           "tips": [
             "달래는 먹기 직전에 넣으세요. 오래 두면 숨이 죽고 향이 날아갑니다.",
             "물을 조금 섞으면 덜 짜고 달래 향이 살아납니다.",
