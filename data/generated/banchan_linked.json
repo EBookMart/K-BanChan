@@ -4113,26 +4113,99 @@
     "image_source_url": "",
     "rank": 28,
     "related_story": "",
-    "refs": [],
+    "refs": [
+      "KBC-0124",
+      "KBC-0145",
+      "KBC-0037",
+      "KBC-0094"
+    ],
     "is_published": true,
     "published_date": "2026-07-22",
     "modified_date": "2026-12-23",
+    "total_time": "PT50M",
     "spicy_level": 1,
+    "is_vegetarian": false,
+    "is_vegan": false,
+    "is_halal_possible": true,
+    "is_gluten_free": false,
     "translations": {
       "ko": {
         "name": "꼬막무침",
-        "description": "꼬막무침은 삶은 꼬막에 간장과 고춧가루, 부추로 만든 양념을 얹은 겨울 반찬으로, 쫄깃한 살에 바다 향이 배어 있습니다.",
+        "alt_names": [
+          "꼬막찜",
+          "꼬막회",
+          "꼬막양념무침"
+        ],
+        "description": "꼬막무침은 살짝 삶은 꼬막에 간장 양념을 얹어 먹는 남도의 겨울 반찬으로, 쫄깃한 살과 짭짤한 바다 맛이 납니다.",
+        "summary": "꼬막무침은 삶은 [꼬막](/ko/ingredients/main/cockle)의 껍데기를 한쪽만 떼고 살 위에 [간장](/ko/ingredients/seasoning/ganjang) 양념을 얹은 전라남도의 겨울 반찬입니다. 쫄깃한 살을 씹으면 짭짤한 바닷물 맛과 고소한 양념이 함께 터집니다. 껍데기째 상에 올려 하나씩 빼 먹는 재미도 있습니다.\n\n꼬막은 껍데기에 굵은 골이 패어 있습니다. 조선 후기 『우해이어보』는 그 모양이 기왓골 같다 하여 '와농자(瓦壟子)'라고 적었습니다. 『동국여지승람』에는 장흥, 해남, 보성의 특산물로 나옵니다. 보성 벌교가 특히 이름났고, 조정래의 소설 『태백산맥』이 널리 읽히면서 '꼬막'이라는 남도 말이 온 나라에 퍼졌습니다.\n\n전라남도에서는 '꼬막찜', 전북에서는 '꼬막회'라고도 부릅니다. 초고추장에 [미나리](/ko/ingredients/main/water-dropwort)와 [양파](/ko/ingredients/main/onion)를 넣어 무치는 방법도 있습니다. 제철은 찬 바람이 부는 11월부터 3월까지입니다.\n\n꼬막의 맛은 삶는 일에서 결정됩니다. 덜 익히면 안전하지 않고, 오래 삶으면 살이 쪼그라들어 질겨집니다. K-BanChan은 끓는 물에 넣고 한 방향으로 저으며 3~4분 삶아 속까지 익힙니다. 한쪽으로 저으면 살이 한쪽 껍데기에 붙어 떼기 쉽습니다.\n\n남은 꼬막과 양념은 밥에 넣어 비비면 훌륭한 꼬막비빔밥이 됩니다. 맑은 뭇국이나 [미역국](/ko/banchan/sogogi-miyeokguk)을 곁들이면 한 상이 넉넉합니다.",
+        "modified_recipe": [
+          "꼬막초무침: 살만 발라 고추장 1½큰술, 식초 1½큰술, 배즙 1큰술에 미나리, 양파와 무칩니다.",
+          "꼬막비빔밥: 꼬막 살을 양념에 무쳐 따뜻한 밥에 얹고 김 가루와 참기름을 더합니다.",
+          "맵지 않은 꼬막무침: 고춧가루와 청양고추를 빼면 아이도 먹을 수 있습니다.",
+          "꼬막전: 데친 꼬막 살에 밀가루와 달걀물을 입혀 부칩니다.",
+          "해외에서 만들기: 아시아 식품점의 blood cockles나 냉동 자숙 꼬막 살을 쓰세요. 없으면 작은 바지락(littleneck clams)으로 대신합니다."
+        ],
+        "yield_description": "4인분",
         "ingredients": [
-          "삶은 [꼬막](/ko/ingredients/main/cockle) 300g, [부추](/ko/ingredients/main/garlic-chives)",
-          "[간장](/ko/ingredients/seasoning/ganjang) 2T, [고춧가루](/ko/ingredients/seasoning/chili-powder) 1T"
+          "[꼬막](/ko/ingredients/main/cockle) 1kg(껍데기째)",
+          "[굵은소금](/ko/ingredients/seasoning/salt) 3큰술(해감용)",
+          "물 6컵(1.2L, 해감용)",
+          "[부추](/ko/ingredients/main/garlic-chives) 30g",
+          "[청양고추](/ko/ingredients/seasoning/green-chili-pepper) 1개",
+          "[홍고추](/ko/ingredients/seasoning/red-chili-pepper) ½개",
+          "양념: [진간장](/ko/ingredients/seasoning/ganjang) 2큰술, [고춧가루](/ko/ingredients/seasoning/chili-powder) 1큰술, [배즙](/ko/ingredients/main/korean-pear) 1큰술, 다진 [파](/ko/ingredients/seasoning/green-onion) 1큰술, [다진 마늘](/ko/ingredients/seasoning/garlic) ½큰술, [참기름](/ko/ingredients/seasoning/sesame-oil) 1큰술, [통깨](/ko/ingredients/garnish/whole-sesame) 1큰술"
         ],
         "instructions": [
           {
-            "text": "꼬막에 양념 올리기"
+            "name": "씻기",
+            "text": "꼬막은 맑은 물이 나올 때까지 껍데기를 서로 비벼 서너 번 씻습니다. 깨진 것과 두드려도 입을 다물지 않는 것은 버립니다.",
+            "duration": "PT600S"
+          },
+          {
+            "name": "해감하기",
+            "text": "물에 굵은소금을 풀어 꼬막을 담그고 검은 비닐로 덮어 서늘한 곳에 2시간 둡니다. 한 번 더 헹굽니다.",
+            "duration": "PT120S"
+          },
+          {
+            "name": "양념 만들기",
+            "text": "부추는 1cm로, 청양고추와 홍고추는 잘게 썰어 양념 재료와 섞습니다.",
+            "duration": "PT420S"
+          },
+          {
+            "name": "삶기",
+            "text": "넉넉한 물을 끓여 찬물 1컵을 붓고 꼬막을 넣습니다. 한 방향으로 저으며 다시 끓어오른 뒤 3~4분 삶습니다. 여러 개가 입을 벌리고 살이 탱탱하면 건집니다.",
+            "duration": "PT480S"
+          },
+          {
+            "name": "껍데기 떼기",
+            "text": "조금 식혀 살이 없는 쪽 껍데기를 뗍니다. 입을 다문 것은 뒤쪽 이음매에 숟가락을 넣고 비틀어 엽니다.",
+            "duration": "PT900S"
+          },
+          {
+            "name": "양념 얹기",
+            "text": "접시에 가지런히 놓고 양념을 조금씩 얹습니다.",
+            "duration": "PT300S"
           }
         ],
         "tips": [
-          "꼬막을 깨끗이 씻어 삶으세요."
+          "속까지 익히세요. 식약처는 조개류의 중심 온도가 85℃에서 1분 이상 유지되게 익히라고 안내합니다.",
+          "삶은 뒤 맹물에 헹구지 마세요. 짭짤한 꼬막 맛이 빠집니다. 흙이 보이면 꼬막 삶은 물의 윗물로 헹구세요.",
+          "열었을 때 살이 흐물거리거나 진흙이 가득하고 냄새가 나는 것은 버리세요.",
+          "시장에서 흔한 것은 새꼬막이고, 골이 깊고 거무스름한 것이 참꼬막입니다. 맛은 참꼬막이 진하지만 비쌉니다.",
+          "간은 약하게 하세요. 꼬막에 이미 바닷물 간이 배어 있습니다.",
+          "그날 바로 드세요. 남으면 살만 발라 냉장하고 이튿날까지 드세요."
+        ],
+        "keywords": [
+          "꼬막무침",
+          "꼬막무침 만드는 법",
+          "꼬막 삶는 법",
+          "꼬막 해감",
+          "벌교 꼬막",
+          "꼬막비빔밥",
+          "참꼬막 새꼬막",
+          "kkomak-muchim",
+          "Korean seasoned cockles",
+          "blood cockles recipe"
         ]
       },
       "en": {
@@ -6004,26 +6077,92 @@
     "image_source_url": "",
     "rank": 41,
     "related_story": "",
-    "refs": [],
+    "refs": [
+      "KBC-0145",
+      "KBC-0124",
+      "KBC-0095"
+    ],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-07",
+    "modified_date": "2026-12-23",
+    "total_time": "PT10M",
     "spicy_level": 0,
+    "is_vegetarian": false,
+    "is_vegan": false,
+    "is_halal_possible": true,
     "translations": {
       "ko": {
         "name": "명란젓무침",
-        "description": "뇌 건강에 좋은 오메가3 풍부. 껍질 제거 고급 레시피가 인기.",
+        "alt_names": [
+          "명란무침",
+          "참기름명란젓"
+        ],
+        "description": "명란젓무침은 명란젓을 참기름과 다진 파, 마늘에 가볍게 무친 밥반찬으로, 톡톡 터지는 알과 고소한 향이 좋습니다.",
+        "summary": "명란젓무침은 짭조름한 [명란젓](/ko/banchan/myeongnanjeot)에 [참기름](/ko/ingredients/seasoning/sesame-oil)과 다진 파, [고추](/ko/ingredients/seasoning/red-chili-pepper), 통깨를 더해 가볍게 무친 반찬입니다. 알알이 터지는 식감에 고소한 기름 향이 감돌아, 따뜻한 흰밥 한 숟가락에 조금만 얹어도 맛이 가득합니다.\n\n명란은 [명태](/ko/ingredients/main/pollack)의 알입니다. 명란젓 담그는 법은 19세기 말 『시의전서』에 나옵니다. 알집이 여려 쉽게 상했기 때문에, 냉장고가 없던 때에는 겨울 한철에만 맛볼 수 있었습니다. 명태가 많이 잡히던 함경도와 강원도에서 주로 담갔고, 버릴 것 없이 알은 명란젓, 창자는 [창난젓](/ko/banchan/changnanjeot), 아가미는 서거리젓이 되었습니다.\n\n이 젓갈은 바다도 건넜습니다. 광복 뒤 일본 후쿠오카에서 '멘타이코(明太子)'라는 이름으로 팔리기 시작해 그곳의 이름난 특산물이 되었습니다. 요즘은 파스타와 빵에도 쓰입니다.\n\n무칠 때는 덜 만지는 것이 요령입니다. 오래 주무르면 알이 으깨져 질척해집니다. K-BanChan은 [소금](/ko/ingredients/seasoning/salt)이나 [간장](/ko/ingredients/seasoning/ganjang)을 넣지 않고 껍질도 되도록 살려, 숭덩숭덩 썰어 양념을 얹듯이 섞습니다. 부드러운 맛을 원하면 껍질을 벗기고 알만 씁니다.\n\n짠 음식이므로 조금씩 덜어 먹습니다. [두부](/ko/ingredients/main/tofu)나 [오이](/ko/ingredients/main/cucumber), [달걀찜](/ko/banchan/gyeranjjim)과 함께하면 짠맛이 순해집니다. 누룽지나 흰죽에 곁들이면 입맛 없는 아침에도 한 그릇이 가볍게 넘어갑니다.",
+        "modified_recipe": [
+          "명란마요: 껍질을 벗긴 명란젓과 마요네즈를 1:1로 섞어 김밥이나 주먹밥에 넣습니다.",
+          "명란아보카도비빔밥: 밥에 명란젓무침과 아보카도, 김 가루를 얹어 비빕니다.",
+          "명란구이: 명란젓을 통째로 약불에 굴려 가며 6~7분 구워 썰어 냅니다.",
+          "명란두부무침: 물기를 짠 두부 ½모를 으깨 섞으면 짠맛이 순해집니다.",
+          "매콤 명란젓무침: 고춧가루 1작은술을 더합니다.",
+          "해외에서 만들기: 한국 식품점의 myeongnan-jeot이나 일본 식품점의 mentaiko, tarako를 씁니다. 염도와 매운맛이 다르니 맛을 보고 양을 정하세요."
+        ],
+        "yield_description": "4인분",
         "ingredients": [
-          "명란젓 3~4덩이, [청양고추](/ko/ingredients/seasoning/green-chili-pepper)",
-          "[참기름](/ko/ingredients/seasoning/sesame-oil) 1T, [마늘](/ko/ingredients/seasoning/garlic), [통깨](/ko/ingredients/garnish/whole-sesame)"
+          "명란젓 150g(3~4덩이)",
+          "[쪽파](/ko/ingredients/seasoning/scallion) 2줄기",
+          "[청양고추](/ko/ingredients/seasoning/green-chili-pepper) ½개",
+          "[다진 마늘](/ko/ingredients/seasoning/garlic) ½작은술",
+          "[참기름](/ko/ingredients/seasoning/sesame-oil) 1큰술",
+          "[통깨](/ko/ingredients/garnish/whole-sesame) ½큰술"
         ],
         "instructions": [
           {
-            "text": "알만 발라내거나 썰어서 무치기"
+            "name": "양념 씻기",
+            "text": "명란젓 겉에 묻은 양념이 많으면 키친타월로 가볍게 닦습니다. 물에 씻지 않습니다.",
+            "duration": "PT60S"
+          },
+          {
+            "name": "썰기",
+            "text": "명란젓을 1.5cm 길이로 썹니다. 칼을 한 번에 당겨 썰어야 알이 으깨지지 않습니다.",
+            "duration": "PT120S"
+          },
+          {
+            "name": "채소 썰기",
+            "text": "쪽파와 청양고추는 잘게 썹니다.",
+            "duration": "PT120S"
+          },
+          {
+            "name": "무치기",
+            "text": "그릇에 명란젓과 쪽파, 청양고추, 다진 마늘을 담고 젓가락으로 두세 번만 뒤적입니다.",
+            "duration": "PT60S"
+          },
+          {
+            "name": "마무리",
+            "text": "참기름을 두르고 통깨를 뿌립니다.",
+            "duration": "PT30S"
           }
         ],
         "tips": [
-          "껍질을 제거하면 훨씬 부드럽습니다."
+          "간을 더하지 마세요. 명란젓만으로 충분히 짭니다.",
+          "껍질을 벗기려면 길이로 칼집을 넣어 펼치고 칼등으로 알을 밀어 내세요.",
+          "냉동 명란젓은 냉장고에서 천천히 녹여야 물이 덜 생깁니다.",
+          "먹을 만큼만 무치세요. 무친 것은 냉장고에 두고 이틀 안에 드세요.",
+          "익히지 않은 젓갈이 걱정되면 참기름을 두른 팬에 속까지 구워 드세요.",
+          "연한 분홍빛이 자연스럽습니다. 지나치게 붉은 것은 색소를 넣은 것일 수 있으니 성분을 확인하세요."
+        ],
+        "keywords": [
+          "명란젓무침",
+          "명란무침",
+          "명란젓 먹는 법",
+          "명란젓 껍질 벗기기",
+          "참기름 명란젓",
+          "명란마요",
+          "밥도둑",
+          "myeongranjeot-muchim",
+          "Korean pollock roe",
+          "seasoned pollock roe",
+          "mentaiko"
         ]
       },
       "en": {
@@ -6216,26 +6355,109 @@
     "image_source_url": "https://commons.wikimedia.org/wiki/File%3AJaha_Tangpyeongchae.jpg",
     "rank": 43,
     "related_story": "",
-    "refs": [],
+    "refs": [
+      "KBC-0087",
+      "KBC-0044",
+      "KBC-0063"
+    ],
     "is_published": true,
     "published_date": "2026-07-22",
-    "modified_date": "2026-12-08",
+    "modified_date": "2026-12-23",
+    "total_time": "PT45M",
     "spicy_level": 0,
+    "is_vegetarian": false,
+    "is_vegan": false,
+    "is_halal_possible": true,
+    "is_gluten_free": false,
     "translations": {
       "ko": {
         "name": "탕평채",
-        "description": "영조 임금이 즐기던 역사적 상징 음식. 어르신 반찬으로 자주 추천.",
+        "alt_names": [
+          "청포묵무침",
+          "녹두묵무침",
+          "묵청포"
+        ],
+        "description": "탕평채는 하늘하늘한 청포묵에 소고기, 미나리, 숙주, 김, 달걀지단을 넣어 새콤하게 무친 다섯 빛깔의 묵무침입니다.",
+        "summary": "탕평채는 [녹두](/ko/ingredients/main/mung-bean) 녹말로 쑨 [청포묵](/ko/ingredients/seasoning/cheongpomuk)에 볶은 [소고기](/ko/ingredients/main/beef)와 [숙주](/ko/ingredients/main/mung-bean-sprouts), [미나리](/ko/ingredients/main/water-dropwort)를 넣고 간장과 [식초](/ko/ingredients/seasoning/vinegar)로 무친 뒤 김과 [달걀지단](/ko/ingredients/main/egg)을 올린 음식입니다. 하늘하늘한 묵이 미끄러지듯 넘어가고, 채소의 아삭함과 고기의 구수함이 뒤따릅니다.\n\n이름은 조선 영조의 '탕평책'에서 왔다고 전합니다. '탕평(蕩平)'은 『서경』에 나오는 말로, 어느 쪽에도 치우치지 않는다는 뜻입니다. 당파 싸움을 끝내고 싶었던 임금의 바람이 여러 재료를 고루 섞은 한 그릇에 담겼다는 이야기입니다. 『명물기략』이 이 유래를 적었습니다.\n\n『동국세시기』는 탕평채를 3월의 음식으로 소개하며, 서늘한 봄날 저녁에 먹기 좋다고 했습니다. 그때는 [돼지고기](/ko/ingredients/main/pork)를 넣었고, 뒷날 조리서에는 소고기나 조갯살을 쓴 방법도 보입니다.\n\n접시 위에는 다섯 빛깔이 모입니다. 묵과 숙주의 흰빛, 미나리의 푸른빛, 고기의 붉은빛, 김의 검은빛, [달걀](/ko/ingredients/main/egg)의 노란빛입니다. [오방색](/ko/articles/obangsaek)을 이만큼 또렷이 보여 주는 반찬도 드뭅니다.\n\n굳은 묵은 끓는 물에 데쳐야 부드러워집니다. K-BanChan은 묵에 먼저 밑간을 하고, 식초는 먹기 직전에 넣어 미나리의 푸른빛을 지킵니다. 손님상과 잔칫상의 첫 접시로 권합니다. 맛이 가볍고 부드러워 어르신 상에도 잘 어울립니다.",
+        "modified_recipe": [
+          "채식 탕평채: 소고기 대신 표고버섯 4개를 채 썰어 같은 양념에 볶고, 달걀을 빼면 비건이 됩니다.",
+          "조갯살 탕평채: 소고기 대신 데친 조갯살을 넣습니다. 1924년 조리서에 나오는 방법입니다.",
+          "황포묵 탕평채: 치자로 노랗게 물들인 묵을 씁니다.",
+          "간단 묵무침: 데친 청포묵에 소금, 참기름, 김 가루만 넣어 무치면 아이도 잘 먹습니다.",
+          "글루텐 없이: 진간장 대신 글루텐 프리 간장을 씁니다.",
+          "해외에서 만들기: 녹두 녹말(mung bean starch) 1컵에 물 6컵을 붓고 저어 가며 쑤어 굳히면 청포묵이 됩니다. 미나리는 데친 시금치 줄기나 오이채로 대신합니다."
+        ],
+        "yield_description": "4인분",
         "ingredients": [
-          "[청포묵](/ko/ingredients/seasoning/cheongpomuk) 1모, [소고기](/ko/ingredients/main/beef) 50g, 야채",
-          "[간장](/ko/ingredients/seasoning/ganjang) 1T, [설탕](/ko/ingredients/seasoning/sugar), [참기름](/ko/ingredients/seasoning/sesame-oil)"
+          "[청포묵](/ko/ingredients/seasoning/cheongpomuk) 1모(400g)",
+          "[소고기](/ko/ingredients/main/beef) 우둔살 100g",
+          "[숙주](/ko/ingredients/main/mung-bean-sprouts) 100g",
+          "[미나리](/ko/ingredients/main/water-dropwort) 50g",
+          "[달걀](/ko/ingredients/main/egg) 1개",
+          "[김](/ko/ingredients/main/gim) 1장",
+          "[식용유](/ko/ingredients/seasoning/cooking-oil) 1작은술",
+          "[소금](/ko/ingredients/seasoning/salt) ½작은술",
+          "[참기름](/ko/ingredients/seasoning/sesame-oil) 1큰술",
+          "고기 양념: [진간장](/ko/ingredients/seasoning/ganjang) 2작은술, [배즙](/ko/ingredients/main/korean-pear) 1큰술, 다진 [파](/ko/ingredients/seasoning/green-onion) 1작은술, [다진 마늘](/ko/ingredients/seasoning/garlic) ½작은술, [참기름](/ko/ingredients/seasoning/sesame-oil) ½작은술",
+          "초간장: [진간장](/ko/ingredients/seasoning/ganjang) 1½큰술, [식초](/ko/ingredients/seasoning/vinegar) 1½큰술, [설탕](/ko/ingredients/seasoning/sugar) ½큰술, [통깨](/ko/ingredients/garnish/whole-sesame) ½큰술"
         ],
         "instructions": [
           {
-            "text": "데친 청포묵과 재료 살살 버무리기"
+            "name": "묵 데치기",
+            "text": "청포묵은 7cm 길이, 0.7cm 굵기로 채 썹니다. 끓는 물에 1~2분 데쳐 속이 맑게 비치면 체에 건집니다.",
+            "duration": "PT420S"
+          },
+          {
+            "name": "묵 밑간하기",
+            "text": "물기를 뺀 묵에 참기름과 소금 절반을 넣어 살살 버무려 식힙니다.",
+            "duration": "PT120S"
+          },
+          {
+            "name": "채소 데치기",
+            "text": "미나리는 잎을 떼고 줄기만 20초, 숙주는 1분 데칩니다. 찬물에 헹궈 물기를 짜고 미나리는 5cm로 썹니다.",
+            "duration": "PT420S"
+          },
+          {
+            "name": "고기 볶기",
+            "text": "소고기는 결대로 가늘게 채 썰어 고기 양념에 10분 재운 뒤 물기 없이 볶아 식힙니다.",
+            "duration": "PT960S"
+          },
+          {
+            "name": "지단과 김 준비",
+            "text": "달걀은 흰자와 노른자를 나누어 남은 소금을 넣고, 식용유를 얇게 두른 팬에 약불로 부쳐 채 썹니다. 김은 구워 부숩니다.",
+            "duration": "PT480S"
+          },
+          {
+            "name": "초간장 섞기",
+            "text": "진간장, 식초, 설탕, 통깨를 섞어 설탕을 녹입니다.",
+            "duration": "PT60S"
+          },
+          {
+            "name": "무쳐 담기",
+            "text": "먹기 직전에 묵, 고기, 숙주, 미나리를 초간장에 가볍게 무쳐 담고 김과 지단을 올립니다.",
+            "duration": "PT180S"
           }
         ],
         "tips": [
-          "묵이 투명해질 때까지 데쳐야 쫄깃함."
+          "묵은 힘을 주면 끊어집니다. 손가락을 벌려 아래에서 들어 올리듯 섞으세요.",
+          "식초는 먹기 직전에 넣으세요. 미리 넣으면 미나리가 누렇게 변합니다.",
+          "묵을 냉장고에 넣으면 하얗고 뻣뻣해집니다. 끓는 물에 데치면 다시 부드러워집니다.",
+          "고기와 묵은 모두 식힌 뒤 섞으세요. 뜨거우면 물이 생깁니다.",
+          "손님상에는 재료를 빛깔별로 돌려 담고 초간장을 따로 내어 식탁에서 섞으면 보기 좋습니다.",
+          "무친 것은 오래 두지 말고 바로 드세요. 남기려면 묵과 초간장을 따로 두세요."
+        ],
+        "keywords": [
+          "탕평채",
+          "청포묵무침",
+          "탕평채 만드는 법",
+          "탕평채 유래",
+          "오방색 음식",
+          "청포묵 데치는 법",
+          "손님상 요리",
+          "tangpyeongchae",
+          "mung bean jelly salad",
+          "Korean royal cuisine",
+          "cheongpomuk"
         ]
       },
       "en": {
