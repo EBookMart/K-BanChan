@@ -16604,12 +16604,6 @@
       "section": "garnish-prep"
     },
     {
-      "id": "story-6",
-      "title": "부대찌개의 탄생 비화: 전쟁이 남긴 재료로 끓인 한 냄비",
-      "url": "/ko/story/budaejjigae-birth",
-      "type": "story"
-    },
-    {
       "id": "shiitake-mushroom",
       "title": "표고버섯",
       "url": "/ko/ingredients/main/shiitake-mushroom",
@@ -17183,12 +17177,6 @@
       "url": "/ko/banchan/ueong-jorim",
       "type": "dish",
       "dishCategory": "banchan"
-    },
-    {
-      "id": "story-14",
-      "title": "무한 진화하는 김밥: 어머니의 말린 두부 김밥에서 아보카도 황태채 김밥까지",
-      "url": "/ko/story/gimbap-infinite-evolution",
-      "type": "story"
     },
     {
       "id": "whole-sesame",
@@ -21232,6 +21220,14 @@
       "url": "/fr/cooking-methods/sauces/yakgochujang",
       "type": "cooking_method",
       "section": "sauces"
+    }
+  ],
+  "nanum": [
+    {
+      "id": "story-6",
+      "title": "부대찌개의 탄생 비화: 전쟁이 남긴 재료로 끓인 한 냄비",
+      "url": "/ko/story/budaejjigae-birth",
+      "type": "story"
     }
   ],
   "small-octopus": [

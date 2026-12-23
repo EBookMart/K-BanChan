@@ -19,7 +19,14 @@ export default function BanchanCard({ banchan, locale, categoryLabel }: BanchanC
   const spicyString = banchan.spicy_level && banchan.spicy_level > 0 ? "🌶️".repeat(banchan.spicy_level) : "";
   const isVegan = banchan.is_vegan || banchan.is_vegetarian;
 
-  const detailBase = banchan.course === "staple" ? "staple" : "banchan";
+  const detailBase =
+    banchan.course === "staple"
+      ? "staple"
+      : banchan.course === "dessert"
+        ? "dessert"
+        : "banchan";
+  const plainCardDesc = (banchan.description || banchan.summary || "")
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1");
 
   return (
     <Link
@@ -91,7 +98,7 @@ export default function BanchanCard({ banchan, locale, categoryLabel }: BanchanC
 
         {/* 한 줄 설명 */}
         <p className="text-xs text-gray-500 line-clamp-2 mt-3 leading-relaxed border-t border-gray-100 pt-3">
-          {banchan.summary || banchan.description}
+          {plainCardDesc}
         </p>
       </div>
     </Link>

@@ -62,6 +62,10 @@ function getDishCategory(b: any): 'main_dish' | 'dessert' | 'banchan' {
   return 'banchan';
 }
 
+const KO_DISH_LINK_EXCLUDED_TERMS: Record<string, Set<string>> = {
+  gimbap: new Set(['김쌈밥']),
+};
+
 // 1. Build Dictionary from Banchan & Staple (only for published dishes & locales where the dish page exists)
 banchanData.forEach((b: any) => {
   if (b.is_published !== true) return;
@@ -83,6 +87,7 @@ banchanData.forEach((b: any) => {
         b.translations[lang].alt_names.forEach((alt: string) => {
           // 한국어 본문에서 로마자/영어 별명(예: Gim-bugak, Patjuk)이 일반 영문자·경로에 오탐되지 않도록 제외
           if (lang === 'ko' && !/[가-힣]/.test(alt)) return;
+          if (lang === 'ko' && KO_DISH_LINK_EXCLUDED_TERMS[b.slug]?.has(alt)) return;
           if (alt.length >= 2) {
             dict[lang].push({
               term: alt,
@@ -264,6 +269,14 @@ function applyLinks(
           if (locale === 'ko' && entry.targetId === 'red-chili-pepper' && m[2] === '고추') {
             const isCompound = /^(?:장|가루|기름|냉이|부각|장아찌|잎|씨|모종)/.test(afterText);
             if (isCompound) {
+              continue;
+            }
+          }
+
+          // 한국어 '석이'(seogi-mushroom) 오탐 방지: 숫자나 수량어 뒤의 곡식 단위 '석' 제외 (예: "1천 석이", "몇 석이")
+          if (locale === 'ko' && entry.targetId === 'seogi-mushroom' && m[2] === '석이') {
+            const isGrainUnit = /(?:천|만|백|억|조|한|두|세|네|다섯|여섯|일곱|여덟|아홉|열|스무|서른|마흔|쉰|예순|일흔|여든|아흔|여러|몇|\d)\s+$/.test(beforeText);
+            if (isGrainUnit) {
               continue;
             }
           }
